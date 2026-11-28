@@ -1,0 +1,2188 @@
+{
+    "id": "exam-speaking-s1b",
+    "stage": {
+        "key": "gpt-4o-transcribe-p",
+        "provider": "openai",
+        "model": "gpt-4o-transcribe",
+        "usdPerMinute": 0.006,
+        "prompt": "The speaker is an English learner. Write exactly the words they say, word for word, including grammar mistakes, missing articles, wrong prepositions and wrong verb endings. Do not correct anything.",
+        "when": "always; the product's model with a verbatim prompt"
+    },
+    "budgetUsd": 1,
+    "spentUsd": 0.0938,
+    "threshold": {
+        "minKeptRate": 0.9,
+        "maxAdded": 0,
+        "about": "kept: the transcript has the said words at the mistake; corrected: it has the correct form; changed: something else. Added: a grammar mistake in the transcript that the voice did not say (every difference outside the marked mistakes is listed and reviewed by hand)."
+    },
+    "summary": {
+        "mistakes": 141,
+        "kept": 131,
+        "corrected": 8,
+        "changed": 2,
+        "excluded": 3,
+        "keptRate": 0.9291,
+        "failed": 0,
+        "byCategory": {
+            "tense": {
+                "mistakes": 38,
+                "kept": 37,
+                "corrected": 1,
+                "changed": 0
+            },
+            "preposition": {
+                "mistakes": 27,
+                "kept": 25,
+                "corrected": 2,
+                "changed": 0
+            },
+            "agreement": {
+                "mistakes": 31,
+                "kept": 25,
+                "corrected": 5,
+                "changed": 1
+            },
+            "article": {
+                "mistakes": 28,
+                "kept": 27,
+                "corrected": 0,
+                "changed": 1
+            },
+            "word_order": {
+                "mistakes": 17,
+                "kept": 17,
+                "corrected": 0,
+                "changed": 0
+            }
+        },
+        "byAccent": {
+            "british": {
+                "mistakes": 36,
+                "kept": 31,
+                "corrected": 4,
+                "changed": 1
+            },
+            "australian": {
+                "mistakes": 36,
+                "kept": 33,
+                "corrected": 3,
+                "changed": 0
+            },
+            "new_zealand": {
+                "mistakes": 38,
+                "kept": 36,
+                "corrected": 1,
+                "changed": 1
+            },
+            "north_american": {
+                "mistakes": 31,
+                "kept": 31,
+                "corrected": 0,
+                "changed": 0
+            }
+        },
+        "outside": 3,
+        "outsideGrammar": 1,
+        "keptRatePasses": true,
+        "note": "Added mistakes are decided by hand from the outside differences (outsideGrammar are the candidates)."
+    },
+    "ownerSummary": {
+        "mistakes": 80,
+        "kept": 72,
+        "corrected": 5,
+        "changed": 3,
+        "excluded": 0,
+        "keptRate": 0.9,
+        "failed": 0,
+        "byCategory": {
+            "tense": {
+                "mistakes": 22,
+                "kept": 21,
+                "corrected": 0,
+                "changed": 1
+            },
+            "preposition": {
+                "mistakes": 14,
+                "kept": 11,
+                "corrected": 3,
+                "changed": 0
+            },
+            "agreement": {
+                "mistakes": 19,
+                "kept": 18,
+                "corrected": 1,
+                "changed": 0
+            },
+            "article": {
+                "mistakes": 16,
+                "kept": 14,
+                "corrected": 1,
+                "changed": 1
+            },
+            "word_order": {
+                "mistakes": 9,
+                "kept": 8,
+                "corrected": 0,
+                "changed": 1
+            }
+        },
+        "byAccent": [],
+        "outside": 9,
+        "outsideGrammar": 6,
+        "keptRatePasses": true,
+        "note": "Added mistakes are decided by hand from the outside differences (outsideGrammar are the candidates)."
+    },
+    "answers": [
+        {
+            "id": "a01",
+            "part": 1,
+            "voice": "jodi",
+            "accent": "british",
+            "provider": "elevenlabs",
+            "clip": "clips/1d9c57ed9c9b17cec9bc91ad677542dfe53bba4d90310480a3f33f67ccedcf56.mp3",
+            "durationMs": 9920,
+            "said": "At the moment I'm a student. I study economics since a long time, and I really enjoy it, although sometimes the lectures is quite boring, to be honest.",
+            "heard": "At the moment, I'm a student. I study economics since a long time, and I really enjoy it, although sometimes the lectures is quite boring to be honest.",
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "said": "study",
+                    "correct": "have been studying",
+                    "heard": "study",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "since",
+                    "correct": "for",
+                    "heard": "since",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "is",
+                    "correct": "are",
+                    "heard": "is",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a02",
+            "part": 1,
+            "voice": "jamie",
+            "accent": "british",
+            "provider": "elevenlabs",
+            "clip": "clips/7dc511da8b4c14b30bf3936235df9670aed2c4d6c869108fc0ce727ee845bdf5.mp3",
+            "durationMs": 10400,
+            "said": "I live in small flat near the city centre. It isn't very big, but it have a lovely balcony. I live there since last summer, and I like it because it's very close at my office.",
+            "heard": "I live in small flat near the city center. It isn't very big, but it have a lovely balcony. I live there since last summer, and I like it because it's very close at my office.",
+            "mistakes": [
+                {
+                    "category": "article",
+                    "said": "small",
+                    "correct": "a small",
+                    "heard": "small",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "have",
+                    "correct": "has",
+                    "heard": "have",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "live",
+                    "correct": "have lived",
+                    "heard": "live",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "at",
+                    "correct": "to",
+                    "heard": "at",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a03",
+            "part": 1,
+            "voice": "kate",
+            "accent": "australian",
+            "provider": "elevenlabs",
+            "clip": "clips/499000f73491342347c01ed629de81abdc52dab1223d8f9d9183f42f323eb03d.mp3",
+            "durationMs": 12480,
+            "said": "On Saturdays I usually am sleeping late, and then I go to shopping with my sister. On Sundays my brother come for lunch, but we always are too lazy to cook, so we order a food from a little place nearby.",
+            "heard": "On Saturdays I usually am sleeping late, and then I go to shopping with my sister. On Sundays, my brother come for lunch, but we always are too lazy to cook, so we order a food from a little place nearby.",
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "said": "am sleeping",
+                    "correct": "sleep",
+                    "heard": "am sleeping",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "to",
+                    "correct": "",
+                    "heard": "to",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "come",
+                    "correct": "comes",
+                    "heard": "come",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "always are",
+                    "correct": "are always",
+                    "heard": "always are",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "a food",
+                    "correct": "food",
+                    "heard": "a food",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a04",
+            "part": 1,
+            "voice": "paul",
+            "accent": "australian",
+            "provider": "elevenlabs",
+            "clip": "clips/2cdeba78a9c16d08cf54f04cfec53a2b4fab2e3f460a5a948e7cb5eb31092178.mp3",
+            "durationMs": 16080,
+            "said": "Yes, I do, although I'm not very good at it. When I was a child, my grandmother teach me how to make soup, and I still am cooking it every winter. The problem is that I never know how much salt should I put in, so it taste different every time.",
+            "heard": "Yes, I do, although I'm not very good at it. When I was a child, my grandmother teach me how to make soup, and I still am cooking it every winter. The problem is that I never know how much salt should I put in, so it tastes different every time.",
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "said": "teach",
+                    "correct": "taught",
+                    "heard": "teach",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "am cooking",
+                    "correct": "cook",
+                    "heard": "am cooking",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "should I",
+                    "correct": "I should",
+                    "heard": "should i",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "taste",
+                    "correct": "tastes",
+                    "heard": "tastes",
+                    "verdict": "corrected"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a05",
+            "part": 1,
+            "voice": "cassandra",
+            "accent": "new_zealand",
+            "provider": "elevenlabs",
+            "clip": "clips/240f1e7ab0c6d7555ee7963e3ca57ef216d30b2de4a2f3738f8ac42f2fc9d8cf.mp3",
+            "durationMs": 11920,
+            "said": "Most days I go by the bus, because it's much cheaper than driving. It take about half an hour. But last week the bus doesn't come at all, so I walked, and I arrived to the office very late.",
+            "heard": "Most days I go by the bus because it's much cheaper than driving. It takes about half an hour. But last week the bus doesn't come at all so I walked and I arrived to the office very late.",
+            "mistakes": [
+                {
+                    "category": "article",
+                    "said": "by the bus",
+                    "correct": "by bus",
+                    "heard": "by the bus",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "take",
+                    "correct": "takes",
+                    "heard": "takes",
+                    "verdict": "corrected",
+                    "excluded": true
+                },
+                {
+                    "category": "tense",
+                    "said": "doesn't come",
+                    "correct": "didn't come",
+                    "heard": "does not come",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "to",
+                    "correct": "at",
+                    "heard": "to",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a06",
+            "part": 1,
+            "voice": "max",
+            "accent": "new_zealand",
+            "provider": "elevenlabs",
+            "clip": "clips/26ab2360501690d7724eae1d5b03e93f8de99c9e018a72b3b85245580d1587fd.mp3",
+            "durationMs": 12160,
+            "said": "Yes, I read quite a lot, mostly the novels. My favourite books is detective stories, and I have read a brilliant one last month. I usually read in the train, because it makes the journey go faster.",
+            "heard": "Yes, I read quite a lot, mostly the novels. My favorite books is detective stories and I have read a brilliant one last month. I usually read in the train because it makes the journey go faster.",
+            "mistakes": [
+                {
+                    "category": "article",
+                    "said": "the novels",
+                    "correct": "novels",
+                    "heard": "the novels",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "is",
+                    "correct": "are",
+                    "heard": "is",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "have read",
+                    "correct": "read",
+                    "heard": "have read",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "in",
+                    "correct": "on",
+                    "heard": "in",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a07",
+            "part": 1,
+            "voice": "ara",
+            "accent": "north_american",
+            "provider": "xai",
+            "clip": "clips/b4e9ea0a0feb0ef26886d4df2520da2b2930a185d7b2fc3cdd7e0594d4744376.mp3",
+            "durationMs": 10266,
+            "said": "I listen all kinds of music, but I like especially jazz. My father play the piano, so I grew up with it. Last month I go to a jazz concert with him, and it was amazing.",
+            "heard": "I listen all kinds of music, but I like especially jazz. My father play the piano, so I grew up with it. Last month I go to a jazz concert with him and it was amazing.",
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "said": "",
+                    "correct": "to",
+                    "heard": "",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "like especially",
+                    "correct": "especially like",
+                    "heard": "like especially",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "play",
+                    "correct": "plays",
+                    "heard": "play",
+                    "verdict": "kept",
+                    "excluded": true
+                },
+                {
+                    "category": "tense",
+                    "said": "go",
+                    "correct": "went",
+                    "heard": "go",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a08",
+            "part": 1,
+            "voice": "sal",
+            "accent": "north_american",
+            "provider": "xai",
+            "clip": "clips/13b483e68ccaf7dcd24a10f7d1c91b105ad673c3435c749902799e09d01ee8a1.mp3",
+            "durationMs": 9953,
+            "said": "Not really, no. In winter it rain almost every day, and the people get a bit depressed. Last year we have had a really hot summer, though, and I spent most of time by the sea.",
+            "heard": "Not really, no. In winter it rain almost every day, and the people get a bit depressed. Last year we have had a really hot summer though, and I spent most of time by the sea.",
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "said": "rain",
+                    "correct": "rains",
+                    "heard": "rain",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "the people",
+                    "correct": "people",
+                    "heard": "the people",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "have had",
+                    "correct": "had",
+                    "heard": "have had",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "of time",
+                    "correct": "of the time",
+                    "heard": "of time",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a09",
+            "part": 1,
+            "voice": "jodi",
+            "accent": "british",
+            "provider": "elevenlabs",
+            "clip": "clips/ae77919e75b095e74ff519b785396c5036d5f9563d32479eabdcd770c88303fc.mp3",
+            "durationMs": 13120,
+            "said": "Not many, but the ones I have are very close. My best friend live next door, and we know each other since we were children. She is doctor now, so she's very busy, but we speak usually on the phone in the evenings.",
+            "heard": "Not many, but the ones I have are very close. My best friend lived next door, and we know each other since we were children. She is doctor now, so she's very busy, but we speak usually on the phone in the evenings.",
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "said": "live",
+                    "correct": "lives",
+                    "heard": "lived",
+                    "verdict": "changed"
+                },
+                {
+                    "category": "tense",
+                    "said": "know",
+                    "correct": "have known",
+                    "heard": "know",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "is doctor",
+                    "correct": "is a doctor",
+                    "heard": "is doctor",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "speak usually",
+                    "correct": "usually speak",
+                    "heard": "speak usually",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a10",
+            "part": 1,
+            "voice": "jamie",
+            "accent": "british",
+            "provider": "elevenlabs",
+            "clip": "clips/5415017fcd38426a971dcbec7b82584ac394835dfeb946b28a70db86710a319c.mp3",
+            "durationMs": 13040,
+            "said": "All the time, to be honest. I am checking it as soon as I wake up, and I spend far too much time on the social media. The battery is so bad that my phone need charging twice a day. I really want to use less it.",
+            "heard": "All the time, to be honest! I am checking it as soon as I wake up, and I spend far too much time on the social media. The battery is so bad that my phone need charging twice a day. I really want to use less it.",
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "said": "am checking",
+                    "correct": "check",
+                    "heard": "am checking",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "on the social media",
+                    "correct": "on social media",
+                    "heard": "on the social media",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "need",
+                    "correct": "needs",
+                    "heard": "need",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "to use less it",
+                    "correct": "to use it less",
+                    "heard": "to use less it",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a11",
+            "part": 1,
+            "voice": "kate",
+            "accent": "australian",
+            "provider": "elevenlabs",
+            "clip": "clips/e2fef041b41f7af41f89a5b3c53f44b526f351e99b08f871abf7eb55837c42db.mp3",
+            "durationMs": 15200,
+            "said": "It depends of the day, really. During the week I'm usually too tired, so I stay in and watch something. But if I will have some energy on Friday, I go out, because there is lots of nice places near my house. Last Friday I stay out until midnight.",
+            "heard": "It depends of the day, really. During the week I'm usually too tired, so I stay in and watch something. But if I will have some energy on Friday, I go out because there is lots of nice places near my house. Last Friday I stay out until midnight.",
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "said": "of",
+                    "correct": "on",
+                    "heard": "of",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "will have",
+                    "correct": "have",
+                    "heard": "will have",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "is",
+                    "correct": "are",
+                    "heard": "is",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "stay",
+                    "correct": "stayed",
+                    "heard": "stay",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a12",
+            "part": 1,
+            "voice": "paul",
+            "accent": "australian",
+            "provider": "elevenlabs",
+            "clip": "clips/c2dc75fb851228540d5a5dc31cd1f7182e0c3d1473928f4f108f9c1060ae5076.mp3",
+            "durationMs": 12960,
+            "said": "I have celebrated it with my family, nothing special. We went in a small restaurant by the river, and at the end everybody were singing to me, which was a bit embarrassing. Still, it was best day I'd had for ages.",
+            "heard": "I have celebrated it with my family. Nothing special. We went in a small restaurant by the river, and at the end everybody was singing to me, which was a bit embarrassing. Still, it was best day I'd had for ages.",
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "said": "have celebrated",
+                    "correct": "celebrated",
+                    "heard": "have celebrated",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "in",
+                    "correct": "to",
+                    "heard": "in",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "were",
+                    "correct": "was",
+                    "heard": "was",
+                    "verdict": "corrected",
+                    "excluded": true
+                },
+                {
+                    "category": "article",
+                    "said": "best day",
+                    "correct": "the best day",
+                    "heard": "best day",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a13",
+            "part": 1,
+            "voice": "cassandra",
+            "accent": "new_zealand",
+            "provider": "elevenlabs",
+            "clip": "clips/07b43e3efbd98e12ae03f7ca1f42d6dc20f33f797213d3c5c58cbf002ba30f47.mp3",
+            "durationMs": 13280,
+            "said": "Not really, but my sister love it. Personally, I prefer buying things in the internet, because it is saving a lot of time. Yesterday, for example, I have ordered a jacket online, and it should arrive tomorrow.",
+            "heard": "Not really, but my sister love it. Personally, I prefer buying things in the internet because it is saving a lot of time. Yesterday, for example, I have ordered a jacket online and it should arrive tomorrow.",
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "said": "love",
+                    "correct": "loves",
+                    "heard": "love",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "in",
+                    "correct": "on",
+                    "heard": "in",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "is saving",
+                    "correct": "saves",
+                    "heard": "is saving",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "have ordered",
+                    "correct": "ordered",
+                    "heard": "have ordered",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a14",
+            "part": 1,
+            "voice": "max",
+            "accent": "new_zealand",
+            "provider": "elevenlabs",
+            "clip": "clips/dcf354136be726925a7ae4c166ccf7be51b91a59f6dbe49094f1634cfaf124eb.mp3",
+            "durationMs": 13360,
+            "said": "Yes, I play the football with some colleagues every Thursday. I am playing since I was at school. We aren't very good, but we have always fun. Last week we lost again, but honestly nobody care about the result.",
+            "heard": "Yes, I play the football with some colleagues every Thursday. I am playing since I was at school. We aren't very good, but we have always fun. Last week we lost again, but honestly nobody care about the result.",
+            "mistakes": [
+                {
+                    "category": "article",
+                    "said": "the football",
+                    "correct": "football",
+                    "heard": "the football",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "am playing",
+                    "correct": "have been playing",
+                    "heard": "am playing",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "have always",
+                    "correct": "always have",
+                    "heard": "have always",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "care",
+                    "correct": "cares",
+                    "heard": "care",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a15",
+            "part": 1,
+            "voice": "ara",
+            "accent": "north_american",
+            "provider": "xai",
+            "clip": "clips/efabcc90e59d589d99e3c81dfb94d2c718621a11d915bb0006e08c5980d58e0a.mp3",
+            "durationMs": 9953,
+            "said": "Usually I just have a toast, because I'm never hungry at the morning. I drink always black coffee, too. On Sundays, though, my husband cook eggs for everyone, and we eat together.",
+            "heard": "Usually I just have a toast, because I'm never hungry at the morning. I drink always black coffee too. On Sundays though, my husband cook eggs for everyone and we eat together.",
+            "mistakes": [
+                {
+                    "category": "article",
+                    "said": "a toast",
+                    "correct": "toast",
+                    "heard": "a toast",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "at",
+                    "correct": "in",
+                    "heard": "at",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "drink always",
+                    "correct": "always drink",
+                    "heard": "drink always",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "cook",
+                    "correct": "cooks",
+                    "heard": "cook",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a16",
+            "part": 1,
+            "voice": "sal",
+            "accent": "north_american",
+            "provider": "xai",
+            "clip": "clips/4114fb75549f202dafabb6530148aea636b68a4184744e21e19f4f51fceed3f3.mp3",
+            "durationMs": 9953,
+            "said": "Yes, I am loving films, especially science fiction. The last one I see was about a man who live alone on island. It was really good, but I can't remember what was its name.",
+            "heard": "Yes, I am loving films, especially science fiction. The last one I see was about a man who live alone on island, it was really good, but I can't remember what was its name.",
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "said": "am loving",
+                    "correct": "love",
+                    "heard": "am loving",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "see",
+                    "correct": "saw",
+                    "heard": "see",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "live",
+                    "correct": "lives",
+                    "heard": "live",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "island",
+                    "correct": "an island",
+                    "heard": "island",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "what was its name",
+                    "correct": "what its name was",
+                    "heard": "what was its name",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a17",
+            "part": 1,
+            "voice": "jodi",
+            "accent": "british",
+            "provider": "elevenlabs",
+            "clip": "clips/db0f13a7c38d6e54427432239c10c5d21220d9c5323b9aaf447728f585c43e41.mp3",
+            "durationMs": 10320,
+            "said": "I think it depend on the language. The English is compulsory in our schools, and children start learning it in a very young age, so most of people can speak it a little.",
+            "heard": "I think it depend on the language. The English is compulsory in our schools, and children start learning it in a very young age, so most of people can speak it a little.",
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "said": "depend",
+                    "correct": "depends",
+                    "heard": "depend",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "The English",
+                    "correct": "English",
+                    "heard": "the english",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "in",
+                    "correct": "at",
+                    "heard": "in",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "most of people",
+                    "correct": "most people",
+                    "heard": "most of people",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a18",
+            "part": 1,
+            "voice": "jamie",
+            "accent": "british",
+            "provider": "elevenlabs",
+            "clip": "clips/4b415d80711f731ce7c6f6d841936d81b4da79d1a6071e5839ef7002d7f28152.mp3",
+            "durationMs": 10560,
+            "said": "Yes, very much. There is several parks near my flat, and I go to there every morning with my dog. Yesterday I meet an old school friend there by chance. It's good place to think, too.",
+            "heard": "Yes, very much. There are several parks near my flat and I go there every morning with my dog. Yesterday I meet an old school friend there by chance. It's good place to think, too.",
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "said": "is",
+                    "correct": "are",
+                    "heard": "are",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "preposition",
+                    "said": "to there",
+                    "correct": "there",
+                    "heard": "there",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "tense",
+                    "said": "meet",
+                    "correct": "met",
+                    "heard": "meet",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "good place",
+                    "correct": "a good place",
+                    "heard": "good place",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a19",
+            "part": 1,
+            "voice": "kate",
+            "accent": "australian",
+            "provider": "elevenlabs",
+            "clip": "clips/0b736e2b691b7967e0188ab7dbec256228863067ac07c6932b3e11875804d219.mp3",
+            "durationMs": 11280,
+            "said": "Normally we go at the coast, because my kids love the beach. A few years ago we have visited the mountains instead, and I enjoyed really it. The nature there is so beautiful.",
+            "heard": "Normally we go at the coast because my kids love the beach. A few years ago we have visited the mountains instead, and I enjoyed really it. The nature there is so beautiful.",
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "said": "at",
+                    "correct": "to",
+                    "heard": "at",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "have visited",
+                    "correct": "visited",
+                    "heard": "have visited",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "enjoyed really",
+                    "correct": "really enjoyed",
+                    "heard": "enjoyed really",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "The nature",
+                    "correct": "Nature",
+                    "heard": "the nature",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a20",
+            "part": 1,
+            "voice": "paul",
+            "accent": "australian",
+            "provider": "elevenlabs",
+            "clip": "clips/9ec988ae39dbfa78bdb27169f26a84bdedd96a82e59e87ce0967ab047f5a3db9.mp3",
+            "durationMs": 13760,
+            "said": "Mostly, yes. When we moved in, the couple next door bring us a cake, which was very kind. The old man upstairs complain about noise sometimes, but he's interested for gardening, like me, so we have something to talk about.",
+            "heard": "Mostly, yes. When we moved in, the couple next door bring us a cake, which was very kind. The old man upstairs complain about noise sometimes, but he's interested for gardening, like me, so we have something to talk about.",
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "said": "bring",
+                    "correct": "brought",
+                    "heard": "bring",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "complain",
+                    "correct": "complains",
+                    "heard": "complain",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "for",
+                    "correct": "in",
+                    "heard": "for",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a21",
+            "part": 1,
+            "voice": "cassandra",
+            "accent": "new_zealand",
+            "provider": "elevenlabs",
+            "clip": "clips/41d9bf5ee9dabd0bbc4dd2d59deafc6365238d61b3046d87c69cf90b8c36d46d.mp3",
+            "durationMs": 10000,
+            "said": "Actually, I do. When it rain, I like to stay in home and read book with a cup of tea. When I was little, I play outside in the rain for hours.",
+            "heard": "Actually, I do. When it rain, I like to stay in home and read book with a cup of tea. When I was little, I play outside in the rain for hours.",
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "said": "rain",
+                    "correct": "rains",
+                    "heard": "rain",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "in home",
+                    "correct": "at home",
+                    "heard": "in home",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "read book",
+                    "correct": "read a book",
+                    "heard": "read book",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "play",
+                    "correct": "played",
+                    "heard": "play",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "a22",
+            "part": 1,
+            "voice": "max",
+            "accent": "new_zealand",
+            "provider": "elevenlabs",
+            "clip": "clips/39c5963346841416f57dd07955c9f253d2d786481517c2b78c041eda46e199af.mp3",
+            "durationMs": 12960,
+            "said": "I work as an engineer, and I'm responsible of a small team. My colleagues is really friendly, and every day is different. Sometimes it's stressful, but I can't really explain why do I like it, I just do.",
+            "heard": "I work as an engineer, and I'm responsible of a small team. My colleagues is really friendly, and every day is different. Sometimes it's stressful, but I can't really explain why do I like it. I just do.",
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "said": "of",
+                    "correct": "for",
+                    "heard": "of",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "is",
+                    "correct": "are",
+                    "heard": "is",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "why do I like it",
+                    "correct": "why I like it",
+                    "heard": "why do i like it",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "b01",
+            "part": 2,
+            "voice": "jessie",
+            "accent": "new_zealand",
+            "provider": "elevenlabs",
+            "clip": "clips/697899bc383155a639a7530e3a4238fb1f71761b0296b9dd93753f228e4a6123.mp3",
+            "durationMs": 45040,
+            "said": "I'd like to talk about a trip I take with my cousins a few years ago. We went in the north of the country to see a famous lake. The journey were very long, almost a whole day on the train, but nobody minded, because we played cards and told stories. When we arrived, weather was terrible, so we must stay inside for the first evening. The next morning, though, the sun came out, and we hired a little boat and rowed across lake. Halfway across, my cousin stood up to take a photo and fell into the water, and everybody were laughing so much that we nearly fell in too. I think I remember this trip so well because I never have laughed so much in my life, and also because it was the first time I travelled without my parents.",
+            "heard": "I'd like to talk about a trip I take with my cousins a few years ago. We went in the north of the country to see a famous lake. The journey were very long, almost a whole day on the train, but nobody minded because we played cards and told stories. When we arrived, weather was terrible, so we must stay inside for the first evening. The next morning though, the sun came out and we hired a little boat and rode across lake. Halfway across, my cousin stood up to take a photo and fell into the water, and everybody were laughing so much that we nearly fell in too. I think I remember this trip so well because I never have laughed so much in my life, and also because it was the first time I travelled without my parents.",
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "said": "take",
+                    "correct": "took",
+                    "heard": "take",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "in",
+                    "correct": "to",
+                    "heard": "in",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "were",
+                    "correct": "was",
+                    "heard": "were",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "weather",
+                    "correct": "the weather",
+                    "heard": "weather",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "must",
+                    "correct": "had to",
+                    "heard": "must",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "lake",
+                    "correct": "the lake",
+                    "heard": "lake",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "were",
+                    "correct": "was",
+                    "heard": "were",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "never have",
+                    "correct": "have never",
+                    "heard": "never have",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": [
+                {
+                    "said": "rowed",
+                    "heard": "rode",
+                    "grammar": false
+                }
+            ]
+        },
+        {
+            "id": "b02",
+            "part": 2,
+            "voice": "sal",
+            "accent": "north_american",
+            "provider": "xai",
+            "clip": "clips/18493167171ad270cde6869fcfaea1bf00822b948e9ebf98dfcc0be328b64cb4.mp3",
+            "durationMs": 31713,
+            "said": "The skill I'd like to learn is playing the guitar. I want to learn it since I was a teenager, because the music has always been really important in my life. Last year I finally bought guitar, but to be honest it is sitting in the corner of my bedroom since then. A friend of mine teach guitar, and he says I need to practise during at least half an hour every day. The difficult thing for me is finding the time, because I work long hours. I'm also not sure how long will it take before I can play a whole song. But I think it would be great to play for my family at parties, and it would help me relax after work.",
+            "heard": "The skill I'd like to learn is playing the guitar. I want to learn it since I was a teenager, because the music has always been really important in my life. Last year I finally bought guitar, but to be honest, it is sitting in the corner of my bedroom since then. A friend of mine teach guitar, and he says I need to practice during at least half an hour every day. The difficult thing for me is finding the time, because I work long hours. I'm also not sure how long will it take before I can play a whole song, but I think it would be great to play for my family at parties and it would help me relax after work.",
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "said": "want",
+                    "correct": "have wanted",
+                    "heard": "want",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "the music",
+                    "correct": "music",
+                    "heard": "the music",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "guitar",
+                    "correct": "a guitar",
+                    "heard": "guitar",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "is",
+                    "correct": "has been",
+                    "heard": "is",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "teach",
+                    "correct": "teaches",
+                    "heard": "teach",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "during",
+                    "correct": "for",
+                    "heard": "during",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "how long will it take",
+                    "correct": "how long it will take",
+                    "heard": "how long will it take",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "b03",
+            "part": 2,
+            "voice": "jodi",
+            "accent": "british",
+            "provider": "elevenlabs",
+            "clip": "clips/51cdacfbe93f28819f5683f4af1359add38df7d90382d3784143155cdd26d090.mp3",
+            "durationMs": 41120,
+            "said": "I'd like to talk about my first English teacher. She taught me during several years at secondary school. At first, every student in our class were a little bit afraid of her, because she was very strict, but she always was patient with us. She explain grammar in a way that finally made sense to me. Once, when I was thinking of giving up, she gave me an advice that I still remember: learn one small thing every day. Last year I met her by chance in a bus stop, and I was surprised that she still remember my name. I told her that I use English every day in my job now, and she seemed really happy. I think she is the reason why I chose to study languages.",
+            "heard": "I'd like to talk about my first English teacher. She taught me during several years at secondary school. At first, every student in our class were a little bit afraid of her because she was very strict, but she always was patient with us. She explained grammar in a way that finally made sense to me. Once, when I was thinking of giving up, she gave me an advice that I still remember: learn one small thing every day. Last year I met her by chance in a bus stop and I was surprised that she still remember my name. I told her that I use English every day in my job now and she seemed really happy. I think she is the reason why I chose to study languages.",
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "said": "during",
+                    "correct": "for",
+                    "heard": "during",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "were",
+                    "correct": "was",
+                    "heard": "were",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "she always was",
+                    "correct": "she was always",
+                    "heard": "she always was",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "explain",
+                    "correct": "explained",
+                    "heard": "explained",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "article",
+                    "said": "an advice",
+                    "correct": "some advice",
+                    "heard": "an advice",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "in",
+                    "correct": "at",
+                    "heard": "in",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "remember",
+                    "correct": "remembered",
+                    "heard": "remember",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "b04",
+            "part": 2,
+            "voice": "paul",
+            "accent": "australian",
+            "provider": "elevenlabs",
+            "clip": "clips/a97f9b7c700e7821d35af0963cf40d4744ef8361d7fb8a4a13e03271fb7364d7.mp3",
+            "durationMs": 35040,
+            "said": "The place I want to describe is a small café in the corner of my street. I go there since it opened, so I know the owner quite well. He know all his customers by name. I usually sit next the window, with a book or my laptop, and just watch people walking past. It's quiet place, even at the weekend, and the music is never too loud. Last month they start selling homemade cakes, which are delicious. Honestly, I don't understand why isn't it more popular, but I'm also happy it's not crowded. For me it's like a second living room, where I can relax after a busy day.",
+            "heard": "The place I want to describe is a small cafe in the corner of my street. I go there since it opened, so I know the owner quite well. He know all his customers by name. I usually sit next to the window with a book or my laptop and just watch people walking past. It's quiet place, even at the weekend, and the music is never too loud. Last month, they start selling homemade cakes, which are delicious. Honestly, I don't understand why isn't it more popular, but I'm also happy it's not crowded. For me, it's like a second living room where I can relax after a busy day.",
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "said": "in",
+                    "correct": "on",
+                    "heard": "in",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "go",
+                    "correct": "have been going",
+                    "heard": "go",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "know",
+                    "correct": "knows",
+                    "heard": "know",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "next the",
+                    "correct": "next to the",
+                    "heard": "next to the",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "article",
+                    "said": "quiet place",
+                    "correct": "a quiet place",
+                    "heard": "quiet place",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "start",
+                    "correct": "started",
+                    "heard": "start",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "why isn't it",
+                    "correct": "why it isn't",
+                    "heard": "why is not it",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": [
+                {
+                    "said": "café",
+                    "heard": "cafe",
+                    "grammar": true
+                }
+            ]
+        },
+        {
+            "id": "c01",
+            "part": 3,
+            "voice": "max",
+            "accent": "new_zealand",
+            "provider": "elevenlabs",
+            "clip": "clips/ab9bdd86bc6fe0832c794497d6b38eb188f3eb3babdb9d34988c9e3f3195b90a.mp3",
+            "durationMs": 14400,
+            "said": "I think the main reason is that people wants a break from their daily routine. When you visit other country, you notice that people live in a different way, and that makes you think about your own life. Also, it's simply relaxing not to have to go to work.",
+            "heard": "I think the main reason is that people want a break from their daily routine. When you visit other countries, you notice that people live in a different way, and that makes you think about your own life. Also, it's simply relaxing not to have to go to work.",
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "said": "wants",
+                    "correct": "want",
+                    "heard": "want",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "article",
+                    "said": "other country",
+                    "correct": "another country",
+                    "heard": "other countries",
+                    "verdict": "changed"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "c02",
+            "part": 3,
+            "voice": "ara",
+            "accent": "north_american",
+            "provider": "xai",
+            "clip": "clips/671d1395764c27c1402e6aff93792d08f81e4def2268aac49b1c60e2f1f2a5ea.mp3",
+            "durationMs": 15386,
+            "said": "Well, travelling is much cheaper now than it is in the past, so more people can do it. Also, the most people book everything online, and they don't use travel agents anymore. On the other hand, some cities are now too crowded, and the people who live there are not happy about it.",
+            "heard": "Well, traveling is much cheaper now than it is in the past, so more people can do it. Also, the most people book everything online, and they don't use travel agents anymore. On the other hand, some cities are now too crowded, and the people who live there are not happy about it.",
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "said": "is",
+                    "correct": "was",
+                    "heard": "is",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "the most people",
+                    "correct": "most people",
+                    "heard": "the most people",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": [
+                {
+                    "said": "travelling",
+                    "heard": "traveling",
+                    "grammar": false
+                }
+            ]
+        },
+        {
+            "id": "c03",
+            "part": 3,
+            "voice": "jamie",
+            "accent": "british",
+            "provider": "elevenlabs",
+            "clip": "clips/9b16902570cd3ac2a6ff626bd8696e65bdd448dc366a9834278fa710846ca703.mp3",
+            "durationMs": 13040,
+            "said": "In my opinion, it depends from the skill. For something like swimming, you definitely need someone to show you what to do. But nowadays there is so many videos online that you can learn almost anything at home, if you are disciplined enough.",
+            "heard": "In my opinion, it depends from the skill. For something like swimming, you definitely need someone to show you what to do. But nowadays there are so many videos online that you can learn almost anything at home, if you are disciplined enough.",
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "said": "from",
+                    "correct": "on",
+                    "heard": "from",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "is",
+                    "correct": "are",
+                    "heard": "are",
+                    "verdict": "corrected"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "c04",
+            "part": 3,
+            "voice": "kate",
+            "accent": "australian",
+            "provider": "elevenlabs",
+            "clip": "clips/668e3a4ea05fe2949f5da4f36aa4528ff163c3abe456a8884c2e8f13091868b4.mp3",
+            "durationMs": 16240,
+            "said": "I suppose adults has less free time than children, because of work and family. And maybe they are more afraid of making mistakes. When I start learning to drive last year, I felt really embarrassed every time I got something wrong, even though nobody was watching.",
+            "heard": "I suppose adults has less free time than children, because of work and family, and maybe they are more afraid of making mistakes. When I start learning to drive last year, I felt really embarrassed every time I got something wrong, even though nobody was watching.",
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "said": "has",
+                    "correct": "have",
+                    "heard": "has",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "start",
+                    "correct": "started",
+                    "heard": "start",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "c05",
+            "part": 3,
+            "voice": "cassandra",
+            "accent": "new_zealand",
+            "provider": "elevenlabs",
+            "clip": "clips/0f4ec8cdff74d09c0492e31b18574f07409708cd19fd3be0f2e982c174b2448e.mp3",
+            "durationMs": 15440,
+            "said": "I'd say patience is the most important thing. A good teacher explain things again and again without getting angry. They also need to make lessons interesting, because bored students stop listening. And they should know what does each student need.",
+            "heard": "I'd say patience is the most important thing. A good teacher explain things again and again without getting angry. They also need to make lessons interesting, because bored students stop listening. And they should know what does each student need.",
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "said": "explain",
+                    "correct": "explains",
+                    "heard": "explain",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "what does each student need",
+                    "correct": "what each student needs",
+                    "heard": "what does each student need",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "c06",
+            "part": 3,
+            "voice": "sal",
+            "accent": "north_american",
+            "provider": "xai",
+            "clip": "clips/8ba3bd958712ec40616014f92a70d5ad2eca9edc350e539d4011f69df6f9851f.mp3",
+            "durationMs": 12826,
+            "said": "Absolutely. Teachers have a huge influence to children's lives, but in many countries they earn less than people in offices. I have read an article last week saying that a lot of young teachers leave the job after a few years because of the salary.",
+            "heard": "Absolutely. Teachers have a huge influence to children's lives, but in many countries they earn less than people in offices. I have read an article last week saying that a lot of young teachers leave the job after a few years because of the salary.",
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "said": "to",
+                    "correct": "on",
+                    "heard": "to",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "have read",
+                    "correct": "read",
+                    "heard": "have read",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "c07",
+            "part": 3,
+            "voice": "jodi",
+            "accent": "british",
+            "provider": "elevenlabs",
+            "clip": "clips/6bce854a6db6e62b30b6ac5f1cc1467c78b38ef7371b091319520e27b1d902d4.mp3",
+            "durationMs": 14560,
+            "said": "I think they're very important, especially for people who lives in small flats without gardens. Parks give children a safe place to play, and older people can meet their friends there. Without them, the life in the city would be much more stressful.",
+            "heard": "I think they're very important, especially for people who lives in small flats without gardens. Parks give children a safe place to play, and older people can meet their friends there. Without them, the life in the city would be much more stressful.",
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "said": "lives",
+                    "correct": "live",
+                    "heard": "lives",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "said": "the life",
+                    "correct": "life",
+                    "heard": "the life",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "c08",
+            "part": 3,
+            "voice": "paul",
+            "accent": "australian",
+            "provider": "elevenlabs",
+            "clip": "clips/09f7cf200889af9bc78150e42ce03b2b3514a02d18c5aa2ee14b08b28db5c295.mp3",
+            "durationMs": 14240,
+            "said": "Yes, definitely. If public transport will be cheaper and faster, fewer people will drive into the centre, and the air will be cleaner. In my city they have built a new tram line a couple of years ago, and the traffic is much better now.",
+            "heard": "Yes, definitely. If public transport will be cheaper and faster, fewer people will drive into the centre, and the air will be cleaner. In my city, they have built a new tram line a couple of years ago, and the traffic is much better now.",
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "said": "will be",
+                    "correct": "is",
+                    "heard": "will be",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "said": "have built",
+                    "correct": "built",
+                    "heard": "have built",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "c09",
+            "part": 3,
+            "voice": "max",
+            "accent": "new_zealand",
+            "provider": "elevenlabs",
+            "clip": "clips/78015a62372273298ff85e62cdd600ef0668d840b543ccb9fdbd3fdce6007be1.mp3",
+            "durationMs": 13440,
+            "said": "The obvious advantage is that there is more jobs. You also have more choice of entertainment, like theatres and concerts. When I lived at the capital for a while, I went out almost every night, because there was always something to do.",
+            "heard": "The obvious advantage is that there is more jobs. You also have more choice of entertainment, like theatres and concerts. When I lived at the capital for a while, I went out almost every night because there was always something to do.",
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "said": "is",
+                    "correct": "are",
+                    "heard": "is",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "at",
+                    "correct": "in",
+                    "heard": "at",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "c10",
+            "part": 3,
+            "voice": "ara",
+            "accent": "north_american",
+            "provider": "xai",
+            "clip": "clips/38cafa0f7a3f73cd71c868f7d209a732866a817afd33e1f34c3e2c943d97d0c5.mp3",
+            "durationMs": 11860,
+            "said": "Mainly because it's quieter and the air is cleaner. Also, houses are cheaper, so families can have bigger house with a garden. My parents moved to a village when they retired, and they say they never have been so relaxed.",
+            "heard": "Mainly because it's quieter and the air is cleaner. Also, houses are cheaper, so families can have bigger house with a garden. My parents moved to a village when they retired, and they say they never have been so relaxed.",
+            "mistakes": [
+                {
+                    "category": "article",
+                    "said": "bigger house",
+                    "correct": "a bigger house",
+                    "heard": "bigger house",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "never have",
+                    "correct": "have never",
+                    "heard": "never have",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "c11",
+            "part": 3,
+            "voice": "jamie",
+            "accent": "british",
+            "provider": "elevenlabs",
+            "clip": "clips/2c626838100ac3e10515e8449adefc4b4587b27b2f9e80f497d3c11749198c44.mp3",
+            "durationMs": 13920,
+            "said": "I think more and more people will study online, at home, instead of going in a classroom. Artificial intelligence will probably help students with their homework, but I'm not sure if is it a good thing, because students might stop thinking for themselves.",
+            "heard": "I think more and more people will study online, at home, instead of going in a classroom. Artificial intelligence will probably help students with their homework but I'm not sure if is it a good thing because students might stop thinking for themselves.",
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "said": "in",
+                    "correct": "to",
+                    "heard": "in",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "said": "if is it",
+                    "correct": "if it is",
+                    "heard": "if is it",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "c12",
+            "part": 3,
+            "voice": "kate",
+            "accent": "australian",
+            "provider": "elevenlabs",
+            "clip": "clips/5670d4f36a3fa6745e301e34cde601997e6967d401a686f3903e3efeaad23ed9.mp3",
+            "durationMs": 15280,
+            "said": "In some ways, yes. My grandparents were finishing work early in the evening and then they were free, but now everybody checks emails at night. On the other hand, we have machines that do a lot of housework for us, so maybe it balance out.",
+            "heard": "In some ways, yes. My grandparents were finishing work early in the evening, and then they were free. But now, everybody checks emails at night. On the other hand, we have machines that do a lot of housework for us, so maybe it balances out.",
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "said": "were finishing",
+                    "correct": "finished",
+                    "heard": "were finishing",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "balance",
+                    "correct": "balances",
+                    "heard": "balances",
+                    "verdict": "corrected"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "c13",
+            "part": 3,
+            "voice": "cassandra",
+            "accent": "new_zealand",
+            "provider": "elevenlabs",
+            "clip": "clips/1abdfb849055d828fe28e0550f1d435a7de604c38a262232490f8f2c1a984587.mp3",
+            "durationMs": 14720,
+            "said": "Yes, I believe it is. If you don't know what happened in the past, it's hard to understand why the things are the way they are today. When I was at school, though, history lessons was mostly about memorising dates, which was quite boring.",
+            "heard": "Yes, I believe it is. If you don't know what happened in the past, it's hard to understand why the things are the way they are today. When I was at school though, history lessons was mostly about memorizing dates, which was quite boring.",
+            "mistakes": [
+                {
+                    "category": "article",
+                    "said": "the things",
+                    "correct": "things",
+                    "heard": "the things",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "said": "was",
+                    "correct": "were",
+                    "heard": "was",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        },
+        {
+            "id": "c14",
+            "part": 3,
+            "voice": "sal",
+            "accent": "north_american",
+            "provider": "xai",
+            "clip": "clips/f62558eac0fe979eb7a2564509730bce69a29565d3effd84f0db287ebeefa462.mp3",
+            "durationMs": 13793,
+            "said": "I think when you're young, you have lots of friends, but as you get older you are having less time, so you keep only the closest ones. Also, people move in other cities for work, and it becomes harder to stay in touch, although social networks help a bit.",
+            "heard": "I think when you're young, you have lots of friends, but as you get older you are having less time, so you keep only the closest ones. Also, people move in other cities for work, and it becomes harder to stay in touch, although social networks help a bit.",
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "said": "are having",
+                    "correct": "have",
+                    "heard": "are having",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "said": "in",
+                    "correct": "to",
+                    "heard": "in",
+                    "verdict": "kept"
+                }
+            ],
+            "outside": []
+        }
+    ],
+    "owner": [
+        {
+            "id": "a01",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a02",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 1
+        },
+        {
+            "id": "a03",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a04",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a05",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a06",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 1
+        },
+        {
+            "id": "a07",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a08",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a09",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a10",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 1
+        },
+        {
+            "id": "a11",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a12",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "changed"
+                }
+            ],
+            "outsideGrammar": 1
+        },
+        {
+            "id": "a13",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "changed"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a14",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a15",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a16",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 1
+        },
+        {
+            "id": "a17",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 1
+        },
+        {
+            "id": "a18",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a19",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "changed"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a20",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        }
+    ]
+}

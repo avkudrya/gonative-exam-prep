@@ -1179,6 +1179,10 @@ lint и сборка проходят. Существующие приложен
   - Добавка (второе окно, production MultiAdmin `4e90546b`): 53 задания `ordering` по cleft-sentences (113), id 49453–49505,
     `source_ref` начинается с `grammar-c1b:`. Всего C1 — 48736–49505, 770 заданий. Пары меньше 10 заданий закрыты для
     генерации и не показываются в каталоге.
+  - Третье окно (C1T, production MultiAdmin `34d44ff6`), закрыто: 36 заданий, id 49506–49541 подряд, все C1,
+    `ai_cross_reviewed`, `source_ref` начинается с `grammar-c1t:`. passive-complex (115) transformation 22, inversion (112)
+    multiple_choice 7, conditionals-advanced (114) multiple_choice 5, participle-clauses (116) gap_choice 2; 29 непервичных
+    связей с родительскими темами (8, 9, 49). Отпечаток id `fc84ff24…`. Всего C1 — 48736–49541, 806 заданий.
 - **2026-11-28. P7.12 — проект Speaking, этап 1** ([P7.12](docs/phase-7/P7.12-speaking-design.md)). Владелец: этап 1 «в таком
   объеме»; дополнительные вопросы Part 3 — «заложить и попробовать в двух режимах»; оценка произношения — позже, аккаунта Azure
   пока нет.

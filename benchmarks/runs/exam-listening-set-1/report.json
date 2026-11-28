@@ -43,12 +43,12 @@
         "voice": "UEKYgullGqaF0keqT8Bu"
     },
     "budgetUsd": 50,
-    "spentUsd": 34.313654,
+    "spentUsd": 34.316534,
     "parts": [
         {
             "key": "l3|p1",
-            "status": "listen",
-            "costUsd": 1.109003,
+            "status": "succeeded",
+            "costUsd": 1.111883,
             "metrics": {
                 "control": {
                     "marks": 10,
@@ -64,21 +64,14 @@
             "file": "parts/l3-p1.json",
             "audio": {
                 "file": "audio/l3-p1.mp3",
-                "durationMs": 369902,
-                "retried": [
-                    3
-                ],
+                "durationMs": 370404,
+                "retried": [],
                 "padded": [],
                 "loudness": {
                     "lufs": -16,
                     "truePeakDb": -1.6
                 },
-                "flagged": [
-                    {
-                        "turn": 3,
-                        "problem": "spelled HOLROYD, heard HOLROID"
-                    }
-                ],
+                "flagged": [],
                 "recording": []
             }
         },
@@ -1083,8 +1076,8 @@
         "controlCorrect": 320,
         "controlMarks": 320,
         "turns": 772,
-        "turnsRetried": 8,
-        "turnsFlagged": 3,
+        "turnsRetried": 7,
+        "turnsFlagged": 2,
         "discardRate": 0.0027,
         "controlAgreement": 1
     }

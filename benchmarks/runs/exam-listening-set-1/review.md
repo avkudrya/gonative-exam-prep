@@ -2,7 +2,7 @@
 
 Transcript, questions, keys, evidence, explanations (en, ru, uk), what the solvers answered and what the transcriber heard. Audio: `audio/<test>-p<N>.mp3`.
 
-## l3|p1: listen
+## l3|p1: succeeded
 
 **Hiring a van for a house move.** You will hear a woman phoning a van hire company to book a van for moving into her new flat.
 
@@ -15,13 +15,11 @@ Speakers: Simon Prescott (male, british, booking assistant at a van hire company
 2. [0:51] **Simon Prescott:** Lovely. Let me just take a few details first. Could I have your name?
 3. [0:56] **Megan Holroyd:** Yes, it's Megan Holroyd. Holroyd is H-O-L-R-O-Y-D.
    - voice got: Yes, it's Megan Holroyd. Holroyd is H, O, L, R, O, Y, D.
-   - heard (WER 0.143): Yes, it's Megan Holroyd. Holroyd is H-O-L-R-O-I-D.
-   - **LISTEN:** spelled HOLROYD, heard HOLROID
 4. [1:06] **Simon Prescott:** Thanks, Megan. And what size van were you thinking of? We've got small, medium and large.
 5. [1:12] **Megan Holroyd:** Well, I was going to go for the small one, because it's only a one-bedroom flat. But I've got a sofa and a double bed, so I'm not sure they'd fit.
-6. [1:22] **Simon Prescott:** Honestly, with a sofa and a bed, the small one would be a real squeeze. The next size up has a much longer loading space, and it's still easy to drive. The large one's really for moving a whole house.
+6. [1:23] **Simon Prescott:** Honestly, with a sofa and a bed, the small one would be a real squeeze. The next size up has a much longer loading space, and it's still easy to drive. The large one's really for moving a whole house.
 7. [1:34] **Megan Holroyd:** Right. I'll take your advice and go for the medium one, then.
-8. [1:38] **Simon Prescott:** Good choice. And when would you like to pick it up?
+8. [1:39] **Simon Prescott:** Good choice. And when would you like to pick it up?
 9. [1:42] **Megan Holroyd:** I was hoping for Friday evening, but my friend who's helping me can't get off work, so it'll have to be Saturday morning.
 10. [1:50] **Simon Prescott:** That's no problem, we've still got medium vans free that weekend. What time would suit you?
 11. [1:55] **Megan Holroyd:** As early as possible, really. Do you open at eight?
@@ -32,18 +30,18 @@ Speakers: Simon Prescott (male, british, booking assistant at a van hire company
 15. [2:17] **Megan Holroyd:** It's Flat 4, 27 Lindley Road. That's L-I-N-D-L-E-Y.
    - voice got: It's Flat 4, 27 Lindley Road. That's L, I, N, D, L, E, Y.
 16. [2:27] **Simon Prescott:** Thank you. Is that the one near the hospital?
-17. [2:30] **Megan Holroyd:** That's right, just behind it. It's only about ten minutes from my old place, actually.
-18. [2:35] **Simon Prescott:** Handy. And could I have a contact number, in case we need to get hold of you?
-19. [2:40] **Megan Holroyd:** Yes, my mobile is 07700 900 326. Oh, sorry, I always mix that up. The last part is 362.
+17. [2:31] **Megan Holroyd:** That's right, just behind it. It's only about ten minutes from my old place, actually.
+18. [2:36] **Simon Prescott:** Handy. And could I have a contact number, in case we need to get hold of you?
+19. [2:41] **Megan Holroyd:** Yes, my mobile is 07700 900 326. Oh, sorry, I always mix that up. The last part is 362.
    - voice got: Yes, my mobile is oh seven seven oh oh, nine oh oh, three two six. Oh, sorry, I always mix that up. The last part is 362.
    - heard (WER 0.063): Yes, my mobile is 07700 900 326. Sorry, I always mix that up. The last part is 362.
-20. [2:52] **Simon Prescott:** So that's 07700 900 362. Got it.
+20. [2:53] **Simon Prescott:** So that's 07700 900 362. Got it.
    - voice got: So that's oh seven seven oh oh, nine oh oh, three six two. Got it.
-21. [2:58] **Megan Holroyd:** Now, how much will it cost? I saw on your website that the medium van was £65 a day.
+21. [2:59] **Megan Holroyd:** Now, how much will it cost? I saw on your website that the medium van was £65 a day.
    - voice got: Now, how much will it cost? I saw on your website that the medium van was sixty-five pounds a day.
 22. [3:06] **Simon Prescott:** That's our weekday price, I'm afraid. At weekends it's a bit more, so it'd be £75 for the Saturday. But if you keep it until Sunday, we do a special deal.
    - voice got: That's our weekday price, I'm afraid. At weekends it's a bit more, so it'd be seventy-five pounds for the Saturday. But if you keep it until Sunday, we do a special deal.
-23. [3:16] **Megan Holroyd:** Actually, I might need it on Sunday as well, to take some old furniture to the tip.
+23. [3:17] **Megan Holroyd:** Actually, I might need it on Sunday as well, to take some old furniture to the tip.
 24. [3:22] **Simon Prescott:** In that case, the weekend rate is £110 for both days, which works out cheaper than paying for two separate days.
    - voice got: In that case, the weekend rate is one hundred and ten pounds for both days, which works out cheaper than paying for two separate days.
 25. [3:30] **Megan Holroyd:** Right, that sounds fine. Let's do that.
@@ -54,15 +52,15 @@ Speakers: Simon Prescott (male, british, booking assistant at a van hire company
    - voice got: I'll add those to the booking. Now, there's also a deposit, which you get back when the van's returned without any damage. It used to be two hundred pounds, but it's now one hundred and fifty pounds.
 29. [4:32] **Megan Holroyd:** OK, that's not too bad. And what do I need to bring with me when I collect it?
    - heard (WER 0.056): Okay, that's not too bad. And what do I need to bring with me when I collect it?
-30. [4:37] **Simon Prescott:** Your driving licence, obviously, and something with your address on it. A bank statement isn't enough, I'm afraid. It needs to be a recent bill, like gas or electricity.
+30. [4:38] **Simon Prescott:** Your driving licence, obviously, and something with your address on it. A bank statement isn't enough, I'm afraid. It needs to be a recent bill, like gas or electricity.
 31. [4:48] **Megan Holroyd:** Oh, but it'll still have my old address on it. Is that a problem?
-32. [4:52] **Simon Prescott:** No, that's fine, as long as it matches the address on your licence.
+32. [4:53] **Simon Prescott:** No, that's fine, as long as it matches the address on your licence.
    - heard (WER 0.077): No, that's fine, as long as it matches the address on your license.
 33. [4:57] **Megan Holroyd:** Good. And how long does it all take at the office? I don't want my friend waiting around.
-34. [5:02] **Simon Prescott:** Most people expect it to take about ten minutes, but with the checks and the photos of the van, you should allow about twenty minutes.
-35. [5:10] **Megan Holroyd:** Twenty. OK, I'll tell her. And when I bring it back on Sunday, is there anything I need to do?
+34. [5:03] **Simon Prescott:** Most people expect it to take about ten minutes, but with the checks and the photos of the van, you should allow about twenty minutes.
+35. [5:11] **Megan Holroyd:** Twenty. OK, I'll tell her. And when I bring it back on Sunday, is there anything I need to do?
    - heard (WER 0.05): Twenty. Okay, I'll tell her. And when I bring it back on Sunday, is there anything I need to do?
-36. [5:17] **Simon Prescott:** You'll need to return it by six in the evening. And please make sure the tank's full before you drop it off, otherwise there's a £30 refuelling charge.
+36. [5:18] **Simon Prescott:** You'll need to return it by six in the evening. And please make sure the tank's full before you drop it off, otherwise there's a £30 refuelling charge.
    - voice got: You'll need to return it by six in the evening. And please make sure the tank's full before you drop it off, otherwise there's a thirty pounds refuelling charge.
 37. [5:26] **Megan Holroyd:** Right, I'll stop at the petrol station on the way. Thanks so much for your help.
 38. [5:31] **Simon Prescott:** You're welcome, Megan. Good luck with the move.

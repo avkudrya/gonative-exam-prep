@@ -24,12 +24,12 @@ Speakers: Simon Prescott (male, british, booking assistant at a van hire company
 10. [1:50] **Simon Prescott:** That's no problem, we've still got medium vans free that weekend. What time would suit you?
 11. [1:55] **Megan Holroyd:** As early as possible, really. Do you open at eight?
 12. [1:59] **Simon Prescott:** The office opens at eight, yes, but every van has to be checked and cleaned first. So the earliest you can collect it is 8.30.
-13. [2:07] **Megan Holroyd:** OK, 8.30 it is. That still gives us most of the day.
+13. [2:08] **Megan Holroyd:** OK, 8.30 it is. That still gives us most of the day.
    - heard (WER 0.083): Okay, eight-thirty it is. That still gives us most of the day.
 14. [2:12] **Simon Prescott:** Great. Now, we also need the address you're moving to, for our insurance.
 15. [2:17] **Megan Holroyd:** It's Flat 4, 27 Lindley Road. That's L-I-N-D-L-E-Y.
    - voice got: It's Flat 4, 27 Lindley Road. That's L, I, N, D, L, E, Y.
-16. [2:27] **Simon Prescott:** Thank you. Is that the one near the hospital?
+16. [2:28] **Simon Prescott:** Thank you. Is that the one near the hospital?
 17. [2:31] **Megan Holroyd:** That's right, just behind it. It's only about ten minutes from my old place, actually.
 18. [2:36] **Simon Prescott:** Handy. And could I have a contact number, in case we need to get hold of you?
 19. [2:41] **Megan Holroyd:** Yes, my mobile is 07700 900 326. Oh, sorry, I always mix that up. The last part is 362.
@@ -42,7 +42,7 @@ Speakers: Simon Prescott (male, british, booking assistant at a van hire company
 22. [3:06] **Simon Prescott:** That's our weekday price, I'm afraid. At weekends it's a bit more, so it'd be £75 for the Saturday. But if you keep it until Sunday, we do a special deal.
    - voice got: That's our weekday price, I'm afraid. At weekends it's a bit more, so it'd be seventy-five pounds for the Saturday. But if you keep it until Sunday, we do a special deal.
 23. [3:17] **Megan Holroyd:** Actually, I might need it on Sunday as well, to take some old furniture to the tip.
-24. [3:22] **Simon Prescott:** In that case, the weekend rate is £110 for both days, which works out cheaper than paying for two separate days.
+24. [3:23] **Simon Prescott:** In that case, the weekend rate is £110 for both days, which works out cheaper than paying for two separate days.
    - voice got: In that case, the weekend rate is one hundred and ten pounds for both days, which works out cheaper than paying for two separate days.
 25. [3:30] **Megan Holroyd:** Right, that sounds fine. Let's do that.
 26. [3:33] **Simon Prescott:** Lovely. Would you like any extras? We hire out trolleys for £8, and furniture blankets for £5.
@@ -63,7 +63,7 @@ Speakers: Simon Prescott (male, british, booking assistant at a van hire company
 36. [5:18] **Simon Prescott:** You'll need to return it by six in the evening. And please make sure the tank's full before you drop it off, otherwise there's a £30 refuelling charge.
    - voice got: You'll need to return it by six in the evening. And please make sure the tank's full before you drop it off, otherwise there's a thirty pounds refuelling charge.
 37. [5:26] **Megan Holroyd:** Right, I'll stop at the petrol station on the way. Thanks so much for your help.
-38. [5:31] **Simon Prescott:** You're welcome, Megan. Good luck with the move.
+38. [5:32] **Simon Prescott:** You're welcome, Megan. Good luck with the move.
 
 ### Questions
 

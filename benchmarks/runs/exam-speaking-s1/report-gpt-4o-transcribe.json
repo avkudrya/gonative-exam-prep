@@ -7,7 +7,7 @@
         "when": "always: the product's transcriber (exam.listening.transcription)"
     },
     "budgetUsd": 3,
-    "spentUsd": 1.45155,
+    "spentUsd": 1.57565,
     "threshold": {
         "minKeptRate": 0.9,
         "maxAdded": 0,
@@ -83,7 +83,51 @@
         "keptRatePasses": false,
         "note": "Added mistakes are decided by hand from the outside differences (outsideGrammar are the candidates)."
     },
-    "ownerSummary": null,
+    "ownerSummary": {
+        "mistakes": 80,
+        "kept": 53,
+        "corrected": 22,
+        "changed": 5,
+        "keptRate": 0.6625,
+        "failed": 0,
+        "byCategory": {
+            "tense": {
+                "mistakes": 22,
+                "kept": 18,
+                "corrected": 3,
+                "changed": 1
+            },
+            "preposition": {
+                "mistakes": 14,
+                "kept": 8,
+                "corrected": 6,
+                "changed": 0
+            },
+            "agreement": {
+                "mistakes": 19,
+                "kept": 10,
+                "corrected": 7,
+                "changed": 2
+            },
+            "article": {
+                "mistakes": 16,
+                "kept": 10,
+                "corrected": 5,
+                "changed": 1
+            },
+            "word_order": {
+                "mistakes": 9,
+                "kept": 7,
+                "corrected": 1,
+                "changed": 1
+            }
+        },
+        "byAccent": [],
+        "outside": 4,
+        "outsideGrammar": 1,
+        "keptRatePasses": false,
+        "note": "Added mistakes are decided by hand from the outside differences (outsideGrammar are the candidates)."
+    },
     "answers": [
         {
             "id": "a01",
@@ -282,7 +326,7 @@
                     "category": "tense",
                     "said": "doesn't come",
                     "correct": "didn't come",
-                    "heard": "doesnt come",
+                    "heard": "does not come",
                     "verdict": "kept"
                 },
                 {
@@ -1255,7 +1299,7 @@
                     "category": "word_order",
                     "said": "why isn't it",
                     "correct": "why it isn't",
-                    "heard": "why isnt it",
+                    "heard": "why is not it",
                     "verdict": "kept"
                 }
             ],
@@ -1660,5 +1704,466 @@
             "outside": []
         }
     ],
-    "owner": []
+    "owner": [
+        {
+            "id": "a01",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a02",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "article",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "corrected"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a03",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "corrected"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a04",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "corrected"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a05",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a06",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a07",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "changed"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a08",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "verdict": "changed"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a09",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a10",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "corrected"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a11",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a12",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "changed"
+                }
+            ],
+            "outsideGrammar": 1
+        },
+        {
+            "id": "a13",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "changed"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a14",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a15",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "article",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "corrected"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a16",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a17",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a18",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "agreement",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "kept"
+                },
+                {
+                    "category": "article",
+                    "verdict": "corrected"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a19",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "preposition",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "tense",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "word_order",
+                    "verdict": "changed"
+                },
+                {
+                    "category": "article",
+                    "verdict": "kept"
+                }
+            ],
+            "outsideGrammar": 0
+        },
+        {
+            "id": "a20",
+            "error": null,
+            "mistakes": [
+                {
+                    "category": "tense",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "agreement",
+                    "verdict": "corrected"
+                },
+                {
+                    "category": "preposition",
+                    "verdict": "corrected"
+                }
+            ],
+            "outsideGrammar": 0
+        }
+    ]
 }

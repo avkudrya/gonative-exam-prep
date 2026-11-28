@@ -1,7 +1,7 @@
 {
  "id": "exam-speaking-s1b",
  "purpose": "Round S1b of Speaking (P7.12 §18): S1 showed that gpt-4o-transcribe and whisper-1 drop a learner's grammar mistakes (81 % and 81 % kept on synthetic voices, 66 % and 75 % on the owner's voice). The same 40 answers and the owner's 20 recordings through transcribers with a verbatim mode, by the keys we have. Our own texts; no official material, no learner's recording.",
- "approved": "owner 2026-11-28: S1b «да», limit $1; only providers with our keys (OpenAI, ElevenLabs, Google), Deepgram and AssemblyAI later",
+ "approved": "owner 2026-11-28: S1b «да», limit $1; only providers with our keys (OpenAI, ElevenLabs, Google), Deepgram and AssemblyAI later; Scribe re-send: owner 2026-11-28 «Включил, разрешаю»",
  "budgetUsd": 1.0,
  "clipsFrom": "exam-speaking-s1",
  "markup": "{said|correct|category}: the words the voice says, the correct form, the kind of mistake. An empty side is a missing or an extra word: {|to|preposition} says nothing where 'to' belongs.",
@@ -67,6 +67,14 @@
    "prompt": null,
    "usdPerMinute": 0.024,
    "when": "always; synchronous Recognize (under a minute), billed in 15-second increments; about $0.016 a minute by third-party pages, $0.024 reserved"
+  },
+  {
+   "key": "scribe-v3-2",
+   "provider": "elevenlabs",
+   "model": "scribe_v3",
+   "prompt": null,
+   "usdPerMinute": 0.006667,
+   "when": "re-send of scribe-v3 after the key got speech_to_text (stage 3 refused, HTTP 401); owner 2026-11-28: «Включил, разрешаю»"
   }
  ],
  "owner": {

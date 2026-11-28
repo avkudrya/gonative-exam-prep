@@ -2,7 +2,7 @@ import 'server-only';
 import {cookies} from 'next/headers';
 import {cache} from 'react';
 import {z} from 'zod';
-import {listeningAttemptSchema, listeningIndexSchema, readingAttemptSchema, readingIndexSchema, writingSessionSchema, writingSessionsSchema, assessmentSchema, attemptSchema, attemptSummarySchema, catalogSchema, entitlementsSchema, identitySchema, practiceSessionSchema, practiceSkillsSchema, practiceTaskSchema, profileSchema, planSchema, recommendationSchema, reportedResultSchema, skillsSchema} from '../lib/api/schemas';
+import {speakingAttemptSchema, speakingIndexSchema, listeningAttemptSchema, listeningIndexSchema, readingAttemptSchema, readingIndexSchema, writingSessionSchema, writingSessionsSchema, assessmentSchema, attemptSchema, attemptSummarySchema, catalogSchema, entitlementsSchema, identitySchema, practiceSessionSchema, practiceSkillsSchema, practiceTaskSchema, profileSchema, planSchema, recommendationSchema, reportedResultSchema, skillsSchema} from '../lib/api/schemas';
 import {backend, BackendError, cookieName} from './upstream';
 import {writingTasks, type WritingTask} from '../lib/writing';
 
@@ -190,6 +190,24 @@ export async function listeningAttempt(uuid: string) {
   try {
     const result = await backend(`listening/attempts/${uuid}`, 'GET', undefined, token ?? undefined, {maxBytes: 2 * 1024 * 1024}) as {attempt: unknown};
     return listeningAttemptSchema.parse(result.attempt);
+  } catch (error) {
+    if (error instanceof BackendError && error.status === 404) return null;
+    throw error;
+  }
+}
+
+/** P7.12: Speaking — whether it is on, the month's count, the recording setting, the tests, the open attempt and the recent ones. */
+export async function speakingIndex() {
+  const token = await sessionToken();
+  return speakingIndexSchema.parse(await backend('speaking', 'GET', undefined, token ?? undefined, {maxBytes: 512 * 1024}));
+}
+
+/** One Speaking attempt of the signed-in member, or `null` when it does not exist or is not theirs. */
+export async function speakingAttempt(uuid: string) {
+  const token = await sessionToken();
+  try {
+    const result = await backend(`speaking/attempts/${uuid}`, 'GET', undefined, token ?? undefined, {maxBytes: 2 * 1024 * 1024}) as {attempt: unknown};
+    return speakingAttemptSchema.parse(result.attempt);
   } catch (error) {
     if (error instanceof BackendError && error.status === 404) return null;
     throw error;

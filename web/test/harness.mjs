@@ -17,7 +17,10 @@ export async function startMock(t, handler) {
   const server = createServer(async (req, res) => {
     let raw = '';
     for await (const chunk of req) raw += chunk;
-    const call = {method: req.method, path: req.url.replace(/^\/api\/exam\//, ''), headers: req.headers, body: raw ? JSON.parse(raw) : undefined};
+    // A multipart upload (P7.12 Speaking answers) is kept as its size and type; everything else is JSON.
+    const multipart = (req.headers['content-type'] ?? '').startsWith('multipart/form-data');
+    const call = {method: req.method, path: req.url.replace(/^\/api\/exam\//, ''), headers: req.headers,
+      body: raw ? (multipart ? {multipart: raw} : JSON.parse(raw)) : undefined};
     calls.push(call);
     const out = (await handler(call)) ?? {status: 404, body: {error: {code: 'not_found'}}};
     res.statusCode = out.status ?? 200;

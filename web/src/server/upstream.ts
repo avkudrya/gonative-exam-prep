@@ -30,6 +30,15 @@ export const safeReasons = new Set([
   // Practice from the bank (P4.8)
   'exams_practice_skill_unavailable', 'exams_practice_unavailable', 'exams_practice_daily_limit', 'exams_practice_closed',
   'exams_answer_invalid', 'exams_answer_required',
+  // Reading and Listening (P7.4, P7.10)
+  'exams_reading_unavailable', 'exams_reading_quota_exhausted', 'exams_reading_test_unknown', 'exams_reading_not_open',
+  'exams_listening_unavailable', 'exams_listening_quota_exhausted', 'exams_listening_test_unknown', 'exams_listening_not_open',
+  // Speaking (P7.12)
+  'exams_speaking_unavailable', 'exams_speaking_quota_exhausted', 'exams_speaking_test_unknown', 'exams_speaking_not_open',
+  'exams_speaking_notice_required', 'exams_speaking_adaptive_unavailable', 'exams_speaking_recording_invalid', 'exams_speaking_recording_too_long',
+  'exams_speaking_answer_final', 'exams_speaking_text_not_allowed', 'exams_speaking_item_unknown', 'exams_speaking_no_answers',
+  'exams_speaking_too_many_takes', 'exams_speaking_not_failed', 'exams_speaking_recordings_deleted', 'exams_speaking_in_progress',
+  'exams_speaking_retention_invalid',
   // Limits
   'exams_rate_limited', 'exams_requests_rate_limited',
 ]);
@@ -85,6 +94,26 @@ export function apiBase() {
 }
 
 export type BackendOptions = {maxBytes?: number; timeoutMs?: number; headers?: Record<string, string>};
+
+/** P7.12: one multipart upload (a Speaking answer's recording and its fields), built by the BFF from checked parts only. */
+export async function backendForm(path: string, form: FormData, token: string, options: BackendOptions = {}) {
+  const base = apiBase();
+  try {
+    const response = await fetch(`${base.href.replace(/\/$/, '')}/${path}`, {
+      method: 'POST',
+      headers: {Accept: 'application/json', Authorization: `Bearer ${token}`, ...options.headers},
+      body: form,
+      cache: 'no-store',
+      redirect: 'error',
+      signal: AbortSignal.timeout(options.timeoutMs ?? 30000),
+    });
+    if (!response.ok) throw await failure(response);
+    return JSON.parse(await bounded(response, options.maxBytes ?? 65536)) as unknown;
+  } catch (error) {
+    if (error instanceof BackendError) throw error;
+    throw new BackendError(502);
+  }
+}
 
 export async function backend(path: string, method = 'GET', data?: unknown, token?: string, options: BackendOptions = {}) {
   const base = apiBase();

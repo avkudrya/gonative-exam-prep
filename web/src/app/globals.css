@@ -655,3 +655,25 @@ th, td { border-bottom: 1px solid var(--line); padding: 6px 12px; text-align: le
   .reading-columns.show-text .reading-questions, .reading-columns.show-questions .reading-passage { display: none; }
   .reading-passage, .reading-questions { max-height: none; }
 }
+
+/* P7.12: IELTS Speaking practice */
+.speaking-notice, .speaking-check, .speaking-card, .speaking-fluency { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 20px; margin: 12px 0; }
+.speaking-notice h2, .speaking-check h2, .speaking-fluency h2 { font-size: 16px; margin: 0 0 6px; }
+.speaking-level { height: 8px; width: min(100%, 320px); background: var(--accent-soft); border-radius: 4px; overflow: hidden; margin: 8px 0; }
+.speaking-level span { display: block; height: 100%; background: var(--accent); transition: width 120ms linear; }
+.speaking-item { margin: 16px 0; }
+.speaking-question { font-size: 18px; margin: 8px 0; }
+.speaking-tools, .speaking-answered { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+.speaking-card textarea { display: block; width: 100%; margin: 6px 0; font: inherit; padding: 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); }
+.speaking-recording { margin: 12px 0; }
+.recording-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--danger); margin-right: 4px; animation: recording-pulse 1.2s ease-in-out infinite; }
+@keyframes recording-pulse { 50% { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) { .recording-dot { animation: none; } }
+.speaking-answers { padding-left: 20px; }
+.speaking-answers > li { margin: 16px 0; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.speaking-transcript { margin: 8px 0; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--accent-soft); }
+.speaking-feedback h3 { font-size: 15px; margin: 10px 0 4px; }
+.speaking-feedback ul { margin: 0; padding-left: 18px; }
+.quote-wrong { text-decoration: line-through; color: var(--danger); }
+.quote-right { color: var(--accent); font-weight: 600; }
+.speaking-stronger { font-style: italic; }

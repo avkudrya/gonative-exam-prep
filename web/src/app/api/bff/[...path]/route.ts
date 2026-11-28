@@ -4,7 +4,7 @@ import {identitySchema} from '../../../../lib/api/schemas';
 import {requestKeyPattern, resolve, sessionPaths} from '../../../../server/bff-routes';
 import {trustedRequestOrigin} from '../../../../server/request-origin';
 import {landingExamFor} from '../../../../lib/hosts';
-import {backend, BackendError, cookieName} from '../../../../server/upstream';
+import {backend, backendForm, BackendError, cookieName} from '../../../../server/upstream';
 
 /*
  * Browser → BFF → MultiAdmin `api/exam/*`. The session token stays in an httpOnly cookie of this host;
@@ -77,6 +77,45 @@ async function handle(req: NextRequest, {params}: {params: Promise<{path: string
   if (route.authenticated && !token) return reply({error: 'unauthenticated'}, 401);
   const key = req.headers.get('idempotency-key');
   if (route.requestKey && (!key || !requestKeyPattern.test(key))) return reply({error: 'invalid_input'}, 422);
+
+  // P7.12: a Speaking answer — a new form of the checked parts only is forwarded; nothing of it is logged.
+  if (route.form) {
+    if (!token) return reply({error: 'unauthenticated'}, 401);
+    if (!req.headers.get('content-type')?.startsWith('multipart/form-data')) return reply({error: 'invalid_input'}, 415);
+    const length = Number(req.headers.get('content-length') ?? 'NaN');
+    if (!Number.isFinite(length) || length > (route.maxBody ?? 0)) return reply({error: 'too_large'}, 413);
+    let form: FormData;
+    try {
+      form = await req.formData();
+    } catch {
+      return reply({error: 'invalid_input'}, 422);
+    }
+    const allowed = new Set([route.form.file, ...Object.keys(route.form.fields)]);
+    const file = form.get(route.form.file);
+    const type = file instanceof Blob ? file.type.split(';')[0].trim().toLowerCase() : '';
+    if ([...form.keys()].some(k => !allowed.has(k)) || !(file instanceof Blob) || file.size < 1 || file.size > route.form.maxFileBytes || !route.form.types.includes(type)) {
+      return reply({error: 'invalid_input'}, 422);
+    }
+    const out = new FormData();
+    out.append(route.form.file, new Blob([await file.arrayBuffer()], {type: file.type}), type.endsWith('mp4') || type.endsWith('m4a') || type.endsWith('aac') ? 'answer.m4a' : 'answer.webm');
+    for (const [name, pattern] of Object.entries(route.form.fields)) {
+      const value = form.get(name);
+      if (value === null) continue;
+      if (typeof value !== 'string' || !pattern.test(value)) return reply({error: 'invalid_input'}, 422);
+      out.append(name, value);
+    }
+    try {
+      const output = route.output(await backendForm(route.upstream, out, token, {maxBytes: route.maxBytes, timeoutMs: route.timeoutMs}));
+      return reply(output.data, output.status);
+    } catch (error) {
+      const status = error instanceof BackendError ? error.status : 502;
+      const reason = error instanceof BackendError ? error.reason : undefined;
+      const shown = [401, 403, 404, 409, 413, 422, 429].includes(status) ? status : 503;
+      const response = reply({error: reason ?? genericError(status)}, shown);
+      if (status === 401) clearSession(response);
+      return response;
+    }
+  }
 
   let data: unknown;
   if (route.input) {

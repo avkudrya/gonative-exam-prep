@@ -6,6 +6,7 @@ import {
   practiceAnswerSchema, practiceResultSchema, practiceSessionSchema, practiceSkillsSchema,
   recommendationSchema, reportSchema, reportedResultSchema, skillsSchema, vocabularyListSchema, vocabularySchema,
   writingSessionSchema, writingSessionsSchema, readingAttemptSchema, readingIndexSchema, listeningAttemptSchema, listeningIndexSchema,
+  speakingAttemptSchema, speakingIndexSchema, speakingSettingsSchema,
 } from '../lib/api/schemas';
 
 /*
@@ -26,6 +27,8 @@ export type Route = {
   /** Request body limit (bytes). */
   maxBody?: number;
   timeoutMs?: number;
+  /** P7.12: a multipart upload (a Speaking answer): its one file field and the plain fields, each checked before forwarding. */
+  form?: {file: string; types: string[]; maxFileBytes: number; fields: Record<string, RegExp>};
   output: (result: unknown) => Output;
 };
 
@@ -299,6 +302,37 @@ export function resolve(path: string, method: string, search: URLSearchParams): 
     if (method !== 'POST') return null;
     if (listening[2] === 'submit') return route(`${root}/submit`, one, {input: z.object({answers: answers.optional()}).strict(), maxBody: 32 * 1024, maxBytes: 2 * 1024 * 1024, timeoutMs: 20000});
     return route(`${root}/abandon`, one, {input: empty, maxBytes: 1024 * 1024});
+  }
+  // P7.12: IELTS Speaking. Each answer is uploaded on its own (multipart); the feedback runs in the queue.
+  if (path === 'speaking' && method === 'GET' && noQuery(search)) return route(path, parse(speakingIndexSchema), {maxBytes: 512 * 1024});
+  if (path === 'speaking/settings' && method === 'PUT' && noQuery(search)) {
+    return route(path, parse(z.object({settings: speakingSettingsSchema})), {
+      input: z.object({retention: z.enum(['delete_after_feedback', 'keep_7_days']).optional(), accept_notice: z.literal(true).optional()}).strict(),
+    });
+  }
+  if (path === 'speaking/attempts' && method === 'POST' && noQuery(search)) {
+    return route(path, r => ({data: z.object({attempt: speakingAttemptSchema}).parse(r), status: 201}), {
+      input: z.object({test: z.string().regex(uuidPattern), mode: z.enum(['test', 'part']), part: z.int().min(1).max(3).optional(),
+        part3_mode: z.enum(['prepared', 'adaptive']).optional()}).strict(),
+      maxBytes: 1024 * 1024,
+    });
+  }
+  const speaking = /^speaking\/attempts\/([^/]+)(?:\/(answers\/([a-z0-9-]{1,32})|submit|retry|abandon|recordings))?$/.exec(path);
+  if (speaking && uuidPattern.test(speaking[1]) && noQuery(search)) {
+    const root = `speaking/attempts/${speaking[1].toLowerCase()}`;
+    const one = parse(z.object({attempt: speakingAttemptSchema}));
+    if (!speaking[2]) return method === 'GET' ? route(root, one, {maxBytes: 2 * 1024 * 1024}) : null;
+    if (speaking[2] === 'recordings') return method === 'DELETE' ? route(`${root}/recordings`, one, {maxBytes: 2 * 1024 * 1024}) : null;
+    if (method !== 'POST') return null;
+    if (speaking[3]) {
+      return route(`${root}/answers/${speaking[3]}`, r => ({data: z.object({attempt: speakingAttemptSchema}).parse(r), status: 201}), {
+        form: {file: 'recording', types: ['audio/webm', 'audio/mp4', 'audio/x-m4a', 'audio/aac', 'video/webm', 'video/mp4'], maxFileBytes: 4_000_000,
+          fields: {duration_ms: /^\d{1,6}$/, repeats: /^[01]$/, text_shown: /^[01]$/}},
+        maxBody: 4_200_000, maxBytes: 2 * 1024 * 1024, timeoutMs: 30000,
+      });
+    }
+    const status = speaking[2] === 'abandon' ? 200 : 202;
+    return route(`${root}/${speaking[2]}`, r => ({data: z.object({attempt: speakingAttemptSchema}).parse(r), status}), {input: empty, maxBytes: 2 * 1024 * 1024, timeoutMs: 20000});
   }
   // P4.5: the learner marks a next step done or hides it.
   const step = /^recommendations\/([^/]+)\/(done|dismiss)$/.exec(path);

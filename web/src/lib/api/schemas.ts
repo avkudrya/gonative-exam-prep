@@ -49,6 +49,8 @@ export const entitlementsSchema = z.object({
   // P7.4: Reading tests started this month; limit null = no limit. Absent from an older backend.
   reading_tests: z.object({enabled: z.boolean(), limit: z.int().nullable(), used: z.int(), remaining: z.int().nullable()}).optional(),
   listening_tests: z.object({enabled: z.boolean(), limit: z.int().nullable(), used: z.int(), remaining: z.int().nullable()}).optional(),
+  // P7.12: Speaking tests started this month.
+  speaking_tests: z.object({enabled: z.boolean(), limit: z.int().nullable(), used: z.int(), remaining: z.int().nullable()}).optional(),
 });
 
 /** P4.14: the AI check of one rewritten sentence (the backend stores nothing). */
@@ -529,3 +531,77 @@ export type ListeningSummary = z.infer<typeof listeningSummarySchema>;
 export type ListeningIndex = z.infer<typeof listeningIndexSchema>;
 export type ListeningGroup = z.infer<typeof listeningGroupSchema>;
 export type ListeningPart = z.infer<typeof listeningPartSchema>;
+
+/*
+ * P7.12: IELTS Speaking practice without a band. While an attempt is open, a Part 1 or 3 question's text comes only in one-part
+ * practice (or for a test whose questions are not voiced); the examiner's questions are voiced files in storage. After the
+ * feedback: the transcript of each answer, grammar with corrections, vocabulary, whether the question was answered, a stronger
+ * version, and fluency figures. Recordings: a link only while kept. No band, no score (ADR-003).
+ */
+const speakingFluencySchema = z.object({words: z.int().min(0), speakingMs: z.int().min(0), wordsPerMinute: z.int().min(0).nullable(), longPauses: z.int().min(0)});
+const speakingFeedbackSchema = z.union([
+  z.object({empty: z.literal(true)}),
+  z.object({
+    grammar: z.array(z.object({quote: z.string().max(600), correction: z.string().max(600), category: z.string().max(40), explanation: z.string().max(800)})).max(40),
+    vocabulary: z.array(z.object({kind: z.enum(['improve', 'good']), quote: z.string().max(300), suggestion: z.string().max(300), note: z.string().max(800)})).max(10),
+    answer: z.object({on_topic: z.boolean(), developed: z.boolean(), comment: z.string().max(1200)}),
+    stronger: z.string().max(4000),
+  }),
+]);
+const speakingItemSchema = z.object({
+  key: z.string().max(32),
+  part: z.int().min(1).max(3),
+  kind: z.enum(['question', 'card']),
+  topic: z.string().max(200).nullable(),
+  text: z.string().max(1000).nullable(),
+  card: z.object({points: z.array(z.string().max(300)).max(6)}).nullable(),
+  audio: z.url().max(4000).nullable(),
+  audio_ms: z.int().min(0).nullable(),
+  answer: z.object({
+    takes: z.int().min(1), repeats: z.int().min(0), text_shown: z.boolean(), duration_ms: z.int().min(0),
+    recording: z.url().max(4000).nullable(), transcript: z.string().max(20000).nullable(), fluency: speakingFluencySchema.nullable(),
+  }).nullable(),
+  feedback: speakingFeedbackSchema.nullable().optional(),
+});
+const speakingPartFluencySchema = speakingFluencySchema.extend({answers: z.int().min(0), averageAnswerMs: z.int().min(0)});
+const speakingStatus = z.enum(['started', 'queued', 'running', 'ready', 'failed', 'abandoned']);
+export const speakingSummarySchema = z.object({
+  uuid, test: z.object({uuid, title: z.string().max(160)}), mode: z.enum(['test', 'part']), part: z.int().min(1).max(3).nullable(),
+  status: speakingStatus, created_at: isoOrNull, submitted_at: isoOrNull, finished_at: isoOrNull,
+});
+export const speakingAttemptSchema = speakingSummarySchema.extend({
+  part3_mode: z.enum(['prepared', 'adaptive']),
+  retention: z.enum(['delete_after_feedback', 'keep_7_days']),
+  error: z.string().max(64).nullable(),
+  can_show_text: z.boolean(),
+  can_rerecord: z.boolean(),
+  repeats_per_question: z.int().min(0).max(3),
+  max_seconds: z.record(z.enum(['1', '2', '3']), z.int().positive().max(600)),
+  recordings_deleted: z.boolean(),
+  items: z.array(speakingItemSchema).max(40),
+  // Only the parts of the attempt (zod 4: z.record over an enum would require all three).
+  fluency: z.partialRecord(z.enum(['1', '2', '3']), speakingPartFluencySchema).nullable(),
+});
+export const speakingSettingsSchema = z.object({
+  retention: z.enum(['delete_after_feedback', 'keep_7_days']), notice_accepted: z.boolean(),
+  options: z.array(z.enum(['delete_after_feedback', 'keep_7_days'])).max(4), keep_days: z.int().min(1), failed_hours: z.int().min(1),
+});
+export const speakingIndexSchema = z.object({
+  enabled: z.boolean(),
+  feedback_enabled: z.boolean(),
+  usage: z.object({enabled: z.boolean(), limit: z.int().nullable(), used: z.int(), remaining: z.int().nullable()}),
+  settings: speakingSettingsSchema,
+  tests: z.array(z.object({
+    uuid, title: z.string().max(160), status: z.enum(['review', 'published', 'retired']), accent: z.string().max(40).nullable(),
+    card: z.string().max(300).nullable(), part3_theme: z.string().max(200).nullable(),
+    questions: z.record(z.enum(['1', '2', '3']), z.int().min(0).max(40)),
+  })).max(100),
+  open: speakingSummarySchema.nullable(),
+  attempts: z.array(speakingSummarySchema).max(50),
+});
+export type SpeakingAttempt = z.infer<typeof speakingAttemptSchema>;
+export type SpeakingItem = z.infer<typeof speakingItemSchema>;
+export type SpeakingIndex = z.infer<typeof speakingIndexSchema>;
+export type SpeakingSummary = z.infer<typeof speakingSummarySchema>;
+export type SpeakingSettings = z.infer<typeof speakingSettingsSchema>;
+

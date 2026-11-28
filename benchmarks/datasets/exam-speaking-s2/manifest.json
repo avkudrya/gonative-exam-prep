@@ -1,0 +1,66 @@
+{
+ "id": "exam-speaking-s2",
+ "purpose": "Round S2 of Speaking (P7.12 §10): feedback on transcripts with marked mistakes. Does the model find the learner's grammar mistakes, fix them right, and invent none? 40 Chirp 3 transcripts of round S1b (synthetic voices, our own texts) with 137 mistakes kept in the transcript, and 20 correct versions of the same answers (clean: any grammar finding is a false alarm). No learner's or owner's data.",
+ "approved": "owner 2026-11-28: S2 «да» (the $2 option: Haiku 5.5 and gpt-5.4-mini; Sonnet 5.5 and $5 only on a separate «да»)",
+ "budgetUsd": 2.0,
+ "language": "ru",
+ "promptVersion": "exam-speak-1",
+ "items": {
+  "file": "items.json",
+  "sha256": "d86ba514ecd99db14cd2ff7c599bcb4f2835be4553de15f33d14f1d5a6a2322d",
+  "builtFrom": "MultiAdmin SpeakingFeedbackBench::items(exam-speaking-s1b manifest, report-chirp-3.json, clean ids)",
+  "clean": [
+   "a01",
+   "a03",
+   "a05",
+   "a07",
+   "a09",
+   "a11",
+   "a13",
+   "a15",
+   "a17",
+   "a19",
+   "a21",
+   "b01",
+   "b03",
+   "c01",
+   "c03",
+   "c05",
+   "c07",
+   "c09",
+   "c11",
+   "c13"
+  ]
+ },
+ "cells": [
+  {
+   "key": "hk",
+   "note": "the model that assesses Writing (exam.assess)",
+   "route": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "max_output_tokens": 4000,
+    "timeout": 180
+   }
+  },
+  {
+   "key": "gm",
+   "note": "the Writing validator (exam.validate)",
+   "route": {
+    "provider": "openai",
+    "model": "gpt-5.4-mini",
+    "reasoning_effort": "low",
+    "max_output_tokens": 4000,
+    "timeout": 180
+   }
+  }
+ ],
+ "scoring": {
+  "found": "a finding whose quote, located in the transcript, covers the mistake's words or its gap",
+  "fixOk": "the finding's correction contains the correct words",
+  "invented": "findings that match no mistake (learner items) and every grammar finding on clean items, reviewed by hand",
+  "notCounted": "mistakes the transcript lost (S1b verdict not kept) or the voice said correctly"
+ },
+ "sends": "Per call: the system prompt (SpeakingFeedbackPrompts exam-speak-1), the part, the question and the transcript. One call per item and cell, no retry."
+}

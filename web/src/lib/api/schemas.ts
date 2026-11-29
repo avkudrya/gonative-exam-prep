@@ -49,6 +49,8 @@ export const entitlementsSchema = z.object({
   // P7.4: Reading tests started this month; limit null = no limit. Absent from an older backend.
   reading_tests: z.object({enabled: z.boolean(), limit: z.int().nullable(), used: z.int(), remaining: z.int().nullable()}).optional(),
   listening_tests: z.object({enabled: z.boolean(), limit: z.int().nullable(), used: z.int(), remaining: z.int().nullable()}).optional(),
+  /** PLAN 5.4: the full mock exam is on. */
+  mock_exams: z.object({enabled: z.boolean()}).optional(),
   // P7.12: Speaking tests started this month.
   speaking_tests: z.object({enabled: z.boolean(), limit: z.int().nullable(), used: z.int(), remaining: z.int().nullable()}).optional(),
 });
@@ -367,6 +369,8 @@ export const writingSessionSchema = z.object({
     time_minutes: z.int().nullable(),
     attempt: attemptSummarySchema.nullable(),
   })).length(2),
+  /** PLAN 5.4: the mock exam this simulation is part of; absent from an older backend. */
+  mock: uuid.nullable().optional(),
   summary: z.object({
     status: z.enum(['pending', 'complete', 'partial']),
     calibration: z.string().max(32),
@@ -430,6 +434,7 @@ const readingBase = {
 };
 export const readingAttemptSchema = z.object({
   ...readingBase,
+  mock: uuid.nullable().optional(),
   sections: z.array(readingSectionSchema).max(3).optional(),
   answers: z.record(z.string().regex(/^\d{1,2}$/), z.string().max(200)).optional(),
   revision: z.int().min(0).optional(),
@@ -506,6 +511,7 @@ const listeningBase = {
 };
 export const listeningAttemptSchema = z.object({
   ...listeningBase,
+  mock: uuid.nullable().optional(),
   parts: z.array(listeningPartSchema).max(4).optional(),
   answers: z.record(z.string().regex(/^\d{1,2}$/), z.string().max(200)).optional(),
   revision: z.int().min(0).optional(),
@@ -575,6 +581,7 @@ export const speakingSummarySchema = z.object({
   status: speakingStatus, created_at: isoOrNull, submitted_at: isoOrNull, finished_at: isoOrNull,
 });
 export const speakingAttemptSchema = speakingSummarySchema.extend({
+  mock: uuid.nullable().optional(),
   part3_mode: z.enum(['prepared', 'adaptive']),
   retention: z.enum(['delete_after_feedback', 'keep_7_days']),
   error: z.string().max(64).nullable(),
@@ -640,3 +647,36 @@ export const progressOverviewSchema = z.object({
 });
 export type ProgressOverview = z.infer<typeof progressOverviewSchema>;
 export type QuestionTypeAccuracy = z.infer<typeof questionTypeSchema>;
+
+/*
+ * PLAN 5.4: the full mock exam over the ordinary parts. Each part as its own summary (Listening and Reading ranges only for a full
+ * strict test, Writing from the simulation once both tasks are assessed, Speaking without a band); no overall band (ADR-003).
+ */
+export const mockExamSchema = z.object({
+  uuid,
+  exam_key: key,
+  status: z.enum(['started', 'completed', 'abandoned', 'expired']),
+  stage: z.enum(['listening', 'reading', 'writing', 'speaking', 'done']),
+  speaking_skipped: z.boolean(),
+  created_at: isoOrNull,
+  written_at: isoOrNull,
+  speaking_until: isoOrNull,
+  finished_at: isoOrNull,
+  server_time: iso,
+  listening: listeningSummarySchema.nullable(),
+  reading: readingSummarySchema.nullable(),
+  writing: z.object({uuid, status: z.enum(writingSessionStatuses), deadline_at: isoOrNull, submitted_at: isoOrNull,
+    summary: writingSessionSchema.shape.summary}).nullable(),
+  speaking: speakingSummarySchema.nullable(),
+});
+export const mockIndexSchema = z.object({
+  enabled: z.boolean(),
+  exam_key: key,
+  blockers: z.record(key, z.array(z.string().max(40)).max(10)),
+  resume_minutes: z.int().positive(),
+  speaking_days: z.int().positive(),
+  open: mockExamSchema.nullable(),
+  mock_exams: z.array(mockExamSchema).max(20),
+});
+export type MockExam = z.infer<typeof mockExamSchema>;
+export type MockIndex = z.infer<typeof mockIndexSchema>;

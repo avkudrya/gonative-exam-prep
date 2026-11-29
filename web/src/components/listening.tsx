@@ -310,8 +310,10 @@ export function ListeningRunner({attempt: initial}: {attempt: ListeningAttempt})
       try { window.localStorage.removeItem(`listening:${attempt.uuid}:${k}`); } catch { /* ignore */ }
     }
     dialog.current?.close();
-    router.refresh();
-  }, [answers, attempt.uuid, router]);
+    // PLAN 5.4: in a mock exam the next part starts right away.
+    if (attempt.mock) router.push(`/ielts/mock/${attempt.mock}?continue=1`);
+    else router.refresh();
+  }, [answers, attempt.uuid, attempt.mock, router]);
 
   // Strict: after the last checking pause the answers are submitted as they are (once).
   useEffect(() => {

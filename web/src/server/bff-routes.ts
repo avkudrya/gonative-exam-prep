@@ -6,7 +6,7 @@ import {
   practiceAnswerSchema, practiceResultSchema, practiceSessionSchema, practiceSkillsSchema,
   recommendationSchema, reportSchema, reportedResultSchema, skillsSchema, vocabularyListSchema, vocabularySchema,
   writingSessionSchema, writingSessionsSchema, readingAttemptSchema, readingIndexSchema, listeningAttemptSchema, listeningIndexSchema,
-  speakingAttemptSchema, speakingIndexSchema, speakingSettingsSchema,
+  speakingAttemptSchema, speakingIndexSchema, speakingSettingsSchema, mockExamSchema, mockIndexSchema,
 } from '../lib/api/schemas';
 
 /*
@@ -309,6 +309,18 @@ export function resolve(path: string, method: string, search: URLSearchParams): 
     if (method !== 'POST') return null;
     if (listening[2] === 'submit') return route(`${root}/submit`, one, {input: z.object({answers: answers.optional()}).strict(), maxBody: 32 * 1024, maxBytes: 2 * 1024 * 1024, timeoutMs: 20000});
     return route(`${root}/abandon`, one, {input: empty, maxBytes: 1024 * 1024});
+  }
+  // PLAN 5.4: the full mock exam; the parts run on their own routes.
+  if (path === 'mock-exams' && method === 'GET' && noQuery(search)) return route(path, parse(mockIndexSchema), {maxBytes: 512 * 1024});
+  if (path === 'mock-exams' && method === 'POST' && noQuery(search)) {
+    return route(path, r => ({data: z.object({mock_exam: mockExamSchema}).parse(r), status: 201}), {input: z.object({exam_key: examKey}).strict(), maxBytes: 256 * 1024});
+  }
+  const mock = /^mock-exams\/([^/]+)(?:\/(next|speaking|skip|abandon))?$/.exec(path);
+  if (mock && uuidPattern.test(mock[1]) && noQuery(search)) {
+    const root = `mock-exams/${mock[1].toLowerCase()}`;
+    const one = parse(z.object({mock_exam: mockExamSchema}));
+    if (!mock[2]) return method === 'GET' ? route(root, one, {maxBytes: 256 * 1024}) : null;
+    return method === 'POST' ? route(`${root}/${mock[2]}`, one, {input: empty, maxBytes: 256 * 1024, timeoutMs: 20000}) : null;
   }
   // P7.12: IELTS Speaking. Each answer is uploaded on its own (multipart); the feedback runs in the queue.
   if (path === 'speaking' && method === 'GET' && noQuery(search)) return route(path, parse(speakingIndexSchema), {maxBytes: 512 * 1024});

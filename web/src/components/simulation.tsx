@@ -191,7 +191,9 @@ export function SimulationWriter({session, attempts, examName, remaining, limit,
     }
     attempts.forEach(a => forgetLocalDraft(a.uuid));
     dialog.current?.close();
-    router.refresh();
+    // PLAN 5.4: in a mock exam, back to it (Speaking or the summary).
+    if (session.mock) router.push(`/ielts/mock/${session.mock}?continue=1`);
+    else router.refresh();
   }
 
   // Strict mode: at the end the answers are submitted as they are (once).

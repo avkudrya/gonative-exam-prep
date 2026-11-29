@@ -378,7 +378,9 @@ export function SpeakingRunner({attempt: initial}: {attempt: SpeakingAttempt}) {
       setError(submitErrors.has(result.error) ? result.error : 'unavailable');
       return;
     }
-    router.refresh();
+    // PLAN 5.4: in a mock exam, back to its summary.
+    if (attempt.mock) router.push(`/ielts/mock/${attempt.mock}`);
+    else router.refresh();
   }
 
   async function abandon() {

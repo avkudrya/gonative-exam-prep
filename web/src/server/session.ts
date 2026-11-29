@@ -2,7 +2,7 @@ import 'server-only';
 import {cookies} from 'next/headers';
 import {cache} from 'react';
 import {z} from 'zod';
-import {progressOverviewSchema, speakingAttemptSchema, speakingIndexSchema, listeningAttemptSchema, listeningIndexSchema, readingAttemptSchema, readingIndexSchema, writingSessionSchema, writingSessionsSchema, assessmentSchema, attemptSchema, attemptSummarySchema, catalogSchema, entitlementsSchema, identitySchema, practiceSessionSchema, practiceSkillsSchema, practiceTaskSchema, profileSchema, planSchema, recommendationSchema, reportedResultSchema, skillsSchema} from '../lib/api/schemas';
+import {mockExamSchema, mockIndexSchema, progressOverviewSchema, speakingAttemptSchema, speakingIndexSchema, listeningAttemptSchema, listeningIndexSchema, readingAttemptSchema, readingIndexSchema, writingSessionSchema, writingSessionsSchema, assessmentSchema, attemptSchema, attemptSummarySchema, catalogSchema, entitlementsSchema, identitySchema, practiceSessionSchema, practiceSkillsSchema, practiceTaskSchema, profileSchema, planSchema, recommendationSchema, reportedResultSchema, skillsSchema} from '../lib/api/schemas';
 import {backend, BackendError, cookieName} from './upstream';
 import {writingTasks, type WritingTask} from '../lib/writing';
 
@@ -221,5 +221,23 @@ export async function progressOverview() {
     return progressOverviewSchema.parse(await backend('progress', 'GET', undefined, token ?? undefined, {maxBytes: 512 * 1024}));
   } catch {
     return null;
+  }
+}
+
+/** PLAN 5.4: the mock exam — whether it can start (and what stops it), the open one and the recent ones. */
+export async function mockIndex() {
+  const token = await sessionToken();
+  return mockIndexSchema.parse(await backend('mock-exams', 'GET', undefined, token ?? undefined, {maxBytes: 512 * 1024}));
+}
+
+/** One mock exam of the signed-in member, or `null` when it does not exist or is not theirs. */
+export async function mockExam(uuid: string) {
+  const token = await sessionToken();
+  try {
+    const result = await backend(`mock-exams/${uuid}`, 'GET', undefined, token ?? undefined, {maxBytes: 256 * 1024}) as {mock_exam: unknown};
+    return mockExamSchema.parse(result.mock_exam);
+  } catch (error) {
+    if (error instanceof BackendError && error.status === 404) return null;
+    throw error;
   }
 }

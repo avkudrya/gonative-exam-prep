@@ -30,5 +30,6 @@ export default async function AppLayout({children, params}: {children: React.Rea
   const reading = entitlements?.reading_tests?.enabled === true;
   const listening = entitlements?.listening_tests?.enabled === true;
   const speaking = entitlements?.speaking_tests?.enabled === true;
-  return <SiteShell locale={locale} email={identity?.user.email} reading={reading} listening={listening} speaking={speaking}>{children}</SiteShell>;
+  const mock = entitlements?.mock_exams?.enabled === true; // PLAN 5.4
+  return <SiteShell locale={locale} email={identity?.user.email} reading={reading} listening={listening} speaking={speaking} mock={mock}>{children}</SiteShell>;
 }

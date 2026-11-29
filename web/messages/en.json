@@ -24,7 +24,8 @@
       "listening": "Listening",
       "progress": "Progress",
       "results": "My exam results",
-      "speaking": "Speaking"
+      "speaking": "Speaking",
+      "mock": "Mock exam"
     }
   },
   "Auth": {
@@ -1529,5 +1530,86 @@
       "off": "This part is switched off at the moment.",
       "generic": "Could not open the practice. Try again."
     }
+  },
+  "Mock": {
+    "title": "Full mock exam",
+    "summaryTitle": "Mock exam: results by part",
+    "lead": "All four parts as on the exam day: Listening, Reading and Writing in a row on the strict timer, then Speaking.",
+    "openNotice": "You have a mock exam in progress.",
+    "continue": "Continue",
+    "off": "The mock exam is not available at the moment.",
+    "plan": {
+      "listening": "Listening — about 30 minutes, 40 questions; the recording plays once.",
+      "reading": "Reading — 60 minutes, 3 texts, 40 questions.",
+      "writing": "Writing — 60 minutes, two tasks; both are assessed as usual.",
+      "speaking": "Speaking — within {days} days after Writing, 11–14 minutes; you can also finish without it."
+    },
+    "rules": "Each part starts as soon as the one before is sent. When its time is up, your saved answers are sent. A break of more than {minutes} minutes between parts stops the mock exam; the finished parts stay.",
+    "limits": "It uses your usual monthly limits: one Listening test, one Reading test, two Writing assessments and, if you take it, one Speaking test.",
+    "exam": "Exam",
+    "exams": {
+      "ielts-academic": "IELTS Academic",
+      "ielts-general-training": "IELTS General Training"
+    },
+    "soundCheck": "Check your sound before you start: the Listening recording cannot be paused.",
+    "blockers": {
+      "off": "The mock exam is switched off.",
+      "writing_unavailable": "Writing cannot be assessed for this exam yet.",
+      "tests_unavailable": "There are no tests for this exam yet.",
+      "listening_quota": "No Listening tests left this month.",
+      "reading_quota": "No Reading tests left this month.",
+      "writing_quota": "Two Writing assessments are needed; not enough left this month.",
+      "open_attempt": "Finish or leave the test you have in progress first."
+    },
+    "errors": {
+      "blocked": "The mock exam cannot start now.",
+      "generic": "Something went wrong. Try again.",
+      "notice": "Speaking needs your consent to recording first.",
+      "speakingQuota": "No Speaking tests left this month. You can finish without Speaking."
+    },
+    "starting": "Starting…",
+    "start": "Start the mock exam",
+    "pastTitle": "Your mock exams",
+    "status": {
+      "started": "in progress",
+      "completed": "finished",
+      "abandoned": "left",
+      "expired": "stopped after a break"
+    },
+    "back": "← Mock exam",
+    "ended": {
+      "completed": "The mock exam is finished. Results by part are below.",
+      "abandoned": "You left the mock exam. The finished parts are below.",
+      "expired": "The break between parts was too long, so the mock exam stopped. The finished parts are below."
+    },
+    "now": "Now: {part}.",
+    "parts": {
+      "listening": "Listening",
+      "reading": "Reading",
+      "writing": "Writing",
+      "speaking": "Speaking"
+    },
+    "continuePart": "Go to {part}",
+    "speakingWindow": "Listening, Reading and Writing are done. Take Speaking by {date}, or finish without it.",
+    "startSpeaking": "Take Speaking",
+    "skipSpeaking": "Finish without Speaking",
+    "noticeLink": "Open Speaking to read it",
+    "partState": {
+      "done": "done",
+      "current": "now",
+      "next": "next",
+      "skipped": "not taken"
+    },
+    "writingNotSent": "Nothing was sent.",
+    "writingPending": "The feedback is being prepared.",
+    "writingPartial": "A range needs both tasks assessed.",
+    "approximate": "approximate",
+    "review": "Review",
+    "noBand": "no band",
+    "score": "{correct} of {total}",
+    "belowThreshold": "below the lowest range",
+    "noOverall": "There is no overall band: Speaking has no band here, and the ranges are approximate, not official results.",
+    "leave": "Leave the mock exam",
+    "leaveConfirm": "Leave the mock exam? The part in progress is left too; finished parts stay."
   }
 }

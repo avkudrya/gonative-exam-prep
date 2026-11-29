@@ -1305,3 +1305,7 @@ lint и сборка проходят. Существующие приложен
 - **2026-11-29. Озвучка Speaking в S3** («да, загружай»): 62 файла, 2.6 МБ, `mnemonicwords/exam/speaking/`, список совпал с
   отпечатком `c6a71a02…`; повторный просмотр — все 62 «in storage», к загрузке 0. Дальше владелец: деплой MultiAdmin
   `e40401b8`, `exam:import-speaking --apply`, флаги, затем деплой сайта.
+- **2026-11-29. Speaking в production** (владелец: «задеплоил, импорт сделал, флаги включил. деплой»). MultiAdmin `e40401b8`,
+  `exam:import-speaking --apply` (s1, s2), `EXAM_SPEAKING_ENABLED` и `EXAM_SPEAKING_FEEDBACK_ENABLED` включены. Сайт `d75da3e`,
+  релиз `20261129011149-Rs0bjqd2`, билд `WV1mPY_2V8JDkHGDEtuWj`; проверки `deploy.sh` пройдены. Ждёт живой проверки
+  владельцем (телефон: микрофон, связки, Part 2, разбор).

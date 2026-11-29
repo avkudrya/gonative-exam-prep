@@ -1309,3 +1309,5 @@ lint и сборка проходят. Существующие приложен
   `exam:import-speaking --apply` (s1, s2), `EXAM_SPEAKING_ENABLED` и `EXAM_SPEAKING_FEEDBACK_ENABLED` включены. Сайт `d75da3e`,
   релиз `20261129011149-Rs0bjqd2`, билд `WV1mPY_2V8JDkHGDEtuWj`; проверки `deploy.sh` пройдены. Ждёт живой проверки
   владельцем (телефон: микрофон, связки, Part 2, разбор).
+- **2026-11-29. Живая проверка Speaking:** владелец прошёл Part 1 в production — «всё работает». Не проверены вживую: Part 2
+  (подготовка, связки вокруг монолога), Part 3, полный тест, Safari на iPhone (MP4/AAC).

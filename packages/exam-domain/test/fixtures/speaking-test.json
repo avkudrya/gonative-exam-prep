@@ -4,43 +4,157 @@
   "key": "s0",
   "status": "draft",
   "title": "Speaking practice test 0",
-  "examiner": {"provider": "elevenlabs", "voice": "FF59babHL8N8gfTgtBMT", "accent": "british", "gender": "female"},
+  "examiner": {
+   "provider": "elevenlabs",
+   "voice": "FF59babHL8N8gfTgtBMT",
+   "accent": "british",
+   "gender": "female"
+  },
+  "frames": {
+   "opening": {
+    "id": "open",
+    "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
+   },
+   "cardIntro": {
+    "id": "card-intro",
+    "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
+   },
+   "cardStart": {
+    "id": "card-start",
+    "text": "Your minute is over. Please start talking now."
+   },
+   "cardStop": {
+    "id": "card-stop",
+    "text": "Thank you very much."
+   },
+   "closing": {
+    "id": "close",
+    "text": "Thank you. That is the end of the practice test."
+   }
+  },
   "part1": [
-   {"topic": "Work or studies", "questions": [
-    {"id": "p1-work-1", "text": "Do you work or are you a student?"},
-    {"id": "p1-work-2", "text": "What do you like most about your work or studies?"},
-    {"id": "p1-work-3", "text": "Is there anything you would like to change about it?"},
-    {"id": "p1-work-4", "text": "Do you think you will do the same thing in the future?"}
-   ]},
-   {"topic": "Weekends", "questions": [
-    {"id": "p1-weekend-1", "text": "What do you usually do at the weekend?"},
-    {"id": "p1-weekend-2", "text": "Do you prefer busy weekends or quiet ones?"},
-    {"id": "p1-weekend-3", "text": "Who do you usually spend your weekends with?"},
-    {"id": "p1-weekend-4", "text": "Did you do anything special last weekend?"}
-   ]},
-   {"topic": "Rainy days", "questions": [
-    {"id": "p1-rain-1", "text": "Does it rain a lot where you live?"},
-    {"id": "p1-rain-2", "text": "What do you like to do on a rainy day?"},
-    {"id": "p1-rain-3", "text": "Did you enjoy rainy days when you were a child?"},
-    {"id": "p1-rain-4", "text": "Would you like to live somewhere with less rain?"}
-   ]}
+   {
+    "topic": "Work or studies",
+    "intro": {
+     "id": "p1-work-intro",
+     "text": "Let's begin with your work or your studies."
+    },
+    "questions": [
+     {
+      "id": "p1-work-1",
+      "text": "Do you work or are you a student?"
+     },
+     {
+      "id": "p1-work-2",
+      "text": "What do you like most about your work or studies?"
+     },
+     {
+      "id": "p1-work-3",
+      "text": "Is there anything you would like to change about it?"
+     },
+     {
+      "id": "p1-work-4",
+      "text": "Do you think you will do the same thing in the future?"
+     }
+    ]
+   },
+   {
+    "topic": "Weekends",
+    "intro": {
+     "id": "p1-weekend-intro",
+     "text": "Now let's talk about weekends."
+    },
+    "questions": [
+     {
+      "id": "p1-weekend-1",
+      "text": "What do you usually do at the weekend?"
+     },
+     {
+      "id": "p1-weekend-2",
+      "text": "Do you prefer busy weekends or quiet ones?"
+     },
+     {
+      "id": "p1-weekend-3",
+      "text": "Who do you usually spend your weekends with?"
+     },
+     {
+      "id": "p1-weekend-4",
+      "text": "Did you do anything special last weekend?"
+     }
+    ]
+   },
+   {
+    "topic": "Rainy days",
+    "intro": {
+     "id": "p1-rain-intro",
+     "text": "Let's move on to rainy days."
+    },
+    "questions": [
+     {
+      "id": "p1-rain-1",
+      "text": "Does it rain a lot where you live?"
+     },
+     {
+      "id": "p1-rain-2",
+      "text": "What do you like to do on a rainy day?"
+     },
+     {
+      "id": "p1-rain-3",
+      "text": "Did you enjoy rainy days when you were a child?"
+     },
+     {
+      "id": "p1-rain-4",
+      "text": "Would you like to live somewhere with less rain?"
+     }
+    ]
+   }
   ],
   "part2": {
    "topic": "Describe a trip you remember well.",
-   "points": ["where you went", "who you went with", "what you did there", "and explain why you remember this trip so well"],
+   "points": [
+    "where you went",
+    "who you went with",
+    "what you did there",
+    "and explain why you remember this trip so well"
+   ],
    "followUps": [
-    {"id": "p2-follow-1", "text": "Would you like to go on a similar trip again?"}
+    {
+     "id": "p2-follow-1",
+     "text": "Would you like to go on a similar trip again?"
+    }
    ]
   },
   "part3": {
    "theme": "Travel and tourism",
+   "intro": {
+    "id": "p3-intro",
+    "text": "We've talked about a trip you remember. Now I'd like to ask you some more general questions about travel."
+   },
    "questions": [
-    {"id": "p3-travel-1", "text": "Why do you think people enjoy travelling?"},
-    {"id": "p3-travel-2", "text": "Is it better to travel alone or with other people?"},
-    {"id": "p3-travel-3", "text": "How has tourism changed in recent years?"},
-    {"id": "p3-travel-4", "text": "What problems can tourism cause for the people who live in popular places?"},
-    {"id": "p3-travel-5", "text": "Should governments limit the number of tourists in some cities?"},
-    {"id": "p3-travel-6", "text": "How do you think people will travel in the future?"}
+    {
+     "id": "p3-travel-1",
+     "text": "Why do you think people enjoy travelling?"
+    },
+    {
+     "id": "p3-travel-2",
+     "text": "Is it better to travel alone or with other people?"
+    },
+    {
+     "id": "p3-travel-3",
+     "text": "How has tourism changed in recent years?"
+    },
+    {
+     "id": "p3-travel-4",
+     "text": "What problems can tourism cause for the people who live in popular places?"
+    },
+    {
+     "id": "p3-travel-5",
+     "text": "Should governments limit the number of tourists in some cities?"
+    },
+    {
+     "id": "p3-travel-6",
+     "text": "How do you think people will travel in the future?"
+    }
    ]
   }
  }

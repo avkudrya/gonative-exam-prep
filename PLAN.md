@@ -1280,3 +1280,8 @@ lint и сборка проходят. Существующие приложен
     (`s2`, североамериканский, xAI); владелец запишет 12 ответов Part 3 для режима Б, когда тесты будут готовы.
   - Владелец создал бакет `gonative-exam-recordings` (eu-central-1, публичный доступ закрыт, без версий, SSE-S3); дальше —
     правило удаления через 8 дней, доступ IAM, на сервере `EXAM_SPEAKING_RECORDINGS_BUCKET` при деплое Speaking.
+- **2026-11-29. Speaking в production (выключен), S3 заморожен.**
+  - MultiAdmin `908e25f2` (ветка S0 слита с `main`, «пуш и я задеплою»): владелец задеплоил, добавил
+    `EXAM_SPEAKING_RECORDINGS_BUCKET`. `exam:speaking-health` на сервере — всё OK. Флаги выключены.
+  - Связки экзаменатора в схеме теста (`exam-domain` SPEAKING_FRAMES, вводные фразы тем и Part 3).
+  - S3: манифест `d78668ea…`, худший случай $5.77 из $6; MultiAdmin `4a17ee4f` (`exam:speaking:pilot`). Exam 242/242.

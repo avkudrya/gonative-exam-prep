@@ -26,6 +26,8 @@ export const SPEAKING_FORMAT = {
   silenceEndMs: 3_000,
   /** Ours: a question said by the examiner, in words. */
   questionWords: {min: 4, max: 25},
+  /** Ours: a line that opens a topic or Part 3. */
+  lineWords: {min: 3, max: 30},
 } as const;
 
 /** The examiner of the Listening narrator is not used, so that the voices are not confused (owner, P7.12 §13). */
@@ -34,7 +36,25 @@ export const LISTENING_NARRATOR_VOICE = 'UEKYgullGqaF0keqT8Bu';
 /** A question as the examiner says it; `audio` once voiced (sha256-named file, as Listening). */
 export type SpeakingQuestion = {id: string; text: string; audio?: {file: string; sha256: string; bytes: number; durationMs: number}};
 
-export type SpeakingTopic = {topic: string; questions: SpeakingQuestion[]};
+/** Said by the examiner and not answered: a link between topics and parts (owner, P7.12 §22); voiced like a question. */
+export type SpeakingLine = SpeakingQuestion;
+
+/** A Part 1 topic: the examiner's line that opens it ("Let's talk about …"), then its questions. */
+export type SpeakingTopic = {topic: string; intro: SpeakingLine; questions: SpeakingQuestion[]};
+
+/**
+ * The examiner's fixed lines, the same in every test and said in each test's voice (owner, P7.12 §22). Our own words: the
+ * official examiner's script is not copied (AGENTS.md rule 6).
+ */
+export const SPEAKING_FRAMES = {
+  opening: {id: 'open', text: 'Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.'},
+  cardIntro: {id: 'card-intro', text: "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."},
+  cardStart: {id: 'card-start', text: 'Your minute is over. Please start talking now.'},
+  cardStop: {id: 'card-stop', text: 'Thank you very much.'},
+  closing: {id: 'close', text: 'Thank you. That is the end of the practice test.'},
+} as const;
+
+export type SpeakingFrameKey = keyof typeof SPEAKING_FRAMES;
 
 export type SpeakingCard = {
   /** "Describe a trip you remember well." */
@@ -52,10 +72,12 @@ export type SpeakingTest = {
   title: string;
   /** One examiner for the three parts of a test; accents rotate between tests (owner, P7.12 §13). */
   examiner: SpeakingExaminer;
+  /** The fixed lines (SPEAKING_FRAMES) as voiced in this test. */
+  frames: Record<SpeakingFrameKey, SpeakingLine>;
   part1: SpeakingTopic[];
   part2: SpeakingCard;
-  /** Part 3: the prepared questions of mode A; mode B uses them as its theme and fallback (P7.12 §4). */
-  part3: {theme: string; questions: SpeakingQuestion[]};
+  /** Part 3: its opening line, and the prepared questions of mode A; mode B uses them as its theme and fallback (P7.12 §4). */
+  part3: {theme: string; intro: SpeakingLine; questions: SpeakingQuestion[]};
 };
 
 /** Rules of an attempt (owner, P7.12 §13). */
@@ -133,6 +155,21 @@ export function speakingQuestions(test: SpeakingTest): {part: SpeakingPartNumber
   ];
 }
 
+/** Everything the examiner says, in order: each line and question once (what is voiced, one file each). */
+export function speakingSaid(test: SpeakingTest): {part: SpeakingPartNumber; kind: 'line' | 'question'; said: SpeakingLine}[] {
+  const line = (part: SpeakingPartNumber, said: SpeakingLine) => ({part, kind: 'line' as const, said});
+  const question = (part: SpeakingPartNumber, said: SpeakingQuestion) => ({part, kind: 'question' as const, said});
+  return [
+    line(1, test.frames.opening),
+    ...test.part1.flatMap(t => [line(1, t.intro), ...t.questions.map(q => question(1, q))]),
+    line(2, test.frames.cardIntro), line(2, test.frames.cardStart), line(2, test.frames.cardStop),
+    ...test.part2.followUps.map(q => question(2, q)),
+    line(3, test.part3.intro),
+    ...test.part3.questions.map(q => question(3, q)),
+    line(3, test.frames.closing),
+  ];
+}
+
 const words = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
 
 /** A capitalised word inside a sentence that is not "I": a name (P7.12 §6: no names, no figures in the questions). */
@@ -158,6 +195,21 @@ function questionProblems(where: string, q: SpeakingQuestion, ids: Set<string>):
   return out;
 }
 
+function lineProblems(where: string, l: SpeakingLine | undefined, ids: Set<string>): string[] {
+  if (!l || typeof l.text !== 'string') return [`${where}: missing`];
+  const out: string[] = [];
+  if (!/^[a-z0-9-]{1,24}$/.test(l.id)) out.push(`${where}: id "${l.id}" is not 1-24 lower-case letters, digits or hyphens`);
+  if (ids.has(l.id)) out.push(`${where}: id "${l.id}" used twice`);
+  ids.add(l.id);
+  const n = words(l.text);
+  if (n < SPEAKING_FORMAT.lineWords.min || n > SPEAKING_FORMAT.lineWords.max) out.push(`${where}: ${n} words, not ${SPEAKING_FORMAT.lineWords.min}-${SPEAKING_FORMAT.lineWords.max}`);
+  if (!l.text.trim().endsWith('.')) out.push(`${where}: a line ends with "." (it asks nothing)`);
+  if (/\d/.test(l.text)) out.push(`${where}: figures are said in words`);
+  const found = names(l.text);
+  if (found.length) out.push(`${where}: a name (${found.join(', ')})`);
+  return out;
+}
+
 /** Form checks of one test (P7.12 §6): numbers of topics, questions and points, their length and shape. */
 export function checkSpeakingTest(test: SpeakingTest): string[] {
   const out: string[] = [];
@@ -165,9 +217,15 @@ export function checkSpeakingTest(test: SpeakingTest): string[] {
   if (!/^s\d{1,3}$/.test(test.key)) out.push(`key "${test.key}" is not s<number>`);
   if (test.examiner.voice === LISTENING_NARRATOR_VOICE) out.push('the examiner is the Listening narrator');
   const f = SPEAKING_FORMAT;
+  for (const [key, frame] of Object.entries(SPEAKING_FRAMES) as [SpeakingFrameKey, {id: string; text: string}][]) {
+    const mine = test.frames?.[key];
+    if (!mine || mine.id !== frame.id || mine.text !== frame.text) out.push(`the examiner's line "${key}" is not the fixed one`);
+    else ids.add(mine.id);
+  }
   if (test.part1.length !== f.part1.topics) out.push(`Part 1: ${test.part1.length} topics, not ${f.part1.topics}`);
   test.part1.forEach((t, i) => {
     if (!t.topic.trim()) out.push(`Part 1 topic ${i + 1}: no name`);
+    out.push(...lineProblems(`Part 1 topic ${i + 1} intro`, t.intro, ids));
     if (t.questions.length !== f.part1.questionsPerTopic) out.push(`Part 1 topic ${i + 1}: ${t.questions.length} questions, not ${f.part1.questionsPerTopic}`);
     t.questions.forEach((q, k) => out.push(...questionProblems(`Part 1 topic ${i + 1} question ${k + 1}`, q, ids)));
   });
@@ -184,6 +242,7 @@ export function checkSpeakingTest(test: SpeakingTest): string[] {
   card.followUps.forEach((q, k) => out.push(...questionProblems(`Part 2 follow-up ${k + 1}`, q, ids)));
   const p3 = test.part3.questions;
   if (!test.part3.theme.trim()) out.push('Part 3: no theme');
+  out.push(...lineProblems('Part 3 intro', test.part3.intro, ids));
   if (p3.length < f.part3.questions.min || p3.length > f.part3.questions.max) out.push(`Part 3: ${p3.length} questions, not ${f.part3.questions.min}-${f.part3.questions.max}`);
   p3.forEach((q, k) => out.push(...questionProblems(`Part 3 question ${k + 1}`, q, ids)));
   const seen = new Map<string, string>();

@@ -3,7 +3,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {
   canRerecord, canShowText, checkSpeakingLibrary, checkSpeakingTest, fluency, pickRecordingType, RECORDING_RETENTION, recordingContainer,
-  speakingQuestions, type SpeakingTest,
+  speakingQuestions, speakingSaid, type SpeakingTest,
 } from '../src/index.js';
 
 // Our own test (written for the tests); shared with MultiAdmin's SpeakingForm tests.
@@ -15,6 +15,15 @@ test('the shared test is well formed and asks its questions in order', () => {
   const qs = speakingQuestions(sample());
   assert.equal(qs.length, 12 + 1 + 6);
   assert.deepEqual([qs[0].part, qs[12].part, qs[13].part], [1, 2, 3]);
+});
+
+test('the examiner says the fixed lines and each topic\'s opening line, in order, once each', () => {
+  const said = speakingSaid(sample());
+  assert.equal(said.length, 1 + 3 * (1 + 4) + 3 + 1 + 1 + 6 + 1);
+  assert.equal(said.filter(s => s.kind === 'question').length, speakingQuestions(sample()).length);
+  assert.deepEqual([said[0].said.id, said[1].said.id, said[16].said.id, said[17].said.id, said[18].said.id, said.at(-1)?.said.id],
+    ['open', 'p1-work-intro', 'card-intro', 'card-start', 'card-stop', 'close']);
+  assert.equal(new Set(said.map(s => s.said.id)).size, said.length);
 });
 
 test('form checks find what a Speaking test must not have', () => {
@@ -34,6 +43,10 @@ test('form checks find what a Speaking test must not have', () => {
     ['five Part 3 questions', t => { t.part3.questions = t.part3.questions.slice(0, 5); }, /Part 3: 5 questions, not 6-8/],
     ['the Listening narrator', t => { t.examiner.voice = 'UEKYgullGqaF0keqT8Bu'; }, /the examiner is the Listening narrator/],
     ['a bad key', t => { t.key = 'speaking-1'; }, /is not s<number>/],
+    ['a fixed line reworded', t => { t.frames.cardStart.text = 'Please start now.'; }, /the examiner's line "cardStart" is not the fixed one/],
+    ['a topic without its line', t => { delete (t.part1[2] as Partial<SpeakingTest['part1'][number]>).intro; }, /Part 1 topic 3 intro: missing/],
+    ['a line that asks', t => { t.part3.intro.text = 'Shall we talk about travel more generally?'; }, /Part 3 intro: a line ends with "\." \(it asks nothing\)/],
+    ['a line id used by a question', t => { t.part1[1].intro.id = 'p1-work-1'; }, /id "p1-work-1" used twice/],
   ];
   for (const [name, change, expected] of cases) {
     const t = sample();

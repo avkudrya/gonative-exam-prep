@@ -1,0 +1,159 @@
+{
+ "id": "exam-speaking-s3",
+ "purpose": "Round S3 of Speaking (P7.12 §22): the pilot's two tests written by a model from our plan, reviewed by a second model and by me, voiced line by line in the examiner's voice and heard back; Part 3 mode B tried on our answers and the owner's: latency of each step, choices, and a judge's view of each chosen question. No learner's data.",
+ "approved": "owner 2026-11-29: «1. да 2. да 3. запишу 4. да, до $6» (examiner's links voiced; s1 Jamie, s2 Ara; the owner records 12 Part 3 answers; cap $6)",
+ "budgetUsd": 6.0,
+ "promptVersions": {
+  "write": "exam-speak-write-1",
+  "followUp": "exam-speak-follow-1"
+ },
+ "routes": {
+  "write": {
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "reasoning_effort": "high",
+   "max_output_tokens": 16000,
+   "timeout": 900
+  },
+  "review": {
+   "provider": "openai",
+   "model": "gpt-5.4",
+   "reasoning_effort": "medium",
+   "max_output_tokens": 6000,
+   "timeout": 600
+  },
+  "judge": {
+   "provider": "openai",
+   "model": "gpt-5.4",
+   "reasoning_effort": "none",
+   "max_output_tokens": 300,
+   "timeout": 180
+  }
+ },
+ "followUp": [
+  {
+   "key": "hk",
+   "note": "the feedback model (round S2)",
+   "route": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "max_output_tokens": 800,
+    "timeout": 15
+   }
+  },
+  {
+   "key": "gm",
+   "note": "the feedback's fallback",
+   "route": {
+    "provider": "openai",
+    "model": "gpt-5.4-mini",
+    "reasoning_effort": "low",
+    "max_output_tokens": 800,
+    "timeout": 15
+   }
+  }
+ ],
+ "timeoutMs": 12000,
+ "transcriber": {
+  "provider": "google",
+  "model": "chirp_3",
+  "location": "us",
+  "usdPerMinute": 0.024
+ },
+ "voicingCheck": "each voiced line heard back by OpenAI gpt-4o-transcribe ($0.006/min, as Listening); at most one word error per ten words",
+ "avoid": [
+  "Weekends",
+  "Rainy days",
+  "Describe a trip you remember well.",
+  "Travel and tourism"
+ ],
+ "tests": [
+  {
+   "key": "s1",
+   "examiner": {
+    "name": "Jamie",
+    "provider": "elevenlabs",
+    "voice": "HF0hjxElqeS2vwmlzj6g",
+    "accent": "british",
+    "gender": "male"
+   },
+   "plan": {
+    "part1": [
+     "Your home",
+     "Music",
+     "Mornings"
+    ],
+    "card": "a useful skill the candidate learned outside school",
+    "theme": "Learning new skills"
+   }
+  },
+  {
+   "key": "s2",
+   "examiner": {
+    "name": "Ara",
+    "provider": "xai",
+    "voice": "ara",
+    "accent": "north_american",
+    "gender": "female"
+   },
+   "plan": {
+    "part1": [
+     "Your hometown",
+     "Shopping",
+     "Photographs"
+    ],
+    "card": "a park or another public place in the candidate's town that they like to visit",
+    "theme": "Public spaces in cities"
+   }
+  }
+ ],
+ "voices": {
+  "jodi": {
+   "provider": "elevenlabs",
+   "voice": "FF59babHL8N8gfTgtBMT",
+   "accent": "british",
+   "gender": "female"
+  },
+  "kate": {
+   "provider": "elevenlabs",
+   "voice": "w9rPM8AIZle60Nbpw7nl",
+   "accent": "australian",
+   "gender": "female"
+  },
+  "paul": {
+   "provider": "elevenlabs",
+   "voice": "WLKp2jV6nrS8aMkPPDRO",
+   "accent": "australian",
+   "gender": "male"
+  },
+  "cassandra": {
+   "provider": "elevenlabs",
+   "voice": "A3TiUH9xcSptIzvOUBnB",
+   "accent": "new_zealand",
+   "gender": "female"
+  },
+  "max": {
+   "provider": "elevenlabs",
+   "voice": "1HGaTm3UFxAyxae5H0GU",
+   "accent": "new_zealand",
+   "gender": "male"
+  },
+  "sal": {
+   "provider": "xai",
+   "voice": "sal",
+   "accent": "north_american",
+   "gender": "male"
+  }
+ },
+ "answersPlan": "Written by me after the tests: for each of the first six Part 3 questions of each test, a normal answer (60-90 words, B1-B2, a few mistakes) and a weak one (very short, off the subject, or «I don't know»): 24. Added to this manifest as answers {file, sha256} before stage answers; nothing else changes.",
+ "sizes": {
+  "saidPerTest": 31,
+  "charsPerSaid": 90,
+  "answers": 24,
+  "charsPerAnswer": 300,
+  "ownerAnswers": 12,
+  "ownQuestionChars": 150
+ },
+ "sends": "write: the plan and the topics to avoid; review: the written test; voice: each line's text (examiner) and its audio (heard back); answers: our answers' text; trial: each answer's audio (Chirp 3), the Part 3 questions and the conversation's transcripts (mode B models), a question of the model's own (examiner's voice); judge: the conversation and the chosen question. The owner's recordings are sent to Chirp 3 and their transcripts to the mode B models and the judge; none of it is committed."
+}

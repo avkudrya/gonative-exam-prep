@@ -1,0 +1,2856 @@
+{
+ "libraryKey": "ielts-speaking",
+ "version": "v2",
+ "about": "Original IELTS-style Speaking practice tests written for GoNative Exam Prep by AI (not official IELTS material): each test written from our plan, checked by code and by a second model, read by us, and voiced line by line with a synthetic examiner voice checked by transcription. The examiner's fixed lines are our own words.",
+ "note": "The set (P7.12 round S4): s3-s10, examiners rotating accent and gender (New Zealand, British, Australian, North American); s7's examiner is an xAI voice, the others ElevenLabs. With v1 (s1, s2) ten tests. Part 3 is asked in mode A (prepared questions); mode B comes later.",
+ "examKeys": [
+  "ielts-academic",
+  "ielts-general-training"
+ ],
+ "sectionKey": "speaking",
+ "origin": "generated",
+ "pipeline": {
+  "round": "exam-speaking-s4",
+  "report": "benchmarks/runs/exam-speaking-s4/REPORT.md"
+ },
+ "tests": [
+  {
+   "key": "s3",
+   "status": "published",
+   "title": "Speaking practice test 3",
+   "examiner": {
+    "provider": "elevenlabs",
+    "voice": "1HGaTm3UFxAyxae5H0GU",
+    "accent": "new_zealand",
+    "gender": "male"
+   },
+   "frames": {
+    "opening": {
+     "id": "open",
+     "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+     "audio": {
+      "file": "exam/speaking/8d8294660792081a4ffe1b27661eb3fb5e353ec26d19701679c3aca32a24bf2a.mp3",
+      "sha256": "8d8294660792081a4ffe1b27661eb3fb5e353ec26d19701679c3aca32a24bf2a",
+      "bytes": 97100,
+      "durationMs": 8000
+     }
+    },
+    "cardIntro": {
+     "id": "card-intro",
+     "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+     "audio": {
+      "file": "exam/speaking/c6e962e4fe35f240297d83279d34dc34d0852d40af726a85f3f0e92a6a9d2e2b.mp3",
+      "sha256": "c6e962e4fe35f240297d83279d34dc34d0852d40af726a85f3f0e92a6a9d2e2b",
+      "bytes": 140300,
+      "durationMs": 11600
+     }
+    },
+    "cardStart": {
+     "id": "card-start",
+     "text": "Your minute is over. Please start talking now.",
+     "audio": {
+      "file": "exam/speaking/a754bee2dfa9df531c69a3e0893b5fb8d4c892cd3fdf0912f333b6a882ce7d7d.mp3",
+      "sha256": "a754bee2dfa9df531c69a3e0893b5fb8d4c892cd3fdf0912f333b6a882ce7d7d",
+      "bytes": 36620,
+      "durationMs": 2960
+     }
+    },
+    "cardStop": {
+     "id": "card-stop",
+     "text": "Thank you very much.",
+     "audio": {
+      "file": "exam/speaking/3172988531ee149e0f2deaedca93049ffc569da6a2b148b6902f18891436c6e0.mp3",
+      "sha256": "3172988531ee149e0f2deaedca93049ffc569da6a2b148b6902f18891436c6e0",
+      "bytes": 19340,
+      "durationMs": 1520
+     }
+    },
+    "closing": {
+     "id": "close",
+     "text": "Thank you. That is the end of the practice test.",
+     "audio": {
+      "file": "exam/speaking/1491b5952fd619b42cd04a10c2b036169c80e6bf826ae24063ce7bcba8b42f26.mp3",
+      "sha256": "1491b5952fd619b42cd04a10c2b036169c80e6bf826ae24063ce7bcba8b42f26",
+      "bytes": 37484,
+      "durationMs": 3040
+     }
+    }
+   },
+   "part1": [
+    {
+     "topic": "Work or studies",
+     "intro": {
+      "id": "p1-work-intro",
+      "text": "Let's start by talking about your work or your studies.",
+      "audio": {
+       "file": "exam/speaking/7c08e6db7882610b2710b04876c16cd413b940adba478472b534c8bd6d6d1126.mp3",
+       "sha256": "7c08e6db7882610b2710b04876c16cd413b940adba478472b534c8bd6d6d1126",
+       "bytes": 41228,
+       "durationMs": 3360
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-work-1",
+       "text": "Do you work, or are you a student at the moment?",
+       "audio": {
+        "file": "exam/speaking/969fea92e25997152df8cbbfad1e9778bced9378ace5165c51a3f785f3250dd1.mp3",
+        "sha256": "969fea92e25997152df8cbbfad1e9778bced9378ace5165c51a3f785f3250dd1",
+        "bytes": 38348,
+        "durationMs": 3120
+       }
+      },
+      {
+       "id": "p1-work-2",
+       "text": "What do you enjoy most about your work or your studies?",
+       "audio": {
+        "file": "exam/speaking/b70539ed2c90e8128773a893f679cadb990ecbcc9bea5e759057a384cb3ea9af.mp3",
+        "sha256": "b70539ed2c90e8128773a893f679cadb990ecbcc9bea5e759057a384cb3ea9af",
+        "bytes": 43244,
+        "durationMs": 3520
+       }
+      },
+      {
+       "id": "p1-work-3",
+       "text": "Is there anything you find difficult about it?",
+       "audio": {
+        "file": "exam/speaking/05319ad4506853a5f53b88c15ea83712ec34e2d3f33f0b8b094b2462d8ecefed.mp3",
+        "sha256": "05319ad4506853a5f53b88c15ea83712ec34e2d3f33f0b8b094b2462d8ecefed",
+        "bytes": 31724,
+        "durationMs": 2560
+       }
+      },
+      {
+       "id": "p1-work-4",
+       "text": "What would you like to do in the future, and why?",
+       "audio": {
+        "file": "exam/speaking/2ff95478d17e4593cf20f3254cda91f65aa06f0f4d9788f57ceec3bb9fed9b60.mp3",
+        "sha256": "2ff95478d17e4593cf20f3254cda91f65aa06f0f4d9788f57ceec3bb9fed9b60",
+        "bytes": 36620,
+        "durationMs": 2960
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Reading",
+     "intro": {
+      "id": "p1-reading-intro",
+      "text": "Now let's talk about reading.",
+      "audio": {
+       "file": "exam/speaking/9ea0e7a3a1692c517cb689959d66d7222e423c6050a6480acf13976c4823881b.mp3",
+       "sha256": "9ea0e7a3a1692c517cb689959d66d7222e423c6050a6480acf13976c4823881b",
+       "bytes": 22220,
+       "durationMs": 1760
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-reading-1",
+       "text": "How often do you read for pleasure?",
+       "audio": {
+        "file": "exam/speaking/884a625022b96b28a92dc2432ce3032320a3455b1064c015677acf598d9c5af4.mp3",
+        "sha256": "884a625022b96b28a92dc2432ce3032320a3455b1064c015677acf598d9c5af4",
+        "bytes": 26828,
+        "durationMs": 2160
+       }
+      },
+      {
+       "id": "p1-reading-2",
+       "text": "Do you prefer reading paper books or reading on a screen?",
+       "audio": {
+        "file": "exam/speaking/5ad538ba9ea84027f321f77fb003a090f942d48d5502270d6b146ac186d29b05.mp3",
+        "sha256": "5ad538ba9ea84027f321f77fb003a090f942d48d5502270d6b146ac186d29b05",
+        "bytes": 44108,
+        "durationMs": 3600
+       }
+      },
+      {
+       "id": "p1-reading-3",
+       "text": "Where is your favourite place to read?",
+       "audio": {
+        "file": "exam/speaking/636c8ea28f484bd7a3b95d0dbe80c3c04f910e1b1451a37ac628c02f1ab49565.mp3",
+        "sha256": "636c8ea28f484bd7a3b95d0dbe80c3c04f910e1b1451a37ac628c02f1ab49565",
+        "bytes": 26828,
+        "durationMs": 2160
+       }
+      },
+      {
+       "id": "p1-reading-4",
+       "text": "Did you read more when you were a child than you do now?",
+       "audio": {
+        "file": "exam/speaking/c211e3292e182b67ba73db05fb7a2b5d2d315722d31c6aec9b845c620b253349.mp3",
+        "sha256": "c211e3292e182b67ba73db05fb7a2b5d2d315722d31c6aec9b845c620b253349",
+        "bytes": 39500,
+        "durationMs": 3200
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Neighbours",
+     "intro": {
+      "id": "p1-neighbours-intro",
+      "text": "Let's move on to talk about your neighbours.",
+      "audio": {
+       "file": "exam/speaking/429e957620c4cfb920eb923d210ed98d7d5ae768a62eea682436aa2a005d149d.mp3",
+       "sha256": "429e957620c4cfb920eb923d210ed98d7d5ae768a62eea682436aa2a005d149d",
+       "bytes": 27980,
+       "durationMs": 2240
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-neighbours-1",
+       "text": "Do you know the people who live near you?",
+       "audio": {
+        "file": "exam/speaking/16ca05b6f4ea277081e60b50f1b2c673b9dcd4345e7c293c14d08619b38375d3.mp3",
+        "sha256": "16ca05b6f4ea277081e60b50f1b2c673b9dcd4345e7c293c14d08619b38375d3",
+        "bytes": 26828,
+        "durationMs": 2160
+       }
+      },
+      {
+       "id": "p1-neighbours-2",
+       "text": "How often do you talk to your neighbours?",
+       "audio": {
+        "file": "exam/speaking/44f77b3640eb2b017374e92a1a61741388f07413b0f784bca0e404fceb9d4581.mp3",
+        "sha256": "44f77b3640eb2b017374e92a1a61741388f07413b0f784bca0e404fceb9d4581",
+        "bytes": 26828,
+        "durationMs": 2160
+       }
+      },
+      {
+       "id": "p1-neighbours-3",
+       "text": "Have your neighbours ever helped you with something?",
+       "audio": {
+        "file": "exam/speaking/e80c5fe85fe732fb14bb20640403918a1e1eeaa0d5eb794411bac10ecd595ccc.mp3",
+        "sha256": "e80c5fe85fe732fb14bb20640403918a1e1eeaa0d5eb794411bac10ecd595ccc",
+        "bytes": 28844,
+        "durationMs": 2320
+       }
+      },
+      {
+       "id": "p1-neighbours-4",
+       "text": "What makes someone a good neighbour, in your opinion?",
+       "audio": {
+        "file": "exam/speaking/94e8c6297be1931bf8927ba37a9a1d3223b05b825242936de288eb9a99cf06e5.mp3",
+        "sha256": "94e8c6297be1931bf8927ba37a9a1d3223b05b825242936de288eb9a99cf06e5",
+        "bytes": 38348,
+        "durationMs": 3120
+       }
+      }
+     ]
+    }
+   ],
+   "part2": {
+    "topic": "Describe a book or a film that made you think.",
+    "points": [
+     "what the book or film was",
+     "when and how you came across it",
+     "what it was about",
+     "and explain why it made you think"
+    ],
+    "followUps": [
+     {
+      "id": "p2-follow-1",
+      "text": "Would you recommend it to your friends?",
+      "audio": {
+       "file": "exam/speaking/a37a1cc97956691efd294145d4ee277f4221bae40942bacde63e941f2bbebbe1.mp3",
+       "sha256": "a37a1cc97956691efd294145d4ee277f4221bae40942bacde63e941f2bbebbe1",
+       "bytes": 25100,
+       "durationMs": 2000
+      }
+     },
+     {
+      "id": "p2-follow-2",
+      "text": "Have you read or watched it more than once?",
+      "audio": {
+       "file": "exam/speaking/1e376c38208d0857ec23d2c9efe6ff9a0b52242cf6185f4731946b33fc221319.mp3",
+       "sha256": "1e376c38208d0857ec23d2c9efe6ff9a0b52242cf6185f4731946b33fc221319",
+       "bytes": 31724,
+       "durationMs": 2560
+      }
+     }
+    ]
+   },
+   "part3": {
+    "theme": "Books, films and stories",
+    "intro": {
+     "id": "p3-intro",
+     "text": "We've talked about a book or film that made you think. Now let's discuss stories more generally.",
+     "audio": {
+      "file": "exam/speaking/fea2b7aa793ea0b780d74ad2dfe6a3f2448ecb3edabd770261bf73e412c03f91.mp3",
+      "sha256": "fea2b7aa793ea0b780d74ad2dfe6a3f2448ecb3edabd770261bf73e412c03f91",
+      "bytes": 68300,
+      "durationMs": 5600
+     }
+    },
+    "questions": [
+     {
+      "id": "p3-stories-1",
+      "text": "What kinds of stories do people in your country enjoy most?",
+      "audio": {
+       "file": "exam/speaking/15f7a0b3cbe894fa6ca76ffc1b6e493babd98567b282aa409066495c300220cd.mp3",
+       "sha256": "15f7a0b3cbe894fa6ca76ffc1b6e493babd98567b282aa409066495c300220cd",
+       "bytes": 44108,
+       "durationMs": 3600
+      }
+     },
+     {
+      "id": "p3-stories-2",
+      "text": "How are the films that young people like different from the films that older people like?",
+      "audio": {
+       "file": "exam/speaking/f2c81a5d43230869dc4ca102d9b94acbfcb7fa357a9a36522d9a0640708e74b5.mp3",
+       "sha256": "f2c81a5d43230869dc4ca102d9b94acbfcb7fa357a9a36522d9a0640708e74b5",
+       "bytes": 57644,
+       "durationMs": 4720
+      }
+     },
+     {
+      "id": "p3-stories-3",
+      "text": "Why do you think many people prefer watching a film to reading the book?",
+      "audio": {
+       "file": "exam/speaking/a23c3877df76edb58523cd5dc1a3c2a3230fbbd1e3efb259b89ecb09bde49b06.mp3",
+       "sha256": "a23c3877df76edb58523cd5dc1a3c2a3230fbbd1e3efb259b89ecb09bde49b06",
+       "bytes": 51020,
+       "durationMs": 4160
+      }
+     },
+     {
+      "id": "p3-stories-4",
+      "text": "Do you think stories told to children can teach them important lessons?",
+      "audio": {
+       "file": "exam/speaking/717d549eeb112356c8a2dfbb700fe72e439a4fdcfab71a3d6233f3813d7e0163.mp3",
+       "sha256": "717d549eeb112356c8a2dfbb700fe72e439a4fdcfab71a3d6233f3813d7e0163",
+       "bytes": 51020,
+       "durationMs": 4160
+      }
+     },
+     {
+      "id": "p3-stories-5",
+      "text": "How has the way people watch films changed in recent years?",
+      "audio": {
+       "file": "exam/speaking/5b0164ca1817f6457fdb3603726a453a746dfc2db43506be0dd5d02d39f3010f.mp3",
+       "sha256": "5b0164ca1817f6457fdb3603726a453a746dfc2db43506be0dd5d02d39f3010f",
+       "bytes": 44108,
+       "durationMs": 3600
+      }
+     },
+     {
+      "id": "p3-stories-6",
+      "text": "Is it better for films to entertain people or to make them think?",
+      "audio": {
+       "file": "exam/speaking/dc803b442bacad1cfad4a41209ec39d94d17fa62b995f36052f2b9a611209a8d.mp3",
+       "sha256": "dc803b442bacad1cfad4a41209ec39d94d17fa62b995f36052f2b9a611209a8d",
+       "bytes": 51020,
+       "durationMs": 4160
+      }
+     },
+     {
+      "id": "p3-stories-7",
+      "text": "Do you think people will still read printed books in the future?",
+      "audio": {
+       "file": "exam/speaking/abdcdaa2af45eb1b34bb91f31931c2b0c5eda319dfd50e55ddd9b281e2ce560f.mp3",
+       "sha256": "abdcdaa2af45eb1b34bb91f31931c2b0c5eda319dfd50e55ddd9b281e2ce560f",
+       "bytes": 40364,
+       "durationMs": 3280
+      }
+     },
+     {
+      "id": "p3-stories-8",
+      "text": "What could schools do to help children enjoy reading more?",
+      "audio": {
+       "file": "exam/speaking/39d23efc0b128ef1e2434c410fca6dd86647e49bd409c616a28196c6b879e46f.mp3",
+       "sha256": "39d23efc0b128ef1e2434c410fca6dd86647e49bd409c616a28196c6b879e46f",
+       "bytes": 43244,
+       "durationMs": 3520
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "s4",
+   "status": "published",
+   "title": "Speaking practice test 4",
+   "examiner": {
+    "provider": "elevenlabs",
+    "voice": "FF59babHL8N8gfTgtBMT",
+    "accent": "british",
+    "gender": "female"
+   },
+   "frames": {
+    "opening": {
+     "id": "open",
+     "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+     "audio": {
+      "file": "exam/speaking/1832b5235ded5020d8f6cefae4da286de25da6386299092b8e2880c811b72e0e.mp3",
+      "sha256": "1832b5235ded5020d8f6cefae4da286de25da6386299092b8e2880c811b72e0e",
+      "bytes": 106604,
+      "durationMs": 8800
+     }
+    },
+    "cardIntro": {
+     "id": "card-intro",
+     "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+     "audio": {
+      "file": "exam/speaking/8f82e05888389043506bd0bb020ea444aa3270f91d3ab009f0078850b094c86c.mp3",
+      "sha256": "8f82e05888389043506bd0bb020ea444aa3270f91d3ab009f0078850b094c86c",
+      "bytes": 144908,
+      "durationMs": 12000
+     }
+    },
+    "cardStart": {
+     "id": "card-start",
+     "text": "Your minute is over. Please start talking now.",
+     "audio": {
+      "file": "exam/speaking/33bd649652b440f5636d6a8d55882cbee121f49e23d224d8d86269ac360abdc9.mp3",
+      "sha256": "33bd649652b440f5636d6a8d55882cbee121f49e23d224d8d86269ac360abdc9",
+      "bytes": 39500,
+      "durationMs": 3200
+     }
+    },
+    "cardStop": {
+     "id": "card-stop",
+     "text": "Thank you very much.",
+     "audio": {
+      "file": "exam/speaking/de55fd95146fb00a56621076ede43edf4a2d5a4626aa0c2a3d306dedcbf5259a.mp3",
+      "sha256": "de55fd95146fb00a56621076ede43edf4a2d5a4626aa0c2a3d306dedcbf5259a",
+      "bytes": 19340,
+      "durationMs": 1520
+     }
+    },
+    "closing": {
+     "id": "close",
+     "text": "Thank you. That is the end of the practice test.",
+     "audio": {
+      "file": "exam/speaking/5fd9853068892c77475c30f6654a3cb2fab9ebe6bdb3a4a881f6dd24abe44ff3.mp3",
+      "sha256": "5fd9853068892c77475c30f6654a3cb2fab9ebe6bdb3a4a881f6dd24abe44ff3",
+      "bytes": 40364,
+      "durationMs": 3280
+     }
+    }
+   },
+   "part1": [
+    {
+     "topic": "Your daily routine",
+     "intro": {
+      "id": "p1-routine-intro",
+      "text": "Let's start with your daily routine.",
+      "audio": {
+       "file": "exam/speaking/8fdfef7f81a13e4a81a9df1e1641909ddf0f9c8a370b69a6d9c35749a6cf5ce9.mp3",
+       "sha256": "8fdfef7f81a13e4a81a9df1e1641909ddf0f9c8a370b69a6d9c35749a6cf5ce9",
+       "bytes": 27980,
+       "durationMs": 2240
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-routine-1",
+       "text": "What does a typical weekday look like for you?",
+       "audio": {
+        "file": "exam/speaking/fb88433e5aa7276eb2ddc6a1b7657fe0af4122dc1f5fa88d40e52d3dd1c93831.mp3",
+        "sha256": "fb88433e5aa7276eb2ddc6a1b7657fe0af4122dc1f5fa88d40e52d3dd1c93831",
+        "bytes": 33740,
+        "durationMs": 2720
+       }
+      },
+      {
+       "id": "p1-routine-2",
+       "text": "Which part of your day do you enjoy the most?",
+       "audio": {
+        "file": "exam/speaking/92c4daf779efbd50a82e87563e8545d73629a04e2adc8d6b4e1fbf882c60d898.mp3",
+        "sha256": "92c4daf779efbd50a82e87563e8545d73629a04e2adc8d6b4e1fbf882c60d898",
+        "bytes": 34604,
+        "durationMs": 2800
+       }
+      },
+      {
+       "id": "p1-routine-3",
+       "text": "Do you prefer to plan your day carefully, or do you like to be flexible?",
+       "audio": {
+        "file": "exam/speaking/7af123c7573c11e4cb4caa6b720deab9ca906039d6456fa368865bb1314c52e1.mp3",
+        "sha256": "7af123c7573c11e4cb4caa6b720deab9ca906039d6456fa368865bb1314c52e1",
+        "bytes": 56780,
+        "durationMs": 4640
+       }
+      },
+      {
+       "id": "p1-routine-4",
+       "text": "Is there anything you would like to change about your daily routine?",
+       "audio": {
+        "file": "exam/speaking/b650010b7e4c012b83cf04959398342a884c21dae12eba32483206ade864d9bd.mp3",
+        "sha256": "b650010b7e4c012b83cf04959398342a884c21dae12eba32483206ade864d9bd",
+        "bytes": 44108,
+        "durationMs": 3600
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Cooking",
+     "intro": {
+      "id": "p1-cooking-intro",
+      "text": "Now let's talk about cooking.",
+      "audio": {
+       "file": "exam/speaking/12f4e8ea1e63b33ae8b1fce44b24f5c5fa7d22700ccf23bde6aedc6cdc097309.mp3",
+       "sha256": "12f4e8ea1e63b33ae8b1fce44b24f5c5fa7d22700ccf23bde6aedc6cdc097309",
+       "bytes": 23948,
+       "durationMs": 1920
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-cooking-1",
+       "text": "How often do you cook at home?",
+       "audio": {
+        "file": "exam/speaking/4c3e4a9a992ca161842762e7fb344c38b64dcd447fe89547ff54572fb3a5552b.mp3",
+        "sha256": "4c3e4a9a992ca161842762e7fb344c38b64dcd447fe89547ff54572fb3a5552b",
+        "bytes": 25100,
+        "durationMs": 2000
+       }
+      },
+      {
+       "id": "p1-cooking-2",
+       "text": "Who usually does the cooking in your home?",
+       "audio": {
+        "file": "exam/speaking/28b27c44346fff687fcef46aae76d796c770a83aaa5ef5de45a403acaf55e547.mp3",
+        "sha256": "28b27c44346fff687fcef46aae76d796c770a83aaa5ef5de45a403acaf55e547",
+        "bytes": 30860,
+        "durationMs": 2480
+       }
+      },
+      {
+       "id": "p1-cooking-3",
+       "text": "Is there a dish that you can cook really well?",
+       "audio": {
+        "file": "exam/speaking/d62bfae4d7f8dc029dfd4fed7567249f5cd9a4b7505ef5dc2e4541d4d99c7e1a.mp3",
+        "sha256": "d62bfae4d7f8dc029dfd4fed7567249f5cd9a4b7505ef5dc2e4541d4d99c7e1a",
+        "bytes": 35468,
+        "durationMs": 2880
+       }
+      },
+      {
+       "id": "p1-cooking-4",
+       "text": "Would you like to learn to cook any new dishes?",
+       "audio": {
+        "file": "exam/speaking/6b1a1cef61fc3e8a55b893b20b0c3e797035f2b7107ea4d5934c7b7483839815.mp3",
+        "sha256": "6b1a1cef61fc3e8a55b893b20b0c3e797035f2b7107ea4d5934c7b7483839815",
+        "bytes": 30860,
+        "durationMs": 2480
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Sport",
+     "intro": {
+      "id": "p1-sport-intro",
+      "text": "Let's move on to talk about sport.",
+      "audio": {
+       "file": "exam/speaking/02e1a1e01259b4bc30ac5360dcd1fff33d6e41f10afde9ccee171b30b79f5e2a.mp3",
+       "sha256": "02e1a1e01259b4bc30ac5360dcd1fff33d6e41f10afde9ccee171b30b79f5e2a",
+       "bytes": 27980,
+       "durationMs": 2240
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-sport-1",
+       "text": "Do you play any sports at the moment?",
+       "audio": {
+        "file": "exam/speaking/154cd20b015727534bbcf98f41b7a1495cb6236539eedc21a931dede283c5736.mp3",
+        "sha256": "154cd20b015727534bbcf98f41b7a1495cb6236539eedc21a931dede283c5736",
+        "bytes": 27980,
+        "durationMs": 2240
+       }
+      },
+      {
+       "id": "p1-sport-2",
+       "text": "Which sports were popular at your school when you were younger?",
+       "audio": {
+        "file": "exam/speaking/d17f49d177358bd9fdb7366ec27d33f23a7eada798e15db8033ca07050d11d26.mp3",
+        "sha256": "d17f49d177358bd9fdb7366ec27d33f23a7eada798e15db8033ca07050d11d26",
+        "bytes": 39500,
+        "durationMs": 3200
+       }
+      },
+      {
+       "id": "p1-sport-3",
+       "text": "Do you prefer watching sport or taking part in it?",
+       "audio": {
+        "file": "exam/speaking/02a590b33421b52d1204bfbbd398af356ef83894bff3c7efeed6793518bbcbcf.mp3",
+        "sha256": "02a590b33421b52d1204bfbbd398af356ef83894bff3c7efeed6793518bbcbcf",
+        "bytes": 46124,
+        "durationMs": 3760
+       }
+      },
+      {
+       "id": "p1-sport-4",
+       "text": "Is there a sport you would like to try in the future?",
+       "audio": {
+        "file": "exam/speaking/650c9e2f768b1828f049340d40d81ab59139c502d5a2564fbadbdae0f509130c.mp3",
+        "sha256": "650c9e2f768b1828f049340d40d81ab59139c502d5a2564fbadbdae0f509130c",
+        "bytes": 36620,
+        "durationMs": 2960
+       }
+      }
+     ]
+    }
+   ],
+   "part2": {
+    "topic": "Describe a time when you helped someone.",
+    "points": [
+     "who you helped",
+     "what the situation was",
+     "how you helped this person",
+     "and explain how you felt after helping them"
+    ],
+    "followUps": [
+     {
+      "id": "p2-follow-1",
+      "text": "Do you often help people in this way?",
+      "audio": {
+       "file": "exam/speaking/aa1d019f1db1330b7be7bc8654b5ef0b93cf2ffa37c0c8b7356d1b700096a5a9.mp3",
+       "sha256": "aa1d019f1db1330b7be7bc8654b5ef0b93cf2ffa37c0c8b7356d1b700096a5a9",
+       "bytes": 27980,
+       "durationMs": 2240
+      }
+     },
+     {
+      "id": "p2-follow-2",
+      "text": "Did the person thank you for your help?",
+      "audio": {
+       "file": "exam/speaking/c22c7b0886e36b79fe1d79db39a9c91420076d9138c8db669def338821be6865.mp3",
+       "sha256": "c22c7b0886e36b79fe1d79db39a9c91420076d9138c8db669def338821be6865",
+       "bytes": 27980,
+       "durationMs": 2240
+      }
+     }
+    ]
+   },
+   "part3": {
+    "theme": "Helping others and volunteering",
+    "intro": {
+     "id": "p3-intro",
+     "text": "We've talked about a time you helped someone. Now let's discuss helping others more generally.",
+     "audio": {
+      "file": "exam/speaking/1e50ca31af92759949e29b36714f2bca2041f23863f77219608f087bf8953f97.mp3",
+      "sha256": "1e50ca31af92759949e29b36714f2bca2041f23863f77219608f087bf8953f97",
+      "bytes": 69164,
+      "durationMs": 5680
+     }
+    },
+    "questions": [
+     {
+      "id": "p3-helping-1",
+      "text": "In what ways do people usually help their neighbours?",
+      "audio": {
+       "file": "exam/speaking/9ad5b2beb5ba56e6668d38958f6fb253dd13be5dc8626cd29378ae746d136997.mp3",
+       "sha256": "9ad5b2beb5ba56e6668d38958f6fb253dd13be5dc8626cd29378ae746d136997",
+       "bytes": 40364,
+       "durationMs": 3280
+      }
+     },
+     {
+      "id": "p3-helping-2",
+      "text": "What kinds of volunteer work are common where you live?",
+      "audio": {
+       "file": "exam/speaking/248f308d45db50cbfdf7e23b1939f44f5d3d6b366dca0a27bdb34148e58177d0.mp3",
+       "sha256": "248f308d45db50cbfdf7e23b1939f44f5d3d6b366dca0a27bdb34148e58177d0",
+       "bytes": 39500,
+       "durationMs": 3200
+      }
+     },
+     {
+      "id": "p3-helping-3",
+      "text": "Do you think people helped each other more in the past than they do today?",
+      "audio": {
+       "file": "exam/speaking/a24a933dfd613180f0cdbb48f4765435bf68d80213e703adc4b01c75cabf092d.mp3",
+       "sha256": "a24a933dfd613180f0cdbb48f4765435bf68d80213e703adc4b01c75cabf092d",
+       "bytes": 46988,
+       "durationMs": 3840
+      }
+     },
+     {
+      "id": "p3-helping-4",
+      "text": "Why do some people enjoy doing volunteer work?",
+      "audio": {
+       "file": "exam/speaking/076dcac7783646686b5e2b2b8daaa877f3203c17dcc9648aaa39918cf4e9e48e.mp3",
+       "sha256": "076dcac7783646686b5e2b2b8daaa877f3203c17dcc9648aaa39918cf4e9e48e",
+       "bytes": 39500,
+       "durationMs": 3200
+      }
+     },
+     {
+      "id": "p3-helping-5",
+      "text": "Should schools encourage young people to do volunteer work?",
+      "audio": {
+       "file": "exam/speaking/91aad82927475e5d9670d57b151e89bf9e3e463e16d7d168e4f6eca24e7f5e0d.mp3",
+       "sha256": "91aad82927475e5d9670d57b151e89bf9e3e463e16d7d168e4f6eca24e7f5e0d",
+       "bytes": 43244,
+       "durationMs": 3520
+      }
+     },
+     {
+      "id": "p3-helping-6",
+      "text": "How can technology make it easier for people to help others?",
+      "audio": {
+       "file": "exam/speaking/510548a0116ec9c8c853a4b8c9ca091ed6940e2fa1fc5e592c09856dc5ce361b.mp3",
+       "sha256": "510548a0116ec9c8c853a4b8c9ca091ed6940e2fa1fc5e592c09856dc5ce361b",
+       "bytes": 46124,
+       "durationMs": 3760
+      }
+     },
+     {
+      "id": "p3-helping-7",
+      "text": "Do you think companies have a responsibility to help their local community?",
+      "audio": {
+       "file": "exam/speaking/0cfa03bcfefc4305db2f79bbd1c5c971e210fd3815d2b5976900a9be37f3013d.mp3",
+       "sha256": "0cfa03bcfefc4305db2f79bbd1c5c971e210fd3815d2b5976900a9be37f3013d",
+       "bytes": 51884,
+       "durationMs": 4240
+      }
+     },
+     {
+      "id": "p3-helping-8",
+      "text": "How do you think volunteering might change in the future?",
+      "audio": {
+       "file": "exam/speaking/ede9ccdec4a9b8af46f09b4d5320710f9d0f0af8de1e6cbccc5db046c148a159.mp3",
+       "sha256": "ede9ccdec4a9b8af46f09b4d5320710f9d0f0af8de1e6cbccc5db046c148a159",
+       "bytes": 40364,
+       "durationMs": 3280
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "s5",
+   "status": "published",
+   "title": "Speaking practice test 5",
+   "examiner": {
+    "provider": "elevenlabs",
+    "voice": "WLKp2jV6nrS8aMkPPDRO",
+    "accent": "australian",
+    "gender": "male"
+   },
+   "frames": {
+    "opening": {
+     "id": "open",
+     "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+     "audio": {
+      "file": "exam/speaking/c30887f8b44898a85c35d552f8fce2f4e869ac427be77bf29066472a7430e0aa.mp3",
+      "sha256": "c30887f8b44898a85c35d552f8fce2f4e869ac427be77bf29066472a7430e0aa",
+      "bytes": 99980,
+      "durationMs": 8240
+     }
+    },
+    "cardIntro": {
+     "id": "card-intro",
+     "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+     "audio": {
+      "file": "exam/speaking/8d8d12f6ace2c5f7f10e0c6121037d5c2a43d48c465ddd255f0f017b655d158f.mp3",
+      "sha256": "8d8d12f6ace2c5f7f10e0c6121037d5c2a43d48c465ddd255f0f017b655d158f",
+      "bytes": 143180,
+      "durationMs": 11840
+     }
+    },
+    "cardStart": {
+     "id": "card-start",
+     "text": "Your minute is over. Please start talking now.",
+     "audio": {
+      "file": "exam/speaking/63912f3a252b8013c8e5585b9b17838842b01ba1fdd75d6e2ec499f454d3914b.mp3",
+      "sha256": "63912f3a252b8013c8e5585b9b17838842b01ba1fdd75d6e2ec499f454d3914b",
+      "bytes": 37484,
+      "durationMs": 3040
+     }
+    },
+    "cardStop": {
+     "id": "card-stop",
+     "text": "Thank you very much.",
+     "audio": {
+      "file": "exam/speaking/0f862f7aa367b8ab125ad7212b471ff14ee86f6f1a54f97fd3f804ef4872dd82.mp3",
+      "sha256": "0f862f7aa367b8ab125ad7212b471ff14ee86f6f1a54f97fd3f804ef4872dd82",
+      "bytes": 18188,
+      "durationMs": 1440
+     }
+    },
+    "closing": {
+     "id": "close",
+     "text": "Thank you. That is the end of the practice test.",
+     "audio": {
+      "file": "exam/speaking/f5c1bb1ebc451f56203b0b28b42480fcadde498938d2d699e27b8629a6cf212b.mp3",
+      "sha256": "f5c1bb1ebc451f56203b0b28b42480fcadde498938d2d699e27b8629a6cf212b",
+      "bytes": 38348,
+      "durationMs": 3120
+     }
+    }
+   },
+   "part1": [
+    {
+     "topic": "Where you live",
+     "intro": {
+      "id": "p1-home-intro",
+      "text": "Let's start with where you live.",
+      "audio": {
+       "file": "exam/speaking/9e4b47c52d2c9933c55b63623d81d59598bdd5864fa7bf8c57a2d0ea8c4248d0.mp3",
+       "sha256": "9e4b47c52d2c9933c55b63623d81d59598bdd5864fa7bf8c57a2d0ea8c4248d0",
+       "bytes": 25100,
+       "durationMs": 2000
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-home-1",
+       "text": "Do you live in a house or a flat?",
+       "audio": {
+        "file": "exam/speaking/8dd687fa14e0290ba221a558b3906b4149a21a3ef9fbc98ab887915be651c16a.mp3",
+        "sha256": "8dd687fa14e0290ba221a558b3906b4149a21a3ef9fbc98ab887915be651c16a",
+        "bytes": 29708,
+        "durationMs": 2400
+       }
+      },
+      {
+       "id": "p1-home-2",
+       "text": "Who do you live with at the moment?",
+       "audio": {
+        "file": "exam/speaking/06b195668153f060d7762b394154b27d9bbff4bc288baa28b52bfc485cc115b3.mp3",
+        "sha256": "06b195668153f060d7762b394154b27d9bbff4bc288baa28b52bfc485cc115b3",
+        "bytes": 22220,
+        "durationMs": 1760
+       }
+      },
+      {
+       "id": "p1-home-3",
+       "text": "What do you like most about the area where you live?",
+       "audio": {
+        "file": "exam/speaking/1fe084123f07f7efc45ea0a0eb43163dd0fd2ad5728ba5d9fd73101d638598f8.mp3",
+        "sha256": "1fe084123f07f7efc45ea0a0eb43163dd0fd2ad5728ba5d9fd73101d638598f8",
+        "bytes": 34604,
+        "durationMs": 2800
+       }
+      },
+      {
+       "id": "p1-home-4",
+       "text": "Is there anything you would change about your home if you could?",
+       "audio": {
+        "file": "exam/speaking/d6952cc8e25f233bffcf0e5eabd623d95ceababc3016b522bad0d62380a40ea4.mp3",
+        "sha256": "d6952cc8e25f233bffcf0e5eabd623d95ceababc3016b522bad0d62380a40ea4",
+        "bytes": 36620,
+        "durationMs": 2960
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Colours",
+     "intro": {
+      "id": "p1-colours-intro",
+      "text": "Now let's talk about colours.",
+      "audio": {
+       "file": "exam/speaking/2f1716b280e495a714951531b8e0797625a20282ae56fe509aca99cac949f63e.mp3",
+       "sha256": "2f1716b280e495a714951531b8e0797625a20282ae56fe509aca99cac949f63e",
+       "bytes": 23948,
+       "durationMs": 1920
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-colours-1",
+       "text": "What is your favourite colour?",
+       "audio": {
+        "file": "exam/speaking/62879a6aa296d925d1e14b3a913d945482584a7fa739545e7bd8feafbe5d9c05.mp3",
+        "sha256": "62879a6aa296d925d1e14b3a913d945482584a7fa739545e7bd8feafbe5d9c05",
+        "bytes": 22220,
+        "durationMs": 1760
+       }
+      },
+      {
+       "id": "p1-colours-2",
+       "text": "Are there any colours you never like to wear?",
+       "audio": {
+        "file": "exam/speaking/4f0ffa85a9b6366bde173c6461ad3bdceb19c31b474deb5723a718f8b7c569e6.mp3",
+        "sha256": "4f0ffa85a9b6366bde173c6461ad3bdceb19c31b474deb5723a718f8b7c569e6",
+        "bytes": 30860,
+        "durationMs": 2480
+       }
+      },
+      {
+       "id": "p1-colours-3",
+       "text": "What colours would you choose for the walls of your bedroom?",
+       "audio": {
+        "file": "exam/speaking/6371e5480dc17c2cb54082cdfa65548d63cca15e191dfdb3551d39ad1d1eb5e4.mp3",
+        "sha256": "6371e5480dc17c2cb54082cdfa65548d63cca15e191dfdb3551d39ad1d1eb5e4",
+        "bytes": 38348,
+        "durationMs": 3120
+       }
+      },
+      {
+       "id": "p1-colours-4",
+       "text": "Do colours ever change the way you feel?",
+       "audio": {
+        "file": "exam/speaking/18c957c0c00c7147e64beb38fbd76ec5f49f0709db449e9a9cf0fc4bccfb9528.mp3",
+        "sha256": "18c957c0c00c7147e64beb38fbd76ec5f49f0709db449e9a9cf0fc4bccfb9528",
+        "bytes": 31724,
+        "durationMs": 2560
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Sleep",
+     "intro": {
+      "id": "p1-sleep-intro",
+      "text": "Let's move on to talk about sleep.",
+      "audio": {
+       "file": "exam/speaking/1c89b5b93ce57c4173fc5cece8380f39e70e8297b6e3338bb113b1859af3c7bf.mp3",
+       "sha256": "1c89b5b93ce57c4173fc5cece8380f39e70e8297b6e3338bb113b1859af3c7bf",
+       "bytes": 27980,
+       "durationMs": 2240
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-sleep-1",
+       "text": "What time do you usually go to bed?",
+       "audio": {
+        "file": "exam/speaking/7613d8c1d31e709424f85b4f2c30545919823150e64a8845eb0820e56b643999.mp3",
+        "sha256": "7613d8c1d31e709424f85b4f2c30545919823150e64a8845eb0820e56b643999",
+        "bytes": 26828,
+        "durationMs": 2160
+       }
+      },
+      {
+       "id": "p1-sleep-2",
+       "text": "Do you find it easy to fall asleep at night?",
+       "audio": {
+        "file": "exam/speaking/b9f5f9f028871cdae194ef1bd820f07c49438c871b3b4b3aa778b6793b3bdc60.mp3",
+        "sha256": "b9f5f9f028871cdae194ef1bd820f07c49438c871b3b4b3aa778b6793b3bdc60",
+        "bytes": 32588,
+        "durationMs": 2640
+       }
+      },
+      {
+       "id": "p1-sleep-3",
+       "text": "Do you ever have a short sleep during the day?",
+       "audio": {
+        "file": "exam/speaking/0871fcbb62a1340de48bd5331aeeddc67c118616f47683dccfabd6c13467096a.mp3",
+        "sha256": "0871fcbb62a1340de48bd5331aeeddc67c118616f47683dccfabd6c13467096a",
+        "bytes": 31724,
+        "durationMs": 2560
+       }
+      },
+      {
+       "id": "p1-sleep-4",
+       "text": "Has the way you sleep changed since you were a child?",
+       "audio": {
+        "file": "exam/speaking/a62111af7e439fdc25f9197e9b098806669a5d8ba788a3869929522923632122.mp3",
+        "sha256": "a62111af7e439fdc25f9197e9b098806669a5d8ba788a3869929522923632122",
+        "bytes": 38348,
+        "durationMs": 3120
+       }
+      }
+     ]
+    }
+   ],
+   "part2": {
+    "topic": "Describe a piece of technology that you find useful.",
+    "points": [
+     "what it is",
+     "when you got it",
+     "how often you use it and what you use it for",
+     "and explain why you find it so useful"
+    ],
+    "followUps": [
+     {
+      "id": "p2-follow-1",
+      "text": "Do your friends or family use the same kind of technology?",
+      "audio": {
+       "file": "exam/speaking/ebd7a382b930074d8c5964319df8f3a5e53dc77270c94a88fd0345b4411b4679.mp3",
+       "sha256": "ebd7a382b930074d8c5964319df8f3a5e53dc77270c94a88fd0345b4411b4679",
+       "bytes": 40364,
+       "durationMs": 3280
+      }
+     },
+     {
+      "id": "p2-follow-2",
+      "text": "Is there another piece of technology you would like to own?",
+      "audio": {
+       "file": "exam/speaking/a63a48d443bda7b983df0025d056e3db4af7b89387376eba88cbb38d3a35b7ea.mp3",
+       "sha256": "a63a48d443bda7b983df0025d056e3db4af7b89387376eba88cbb38d3a35b7ea",
+       "bytes": 37484,
+       "durationMs": 3040
+      }
+     }
+    ]
+   },
+   "part3": {
+    "theme": "Technology in everyday life",
+    "intro": {
+     "id": "p3-intro",
+     "text": "We've talked about a piece of technology you find useful. Now let's discuss technology in everyday life more generally.",
+     "audio": {
+      "file": "exam/speaking/a544aad9bf7681919c4f060a50f5c542367885f62a5757f15d2e71c614491583.mp3",
+      "sha256": "a544aad9bf7681919c4f060a50f5c542367885f62a5757f15d2e71c614491583",
+      "bytes": 84428,
+      "durationMs": 6960
+     }
+    },
+    "questions": [
+     {
+      "id": "p3-tech-1",
+      "text": "What kinds of technology do most people use every day in your country?",
+      "audio": {
+       "file": "exam/speaking/d5ac98fc77ac6591f4e332b2f1ec2ec3cf8f3848c8afbaf2178af979e2048df5.mp3",
+       "sha256": "d5ac98fc77ac6591f4e332b2f1ec2ec3cf8f3848c8afbaf2178af979e2048df5",
+       "bytes": 51884,
+       "durationMs": 4240
+      }
+     },
+     {
+      "id": "p3-tech-2",
+      "text": "How is the way older people use technology different from the way younger people use it?",
+      "audio": {
+       "file": "exam/speaking/d52992a038ea6cab08c0d83cef5df224356fdce9fa1452d6af1da16a562908ad.mp3",
+       "sha256": "d52992a038ea6cab08c0d83cef5df224356fdce9fa1452d6af1da16a562908ad",
+       "bytes": 61388,
+       "durationMs": 5040
+      }
+     },
+     {
+      "id": "p3-tech-3",
+      "text": "In what ways has technology changed how people communicate with each other?",
+      "audio": {
+       "file": "exam/speaking/94a173393f04ad3e7be2ea49b6b0b9adb7353d2d2d6238061a5dcacfd2b1fbb5.mp3",
+       "sha256": "94a173393f04ad3e7be2ea49b6b0b9adb7353d2d2d6238061a5dcacfd2b1fbb5",
+       "bytes": 51020,
+       "durationMs": 4160
+      }
+     },
+     {
+      "id": "p3-tech-4",
+      "text": "Do you think people rely too much on technology in their daily lives?",
+      "audio": {
+       "file": "exam/speaking/fbfd99a81da3d62d9b3f6fb4cb947a279dfc3facbe768e7075f6493384e2309f.mp3",
+       "sha256": "fbfd99a81da3d62d9b3f6fb4cb947a279dfc3facbe768e7075f6493384e2309f",
+       "bytes": 49004,
+       "durationMs": 4000
+      }
+     },
+     {
+      "id": "p3-tech-5",
+      "text": "Should parents limit the time their children spend using screens?",
+      "audio": {
+       "file": "exam/speaking/5a216f9012eeda7accf38ae231be8000f1643333a70b7ad1c33ec9e72358282f.mp3",
+       "sha256": "5a216f9012eeda7accf38ae231be8000f1643333a70b7ad1c33ec9e72358282f",
+       "bytes": 46988,
+       "durationMs": 3840
+      }
+     },
+     {
+      "id": "p3-tech-6",
+      "text": "How might technology change the way people do housework in the future?",
+      "audio": {
+       "file": "exam/speaking/cfa421abc5e3fcdf6e189ffccf9b1ae6fbfab95c77d06317956682991d14f4bd.mp3",
+       "sha256": "cfa421abc5e3fcdf6e189ffccf9b1ae6fbfab95c77d06317956682991d14f4bd",
+       "bytes": 49004,
+       "durationMs": 4000
+      }
+     },
+     {
+      "id": "p3-tech-7",
+      "text": "What could people do to keep a healthy balance between technology and other activities?",
+      "audio": {
+       "file": "exam/speaking/273ea571ae6b2292204fbe8f90e259fe39b3e74d60cbc730a5a787dd96bc3350.mp3",
+       "sha256": "273ea571ae6b2292204fbe8f90e259fe39b3e74d60cbc730a5a787dd96bc3350",
+       "bytes": 64268,
+       "durationMs": 5280
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "s6",
+   "status": "published",
+   "title": "Speaking practice test 6",
+   "examiner": {
+    "provider": "elevenlabs",
+    "voice": "A3TiUH9xcSptIzvOUBnB",
+    "accent": "new_zealand",
+    "gender": "female"
+   },
+   "frames": {
+    "opening": {
+     "id": "open",
+     "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+     "audio": {
+      "file": "exam/speaking/46627a175ea7043dc300d645bba0421aa7a6df12b87a4170a35722f3750ad77d.mp3",
+      "sha256": "46627a175ea7043dc300d645bba0421aa7a6df12b87a4170a35722f3750ad77d",
+      "bytes": 99980,
+      "durationMs": 8240
+     }
+    },
+    "cardIntro": {
+     "id": "card-intro",
+     "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+     "audio": {
+      "file": "exam/speaking/ac1e06d78ef77b85ab01485c2dff477b5bd80908535c08e7f939f9bb54fdeacd.mp3",
+      "sha256": "ac1e06d78ef77b85ab01485c2dff477b5bd80908535c08e7f939f9bb54fdeacd",
+      "bytes": 144044,
+      "durationMs": 11920
+     }
+    },
+    "cardStart": {
+     "id": "card-start",
+     "text": "Your minute is over. Please start talking now.",
+     "audio": {
+      "file": "exam/speaking/9e0a6cad96a543eaeb32bfb9687ee2fc0119f4e7906c9753d46c9c632252959f.mp3",
+      "sha256": "9e0a6cad96a543eaeb32bfb9687ee2fc0119f4e7906c9753d46c9c632252959f",
+      "bytes": 39500,
+      "durationMs": 3200
+     }
+    },
+    "cardStop": {
+     "id": "card-stop",
+     "text": "Thank you very much.",
+     "audio": {
+      "file": "exam/speaking/9dfb27446ceaee4604fa9243b173c5aec00129ce73b3f1bcbf56046bec7e4ee8.mp3",
+      "sha256": "9dfb27446ceaee4604fa9243b173c5aec00129ce73b3f1bcbf56046bec7e4ee8",
+      "bytes": 18188,
+      "durationMs": 1440
+     }
+    },
+    "closing": {
+     "id": "close",
+     "text": "Thank you. That is the end of the practice test.",
+     "audio": {
+      "file": "exam/speaking/6437da264eedd8c0db78ef0874cffdb1e0e7931f26c29b307b57e2e6ee4de4ef.mp3",
+      "sha256": "6437da264eedd8c0db78ef0874cffdb1e0e7931f26c29b307b57e2e6ee4de4ef",
+      "bytes": 40364,
+      "durationMs": 3280
+     }
+    }
+   },
+   "part1": [
+    {
+     "topic": "Your free time",
+     "intro": {
+      "id": "p1-free-intro",
+      "text": "Let's start with your free time.",
+      "audio": {
+       "file": "exam/speaking/cee5a1e7d28f09a43c04537eabdc8ea4f7c369ad9c7d339a4ffc2cc920f60390.mp3",
+       "sha256": "cee5a1e7d28f09a43c04537eabdc8ea4f7c369ad9c7d339a4ffc2cc920f60390",
+       "bytes": 23084,
+       "durationMs": 1840
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-free-1",
+       "text": "What do you usually do in your free time?",
+       "audio": {
+        "file": "exam/speaking/25b65a2adc35716e10fd522f7f4ea349be4715ac4a371a764e3c25e304acfa86.mp3",
+        "sha256": "25b65a2adc35716e10fd522f7f4ea349be4715ac4a371a764e3c25e304acfa86",
+        "bytes": 28844,
+        "durationMs": 2320
+       }
+      },
+      {
+       "id": "p1-free-2",
+       "text": "Do you have more free time now than you did a few years ago?",
+       "audio": {
+        "file": "exam/speaking/34e58cb215f3a739f739bca342652b0e4bac10ab4814be3b8e0a448f87ae7cce.mp3",
+        "sha256": "34e58cb215f3a739f739bca342652b0e4bac10ab4814be3b8e0a448f87ae7cce",
+        "bytes": 41228,
+        "durationMs": 3360
+       }
+      },
+      {
+       "id": "p1-free-3",
+       "text": "Do you prefer to spend your free time alone or with other people?",
+       "audio": {
+        "file": "exam/speaking/2bfaf7f36a85edb7a2244416bf8ab19d6cd27d40a6450c4f5f0772e721b7d38f.mp3",
+        "sha256": "2bfaf7f36a85edb7a2244416bf8ab19d6cd27d40a6450c4f5f0772e721b7d38f",
+        "bytes": 48140,
+        "durationMs": 3920
+       }
+      },
+      {
+       "id": "p1-free-4",
+       "text": "Is there a new activity you would like to try in your free time?",
+       "audio": {
+        "file": "exam/speaking/ffa920cd9daa57d1345030988d2e8e9d7165684233fe5a7689893ed07d1c35bd.mp3",
+        "sha256": "ffa920cd9daa57d1345030988d2e8e9d7165684233fe5a7689893ed07d1c35bd",
+        "bytes": 41228,
+        "durationMs": 3360
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Gifts",
+     "intro": {
+      "id": "p1-gifts-intro",
+      "text": "Now let's talk about gifts.",
+      "audio": {
+       "file": "exam/speaking/4f0bdd443ef45daa05e4c46333c8b20a36c0d8f1c3488dd23e11b93cec4042bd.mp3",
+       "sha256": "4f0bdd443ef45daa05e4c46333c8b20a36c0d8f1c3488dd23e11b93cec4042bd",
+       "bytes": 23084,
+       "durationMs": 1840
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-gifts-1",
+       "text": "Do you enjoy giving gifts to other people?",
+       "audio": {
+        "file": "exam/speaking/7bc28509d43c13202e94a029b7c37da8e67601553aacbc05018725a4310196c2.mp3",
+        "sha256": "7bc28509d43c13202e94a029b7c37da8e67601553aacbc05018725a4310196c2",
+        "bytes": 30860,
+        "durationMs": 2480
+       }
+      },
+      {
+       "id": "p1-gifts-2",
+       "text": "What was the last gift you bought for someone?",
+       "audio": {
+        "file": "exam/speaking/1bff7a7881a07aba2ed11470cde57f891a06859e6f4a5234b8a4f0714e574fa4.mp3",
+        "sha256": "1bff7a7881a07aba2ed11470cde57f891a06859e6f4a5234b8a4f0714e574fa4",
+        "bytes": 30860,
+        "durationMs": 2480
+       }
+      },
+      {
+       "id": "p1-gifts-3",
+       "text": "Is it easy for you to choose gifts for your friends?",
+       "audio": {
+        "file": "exam/speaking/12de16cc51e7991a2e87ac5aedcba53e830c587e85388cd8410461dc5a0455f1.mp3",
+        "sha256": "12de16cc51e7991a2e87ac5aedcba53e830c587e85388cd8410461dc5a0455f1",
+        "bytes": 35468,
+        "durationMs": 2880
+       }
+      },
+      {
+       "id": "p1-gifts-4",
+       "text": "Would you rather receive a useful gift or a fun gift?",
+       "audio": {
+        "file": "exam/speaking/8a6019cf04d0c9237ecd5eedbe1ab31200b4f71f832492e4425b147fc8f22ac8.mp3",
+        "sha256": "8a6019cf04d0c9237ecd5eedbe1ab31200b4f71f832492e4425b147fc8f22ac8",
+        "bytes": 45260,
+        "durationMs": 3680
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Walking",
+     "intro": {
+      "id": "p1-walking-intro",
+      "text": "Let's move on to talk about walking.",
+      "audio": {
+       "file": "exam/speaking/9c3c059d19f7d636d2e7d3e3b6d34b76196f6272b65de61070b842b0ef930e55.mp3",
+       "sha256": "9c3c059d19f7d636d2e7d3e3b6d34b76196f6272b65de61070b842b0ef930e55",
+       "bytes": 26828,
+       "durationMs": 2160
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-walking-1",
+       "text": "How often do you go for a walk?",
+       "audio": {
+        "file": "exam/speaking/66dfa9fe962797f6b230ff41a7097ac354c3d6aed3710cddb9e1273cf52dc812.mp3",
+        "sha256": "66dfa9fe962797f6b230ff41a7097ac354c3d6aed3710cddb9e1273cf52dc812",
+        "bytes": 25100,
+        "durationMs": 2000
+       }
+      },
+      {
+       "id": "p1-walking-2",
+       "text": "Where do you like to walk near your home?",
+       "audio": {
+        "file": "exam/speaking/3a7069439a53dfa9c6eacd4ccdf7281cc64c860a236938ec4587a86d27a1cdd0.mp3",
+        "sha256": "3a7069439a53dfa9c6eacd4ccdf7281cc64c860a236938ec4587a86d27a1cdd0",
+        "bytes": 28844,
+        "durationMs": 2320
+       }
+      },
+      {
+       "id": "p1-walking-3",
+       "text": "Did you walk more or less when you were a child?",
+       "audio": {
+        "file": "exam/speaking/1e249ee142806ac451223e5c4e41060d3d74451ff3cdb0df60f69bcf1ebc473d.mp3",
+        "sha256": "1e249ee142806ac451223e5c4e41060d3d74451ff3cdb0df60f69bcf1ebc473d",
+        "bytes": 37484,
+        "durationMs": 3040
+       }
+      },
+      {
+       "id": "p1-walking-4",
+       "text": "Would you like to walk more in the future?",
+       "audio": {
+        "file": "exam/speaking/97dbff9d8453438ea021c2eb1fec34f236c7491e32f3855e637be2fddf3d98fe.mp3",
+        "sha256": "97dbff9d8453438ea021c2eb1fec34f236c7491e32f3855e637be2fddf3d98fe",
+        "bytes": 26828,
+        "durationMs": 2160
+       }
+      }
+     ]
+    }
+   ],
+   "part2": {
+    "topic": "Describe a celebration or festival that you really enjoyed.",
+    "points": [
+     "what the celebration or festival was",
+     "when and where it took place",
+     "who you celebrated it with",
+     "and explain why you enjoyed it so much"
+    ],
+    "followUps": [
+     {
+      "id": "p2-follow-1",
+      "text": "Do you still take part in this celebration now?",
+      "audio": {
+       "file": "exam/speaking/c064134720d946e3215250dab84c03cbf00ecc66c6983ddf4d72ff802e413d70.mp3",
+       "sha256": "c064134720d946e3215250dab84c03cbf00ecc66c6983ddf4d72ff802e413d70",
+       "bytes": 31724,
+       "durationMs": 2560
+      }
+     },
+     {
+      "id": "p2-follow-2",
+      "text": "Would you like to celebrate it in the same way again?",
+      "audio": {
+       "file": "exam/speaking/7432f72b2de4e7e3d1177e248b004aa9340f0b82855dd2d56601da2a5ff6604e.mp3",
+       "sha256": "7432f72b2de4e7e3d1177e248b004aa9340f0b82855dd2d56601da2a5ff6604e",
+       "bytes": 33740,
+       "durationMs": 2720
+      }
+     }
+    ]
+   },
+   "part3": {
+    "theme": "Celebrations and traditions",
+    "intro": {
+     "id": "p3-intro",
+     "text": "We've talked about a celebration you enjoyed. Now let's discuss celebrations and traditions more generally.",
+     "audio": {
+      "file": "exam/speaking/3d762dd4662f654a019e6411b38f4056aa6601286c199e25e48a16f16a497789.mp3",
+      "sha256": "3d762dd4662f654a019e6411b38f4056aa6601286c199e25e48a16f16a497789",
+      "bytes": 74924,
+      "durationMs": 6160
+     }
+    },
+    "questions": [
+     {
+      "id": "p3-celebrate-1",
+      "text": "What kinds of celebrations are most popular in your country?",
+      "audio": {
+       "file": "exam/speaking/42fc26f10fad4dba38a79c0f2460231bf222094d7bb77b50d8c8614419fb546d.mp3",
+       "sha256": "42fc26f10fad4dba38a79c0f2460231bf222094d7bb77b50d8c8614419fb546d",
+       "bytes": 42380,
+       "durationMs": 3440
+      }
+     },
+     {
+      "id": "p3-celebrate-2",
+      "text": "How are family celebrations different from large public festivals?",
+      "audio": {
+       "file": "exam/speaking/1e06302925e3e6abec8c0b0e35459639fa2899ecad69b85630a7ab5923a29ea2.mp3",
+       "sha256": "1e06302925e3e6abec8c0b0e35459639fa2899ecad69b85630a7ab5923a29ea2",
+       "bytes": 49868,
+       "durationMs": 4080
+      }
+     },
+     {
+      "id": "p3-celebrate-3",
+      "text": "Do young people and older people enjoy celebrations in the same way?",
+      "audio": {
+       "file": "exam/speaking/07bb0875135864a6eb9b8f0be124c75dd748222ec9a3a10d0363b6a3836c127d.mp3",
+       "sha256": "07bb0875135864a6eb9b8f0be124c75dd748222ec9a3a10d0363b6a3836c127d",
+       "bytes": 51884,
+       "durationMs": 4240
+      }
+     },
+     {
+      "id": "p3-celebrate-4",
+      "text": "How have the ways people celebrate changed over the last few decades?",
+      "audio": {
+       "file": "exam/speaking/370a3a59d8ebf43ef0483d3ba7d7c7b566a69592b304ff45fcdb155bc6341111.mp3",
+       "sha256": "370a3a59d8ebf43ef0483d3ba7d7c7b566a69592b304ff45fcdb155bc6341111",
+       "bytes": 51020,
+       "durationMs": 4160
+      }
+     },
+     {
+      "id": "p3-celebrate-5",
+      "text": "Why do you think some traditions slowly disappear over time?",
+      "audio": {
+       "file": "exam/speaking/84aa2a626b3461b8baa30a1bb069c1d7d8958f17393e26f4d1a369ed7c3d710d.mp3",
+       "sha256": "84aa2a626b3461b8baa30a1bb069c1d7d8958f17393e26f4d1a369ed7c3d710d",
+       "bytes": 46988,
+       "durationMs": 3840
+      }
+     },
+     {
+      "id": "p3-celebrate-6",
+      "text": "Is it important for children to learn about traditional celebrations?",
+      "audio": {
+       "file": "exam/speaking/41694868417ad596516b8df815eb361424a1417e3e0bf363852eb654bdfb3bba.mp3",
+       "sha256": "41694868417ad596516b8df815eb361424a1417e3e0bf363852eb654bdfb3bba",
+       "bytes": 46988,
+       "durationMs": 3840
+      }
+     },
+     {
+      "id": "p3-celebrate-7",
+      "text": "Do you think shops and businesses have too much influence on celebrations today?",
+      "audio": {
+       "file": "exam/speaking/c1c9efe9f983838909035f02f19b0e7664c2507828a92adf96b999786dc59c21.mp3",
+       "sha256": "c1c9efe9f983838909035f02f19b0e7664c2507828a92adf96b999786dc59c21",
+       "bytes": 54764,
+       "durationMs": 4480
+      }
+     },
+     {
+      "id": "p3-celebrate-8",
+      "text": "How might festivals and celebrations change in the future?",
+      "audio": {
+       "file": "exam/speaking/a24424d3d2c05506a02f6c5fed6f523f25081d9d92002e03b1d1767f17ca8496.mp3",
+       "sha256": "a24424d3d2c05506a02f6c5fed6f523f25081d9d92002e03b1d1767f17ca8496",
+       "bytes": 45260,
+       "durationMs": 3680
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "s7",
+   "status": "published",
+   "title": "Speaking practice test 7",
+   "examiner": {
+    "provider": "xai",
+    "voice": "sal",
+    "accent": "north_american",
+    "gender": "male"
+   },
+   "frames": {
+    "opening": {
+     "id": "open",
+     "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+     "audio": {
+      "file": "exam/speaking/b379a6331656cabde65424c386e818cdc43e6b4eb7e2f4730f63c9faec37fbc5.mp3",
+      "sha256": "b379a6331656cabde65424c386e818cdc43e6b4eb7e2f4730f63c9faec37fbc5",
+      "bytes": 85868,
+      "durationMs": 7079
+     }
+    },
+    "cardIntro": {
+     "id": "card-intro",
+     "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+     "audio": {
+      "file": "exam/speaking/d60814b8d3908299023c7ddbeb513f1f1da7714b7b1b2149ed782786af58afd6.mp3",
+      "sha256": "d60814b8d3908299023c7ddbeb513f1f1da7714b7b1b2149ed782786af58afd6",
+      "bytes": 127916,
+      "durationMs": 10579
+     }
+    },
+    "cardStart": {
+     "id": "card-start",
+     "text": "Your minute is over. Please start talking now.",
+     "audio": {
+      "file": "exam/speaking/cb1e17094291f2f4775dc213d96ba3de027cd09d777abd8fcb789f1e1d32d753.mp3",
+      "sha256": "cb1e17094291f2f4775dc213d96ba3de027cd09d777abd8fcb789f1e1d32d753",
+      "bytes": 35756,
+      "durationMs": 2899
+     }
+    },
+    "cardStop": {
+     "id": "card-stop",
+     "text": "Thank you very much.",
+     "audio": {
+      "file": "exam/speaking/3178479fba7883635e51bbd8f3a2c80bd7563a7a05451c57f685e74fd0c26b7c.mp3",
+      "sha256": "3178479fba7883635e51bbd8f3a2c80bd7563a7a05451c57f685e74fd0c26b7c",
+      "bytes": 16748,
+      "durationMs": 1306
+     }
+    },
+    "closing": {
+     "id": "close",
+     "text": "Thank you. That is the end of the practice test.",
+     "audio": {
+      "file": "exam/speaking/1aec239e039ee093f37b247b109fd0906c25d9b79e356278e3785e0a0dea7cd9.mp3",
+      "sha256": "1aec239e039ee093f37b247b109fd0906c25d9b79e356278e3785e0a0dea7cd9",
+      "bytes": 35756,
+      "durationMs": 2899
+     }
+    }
+   },
+   "part1": [
+    {
+     "topic": "Work or studies",
+     "intro": {
+      "id": "p1-work-intro",
+      "text": "Let's start with your work or your studies.",
+      "audio": {
+       "file": "exam/speaking/7d41e283563de076bfc13f4be706f315cae733bcd02b62b7a3feb2470a5e084b.mp3",
+       "sha256": "7d41e283563de076bfc13f4be706f315cae733bcd02b62b7a3feb2470a5e084b",
+       "bytes": 32012,
+       "durationMs": 2586
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-work-1",
+       "text": "Do you work, or are you a student?",
+       "audio": {
+        "file": "exam/speaking/53fa6e18ff61fadff10f812f0f09e8d65e51c4d5780c2b39488dda5fc01898ae.mp3",
+        "sha256": "53fa6e18ff61fadff10f812f0f09e8d65e51c4d5780c2b39488dda5fc01898ae",
+        "bytes": 24524,
+        "durationMs": 1959
+       }
+      },
+      {
+       "id": "p1-work-2",
+       "text": "What do you enjoy most about your work or studies?",
+       "audio": {
+        "file": "exam/speaking/f6680bc8060e82a8989ca843fe02c2ae5e65e09fce280eaa6344b6726e8a9370.mp3",
+        "sha256": "f6680bc8060e82a8989ca843fe02c2ae5e65e09fce280eaa6344b6726e8a9370",
+        "bytes": 32012,
+        "durationMs": 2586
+       }
+      },
+      {
+       "id": "p1-work-3",
+       "text": "Is there anything you would like to change about your daily routine at work or school?",
+       "audio": {
+        "file": "exam/speaking/d5dab5e696041b0660b9a46859aca9e4b9dd2204831fe7e185b159bd2771021e.mp3",
+        "sha256": "d5dab5e696041b0660b9a46859aca9e4b9dd2204831fe7e185b159bd2771021e",
+        "bytes": 47564,
+        "durationMs": 3866
+       }
+      },
+      {
+       "id": "p1-work-4",
+       "text": "Do you think you will continue in the same field in the future?",
+       "audio": {
+        "file": "exam/speaking/2fd1827435b171a7131dc2d7994a9fdbfb293f2a876ca7340a090180383cbf2b.mp3",
+        "sha256": "2fd1827435b171a7131dc2d7994a9fdbfb293f2a876ca7340a090180383cbf2b",
+        "bytes": 35756,
+        "durationMs": 2899
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Clothes",
+     "intro": {
+      "id": "p1-clothes-intro",
+      "text": "Now let's talk about clothes.",
+      "audio": {
+       "file": "exam/speaking/f7abdecfea818dcdc8d9efea5fbec4de6ce9a26e462cc1c0e2ad68648273667a.mp3",
+       "sha256": "f7abdecfea818dcdc8d9efea5fbec4de6ce9a26e462cc1c0e2ad68648273667a",
+       "bytes": 24524,
+       "durationMs": 1959
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-clothes-1",
+       "text": "What kind of clothes do you usually wear?",
+       "audio": {
+        "file": "exam/speaking/06c5a74fc6b0ea5df4fd551df717ba3f0f4d9e250b874f66b1d71204b2baf490.mp3",
+        "sha256": "06c5a74fc6b0ea5df4fd551df717ba3f0f4d9e250b874f66b1d71204b2baf490",
+        "bytes": 28268,
+        "durationMs": 2272
+       }
+      },
+      {
+       "id": "p1-clothes-2",
+       "text": "Do you dress differently for work and for your free time?",
+       "audio": {
+        "file": "exam/speaking/e5b60a8d5dfef5a6b6f39542f831fbf2b5ffe3ea5a44ce4f2fce4305ec40d0d3.mp3",
+        "sha256": "e5b60a8d5dfef5a6b6f39542f831fbf2b5ffe3ea5a44ce4f2fce4305ec40d0d3",
+        "bytes": 32012,
+        "durationMs": 2586
+       }
+      },
+      {
+       "id": "p1-clothes-3",
+       "text": "Is there a piece of clothing you have kept for a long time?",
+       "audio": {
+        "file": "exam/speaking/1b7765358fc305766157454f701b66a4aa1242605c7d32d4cb049049193eb915.mp3",
+        "sha256": "1b7765358fc305766157454f701b66a4aa1242605c7d32d4cb049049193eb915",
+        "bytes": 35756,
+        "durationMs": 2899
+       }
+      },
+      {
+       "id": "p1-clothes-4",
+       "text": "Do you think it is important to follow fashion?",
+       "audio": {
+        "file": "exam/speaking/9b752517000068dec621df675d0f13f31d11c48cb59cc616b59d38b68eac02ba.mp3",
+        "sha256": "9b752517000068dec621df675d0f13f31d11c48cb59cc616b59d38b68eac02ba",
+        "bytes": 32012,
+        "durationMs": 2586
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Plants and flowers",
+     "intro": {
+      "id": "p1-plants-intro",
+      "text": "Let's move on to plants and flowers.",
+      "audio": {
+       "file": "exam/speaking/c4e9f9a9324819e1e33280a69ba57ab8b2e729c1f8b85611ffd442afd9d503e6.mp3",
+       "sha256": "c4e9f9a9324819e1e33280a69ba57ab8b2e729c1f8b85611ffd442afd9d503e6",
+       "bytes": 28268,
+       "durationMs": 2272
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-plants-1",
+       "text": "Do you have any plants in your home?",
+       "audio": {
+        "file": "exam/speaking/ee5e0005eabb68b7f6f78c33650e8bc9e0666ee7ca2f3fa2bc5fef2a9eb2414c.mp3",
+        "sha256": "ee5e0005eabb68b7f6f78c33650e8bc9e0666ee7ca2f3fa2bc5fef2a9eb2414c",
+        "bytes": 24524,
+        "durationMs": 1959
+       }
+      },
+      {
+       "id": "p1-plants-2",
+       "text": "Did you grow any plants when you were a child?",
+       "audio": {
+        "file": "exam/speaking/0b6fc3a42cf916f5f154114512601b2ff6c1a8c1ad1cf7745d1d3999c4a14dc5.mp3",
+        "sha256": "0b6fc3a42cf916f5f154114512601b2ff6c1a8c1ad1cf7745d1d3999c4a14dc5",
+        "bytes": 28268,
+        "durationMs": 2272
+       }
+      },
+      {
+       "id": "p1-plants-3",
+       "text": "Do people in your country often give flowers as a gift?",
+       "audio": {
+        "file": "exam/speaking/99c4a94bb15ff26d45facf98c82165d79614bfe60fb2a50b45450eb5b3a9581f.mp3",
+        "sha256": "99c4a94bb15ff26d45facf98c82165d79614bfe60fb2a50b45450eb5b3a9581f",
+        "bytes": 35756,
+        "durationMs": 2899
+       }
+      },
+      {
+       "id": "p1-plants-4",
+       "text": "Would you like to have a garden of your own in the future?",
+       "audio": {
+        "file": "exam/speaking/4986d47fbaa1ad5cbdb2021217dbac5b219e9e33c4ceefefb10f0da8ec6edd2f.mp3",
+        "sha256": "4986d47fbaa1ad5cbdb2021217dbac5b219e9e33c4ceefefb10f0da8ec6edd2f",
+        "bytes": 32012,
+        "durationMs": 2586
+       }
+      }
+     ]
+    }
+   ],
+   "part2": {
+    "topic": "Describe a person you admire.",
+    "points": [
+     "who this person is",
+     "how you know or learned about this person",
+     "what this person has done",
+     "and explain why you admire this person"
+    ],
+    "followUps": [
+     {
+      "id": "p2-follow-1",
+      "text": "Do you often talk to other people about why you admire this person?",
+      "audio": {
+       "file": "exam/speaking/da82a4a32731cff4adaaf15e150ad9439e766d4628f89dd69e93a627b983bfde.mp3",
+       "sha256": "da82a4a32731cff4adaaf15e150ad9439e766d4628f89dd69e93a627b983bfde",
+       "bytes": 43820,
+       "durationMs": 3552
+      }
+     },
+     {
+      "id": "p2-follow-2",
+      "text": "Do other people you know admire this person too?",
+      "audio": {
+       "file": "exam/speaking/ba65659467474dd16d279ac5a30c062eb3a25935d3134f0a3071eb71cb794bdb.mp3",
+       "sha256": "ba65659467474dd16d279ac5a30c062eb3a25935d3134f0a3071eb71cb794bdb",
+       "bytes": 35756,
+       "durationMs": 2899
+      }
+     }
+    ]
+   },
+   "part3": {
+    "theme": "Role models and influence",
+    "intro": {
+     "id": "p3-intro",
+     "text": "We've talked about a person you admire. Now let's discuss role models more generally.",
+     "audio": {
+      "file": "exam/speaking/e9581bb1b33b23bbeaff05008ed810a3b17cd4568bb9844e57ef89c1ceb5d7e6.mp3",
+      "sha256": "e9581bb1b33b23bbeaff05008ed810a3b17cd4568bb9844e57ef89c1ceb5d7e6",
+      "bytes": 59084,
+      "durationMs": 4832
+     }
+    },
+    "questions": [
+     {
+      "id": "p3-role-1",
+      "text": "Who do children usually look up to when they are young?",
+      "audio": {
+       "file": "exam/speaking/7a15de835fcf804b3f6e2c7792f53f33074d20913f30fc3987853f046a085390.mp3",
+       "sha256": "7a15de835fcf804b3f6e2c7792f53f33074d20913f30fc3987853f046a085390",
+       "bytes": 35756,
+       "durationMs": 2899
+      }
+     },
+     {
+      "id": "p3-role-2",
+      "text": "How are the role models of young people today different from those in the past?",
+      "audio": {
+       "file": "exam/speaking/98d1278322f416cfe8b473475d8008aa7f255ac9db98f08032ceb5f4e26b6886.mp3",
+       "sha256": "98d1278322f416cfe8b473475d8008aa7f255ac9db98f08032ceb5f4e26b6886",
+       "bytes": 47564,
+       "durationMs": 3866
+      }
+     },
+     {
+      "id": "p3-role-3",
+      "text": "Why do some people admire celebrities more than people in their own community?",
+      "audio": {
+       "file": "exam/speaking/c94b8a2f30e58f2de990fb7e7c313ca78d406c34307db8f2604b0856fe682732.mp3",
+       "sha256": "c94b8a2f30e58f2de990fb7e7c313ca78d406c34307db8f2604b0856fe682732",
+       "bytes": 47564,
+       "durationMs": 3866
+      }
+     },
+     {
+      "id": "p3-role-4",
+      "text": "How much influence do teachers have on the way young people think?",
+      "audio": {
+       "file": "exam/speaking/110c5814682ec760ef3219cbfb83416dd980cdb1f32ec3754b8a2f988badce17.mp3",
+       "sha256": "110c5814682ec760ef3219cbfb83416dd980cdb1f32ec3754b8a2f988badce17",
+       "bytes": 43820,
+       "durationMs": 3552
+      }
+     },
+     {
+      "id": "p3-role-5",
+      "text": "Do you think famous people have a duty to behave well in public?",
+      "audio": {
+       "file": "exam/speaking/4938da59c8afe8c63fdb8bf1c11351293cbb5b743a7c57970b731eae0fc8b963.mp3",
+       "sha256": "4938da59c8afe8c63fdb8bf1c11351293cbb5b743a7c57970b731eae0fc8b963",
+       "bytes": 39788,
+       "durationMs": 3239
+      }
+     },
+     {
+      "id": "p3-role-6",
+      "text": "Is it better to have a role model you know personally or a famous one?",
+      "audio": {
+       "file": "exam/speaking/b62c9737fb81b161e6b7ce9b8be92be3b48a2486285ba8ba03adf50ba679144f.mp3",
+       "sha256": "b62c9737fb81b161e6b7ce9b8be92be3b48a2486285ba8ba03adf50ba679144f",
+       "bytes": 47564,
+       "durationMs": 3866
+      }
+     },
+     {
+      "id": "p3-role-7",
+      "text": "What could be done to help young people find positive role models?",
+      "audio": {
+       "file": "exam/speaking/45d96e6b455385ce45911fdfb59c5013d6584858487d598edc3f6e89ba79a056.mp3",
+       "sha256": "45d96e6b455385ce45911fdfb59c5013d6584858487d598edc3f6e89ba79a056",
+       "bytes": 39788,
+       "durationMs": 3239
+      }
+     },
+     {
+      "id": "p3-role-8",
+      "text": "How do you think social media will change who people admire in the future?",
+      "audio": {
+       "file": "exam/speaking/2f86def1fa63e5af47e24cf8454c2b6484f1f8985bd0907b44645db14a0c0f6c.mp3",
+       "sha256": "2f86def1fa63e5af47e24cf8454c2b6484f1f8985bd0907b44645db14a0c0f6c",
+       "bytes": 43820,
+       "durationMs": 3552
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "s8",
+   "status": "published",
+   "title": "Speaking practice test 8",
+   "examiner": {
+    "provider": "elevenlabs",
+    "voice": "w9rPM8AIZle60Nbpw7nl",
+    "accent": "australian",
+    "gender": "female"
+   },
+   "frames": {
+    "opening": {
+     "id": "open",
+     "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+     "audio": {
+      "file": "exam/speaking/6b424e58c7f018352ee4520b06022f06669268f4415be5d924d6d8812b595667.mp3",
+      "sha256": "6b424e58c7f018352ee4520b06022f06669268f4415be5d924d6d8812b595667",
+      "bytes": 99980,
+      "durationMs": 8240
+     }
+    },
+    "cardIntro": {
+     "id": "card-intro",
+     "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+     "audio": {
+      "file": "exam/speaking/699b4bdef02e04e1f13a8c44fe760e977a43f1636bde37035302a06f335fb2a8.mp3",
+      "sha256": "699b4bdef02e04e1f13a8c44fe760e977a43f1636bde37035302a06f335fb2a8",
+      "bytes": 141164,
+      "durationMs": 11680
+     }
+    },
+    "cardStart": {
+     "id": "card-start",
+     "text": "Your minute is over. Please start talking now.",
+     "audio": {
+      "file": "exam/speaking/724b3347d3bf8034f6053503407f7f6bdec1be77e190cc727394bd22ea4b8a3a.mp3",
+      "sha256": "724b3347d3bf8034f6053503407f7f6bdec1be77e190cc727394bd22ea4b8a3a",
+      "bytes": 37484,
+      "durationMs": 3040
+     }
+    },
+    "cardStop": {
+     "id": "card-stop",
+     "text": "Thank you very much.",
+     "audio": {
+      "file": "exam/speaking/3552b6e5cc06d70dc540f9ddadbc182b65993f5653446f7281349ba0cb31dd6d.mp3",
+      "sha256": "3552b6e5cc06d70dc540f9ddadbc182b65993f5653446f7281349ba0cb31dd6d",
+      "bytes": 18188,
+      "durationMs": 1440
+     }
+    },
+    "closing": {
+     "id": "close",
+     "text": "Thank you. That is the end of the practice test.",
+     "audio": {
+      "file": "exam/speaking/19023313036501cf72ffda5d61584cb1243d07a6f07caf17dd81f3a73fe96be7.mp3",
+      "sha256": "19023313036501cf72ffda5d61584cb1243d07a6f07caf17dd81f3a73fe96be7",
+      "bytes": 38348,
+      "durationMs": 3120
+     }
+    }
+   },
+   "part1": [
+    {
+     "topic": "Your neighbourhood",
+     "intro": {
+      "id": "p1-neighbourhood-intro",
+      "text": "Let's start with the area where you live.",
+      "audio": {
+       "file": "exam/speaking/b41b0e937f2ef75eb625111717d63d951599d1f8c4533491809ab48c228f1aa5.mp3",
+       "sha256": "b41b0e937f2ef75eb625111717d63d951599d1f8c4533491809ab48c228f1aa5",
+       "bytes": 27980,
+       "durationMs": 2240
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-neighbourhood-1",
+       "text": "What kind of neighbourhood do you live in?",
+       "audio": {
+        "file": "exam/speaking/0dc391ea1530d3e17f869181ca3a714a0edf22fa97bb2b2b7d2c94260d87695a.mp3",
+        "sha256": "0dc391ea1530d3e17f869181ca3a714a0edf22fa97bb2b2b7d2c94260d87695a",
+        "bytes": 25964,
+        "durationMs": 2080
+       }
+      },
+      {
+       "id": "p1-neighbourhood-2",
+       "text": "How long have you lived there?",
+       "audio": {
+        "file": "exam/speaking/33111f323623bae968d5e87ba70bad09ef481b8d9b6750091249783a81b2a7ea.mp3",
+        "sha256": "33111f323623bae968d5e87ba70bad09ef481b8d9b6750091249783a81b2a7ea",
+        "bytes": 20204,
+        "durationMs": 1600
+       }
+      },
+      {
+       "id": "p1-neighbourhood-3",
+       "text": "What do you like most about your neighbourhood?",
+       "audio": {
+        "file": "exam/speaking/29b6063d1c445406452dfd6d4d23a2e9aa890915a01dce547f22aea7c2a905c5.mp3",
+        "sha256": "29b6063d1c445406452dfd6d4d23a2e9aa890915a01dce547f22aea7c2a905c5",
+        "bytes": 29708,
+        "durationMs": 2400
+       }
+      },
+      {
+       "id": "p1-neighbourhood-4",
+       "text": "How would you like your neighbourhood to change in the future?",
+       "audio": {
+        "file": "exam/speaking/e787767b72173fca0b4961802cab53dc4e0fa507d69a1cdae7930f3b20b4eb30.mp3",
+        "sha256": "e787767b72173fca0b4961802cab53dc4e0fa507d69a1cdae7930f3b20b4eb30",
+        "bytes": 38348,
+        "durationMs": 3120
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Social media",
+     "intro": {
+      "id": "p1-social-intro",
+      "text": "Now let's talk about social media.",
+      "audio": {
+       "file": "exam/speaking/1b97de58000ae0677860957c87d804ccec1ec310210581ed810a5571b2212849.mp3",
+       "sha256": "1b97de58000ae0677860957c87d804ccec1ec310210581ed810a5571b2212849",
+       "bytes": 25964,
+       "durationMs": 2080
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-social-1",
+       "text": "Which social media apps do you use most often?",
+       "audio": {
+        "file": "exam/speaking/57ad94cb0d75fe68841529ea72f236aa9f25ee5e395c2a524f242c4314f748e9.mp3",
+        "sha256": "57ad94cb0d75fe68841529ea72f236aa9f25ee5e395c2a524f242c4314f748e9",
+        "bytes": 37484,
+        "durationMs": 3040
+       }
+      },
+      {
+       "id": "p1-social-2",
+       "text": "How much time do you spend on social media each day?",
+       "audio": {
+        "file": "exam/speaking/c8f899c7902885b6ee7a89a0bd7c589317f1efe260deb3e9262dd26ddfdbbf8e.mp3",
+        "sha256": "c8f899c7902885b6ee7a89a0bd7c589317f1efe260deb3e9262dd26ddfdbbf8e",
+        "bytes": 37484,
+        "durationMs": 3040
+       }
+      },
+      {
+       "id": "p1-social-3",
+       "text": "What kind of things do you usually post or share online?",
+       "audio": {
+        "file": "exam/speaking/5f59cd1925ec0e0089eb6c79a78df9980ef609b7c2461dfab34db10a2d31270b.mp3",
+        "sha256": "5f59cd1925ec0e0089eb6c79a78df9980ef609b7c2461dfab34db10a2d31270b",
+        "bytes": 44108,
+        "durationMs": 3600
+       }
+      },
+      {
+       "id": "p1-social-4",
+       "text": "Do you think you use social media more or less than you did a few years ago?",
+       "audio": {
+        "file": "exam/speaking/2616392816ecd3c549eda40f9b1636df26340dfae6a544ddd33cb7a0ebe7bb9b.mp3",
+        "sha256": "2616392816ecd3c549eda40f9b1636df26340dfae6a544ddd33cb7a0ebe7bb9b",
+        "bytes": 57644,
+        "durationMs": 4720
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Animals",
+     "intro": {
+      "id": "p1-animals-intro",
+      "text": "Let's move on to talk about animals.",
+      "audio": {
+       "file": "exam/speaking/d1b98c47805ebbf0aa0e7baaa7278741c6f3bc6191bfb4ff698ea3831b05d4b8.mp3",
+       "sha256": "d1b98c47805ebbf0aa0e7baaa7278741c6f3bc6191bfb4ff698ea3831b05d4b8",
+       "bytes": 27980,
+       "durationMs": 2240
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-animals-1",
+       "text": "Do you have a pet at the moment?",
+       "audio": {
+        "file": "exam/speaking/1cbfbef02c8707e76e548d8c4ed18bb5f468cc9271b0c6870109d9830a4edfa6.mp3",
+        "sha256": "1cbfbef02c8707e76e548d8c4ed18bb5f468cc9271b0c6870109d9830a4edfa6",
+        "bytes": 23948,
+        "durationMs": 1920
+       }
+      },
+      {
+       "id": "p1-animals-2",
+       "text": "Which animal do you like the most?",
+       "audio": {
+        "file": "exam/speaking/645d2e831b3fa4ff8e69aad62d71c9ad925928378bb0e8888596f0923a7f0c43.mp3",
+        "sha256": "645d2e831b3fa4ff8e69aad62d71c9ad925928378bb0e8888596f0923a7f0c43",
+        "bytes": 26828,
+        "durationMs": 2160
+       }
+      },
+      {
+       "id": "p1-animals-3",
+       "text": "Are there many wild animals in the area where you live?",
+       "audio": {
+        "file": "exam/speaking/df131ece0c19ac9080e8c8ba5d9002c593ef610a140ca92ffaff34f990cc5d71.mp3",
+        "sha256": "df131ece0c19ac9080e8c8ba5d9002c593ef610a140ca92ffaff34f990cc5d71",
+        "bytes": 37484,
+        "durationMs": 3040
+       }
+      },
+      {
+       "id": "p1-animals-4",
+       "text": "Did you have any pets when you were a child?",
+       "audio": {
+        "file": "exam/speaking/e04b8d08427073ab306ba95d2c4b7502cd2edd7f718a166dc6dbbfeb91cde68d.mp3",
+        "sha256": "e04b8d08427073ab306ba95d2c4b7502cd2edd7f718a166dc6dbbfeb91cde68d",
+        "bytes": 28844,
+        "durationMs": 2320
+       }
+      }
+     ]
+    }
+   ],
+   "part2": {
+    "topic": "Describe a goal you worked hard to achieve.",
+    "points": [
+     "what the goal was",
+     "why it was important to you",
+     "what you did to achieve it",
+     "and explain how you felt when you achieved it"
+    ],
+    "followUps": [
+     {
+      "id": "p2-follow-1",
+      "text": "Did anyone help you reach this goal?",
+      "audio": {
+       "file": "exam/speaking/0c14bef9227dd5328590994936307373af799ec40da0aa21f9746b0ccb232f22.mp3",
+       "sha256": "0c14bef9227dd5328590994936307373af799ec40da0aa21f9746b0ccb232f22",
+       "bytes": 28844,
+       "durationMs": 2320
+      }
+     },
+     {
+      "id": "p2-follow-2",
+      "text": "Is there another goal you are working towards now?",
+      "audio": {
+       "file": "exam/speaking/2523a6e888a2e7c258407435815f879635324873b1462f9ce4ff787653682f36.mp3",
+       "sha256": "2523a6e888a2e7c258407435815f879635324873b1462f9ce4ff787653682f36",
+       "bytes": 32588,
+       "durationMs": 2640
+      }
+     }
+    ]
+   },
+   "part3": {
+    "theme": "Ambition and success",
+    "intro": {
+     "id": "p3-intro",
+     "text": "We've talked about a goal you worked hard to achieve. Now let's discuss ambition and success more generally.",
+     "audio": {
+      "file": "exam/speaking/89be23f45747d96a26ba4d7b42a7340cf7135ca372b3b46e64a02eea449183a5.mp3",
+      "sha256": "89be23f45747d96a26ba4d7b42a7340cf7135ca372b3b46e64a02eea449183a5",
+      "bytes": 77804,
+      "durationMs": 6400
+     }
+    },
+    "questions": [
+     {
+      "id": "p3-ambition-1",
+      "text": "What kinds of goals do young people in your country usually have?",
+      "audio": {
+       "file": "exam/speaking/e1083f4838a267b0676c4268a1033afcce7d55f75ba5ded9292bd23b237f60a8.mp3",
+       "sha256": "e1083f4838a267b0676c4268a1033afcce7d55f75ba5ded9292bd23b237f60a8",
+       "bytes": 46124,
+       "durationMs": 3760
+      }
+     },
+     {
+      "id": "p3-ambition-2",
+      "text": "How are the goals of young people different from those of older people?",
+      "audio": {
+       "file": "exam/speaking/3c5c94a5628526ef6c778253833a2e79a9445eb14f118ecef6de4540e0fc42e7.mp3",
+       "sha256": "3c5c94a5628526ef6c778253833a2e79a9445eb14f118ecef6de4540e0fc42e7",
+       "bytes": 48140,
+       "durationMs": 3920
+      }
+     },
+     {
+      "id": "p3-ambition-3",
+      "text": "Why are some people more ambitious than others?",
+      "audio": {
+       "file": "exam/speaking/f3af08f1a2e4677e5a3ec4753e7849ebe848f5f0b1909b6690a5f0ff2bcf4615.mp3",
+       "sha256": "f3af08f1a2e4677e5a3ec4753e7849ebe848f5f0b1909b6690a5f0ff2bcf4615",
+       "bytes": 36620,
+       "durationMs": 2960
+      }
+     },
+     {
+      "id": "p3-ambition-4",
+      "text": "Is it better to set small goals or big goals in life?",
+      "audio": {
+       "file": "exam/speaking/d209eb50f30f3c70835544e7ed85421e7b8df60886fee10412fe7ca6d4096714.mp3",
+       "sha256": "d209eb50f30f3c70835544e7ed85421e7b8df60886fee10412fe7ca6d4096714",
+       "bytes": 49004,
+       "durationMs": 4000
+      }
+     },
+     {
+      "id": "p3-ambition-5",
+      "text": "Do you think parents should push their children to be successful?",
+      "audio": {
+       "file": "exam/speaking/1fbcbf49b9bf72bc10e26d0351bf6b3cd8a662cad668aed5796afa93a9c7c534.mp3",
+       "sha256": "1fbcbf49b9bf72bc10e26d0351bf6b3cd8a662cad668aed5796afa93a9c7c534",
+       "bytes": 41228,
+       "durationMs": 3360
+      }
+     },
+     {
+      "id": "p3-ambition-6",
+      "text": "Do you think success is mostly about having a well-paid job?",
+      "audio": {
+       "file": "exam/speaking/2fcd401c2a0b4d93a9d155a4342390b081cfbf1ca70705c39da0152976d9be34.mp3",
+       "sha256": "2fcd401c2a0b4d93a9d155a4342390b081cfbf1ca70705c39da0152976d9be34",
+       "bytes": 44108,
+       "durationMs": 3600
+      }
+     },
+     {
+      "id": "p3-ambition-7",
+      "text": "What could schools do to help students set and reach their goals?",
+      "audio": {
+       "file": "exam/speaking/d542abfcf8418bc0a4409051be217d9374b6f979a22887d569187e6f60729cca.mp3",
+       "sha256": "d542abfcf8418bc0a4409051be217d9374b6f979a22887d569187e6f60729cca",
+       "bytes": 49004,
+       "durationMs": 4000
+      }
+     },
+     {
+      "id": "p3-ambition-8",
+      "text": "How might people's idea of success change in the future?",
+      "audio": {
+       "file": "exam/speaking/deecac27421e2094a98b901fda8d550973b5da6782cc6666eb2deebed552d115.mp3",
+       "sha256": "deecac27421e2094a98b901fda8d550973b5da6782cc6666eb2deebed552d115",
+       "bytes": 44108,
+       "durationMs": 3600
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "s9",
+   "status": "published",
+   "title": "Speaking practice test 9",
+   "examiner": {
+    "provider": "elevenlabs",
+    "voice": "HF0hjxElqeS2vwmlzj6g",
+    "accent": "british",
+    "gender": "male"
+   },
+   "frames": {
+    "opening": {
+     "id": "open",
+     "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+     "audio": {
+      "file": "exam/speaking/800a638066c0eff36750f284dcf9df4c5c90a2f724c6bed321a14276ef000731.mp3",
+      "sha256": "800a638066c0eff36750f284dcf9df4c5c90a2f724c6bed321a14276ef000731",
+      "bytes": 95084,
+      "durationMs": 7840
+     }
+    },
+    "cardIntro": {
+     "id": "card-intro",
+     "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+     "audio": {
+      "file": "exam/speaking/190ed71c12d44a173e0002601cfca95168f9f10efd6a0392b00736d4ab1f3ffc.mp3",
+      "sha256": "190ed71c12d44a173e0002601cfca95168f9f10efd6a0392b00736d4ab1f3ffc",
+      "bytes": 132524,
+      "durationMs": 10960
+     }
+    },
+    "cardStart": {
+     "id": "card-start",
+     "text": "Your minute is over. Please start talking now.",
+     "audio": {
+      "file": "exam/speaking/288c9989062dd18e7f91ac4320bab2a92369bf85744df1529a8c2840e3029dd1.mp3",
+      "sha256": "288c9989062dd18e7f91ac4320bab2a92369bf85744df1529a8c2840e3029dd1",
+      "bytes": 36620,
+      "durationMs": 2960
+     }
+    },
+    "cardStop": {
+     "id": "card-stop",
+     "text": "Thank you very much.",
+     "audio": {
+      "file": "exam/speaking/58fc8d5e6992ff84d48029462b75a298f93c358f40faec024acc04d3c1a23d7e.mp3",
+      "sha256": "58fc8d5e6992ff84d48029462b75a298f93c358f40faec024acc04d3c1a23d7e",
+      "bytes": 18188,
+      "durationMs": 1440
+     }
+    },
+    "closing": {
+     "id": "close",
+     "text": "Thank you. That is the end of the practice test.",
+     "audio": {
+      "file": "exam/speaking/030a7f5e4fe97be50c9aa9fab60d057483e8c15b9b2ff051e1961d71d44db559.mp3",
+      "sha256": "030a7f5e4fe97be50c9aa9fab60d057483e8c15b9b2ff051e1961d71d44db559",
+      "bytes": 35468,
+      "durationMs": 2880
+     }
+    }
+   },
+   "part1": [
+    {
+     "topic": "Your home",
+     "intro": {
+      "id": "p1-home-intro",
+      "text": "Let's start with your home.",
+      "audio": {
+       "file": "exam/speaking/631eda845bc6a23e3e7f9f829d5e4f2e36f2bbef5d705ddf8e165c120f96c083.mp3",
+       "sha256": "631eda845bc6a23e3e7f9f829d5e4f2e36f2bbef5d705ddf8e165c120f96c083",
+       "bytes": 19340,
+       "durationMs": 1520
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-home-1",
+       "text": "Do you live in a house or a flat?",
+       "audio": {
+        "file": "exam/speaking/fd7567d89fdab426d182a03dcf2752a056e7ed8fca660758e1afb22966abe0aa.mp3",
+        "sha256": "fd7567d89fdab426d182a03dcf2752a056e7ed8fca660758e1afb22966abe0aa",
+        "bytes": 26828,
+        "durationMs": 2160
+       }
+      },
+      {
+       "id": "p1-home-2",
+       "text": "Which room in your home do you like the most?",
+       "audio": {
+        "file": "exam/speaking/6cd1c7da497dca0cc213c38885ed2e928a3baf6e556f2dcf62605a57d07fc3a7.mp3",
+        "sha256": "6cd1c7da497dca0cc213c38885ed2e928a3baf6e556f2dcf62605a57d07fc3a7",
+        "bytes": 29708,
+        "durationMs": 2400
+       }
+      },
+      {
+       "id": "p1-home-3",
+       "text": "What would you like to change about your home?",
+       "audio": {
+        "file": "exam/speaking/43dd6e578ba67a1b894bbd2d14ebd691340e4eb3abadb8181794812acb39437d.mp3",
+        "sha256": "43dd6e578ba67a1b894bbd2d14ebd691340e4eb3abadb8181794812acb39437d",
+        "bytes": 26828,
+        "durationMs": 2160
+       }
+      },
+      {
+       "id": "p1-home-4",
+       "text": "Would you like to live in the same home for many years?",
+       "audio": {
+        "file": "exam/speaking/a5304412de03b94c1d0013c855b78c6b44f8c12f5ac951d2e55c9790fd84b647.mp3",
+        "sha256": "a5304412de03b94c1d0013c855b78c6b44f8c12f5ac951d2e55c9790fd84b647",
+        "bytes": 35468,
+        "durationMs": 2880
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Public transport",
+     "intro": {
+      "id": "p1-transport-intro",
+      "text": "Now let's talk about public transport.",
+      "audio": {
+       "file": "exam/speaking/c4095d01e7e0fd5449468bb3c6c8bb2e5543b9379a1a4b9957e9158d5d750695.mp3",
+       "sha256": "c4095d01e7e0fd5449468bb3c6c8bb2e5543b9379a1a4b9957e9158d5d750695",
+       "bytes": 26828,
+       "durationMs": 2160
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-transport-1",
+       "text": "How often do you use public transport?",
+       "audio": {
+        "file": "exam/speaking/d2ca471b7105e524fbdc689d43a2470031ac3c51d60273eab0ec5cb5704ec1a8.mp3",
+        "sha256": "d2ca471b7105e524fbdc689d43a2470031ac3c51d60273eab0ec5cb5704ec1a8",
+        "bytes": 29708,
+        "durationMs": 2400
+       }
+      },
+      {
+       "id": "p1-transport-2",
+       "text": "What kind of public transport do you use most?",
+       "audio": {
+        "file": "exam/speaking/c8851797e151b67f7dd9032534435469668335824026e8502cff43c8373df559.mp3",
+        "sha256": "c8851797e151b67f7dd9032534435469668335824026e8502cff43c8373df559",
+        "bytes": 34604,
+        "durationMs": 2800
+       }
+      },
+      {
+       "id": "p1-transport-3",
+       "text": "Is public transport easy to use where you live?",
+       "audio": {
+        "file": "exam/speaking/e3299819c4ede24b86849ee02a26f88ca302ab054416a52c333467c038bbaf62.mp3",
+        "sha256": "e3299819c4ede24b86849ee02a26f88ca302ab054416a52c333467c038bbaf62",
+        "bytes": 33740,
+        "durationMs": 2720
+       }
+      },
+      {
+       "id": "p1-transport-4",
+       "text": "What could make public transport more pleasant for passengers?",
+       "audio": {
+        "file": "exam/speaking/a4b0a5db9512b3484ccf7b1c5e7490fe26672a111f67b86e5e3f2419e260f329.mp3",
+        "sha256": "a4b0a5db9512b3484ccf7b1c5e7490fe26672a111f67b86e5e3f2419e260f329",
+        "bytes": 41228,
+        "durationMs": 3360
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Hobbies",
+     "intro": {
+      "id": "p1-hobbies-intro",
+      "text": "Let's move on to talk about hobbies.",
+      "audio": {
+       "file": "exam/speaking/fdd89f9d8f9cb02eab9e02b9b22d4f3e5f01335e44007505b605caf216777433.mp3",
+       "sha256": "fdd89f9d8f9cb02eab9e02b9b22d4f3e5f01335e44007505b605caf216777433",
+       "bytes": 26828,
+       "durationMs": 2160
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-hobbies-1",
+       "text": "What do you like to do in your free time?",
+       "audio": {
+        "file": "exam/speaking/215a6dc160daf53675edcd36506b094e48b550c71adf532824937b8c122b5d07.mp3",
+        "sha256": "215a6dc160daf53675edcd36506b094e48b550c71adf532824937b8c122b5d07",
+        "bytes": 23948,
+        "durationMs": 1920
+       }
+      },
+      {
+       "id": "p1-hobbies-2",
+       "text": "Did you have a different hobby when you were a child?",
+       "audio": {
+        "file": "exam/speaking/779ff9fdaf683ac031e53c1feb103254075c32747ee8195ce6d5d46d63078627.mp3",
+        "sha256": "779ff9fdaf683ac031e53c1feb103254075c32747ee8195ce6d5d46d63078627",
+        "bytes": 30860,
+        "durationMs": 2480
+       }
+      },
+      {
+       "id": "p1-hobbies-3",
+       "text": "Do you prefer hobbies you do alone or with other people?",
+       "audio": {
+        "file": "exam/speaking/a43f0998a045dd7fc67786c537b077a2a085d5051ece5441bd55888cc36ace06.mp3",
+        "sha256": "a43f0998a045dd7fc67786c537b077a2a085d5051ece5441bd55888cc36ace06",
+        "bytes": 41228,
+        "durationMs": 3360
+       }
+      },
+      {
+       "id": "p1-hobbies-4",
+       "text": "Is there a new hobby you would like to try in the future?",
+       "audio": {
+        "file": "exam/speaking/fbdfdcbe8b828a192af7607256bb7a673d67938ea35a9635728fa808bac31fc9.mp3",
+        "sha256": "fbdfdcbe8b828a192af7607256bb7a673d67938ea35a9635728fa808bac31fc9",
+        "bytes": 33740,
+        "durationMs": 2720
+       }
+      }
+     ]
+    }
+   ],
+   "part2": {
+    "topic": "Describe an old object that you have kept for a long time.",
+    "points": [
+     "what the object is",
+     "how you got it",
+     "where you keep it now",
+     "and explain why you have kept it for so long"
+    ],
+    "followUps": [
+     {
+      "id": "p2-follow-1",
+      "text": "Do other people in your family like to keep old things too?",
+      "audio": {
+       "file": "exam/speaking/87a434a2e3c11ea5aa4b165d6d4e887a5ebb3ae5f6640598aec6979fcb67bf30.mp3",
+       "sha256": "87a434a2e3c11ea5aa4b165d6d4e887a5ebb3ae5f6640598aec6979fcb67bf30",
+       "bytes": 37484,
+       "durationMs": 3040
+      }
+     },
+     {
+      "id": "p2-follow-2",
+      "text": "Would you ever give this object to someone else?",
+      "audio": {
+       "file": "exam/speaking/f4b18e9ed7ff0e9645c1edf031003bcf3b807ebbf2dc404a5819e742588572e2.mp3",
+       "sha256": "f4b18e9ed7ff0e9645c1edf031003bcf3b807ebbf2dc404a5819e742588572e2",
+       "bytes": 31724,
+       "durationMs": 2560
+      }
+     }
+    ]
+   },
+   "part3": {
+    "theme": "Possessions and buying new things",
+    "intro": {
+     "id": "p3-intro",
+     "text": "We've talked about an old object you have kept. Now let's discuss possessions and buying new things more generally.",
+     "audio": {
+      "file": "exam/speaking/4aefb1f09df1c8affbd141ccd471737bea09dba107d83ad07d5a21bb9ca3ce14.mp3",
+      "sha256": "4aefb1f09df1c8affbd141ccd471737bea09dba107d83ad07d5a21bb9ca3ce14",
+      "bytes": 76940,
+      "durationMs": 6320
+     }
+    },
+    "questions": [
+     {
+      "id": "p3-possessions-1",
+      "text": "What kinds of things do people usually keep for a long time?",
+      "audio": {
+       "file": "exam/speaking/158b7590743c28b788351ef0028e9348c6fda883699e6e74cd895e7b151d1008.mp3",
+       "sha256": "158b7590743c28b788351ef0028e9348c6fda883699e6e74cd895e7b151d1008",
+       "bytes": 41228,
+       "durationMs": 3360
+      }
+     },
+     {
+      "id": "p3-possessions-2",
+      "text": "How are the things young people own different from the things older people own?",
+      "audio": {
+       "file": "exam/speaking/e34b6926a9f15dcaa12b516b15f5b1b2c24462fe27af856689e641661217544d.mp3",
+       "sha256": "e34b6926a9f15dcaa12b516b15f5b1b2c24462fe27af856689e641661217544d",
+       "bytes": 49868,
+       "durationMs": 4080
+      }
+     },
+     {
+      "id": "p3-possessions-3",
+      "text": "Why do some people find it hard to throw things away?",
+      "audio": {
+       "file": "exam/speaking/67932b01cbaac39faa0dc0d97193840e67d5e8bc95656c27e210ff7f325ee280.mp3",
+       "sha256": "67932b01cbaac39faa0dc0d97193840e67d5e8bc95656c27e210ff7f325ee280",
+       "bytes": 38348,
+       "durationMs": 3120
+      }
+     },
+     {
+      "id": "p3-possessions-4",
+      "text": "Why do many people buy new things even when their old ones still work?",
+      "audio": {
+       "file": "exam/speaking/bb3e1ff7c4e0ef52a9e747619398404e256815ccb12d3b276655c2e2f19659a8.mp3",
+       "sha256": "bb3e1ff7c4e0ef52a9e747619398404e256815ccb12d3b276655c2e2f19659a8",
+       "bytes": 51884,
+       "durationMs": 4240
+      }
+     },
+     {
+      "id": "p3-possessions-5",
+      "text": "Do you think people today own more things than people did in the past?",
+      "audio": {
+       "file": "exam/speaking/b02758af15c3c1675d96cdcfb8bf0b6357b32c87250caaba756bfdc3443afc2b.mp3",
+       "sha256": "b02758af15c3c1675d96cdcfb8bf0b6357b32c87250caaba756bfdc3443afc2b",
+       "bytes": 46124,
+       "durationMs": 3760
+      }
+     },
+     {
+      "id": "p3-possessions-6",
+      "text": "Is it better to repair old things or to replace them with new ones?",
+      "audio": {
+       "file": "exam/speaking/5e36d5c7ba6ec84033559b79f95e391f4cab05ae2b95e1916cbdea1b555d9812.mp3",
+       "sha256": "5e36d5c7ba6ec84033559b79f95e391f4cab05ae2b95e1916cbdea1b555d9812",
+       "bytes": 49868,
+       "durationMs": 4080
+      }
+     },
+     {
+      "id": "p3-possessions-7",
+      "text": "How much do you think advertising affects what people choose to buy?",
+      "audio": {
+       "file": "exam/speaking/7079266dddf97de5f10da949563de2530abf614e85f92508d47ccc521ce60c75.mp3",
+       "sha256": "7079266dddf97de5f10da949563de2530abf614e85f92508d47ccc521ce60c75",
+       "bytes": 44108,
+       "durationMs": 3600
+      }
+     },
+     {
+      "id": "p3-possessions-8",
+      "text": "Do you think people will own fewer things in the future?",
+      "audio": {
+       "file": "exam/speaking/38c1145cac09736ba7af9bb6780d8af8bac0da36e7c25b51f6ee54489beaff1c.mp3",
+       "sha256": "38c1145cac09736ba7af9bb6780d8af8bac0da36e7c25b51f6ee54489beaff1c",
+       "bytes": 36620,
+       "durationMs": 2960
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "s10",
+   "status": "published",
+   "title": "Speaking practice test 10",
+   "examiner": {
+    "provider": "elevenlabs",
+    "voice": "7ceZgj78jCCeAW93ItNk",
+    "accent": "new_zealand",
+    "gender": "female"
+   },
+   "frames": {
+    "opening": {
+     "id": "open",
+     "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+     "audio": {
+      "file": "exam/speaking/c5509bdb9c4dc12701cf48d6358ed038180abf21c2350e80279b0c111f1f5d43.mp3",
+      "sha256": "c5509bdb9c4dc12701cf48d6358ed038180abf21c2350e80279b0c111f1f5d43",
+      "bytes": 104588,
+      "durationMs": 8640
+     }
+    },
+    "cardIntro": {
+     "id": "card-intro",
+     "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+     "audio": {
+      "file": "exam/speaking/1067b999768bd0c209e5583e713f68655389d42d10182ab81b7c20d252b99288.mp3",
+      "sha256": "1067b999768bd0c209e5583e713f68655389d42d10182ab81b7c20d252b99288",
+      "bytes": 148940,
+      "durationMs": 12320
+     }
+    },
+    "cardStart": {
+     "id": "card-start",
+     "text": "Your minute is over. Please start talking now.",
+     "audio": {
+      "file": "exam/speaking/8e93bde3d00a22ca9815f28f4e0e612b611662741346193f2001faf5c88c6f17.mp3",
+      "sha256": "8e93bde3d00a22ca9815f28f4e0e612b611662741346193f2001faf5c88c6f17",
+      "bytes": 40364,
+      "durationMs": 3280
+     }
+    },
+    "cardStop": {
+     "id": "card-stop",
+     "text": "Thank you very much.",
+     "audio": {
+      "file": "exam/speaking/867af882c19d6ab24e6b86f712f706389f10fc8d9f9315ec3e6f45a4c990c74c.mp3",
+      "sha256": "867af882c19d6ab24e6b86f712f706389f10fc8d9f9315ec3e6f45a4c990c74c",
+      "bytes": 19340,
+      "durationMs": 1520
+     }
+    },
+    "closing": {
+     "id": "close",
+     "text": "Thank you. That is the end of the practice test.",
+     "audio": {
+      "file": "exam/speaking/189feb873c7faa6314b084a79872c2af2d02d175dc962ab33844b296585ce569.mp3",
+      "sha256": "189feb873c7faa6314b084a79872c2af2d02d175dc962ab33844b296585ce569",
+      "bytes": 41228,
+      "durationMs": 3360
+     }
+    }
+   },
+   "part1": [
+    {
+     "topic": "Your studies or job",
+     "intro": {
+      "id": "p1-work-intro",
+      "text": "Let's start by talking about your work or your studies.",
+      "audio": {
+       "file": "exam/speaking/d9f1c03db4f8ecec0a69484abcc196aa0b9b599fe5af4dc28340b4574520125e.mp3",
+       "sha256": "d9f1c03db4f8ecec0a69484abcc196aa0b9b599fe5af4dc28340b4574520125e",
+       "bytes": 44108,
+       "durationMs": 3600
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-work-1",
+       "text": "Do you work, or are you a student at the moment?",
+       "audio": {
+        "file": "exam/speaking/d22690f01ccca435cba07b5edce47fe07b3c9e144008eb3b92d772ebac765f66.mp3",
+        "sha256": "d22690f01ccca435cba07b5edce47fe07b3c9e144008eb3b92d772ebac765f66",
+        "bytes": 41228,
+        "durationMs": 3360
+       }
+      },
+      {
+       "id": "p1-work-2",
+       "text": "What do you like most about your job or your course?",
+       "audio": {
+        "file": "exam/speaking/fe3e17d902173979b11d1b4eeb1f7a980169a16d4f4fcdd866991e36fb6b0321.mp3",
+        "sha256": "fe3e17d902173979b11d1b4eeb1f7a980169a16d4f4fcdd866991e36fb6b0321",
+        "bytes": 42380,
+        "durationMs": 3440
+       }
+      },
+      {
+       "id": "p1-work-3",
+       "text": "How do you usually get ready for a busy day of work or study?",
+       "audio": {
+        "file": "exam/speaking/2e7e5d850d9ba6f676650ff137e0e10a998c560255f82edf4864846c62e08839.mp3",
+        "sha256": "2e7e5d850d9ba6f676650ff137e0e10a998c560255f82edf4864846c62e08839",
+        "bytes": 48140,
+        "durationMs": 3920
+       }
+      },
+      {
+       "id": "p1-work-4",
+       "text": "Is there anything you would like to change about your work or studies?",
+       "audio": {
+        "file": "exam/speaking/12e6e4eaf79d7974035738103ca7d11d35384eb6401999efce8bfdc75c95e207.mp3",
+        "sha256": "12e6e4eaf79d7974035738103ca7d11d35384eb6401999efce8bfdc75c95e207",
+        "bytes": 46988,
+        "durationMs": 3840
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Food",
+     "intro": {
+      "id": "p1-food-intro",
+      "text": "Let's talk about food.",
+      "audio": {
+       "file": "exam/speaking/9fa713a59117394810c84c7cfcfd3f047e5f5ca74d5aee6bcaad435dd17925cb.mp3",
+       "sha256": "9fa713a59117394810c84c7cfcfd3f047e5f5ca74d5aee6bcaad435dd17925cb",
+       "bytes": 20204,
+       "durationMs": 1600
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-food-1",
+       "text": "What kind of food do you enjoy eating most?",
+       "audio": {
+        "file": "exam/speaking/7946a1c36cc6579234bfa977d49e0c5893764d11aca272da790b2c95781d9ad8.mp3",
+        "sha256": "7946a1c36cc6579234bfa977d49e0c5893764d11aca272da790b2c95781d9ad8",
+        "bytes": 35468,
+        "durationMs": 2880
+       }
+      },
+      {
+       "id": "p1-food-2",
+       "text": "Do you usually eat at home or somewhere else?",
+       "audio": {
+        "file": "exam/speaking/fd0ebdef2874b774b96ab9d7a0438c53bde917c7a57155fc8aba92b35f062f82.mp3",
+        "sha256": "fd0ebdef2874b774b96ab9d7a0438c53bde917c7a57155fc8aba92b35f062f82",
+        "bytes": 41228,
+        "durationMs": 3360
+       }
+      },
+      {
+       "id": "p1-food-3",
+       "text": "Is there any food you didn't like as a child but enjoy now?",
+       "audio": {
+        "file": "exam/speaking/1d2fb87757301d085e6f92e022a99f72a1056be7774bec5366f86a334dabf587.mp3",
+        "sha256": "1d2fb87757301d085e6f92e022a99f72a1056be7774bec5366f86a334dabf587",
+        "bytes": 46988,
+        "durationMs": 3840
+       }
+      },
+      {
+       "id": "p1-food-4",
+       "text": "What new dish would you like to learn how to cook, and why?",
+       "audio": {
+        "file": "exam/speaking/c2fc0306888a0b50920f903c40905aeee98a5111bbbaeed158be2ffdc0c0f40b.mp3",
+        "sha256": "c2fc0306888a0b50920f903c40905aeee98a5111bbbaeed158be2ffdc0c0f40b",
+        "bytes": 43244,
+        "durationMs": 3520
+       }
+      }
+     ]
+    },
+    {
+     "topic": "Mobile phones",
+     "intro": {
+      "id": "p1-phone-intro",
+      "text": "Now let's talk about mobile phones.",
+      "audio": {
+       "file": "exam/speaking/c4b0527fdce1547d574d9299170bd1da546e6285eb30c54034cefdb9e4017c90.mp3",
+       "sha256": "c4b0527fdce1547d574d9299170bd1da546e6285eb30c54034cefdb9e4017c90",
+       "bytes": 29708,
+       "durationMs": 2400
+      }
+     },
+     "questions": [
+      {
+       "id": "p1-phone-1",
+       "text": "How often do you use your mobile phone during the day?",
+       "audio": {
+        "file": "exam/speaking/cdb4d367f1af3eb3eb2409b2544a6535d8122ca35db22edc8619af275ad2ada6.mp3",
+        "sha256": "cdb4d367f1af3eb3eb2409b2544a6535d8122ca35db22edc8619af275ad2ada6",
+        "bytes": 38348,
+        "durationMs": 3120
+       }
+      },
+      {
+       "id": "p1-phone-2",
+       "text": "What do you mostly use your phone for?",
+       "audio": {
+        "file": "exam/speaking/94b871b4b99a058316484c6b20ab31a79bce85459b523262e44e0ef3fffa7e66.mp3",
+        "sha256": "94b871b4b99a058316484c6b20ab31a79bce85459b523262e44e0ef3fffa7e66",
+        "bytes": 28844,
+        "durationMs": 2320
+       }
+      },
+      {
+       "id": "p1-phone-3",
+       "text": "Have you ever tried to spend a whole day without your phone?",
+       "audio": {
+        "file": "exam/speaking/22123b2c1b697addb9c34e2747f6eaa63b46c87634ee76d04678a392eae28839.mp3",
+        "sha256": "22123b2c1b697addb9c34e2747f6eaa63b46c87634ee76d04678a392eae28839",
+        "bytes": 40364,
+        "durationMs": 3280
+       }
+      },
+      {
+       "id": "p1-phone-4",
+       "text": "Do you think you will use your phone differently in the future?",
+       "audio": {
+        "file": "exam/speaking/0b9a9f0145b3888f0c714be83b30df9654e4e6394ab64c32ab7388d422a00723.mp3",
+        "sha256": "0b9a9f0145b3888f0c714be83b30df9654e4e6394ab64c32ab7388d422a00723",
+        "bytes": 39500,
+        "durationMs": 3200
+       }
+      }
+     ]
+    }
+   ],
+   "part2": {
+    "topic": "Describe a piece of good advice that someone gave you.",
+    "points": [
+     "who gave you the advice",
+     "when and where you received it",
+     "what the advice was",
+     "and explain why you think it was good advice"
+    ],
+    "followUps": [
+     {
+      "id": "p2-follow-1",
+      "text": "Have you ever passed this advice on to anyone else?",
+      "audio": {
+       "file": "exam/speaking/2686530abb8a0ae9c7c68eabc981efd441ca9ff86856b67f3cc7531ca59f56fb.mp3",
+       "sha256": "2686530abb8a0ae9c7c68eabc981efd441ca9ff86856b67f3cc7531ca59f56fb",
+       "bytes": 38348,
+       "durationMs": 3120
+      }
+     },
+     {
+      "id": "p2-follow-2",
+      "text": "Do you usually ask other people for advice?",
+      "audio": {
+       "file": "exam/speaking/74ddf66a034a8c3e12ce8538f32e4d60acc955483e0f12f29a3d49af70a27236.mp3",
+       "sha256": "74ddf66a034a8c3e12ce8538f32e4d60acc955483e0f12f29a3d49af70a27236",
+       "bytes": 36620,
+       "durationMs": 2960
+      }
+     }
+    ]
+   },
+   "part3": {
+    "theme": "Advice and making decisions",
+    "intro": {
+     "id": "p3-intro",
+     "text": "We've talked about some good advice you received. Now let's discuss advice and making decisions more generally.",
+     "audio": {
+      "file": "exam/speaking/d09419b0c6641079bcd759a752f7c5d0831e26102abef23e0d6677babf0f41fc.mp3",
+      "sha256": "d09419b0c6641079bcd759a752f7c5d0831e26102abef23e0d6677babf0f41fc",
+      "bytes": 77804,
+      "durationMs": 6400
+     }
+    },
+    "questions": [
+     {
+      "id": "p3-advice-1",
+      "text": "Who do young people usually go to when they need advice?",
+      "audio": {
+       "file": "exam/speaking/6009e5b19f1cb5919e187beacc9383dbe8ff0a1acf819b03c1a41f8c0c630188.mp3",
+       "sha256": "6009e5b19f1cb5919e187beacc9383dbe8ff0a1acf819b03c1a41f8c0c630188",
+       "bytes": 43244,
+       "durationMs": 3520
+      }
+     },
+     {
+      "id": "p3-advice-2",
+      "text": "How is advice from friends different from advice from parents?",
+      "audio": {
+       "file": "exam/speaking/91e3c3e81051adb01fb29a08278550ce366b53554f8d8a41787003b1c7d1f55c.mp3",
+       "sha256": "91e3c3e81051adb01fb29a08278550ce366b53554f8d8a41787003b1c7d1f55c",
+       "bytes": 49004,
+       "durationMs": 4000
+      }
+     },
+     {
+      "id": "p3-advice-3",
+      "text": "Why do some people find it hard to accept advice from others?",
+      "audio": {
+       "file": "exam/speaking/f26a4e967caea26e77f8665a5bdd06e6e7e220b3061e494121dc81452d8e89f6.mp3",
+       "sha256": "f26a4e967caea26e77f8665a5bdd06e6e7e220b3061e494121dc81452d8e89f6",
+       "bytes": 46988,
+       "durationMs": 3840
+      }
+     },
+     {
+      "id": "p3-advice-4",
+      "text": "Is it better to make important decisions quickly or to take plenty of time?",
+      "audio": {
+       "file": "exam/speaking/c39ecaa7cc9ca81dbc2d59f6e99ea90eac6ac82bff7a110d6ad464669295dd70.mp3",
+       "sha256": "c39ecaa7cc9ca81dbc2d59f6e99ea90eac6ac82bff7a110d6ad464669295dd70",
+       "bytes": 59660,
+       "durationMs": 4880
+      }
+     },
+     {
+      "id": "p3-advice-5",
+      "text": "Do you think people today look online for advice more than they ask other people?",
+      "audio": {
+       "file": "exam/speaking/a2223d9ebe19380bd96bbd969d7b2fc1496b3cc390eec414b0ef44286abc42e0.mp3",
+       "sha256": "a2223d9ebe19380bd96bbd969d7b2fc1496b3cc390eec414b0ef44286abc42e0",
+       "bytes": 56780,
+       "durationMs": 4640
+      }
+     },
+     {
+      "id": "p3-advice-6",
+      "text": "How useful is advice from experts compared with advice from people with personal experience?",
+      "audio": {
+       "file": "exam/speaking/1b760dc2c845b6c3809e58ef49fa1849c8857d57f33a3ac7c712bb9f1cfd7703.mp3",
+       "sha256": "1b760dc2c845b6c3809e58ef49fa1849c8857d57f33a3ac7c712bb9f1cfd7703",
+       "bytes": 72044,
+       "durationMs": 5920
+      }
+     },
+     {
+      "id": "p3-advice-7",
+      "text": "Should schools teach young people how to make good decisions?",
+      "audio": {
+       "file": "exam/speaking/efb209e52bc641609582ca94bc6d25aff297b892f12aa90f8363f40137f81266.mp3",
+       "sha256": "efb209e52bc641609582ca94bc6d25aff297b892f12aa90f8363f40137f81266",
+       "bytes": 43244,
+       "durationMs": 3520
+      }
+     },
+     {
+      "id": "p3-advice-8",
+      "text": "How might the way people look for advice change in the future?",
+      "audio": {
+       "file": "exam/speaking/0320ed108fb0b911fae4bdf5f8e3bc732026acdf08d4690c46e8f30ddc6d7c04.mp3",
+       "sha256": "0320ed108fb0b911fae4bdf5f8e3bc732026acdf08d4690c46e8f30ddc6d7c04",
+       "bytes": 46124,
+       "durationMs": 3760
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

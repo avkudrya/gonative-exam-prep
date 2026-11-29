@@ -102,3 +102,19 @@ test('library v1: the pilot s1 and s2 are published, well formed, rotate the exa
   }
   assert.deepEqual(lib.tests.map(t => [t.examiner.accent, t.examiner.gender]), [['british', 'male'], ['australian', 'female']]);
 });
+
+test('library v2: s3-s10 are published and voiced, and with v1 no topic repeats and the examiners rotate', () => {
+  const read = (v: string) => JSON.parse(readFileSync(new URL(`../library/ielts-speaking.${v}.json`, import.meta.url), 'utf8')) as {libraryKey: string; version: string; tests: SpeakingTest[]};
+  const [v1, v2] = [read('v1'), read('v2')];
+  assert.deepEqual([v2.libraryKey, v2.version, v2.tests.map(t => t.key)], ['ielts-speaking', 'v2', ['s3', 's4', 's5', 's6', 's7', 's8', 's9', 's10']]);
+  assert.deepEqual(checkSpeakingLibrary([...v1.tests, ...v2.tests]), []);
+  for (const t of v2.tests) {
+    assert.equal(t.status, 'published');
+    for (const {said} of speakingSaid(t)) {
+      assert.ok(said.audio && /^exam\/speaking\/[0-9a-f]{64}\.mp3$/.test(said.audio.file) && said.audio.file.includes(said.audio.sha256) && said.audio.bytes > 0, `${t.key} ${said.id} voiced`);
+    }
+  }
+  const all = [...v1.tests, ...v2.tests];
+  assert.ok(all.every((t, i) => i === 0 || t.examiner.gender !== all[i - 1].examiner.gender), 'male and female examiners alternate');
+  assert.deepEqual(new Set(all.map(t => t.examiner.accent)), new Set(['british', 'australian', 'new_zealand', 'north_american']));
+});

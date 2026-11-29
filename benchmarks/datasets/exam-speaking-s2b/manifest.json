@@ -1,0 +1,55 @@
+{
+ "id": "exam-speaking-s2b",
+ "purpose": "Check run of prompt exam-speak-2 (Speaking feedback) on the S2 set before the product switches to it: the same 60 items (40 Chirp 3 transcripts with 137 marked mistakes, 20 clean versions), the product's model Haiku 5.5 only. Compared with S2 hk (exam-speak-1): recall 88.3 %, found 121/137, 2 unmatched findings on clean items, 1 level named. Pass: no level named, the Present Perfect with a finished past time found, recall and false alarms not worse. No learner's or owner's data.",
+ "approved": "DRAFT — waiting for the owner's «да» with a cap",
+ "budgetUsd": 0.15,
+ "language": "ru",
+ "promptVersion": "exam-speak-2",
+ "items": {
+  "file": "../exam-speaking-s2/items.json",
+  "sha256": "d86ba514ecd99db14cd2ff7c599bcb4f2835be4553de15f33d14f1d5a6a2322d",
+  "builtFrom": "MultiAdmin SpeakingFeedbackBench::items(exam-speaking-s1b manifest, report-chirp-3.json, clean ids)",
+  "clean": [
+   "a01",
+   "a03",
+   "a05",
+   "a07",
+   "a09",
+   "a11",
+   "a13",
+   "a15",
+   "a17",
+   "a19",
+   "a21",
+   "b01",
+   "b03",
+   "c01",
+   "c03",
+   "c05",
+   "c07",
+   "c09",
+   "c11",
+   "c13"
+  ]
+ },
+ "cells": [
+  {
+   "key": "hk",
+   "note": "the model that assesses Writing (exam.assess)",
+   "route": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "max_output_tokens": 4000,
+    "timeout": 180
+   }
+  }
+ ],
+ "scoring": {
+  "found": "a finding whose quote, located in the transcript, covers the mistake's words or its gap",
+  "fixOk": "the finding's correction contains the correct words",
+  "invented": "findings that match no mistake (learner items) and every grammar finding on clean items, reviewed by hand",
+  "notCounted": "mistakes the transcript lost (S1b verdict not kept) or the voice said correctly"
+ },
+ "sends": "Per call: the system prompt (SpeakingFeedbackPrompts exam-speak-2), the part, the question and the transcript. One call per item and cell, no retry."
+}

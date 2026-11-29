@@ -1,0 +1,173 @@
+{
+  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s6.json and REPORT.md say.",
+  "test": {
+    "key": "s6",
+    "status": "draft",
+    "title": "Speaking practice test 6",
+    "examiner": {
+      "provider": "elevenlabs",
+      "voice": "A3TiUH9xcSptIzvOUBnB",
+      "accent": "new_zealand",
+      "gender": "female"
+    },
+    "frames": {
+      "opening": {
+        "id": "open",
+        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
+      },
+      "cardIntro": {
+        "id": "card-intro",
+        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
+      },
+      "cardStart": {
+        "id": "card-start",
+        "text": "Your minute is over. Please start talking now."
+      },
+      "cardStop": {
+        "id": "card-stop",
+        "text": "Thank you very much."
+      },
+      "closing": {
+        "id": "close",
+        "text": "Thank you. That is the end of the practice test."
+      }
+    },
+    "part1": [
+      {
+        "topic": "Your free time",
+        "intro": {
+          "id": "p1-free-intro",
+          "text": "Let's start with your free time."
+        },
+        "questions": [
+          {
+            "id": "p1-free-1",
+            "text": "What do you usually do in your free time?"
+          },
+          {
+            "id": "p1-free-2",
+            "text": "Do you have more free time now than you did a few years ago?"
+          },
+          {
+            "id": "p1-free-3",
+            "text": "Do you prefer to spend your free time alone or with other people?"
+          },
+          {
+            "id": "p1-free-4",
+            "text": "Is there a new activity you would like to try in your free time?"
+          }
+        ]
+      },
+      {
+        "topic": "Gifts",
+        "intro": {
+          "id": "p1-gifts-intro",
+          "text": "Now let's talk about gifts."
+        },
+        "questions": [
+          {
+            "id": "p1-gifts-1",
+            "text": "Do you enjoy giving gifts to other people?"
+          },
+          {
+            "id": "p1-gifts-2",
+            "text": "What was the last gift you bought for someone?"
+          },
+          {
+            "id": "p1-gifts-3",
+            "text": "Is it easy for you to choose gifts for your friends?"
+          },
+          {
+            "id": "p1-gifts-4",
+            "text": "Would you rather receive a useful gift or a fun gift?"
+          }
+        ]
+      },
+      {
+        "topic": "Walking",
+        "intro": {
+          "id": "p1-walking-intro",
+          "text": "Let's move on to talk about walking."
+        },
+        "questions": [
+          {
+            "id": "p1-walking-1",
+            "text": "How often do you go for a walk?"
+          },
+          {
+            "id": "p1-walking-2",
+            "text": "Where do you like to walk near your home?"
+          },
+          {
+            "id": "p1-walking-3",
+            "text": "Did you walk more or less when you were a child?"
+          },
+          {
+            "id": "p1-walking-4",
+            "text": "Would you like to walk more in the future?"
+          }
+        ]
+      }
+    ],
+    "part2": {
+      "topic": "Describe a celebration or festival that you really enjoyed.",
+      "points": [
+        "what the celebration or festival was",
+        "when and where it took place",
+        "who you celebrated it with",
+        "and explain why you enjoyed it so much"
+      ],
+      "followUps": [
+        {
+          "id": "p2-follow-1",
+          "text": "Do you still take part in this celebration now?"
+        },
+        {
+          "id": "p2-follow-2",
+          "text": "Would you like to celebrate it in the same way again?"
+        }
+      ]
+    },
+    "part3": {
+      "theme": "Celebrations and traditions",
+      "intro": {
+        "id": "p3-intro",
+        "text": "We've talked about a celebration you enjoyed. Now let's discuss celebrations and traditions more generally."
+      },
+      "questions": [
+        {
+          "id": "p3-celebrate-1",
+          "text": "What kinds of celebrations are most popular in your country?"
+        },
+        {
+          "id": "p3-celebrate-2",
+          "text": "How are family celebrations different from large public festivals?"
+        },
+        {
+          "id": "p3-celebrate-3",
+          "text": "Do young people and older people enjoy celebrations in the same way?"
+        },
+        {
+          "id": "p3-celebrate-4",
+          "text": "How have the ways people celebrate changed over the last few decades?"
+        },
+        {
+          "id": "p3-celebrate-5",
+          "text": "Why do you think some traditions slowly disappear over time?"
+        },
+        {
+          "id": "p3-celebrate-6",
+          "text": "Is it important for children to learn about traditional celebrations?"
+        },
+        {
+          "id": "p3-celebrate-7",
+          "text": "Do you think shops and businesses have too much influence on celebrations today?"
+        },
+        {
+          "id": "p3-celebrate-8",
+          "text": "How might festivals and celebrations change in the future?"
+        }
+      ]
+    }
+  }
+}

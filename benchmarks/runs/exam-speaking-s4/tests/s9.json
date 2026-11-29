@@ -1,0 +1,173 @@
+{
+  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s9.json and REPORT.md say.",
+  "test": {
+    "key": "s9",
+    "status": "draft",
+    "title": "Speaking practice test 9",
+    "examiner": {
+      "provider": "elevenlabs",
+      "voice": "HF0hjxElqeS2vwmlzj6g",
+      "accent": "british",
+      "gender": "male"
+    },
+    "frames": {
+      "opening": {
+        "id": "open",
+        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
+      },
+      "cardIntro": {
+        "id": "card-intro",
+        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
+      },
+      "cardStart": {
+        "id": "card-start",
+        "text": "Your minute is over. Please start talking now."
+      },
+      "cardStop": {
+        "id": "card-stop",
+        "text": "Thank you very much."
+      },
+      "closing": {
+        "id": "close",
+        "text": "Thank you. That is the end of the practice test."
+      }
+    },
+    "part1": [
+      {
+        "topic": "Your home",
+        "intro": {
+          "id": "p1-home-intro",
+          "text": "Let's start with your home."
+        },
+        "questions": [
+          {
+            "id": "p1-home-1",
+            "text": "Do you live in a house or a flat?"
+          },
+          {
+            "id": "p1-home-2",
+            "text": "Which room in your home do you like the most?"
+          },
+          {
+            "id": "p1-home-3",
+            "text": "What would you like to change about your home?"
+          },
+          {
+            "id": "p1-home-4",
+            "text": "Would you like to live in the same home for many years?"
+          }
+        ]
+      },
+      {
+        "topic": "Public transport",
+        "intro": {
+          "id": "p1-transport-intro",
+          "text": "Now let's talk about public transport."
+        },
+        "questions": [
+          {
+            "id": "p1-transport-1",
+            "text": "How often do you use public transport?"
+          },
+          {
+            "id": "p1-transport-2",
+            "text": "What kind of public transport do you use most?"
+          },
+          {
+            "id": "p1-transport-3",
+            "text": "Is public transport easy to use where you live?"
+          },
+          {
+            "id": "p1-transport-4",
+            "text": "What could make public transport more pleasant for passengers?"
+          }
+        ]
+      },
+      {
+        "topic": "Hobbies",
+        "intro": {
+          "id": "p1-hobbies-intro",
+          "text": "Let's move on to talk about hobbies."
+        },
+        "questions": [
+          {
+            "id": "p1-hobbies-1",
+            "text": "What do you like to do in your free time?"
+          },
+          {
+            "id": "p1-hobbies-2",
+            "text": "Did you have a different hobby when you were a child?"
+          },
+          {
+            "id": "p1-hobbies-3",
+            "text": "Do you prefer hobbies you do alone or with other people?"
+          },
+          {
+            "id": "p1-hobbies-4",
+            "text": "Is there a new hobby you would like to try in the future?"
+          }
+        ]
+      }
+    ],
+    "part2": {
+      "topic": "Describe an old object that you have kept for a long time.",
+      "points": [
+        "what the object is",
+        "how you got it",
+        "where you keep it now",
+        "and explain why you have kept it for so long"
+      ],
+      "followUps": [
+        {
+          "id": "p2-follow-1",
+          "text": "Do other people in your family like to keep old things too?"
+        },
+        {
+          "id": "p2-follow-2",
+          "text": "Would you ever give this object to someone else?"
+        }
+      ]
+    },
+    "part3": {
+      "theme": "Possessions and buying new things",
+      "intro": {
+        "id": "p3-intro",
+        "text": "We've talked about an old object you have kept. Now let's discuss possessions and buying new things more generally."
+      },
+      "questions": [
+        {
+          "id": "p3-possessions-1",
+          "text": "What kinds of things do people usually keep for a long time?"
+        },
+        {
+          "id": "p3-possessions-2",
+          "text": "How are the things young people own different from the things older people own?"
+        },
+        {
+          "id": "p3-possessions-3",
+          "text": "Why do some people find it hard to throw things away?"
+        },
+        {
+          "id": "p3-possessions-4",
+          "text": "Why do many people buy new things even when their old ones still work?"
+        },
+        {
+          "id": "p3-possessions-5",
+          "text": "Do you think people today own more things than people did in the past?"
+        },
+        {
+          "id": "p3-possessions-6",
+          "text": "Is it better to repair old things or to replace them with new ones?"
+        },
+        {
+          "id": "p3-possessions-7",
+          "text": "How much do you think advertising affects what people choose to buy?"
+        },
+        {
+          "id": "p3-possessions-8",
+          "text": "Do you think people will own fewer things in the future?"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s7.json and REPORT.md say.",
+  "test": {
+    "key": "s7",
+    "status": "draft",
+    "title": "Speaking practice test 7",
+    "examiner": {
+      "provider": "xai",
+      "voice": "sal",
+      "accent": "north_american",
+      "gender": "male"
+    },
+    "frames": {
+      "opening": {
+        "id": "open",
+        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
+      },
+      "cardIntro": {
+        "id": "card-intro",
+        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
+      },
+      "cardStart": {
+        "id": "card-start",
+        "text": "Your minute is over. Please start talking now."
+      },
+      "cardStop": {
+        "id": "card-stop",
+        "text": "Thank you very much."
+      },
+      "closing": {
+        "id": "close",
+        "text": "Thank you. That is the end of the practice test."
+      }
+    },
+    "part1": [
+      {
+        "topic": "Work or studies",
+        "intro": {
+          "id": "p1-work-intro",
+          "text": "Let's start with your work or your studies."
+        },
+        "questions": [
+          {
+            "id": "p1-work-1",
+            "text": "Do you work, or are you a student?"
+          },
+          {
+            "id": "p1-work-2",
+            "text": "What do you enjoy most about your work or studies?"
+          },
+          {
+            "id": "p1-work-3",
+            "text": "Is there anything you would like to change about your daily routine at work or school?"
+          },
+          {
+            "id": "p1-work-4",
+            "text": "Do you think you will continue in the same field in the future?"
+          }
+        ]
+      },
+      {
+        "topic": "Clothes",
+        "intro": {
+          "id": "p1-clothes-intro",
+          "text": "Now let's talk about clothes."
+        },
+        "questions": [
+          {
+            "id": "p1-clothes-1",
+            "text": "What kind of clothes do you usually wear?"
+          },
+          {
+            "id": "p1-clothes-2",
+            "text": "Do you dress differently for work and for your free time?"
+          },
+          {
+            "id": "p1-clothes-3",
+            "text": "Is there a piece of clothing you have kept for a long time?"
+          },
+          {
+            "id": "p1-clothes-4",
+            "text": "Do you think it is important to follow fashion?"
+          }
+        ]
+      },
+      {
+        "topic": "Plants and flowers",
+        "intro": {
+          "id": "p1-plants-intro",
+          "text": "Let's move on to plants and flowers."
+        },
+        "questions": [
+          {
+            "id": "p1-plants-1",
+            "text": "Do you have any plants in your home?"
+          },
+          {
+            "id": "p1-plants-2",
+            "text": "Did you grow any plants when you were a child?"
+          },
+          {
+            "id": "p1-plants-3",
+            "text": "Do people in your country often give flowers as a gift?"
+          },
+          {
+            "id": "p1-plants-4",
+            "text": "Would you like to have a garden of your own in the future?"
+          }
+        ]
+      }
+    ],
+    "part2": {
+      "topic": "Describe a person you admire.",
+      "points": [
+        "who this person is",
+        "how you know or learned about this person",
+        "what this person has done",
+        "and explain why you admire this person"
+      ],
+      "followUps": [
+        {
+          "id": "p2-follow-1",
+          "text": "Do you often talk to other people about why you admire this person?"
+        },
+        {
+          "id": "p2-follow-2",
+          "text": "Do other people you know admire this person too?"
+        }
+      ]
+    },
+    "part3": {
+      "theme": "Role models and influence",
+      "intro": {
+        "id": "p3-intro",
+        "text": "We've talked about a person you admire. Now let's discuss role models more generally."
+      },
+      "questions": [
+        {
+          "id": "p3-role-1",
+          "text": "Who do children usually look up to when they are young?"
+        },
+        {
+          "id": "p3-role-2",
+          "text": "How are the role models of young people today different from those in the past?"
+        },
+        {
+          "id": "p3-role-3",
+          "text": "Why do some people admire celebrities more than people in their own community?"
+        },
+        {
+          "id": "p3-role-4",
+          "text": "How much influence do teachers have on the way young people think?"
+        },
+        {
+          "id": "p3-role-5",
+          "text": "Do you think famous people have a duty to behave well in public?"
+        },
+        {
+          "id": "p3-role-6",
+          "text": "Is it better to have a role model you know personally or a famous one?"
+        },
+        {
+          "id": "p3-role-7",
+          "text": "What could be done to help young people find positive role models?"
+        },
+        {
+          "id": "p3-role-8",
+          "text": "How do you think social media will change who people admire in the future?"
+        }
+      ]
+    }
+  }
+}

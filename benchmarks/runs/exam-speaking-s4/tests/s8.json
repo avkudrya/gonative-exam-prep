@@ -1,0 +1,173 @@
+{
+  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s8.json and REPORT.md say.",
+  "test": {
+    "key": "s8",
+    "status": "draft",
+    "title": "Speaking practice test 8",
+    "examiner": {
+      "provider": "elevenlabs",
+      "voice": "w9rPM8AIZle60Nbpw7nl",
+      "accent": "australian",
+      "gender": "female"
+    },
+    "frames": {
+      "opening": {
+        "id": "open",
+        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
+      },
+      "cardIntro": {
+        "id": "card-intro",
+        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
+      },
+      "cardStart": {
+        "id": "card-start",
+        "text": "Your minute is over. Please start talking now."
+      },
+      "cardStop": {
+        "id": "card-stop",
+        "text": "Thank you very much."
+      },
+      "closing": {
+        "id": "close",
+        "text": "Thank you. That is the end of the practice test."
+      }
+    },
+    "part1": [
+      {
+        "topic": "Your neighbourhood",
+        "intro": {
+          "id": "p1-neighbourhood-intro",
+          "text": "Let's start with the area where you live."
+        },
+        "questions": [
+          {
+            "id": "p1-neighbourhood-1",
+            "text": "What kind of neighbourhood do you live in?"
+          },
+          {
+            "id": "p1-neighbourhood-2",
+            "text": "How long have you lived there?"
+          },
+          {
+            "id": "p1-neighbourhood-3",
+            "text": "What do you like most about your neighbourhood?"
+          },
+          {
+            "id": "p1-neighbourhood-4",
+            "text": "How would you like your neighbourhood to change in the future?"
+          }
+        ]
+      },
+      {
+        "topic": "Social media",
+        "intro": {
+          "id": "p1-social-intro",
+          "text": "Now let's talk about social media."
+        },
+        "questions": [
+          {
+            "id": "p1-social-1",
+            "text": "Which social media apps do you use most often?"
+          },
+          {
+            "id": "p1-social-2",
+            "text": "How much time do you spend on social media each day?"
+          },
+          {
+            "id": "p1-social-3",
+            "text": "What kind of things do you usually post or share online?"
+          },
+          {
+            "id": "p1-social-4",
+            "text": "Do you think you use social media more or less than you did a few years ago?"
+          }
+        ]
+      },
+      {
+        "topic": "Animals",
+        "intro": {
+          "id": "p1-animals-intro",
+          "text": "Let's move on to talk about animals."
+        },
+        "questions": [
+          {
+            "id": "p1-animals-1",
+            "text": "Do you have a pet at the moment?"
+          },
+          {
+            "id": "p1-animals-2",
+            "text": "Which animal do you like the most?"
+          },
+          {
+            "id": "p1-animals-3",
+            "text": "Are there many wild animals in the area where you live?"
+          },
+          {
+            "id": "p1-animals-4",
+            "text": "Did you have any pets when you were a child?"
+          }
+        ]
+      }
+    ],
+    "part2": {
+      "topic": "Describe a goal you worked hard to achieve.",
+      "points": [
+        "what the goal was",
+        "why it was important to you",
+        "what you did to achieve it",
+        "and explain how you felt when you achieved it"
+      ],
+      "followUps": [
+        {
+          "id": "p2-follow-1",
+          "text": "Did anyone help you reach this goal?"
+        },
+        {
+          "id": "p2-follow-2",
+          "text": "Is there another goal you are working towards now?"
+        }
+      ]
+    },
+    "part3": {
+      "theme": "Ambition and success",
+      "intro": {
+        "id": "p3-intro",
+        "text": "We've talked about a goal you worked hard to achieve. Now let's discuss ambition and success more generally."
+      },
+      "questions": [
+        {
+          "id": "p3-ambition-1",
+          "text": "What kinds of goals do young people in your country usually have?"
+        },
+        {
+          "id": "p3-ambition-2",
+          "text": "How are the goals of young people different from those of older people?"
+        },
+        {
+          "id": "p3-ambition-3",
+          "text": "Why are some people more ambitious than others?"
+        },
+        {
+          "id": "p3-ambition-4",
+          "text": "Is it better to set small goals or big goals in life?"
+        },
+        {
+          "id": "p3-ambition-5",
+          "text": "Do you think parents should push their children to be successful?"
+        },
+        {
+          "id": "p3-ambition-6",
+          "text": "Do you think success is mostly about having a well-paid job?"
+        },
+        {
+          "id": "p3-ambition-7",
+          "text": "What could schools do to help students set and reach their goals?"
+        },
+        {
+          "id": "p3-ambition-8",
+          "text": "How might people's idea of success change in the future?"
+        }
+      ]
+    }
+  }
+}

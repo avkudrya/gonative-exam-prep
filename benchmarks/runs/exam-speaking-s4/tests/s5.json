@@ -1,0 +1,169 @@
+{
+  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s5.json and REPORT.md say.",
+  "test": {
+    "key": "s5",
+    "status": "draft",
+    "title": "Speaking practice test 5",
+    "examiner": {
+      "provider": "elevenlabs",
+      "voice": "WLKp2jV6nrS8aMkPPDRO",
+      "accent": "australian",
+      "gender": "male"
+    },
+    "frames": {
+      "opening": {
+        "id": "open",
+        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
+      },
+      "cardIntro": {
+        "id": "card-intro",
+        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
+      },
+      "cardStart": {
+        "id": "card-start",
+        "text": "Your minute is over. Please start talking now."
+      },
+      "cardStop": {
+        "id": "card-stop",
+        "text": "Thank you very much."
+      },
+      "closing": {
+        "id": "close",
+        "text": "Thank you. That is the end of the practice test."
+      }
+    },
+    "part1": [
+      {
+        "topic": "Where you live",
+        "intro": {
+          "id": "p1-home-intro",
+          "text": "Let's start with where you live."
+        },
+        "questions": [
+          {
+            "id": "p1-home-1",
+            "text": "Do you live in a house or a flat?"
+          },
+          {
+            "id": "p1-home-2",
+            "text": "Who do you live with at the moment?"
+          },
+          {
+            "id": "p1-home-3",
+            "text": "What do you like most about the area where you live?"
+          },
+          {
+            "id": "p1-home-4",
+            "text": "Is there anything you would change about your home if you could?"
+          }
+        ]
+      },
+      {
+        "topic": "Colours",
+        "intro": {
+          "id": "p1-colours-intro",
+          "text": "Now let's talk about colours."
+        },
+        "questions": [
+          {
+            "id": "p1-colours-1",
+            "text": "What is your favourite colour?"
+          },
+          {
+            "id": "p1-colours-2",
+            "text": "Are there any colours you never like to wear?"
+          },
+          {
+            "id": "p1-colours-3",
+            "text": "What colours would you choose for the walls of your bedroom?"
+          },
+          {
+            "id": "p1-colours-4",
+            "text": "Do colours ever change the way you feel?"
+          }
+        ]
+      },
+      {
+        "topic": "Sleep",
+        "intro": {
+          "id": "p1-sleep-intro",
+          "text": "Let's move on to talk about sleep."
+        },
+        "questions": [
+          {
+            "id": "p1-sleep-1",
+            "text": "What time do you usually go to bed?"
+          },
+          {
+            "id": "p1-sleep-2",
+            "text": "Do you find it easy to fall asleep at night?"
+          },
+          {
+            "id": "p1-sleep-3",
+            "text": "Do you ever have a short sleep during the day?"
+          },
+          {
+            "id": "p1-sleep-4",
+            "text": "Has the way you sleep changed since you were a child?"
+          }
+        ]
+      }
+    ],
+    "part2": {
+      "topic": "Describe a piece of technology that you find useful.",
+      "points": [
+        "what it is",
+        "when you got it",
+        "how often you use it and what you use it for",
+        "and explain why you find it so useful"
+      ],
+      "followUps": [
+        {
+          "id": "p2-follow-1",
+          "text": "Do your friends or family use the same kind of technology?"
+        },
+        {
+          "id": "p2-follow-2",
+          "text": "Is there another piece of technology you would like to own?"
+        }
+      ]
+    },
+    "part3": {
+      "theme": "Technology in everyday life",
+      "intro": {
+        "id": "p3-intro",
+        "text": "We've talked about a piece of technology you find useful. Now let's discuss technology in everyday life more generally."
+      },
+      "questions": [
+        {
+          "id": "p3-tech-1",
+          "text": "What kinds of technology do most people use every day in your country?"
+        },
+        {
+          "id": "p3-tech-2",
+          "text": "How is the way older people use technology different from the way younger people use it?"
+        },
+        {
+          "id": "p3-tech-3",
+          "text": "In what ways has technology changed how people communicate with each other?"
+        },
+        {
+          "id": "p3-tech-4",
+          "text": "Do you think people rely too much on technology in their daily lives?"
+        },
+        {
+          "id": "p3-tech-5",
+          "text": "Should parents limit the time their children spend using screens?"
+        },
+        {
+          "id": "p3-tech-6",
+          "text": "How might technology change the way people do housework in the future?"
+        },
+        {
+          "id": "p3-tech-7",
+          "text": "What could people do to keep a healthy balance between technology and other activities?"
+        }
+      ]
+    }
+  }
+}

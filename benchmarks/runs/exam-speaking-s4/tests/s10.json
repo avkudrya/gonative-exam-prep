@@ -1,0 +1,173 @@
+{
+  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s10.json and REPORT.md say.",
+  "test": {
+    "key": "s10",
+    "status": "draft",
+    "title": "Speaking practice test 10",
+    "examiner": {
+      "provider": "elevenlabs",
+      "voice": "7ceZgj78jCCeAW93ItNk",
+      "accent": "new_zealand",
+      "gender": "female"
+    },
+    "frames": {
+      "opening": {
+        "id": "open",
+        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
+      },
+      "cardIntro": {
+        "id": "card-intro",
+        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
+      },
+      "cardStart": {
+        "id": "card-start",
+        "text": "Your minute is over. Please start talking now."
+      },
+      "cardStop": {
+        "id": "card-stop",
+        "text": "Thank you very much."
+      },
+      "closing": {
+        "id": "close",
+        "text": "Thank you. That is the end of the practice test."
+      }
+    },
+    "part1": [
+      {
+        "topic": "Your studies or job",
+        "intro": {
+          "id": "p1-work-intro",
+          "text": "Let's start by talking about your work or your studies."
+        },
+        "questions": [
+          {
+            "id": "p1-work-1",
+            "text": "Do you work, or are you a student at the moment?"
+          },
+          {
+            "id": "p1-work-2",
+            "text": "What do you like most about your job or your course?"
+          },
+          {
+            "id": "p1-work-3",
+            "text": "How do you usually get ready for a busy day of work or study?"
+          },
+          {
+            "id": "p1-work-4",
+            "text": "Is there anything you would like to change about your work or studies?"
+          }
+        ]
+      },
+      {
+        "topic": "Food",
+        "intro": {
+          "id": "p1-food-intro",
+          "text": "Let's talk about food."
+        },
+        "questions": [
+          {
+            "id": "p1-food-1",
+            "text": "What kind of food do you enjoy eating most?"
+          },
+          {
+            "id": "p1-food-2",
+            "text": "Do you usually eat at home or somewhere else?"
+          },
+          {
+            "id": "p1-food-3",
+            "text": "Is there any food you didn't like as a child but enjoy now?"
+          },
+          {
+            "id": "p1-food-4",
+            "text": "What new dish would you like to learn how to cook, and why?"
+          }
+        ]
+      },
+      {
+        "topic": "Mobile phones",
+        "intro": {
+          "id": "p1-phone-intro",
+          "text": "Now let's talk about mobile phones."
+        },
+        "questions": [
+          {
+            "id": "p1-phone-1",
+            "text": "How often do you use your mobile phone during the day?"
+          },
+          {
+            "id": "p1-phone-2",
+            "text": "What do you mostly use your phone for?"
+          },
+          {
+            "id": "p1-phone-3",
+            "text": "Have you ever tried to spend a whole day without your phone?"
+          },
+          {
+            "id": "p1-phone-4",
+            "text": "Do you think you will use your phone differently in the future?"
+          }
+        ]
+      }
+    ],
+    "part2": {
+      "topic": "Describe a piece of good advice that someone gave you.",
+      "points": [
+        "who gave you the advice",
+        "when and where you received it",
+        "what the advice was",
+        "and explain why you think it was good advice"
+      ],
+      "followUps": [
+        {
+          "id": "p2-follow-1",
+          "text": "Have you ever passed this advice on to anyone else?"
+        },
+        {
+          "id": "p2-follow-2",
+          "text": "Do you usually ask other people for advice?"
+        }
+      ]
+    },
+    "part3": {
+      "theme": "Advice and making decisions",
+      "intro": {
+        "id": "p3-intro",
+        "text": "We've talked about some good advice you received. Now let's discuss advice and making decisions more generally."
+      },
+      "questions": [
+        {
+          "id": "p3-advice-1",
+          "text": "Who do young people usually go to when they need advice?"
+        },
+        {
+          "id": "p3-advice-2",
+          "text": "How is advice from friends different from advice from parents?"
+        },
+        {
+          "id": "p3-advice-3",
+          "text": "Why do some people find it hard to accept advice from others?"
+        },
+        {
+          "id": "p3-advice-4",
+          "text": "Is it better to make important decisions quickly or to take plenty of time?"
+        },
+        {
+          "id": "p3-advice-5",
+          "text": "Do you think people today look online for advice more than they ask other people?"
+        },
+        {
+          "id": "p3-advice-6",
+          "text": "How useful is advice from experts compared with advice from people with personal experience?"
+        },
+        {
+          "id": "p3-advice-7",
+          "text": "Should schools teach young people how to make good decisions?"
+        },
+        {
+          "id": "p3-advice-8",
+          "text": "How might the way people look for advice change in the future?"
+        }
+      ]
+    }
+  }
+}

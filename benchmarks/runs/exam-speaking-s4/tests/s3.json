@@ -1,0 +1,173 @@
+{
+  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s3.json and REPORT.md say.",
+  "test": {
+    "key": "s3",
+    "status": "draft",
+    "title": "Speaking practice test 3",
+    "examiner": {
+      "provider": "elevenlabs",
+      "voice": "1HGaTm3UFxAyxae5H0GU",
+      "accent": "new_zealand",
+      "gender": "male"
+    },
+    "frames": {
+      "opening": {
+        "id": "open",
+        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
+      },
+      "cardIntro": {
+        "id": "card-intro",
+        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
+      },
+      "cardStart": {
+        "id": "card-start",
+        "text": "Your minute is over. Please start talking now."
+      },
+      "cardStop": {
+        "id": "card-stop",
+        "text": "Thank you very much."
+      },
+      "closing": {
+        "id": "close",
+        "text": "Thank you. That is the end of the practice test."
+      }
+    },
+    "part1": [
+      {
+        "topic": "Work or studies",
+        "intro": {
+          "id": "p1-work-intro",
+          "text": "Let's start by talking about your work or your studies."
+        },
+        "questions": [
+          {
+            "id": "p1-work-1",
+            "text": "Do you work, or are you a student at the moment?"
+          },
+          {
+            "id": "p1-work-2",
+            "text": "What do you enjoy most about your work or your studies?"
+          },
+          {
+            "id": "p1-work-3",
+            "text": "Is there anything you find difficult about it?"
+          },
+          {
+            "id": "p1-work-4",
+            "text": "What would you like to do in the future, and why?"
+          }
+        ]
+      },
+      {
+        "topic": "Reading",
+        "intro": {
+          "id": "p1-reading-intro",
+          "text": "Now let's talk about reading."
+        },
+        "questions": [
+          {
+            "id": "p1-reading-1",
+            "text": "How often do you read for pleasure?"
+          },
+          {
+            "id": "p1-reading-2",
+            "text": "Do you prefer reading paper books or reading on a screen?"
+          },
+          {
+            "id": "p1-reading-3",
+            "text": "Where is your favourite place to read?"
+          },
+          {
+            "id": "p1-reading-4",
+            "text": "Did you read more when you were a child than you do now?"
+          }
+        ]
+      },
+      {
+        "topic": "Neighbours",
+        "intro": {
+          "id": "p1-neighbours-intro",
+          "text": "Let's move on to talk about your neighbours."
+        },
+        "questions": [
+          {
+            "id": "p1-neighbours-1",
+            "text": "Do you know the people who live near you?"
+          },
+          {
+            "id": "p1-neighbours-2",
+            "text": "How often do you talk to your neighbours?"
+          },
+          {
+            "id": "p1-neighbours-3",
+            "text": "Have your neighbours ever helped you with something?"
+          },
+          {
+            "id": "p1-neighbours-4",
+            "text": "What makes someone a good neighbour, in your opinion?"
+          }
+        ]
+      }
+    ],
+    "part2": {
+      "topic": "Describe a book or a film that made you think.",
+      "points": [
+        "what the book or film was",
+        "when and how you came across it",
+        "what it was about",
+        "and explain why it made you think"
+      ],
+      "followUps": [
+        {
+          "id": "p2-follow-1",
+          "text": "Would you recommend it to your friends?"
+        },
+        {
+          "id": "p2-follow-2",
+          "text": "Have you read or watched it more than once?"
+        }
+      ]
+    },
+    "part3": {
+      "theme": "Books, films and stories",
+      "intro": {
+        "id": "p3-intro",
+        "text": "We've talked about a book or film that made you think. Now let's discuss stories more generally."
+      },
+      "questions": [
+        {
+          "id": "p3-stories-1",
+          "text": "What kinds of stories do people in your country enjoy most?"
+        },
+        {
+          "id": "p3-stories-2",
+          "text": "How are the films that young people like different from the films that older people like?"
+        },
+        {
+          "id": "p3-stories-3",
+          "text": "Why do you think many people prefer watching a film to reading the book?"
+        },
+        {
+          "id": "p3-stories-4",
+          "text": "Do you think stories told to children can teach them important lessons?"
+        },
+        {
+          "id": "p3-stories-5",
+          "text": "How has the way people watch films changed in recent years?"
+        },
+        {
+          "id": "p3-stories-6",
+          "text": "Is it better for films to entertain people or to make them think?"
+        },
+        {
+          "id": "p3-stories-7",
+          "text": "Do you think people will still read printed books in the future?"
+        },
+        {
+          "id": "p3-stories-8",
+          "text": "What could schools do to help children enjoy reading more?"
+        }
+      ]
+    }
+  }
+}

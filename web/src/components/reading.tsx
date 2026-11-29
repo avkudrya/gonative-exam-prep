@@ -5,6 +5,7 @@ import {Link, useRouter} from '../i18n/navigation';
 import type {FeedbackLanguage, ReadingAttempt, ReadingGroup, ReadingIndex, ReadingSummary} from '../lib/api/schemas';
 import {bff} from '../lib/bff-client';
 import {DrillButton} from './drill-button';
+import {EssayWords} from './essay-words';
 
 /*
  * P7.4 (docs/phase-7/P7.1-reading-design.md §7): IELTS Reading as on the computer-delivered test — the passage on the left, the
@@ -526,6 +527,7 @@ export function ReadingReview({attempt, language}: {attempt: ReadingAttempt; lan
         </section>)}
       </div>
     </div>
+    <EssayWords uuid={attempt.uuid} base={`reading/attempts/${attempt.uuid}`} source="test"/>
     <p className="hint">{t('disclaimer')}</p>
     <div className="actions">
       {attempt.mode === 'drill' && attempt.question_type && <DrillButton skill="reading" type={attempt.question_type} className="button primary" label={t('drillAgain')}/>}

@@ -6,6 +6,7 @@ import {Link, useRouter} from '../i18n/navigation';
 import type {FeedbackLanguage, ListeningAttempt, ListeningGroup, ListeningIndex, ListeningPart, ListeningSummary, ReadingGroup} from '../lib/api/schemas';
 import {bff} from '../lib/bff-client';
 import {DrillButton} from './drill-button';
+import {EssayWords} from './essay-words';
 import {band, GroupHead, minutes, optionText, Prompt, QuestionInput, readStored, useLocal} from './reading';
 
 /*
@@ -480,6 +481,7 @@ export function ListeningReview({attempt, language}: {attempt: ListeningAttempt;
     </div>
     <p className="hint">{t('synthetic')}</p>
     <p className="hint">{t('disclaimer')}</p>
+    <EssayWords uuid={attempt.uuid} base={`listening/attempts/${attempt.uuid}`} source="test"/>
     <div className="actions">
       {attempt.mode === 'drill' && attempt.question_type && <DrillButton skill="listening" type={attempt.question_type} className="button primary" label={t('drillAgain')}/>}
       <Link className="button" href={attempt.mode === 'drill' ? '/ielts/progress#listening' : '/ielts/listening'}>{attempt.mode === 'drill' ? t('toProgress') : t('again')}</Link>

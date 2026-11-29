@@ -18,7 +18,7 @@ const summary = (over = {}) => ({uuid: randomUUID(), status: 'submitted', mode: 
   test: TEST, started_at: iso(20), deadline_at: null, submitted_at: iso(20), server_time: iso(29), correct: 30, total: 40, estimate: null, ...over});
 
 test('Progress of every part, and a drill of a weak question type', {timeout: 240000}, async t => {
-  const state = {drills: [], attempt: null};
+  const state = {drills: [], attempt: null, lists: []};
   const overview = {
     rule: {window: 40, min_answers: 5, weak_below_percent: 60},
     reading: {enabled: true, exam_key: 'ielts-academic',
@@ -73,6 +73,16 @@ test('Progress of every part, and a drill of a weak question type', {timeout: 24
       if (body.type === 'short_answer') return problem(409, 'exams_drill_none');
       state.attempt = {uuid: randomUUID(), status: 'started'};
       return json(201, {attempt: view()});
+    }
+    // PLAN 5.5: words of the attempt for a GoNative list.
+    const words = /^reading\/attempts\/([0-9a-f-]{36})\/vocabulary(\/list)?$/.exec(path);
+    if (words) {
+      if (words[2]) {
+        state.lists.push(body);
+        return json(201, {list: {lesson_id: 7, name: 'IELTS Reading 2026-11-29', words: 1, url: 'https://gonative.test/courses/1/7'}, quota: {tier: 'free', limit: 100, remaining: 99}});
+      }
+      return json(200, {words: [{dictionary_id: 11, word: 'erosion', translation: null, level: 'B2', question: 3}, {dictionary_id: 12, word: 'tourism', translation: null, level: 'B1', question: null}],
+        list: null, quota: {tier: 'free', limit: 100, remaining: 100}});
     }
     const m = /^reading\/attempts\/([0-9a-f-]{36})(?:\/(answers|submit|abandon))?$/.exec(path);
     if (m && state.attempt?.uuid === m[1]) {
@@ -151,6 +161,13 @@ test('Progress of every part, and a drill of a weak question type', {timeout: 24
   await page.getByRole('heading', {name: 'Your result'}).waitFor();
   await page.getByText('A drill has no band: it trains one question type on one text.').waitFor();
   assert.equal(await page.getByRole('link', {name: 'Back to progress'}).getAttribute('href'), '/en/ielts/progress#reading');
+  // Words for GoNative: from the wrong answers (with their question) first, then the text; untick one, the list is made once.
+  const words = page.locator('#words');
+  assert.deepEqual(await words.locator('.word-choices li').allTextContents(), ['erosion · question 3', 'tourism']);
+  await words.getByRole('checkbox').nth(1).uncheck();
+  await words.getByRole('button', {name: /Add 1/}).click();
+  await words.getByText('IELTS Reading 2026-11-29', {exact: false}).waitFor();
+  assert.deepEqual(state.lists, [{dictionary_ids: [11]}]);
   const first = state.attempt.uuid;
   await page.getByRole('button', {name: 'More of these questions'}).click();
   await page.waitForURL(url => state.attempt.uuid !== first && url.pathname.endsWith(state.attempt.uuid));

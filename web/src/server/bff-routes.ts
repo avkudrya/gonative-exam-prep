@@ -4,7 +4,7 @@ import {
   assessmentSchema, attemptSchema, attemptSummarySchema, catalogSchema, comparisonSchema, entitlementsSchema, rewriteCheckSchema,
   feedbackLanguageSchema, identitySchema, interfaceLocaleSchema, practiceTaskSchema, profileSchema, reportKinds,
   practiceAnswerSchema, practiceResultSchema, practiceSessionSchema, practiceSkillsSchema,
-  recommendationSchema, reportSchema, reportedResultSchema, skillsSchema, vocabularyListSchema, vocabularySchema,
+  recommendationSchema, reportSchema, reportedResultSchema, skillsSchema, vocabularyListSchema, vocabularySchema, testVocabularySchema,
   writingSessionSchema, writingSessionsSchema, readingAttemptSchema, readingIndexSchema, listeningAttemptSchema, listeningIndexSchema,
   speakingAttemptSchema, speakingIndexSchema, speakingSettingsSchema, mockExamSchema, mockIndexSchema,
 } from '../lib/api/schemas';
@@ -271,12 +271,15 @@ export function resolve(path: string, method: string, search: URLSearchParams): 
   if (path === 'reading/drills' && method === 'POST' && noQuery(search)) {
     return route(path, r => ({data: z.object({attempt: readingAttemptSchema}).parse(r), status: 201}), {input: z.object({type: z.string().max(40).regex(keyPattern)}).strict(), maxBytes: 1024 * 1024});
   }
-  const reading = /^reading\/attempts\/([^/]+)(?:\/(answers|submit|abandon))?$/.exec(path);
+  const reading = /^reading\/attempts\/([^/]+)(?:\/(answers|submit|abandon|vocabulary|vocabulary\/list))?$/.exec(path);
   if (reading && uuidPattern.test(reading[1]) && noQuery(search)) {
     const root = `reading/attempts/${reading[1].toLowerCase()}`;
     const one = parse(z.object({attempt: readingAttemptSchema}));
     const answers = z.record(z.string().regex(/^\d{1,2}$/), z.string().max(200).nullable()).refine(v => Object.keys(v).length <= 40);
     if (!reading[2]) return method === 'GET' ? route(root, one, {maxBytes: 1024 * 1024}) : null;
+    // PLAN 5.5: words of the attempt for a GoNative list.
+    if (reading[2] === 'vocabulary') return method === 'GET' ? route(`${root}/vocabulary`, parse(testVocabularySchema)) : null;
+    if (reading[2] === 'vocabulary/list') return method === 'POST' ? route(`${root}/vocabulary/list`, parse(vocabularyListSchema), {input: vocabularyInput}) : null;
     if (reading[2] === 'answers' && method === 'PUT') {
       return route(`${root}/answers`, parse(z.object({revision: z.int().min(0), server_time: z.string().max(64)})), {input: z.object({answers}).strict(), maxBody: 32 * 1024});
     }
@@ -296,12 +299,14 @@ export function resolve(path: string, method: string, search: URLSearchParams): 
   if (path === 'listening/drills' && method === 'POST' && noQuery(search)) {
     return route(path, r => ({data: z.object({attempt: listeningAttemptSchema}).parse(r), status: 201}), {input: z.object({type: z.string().max(40).regex(keyPattern)}).strict(), maxBytes: 2 * 1024 * 1024});
   }
-  const listening = /^listening\/attempts\/([^/]+)(?:\/(answers|submit|abandon))?$/.exec(path);
+  const listening = /^listening\/attempts\/([^/]+)(?:\/(answers|submit|abandon|vocabulary|vocabulary\/list))?$/.exec(path);
   if (listening && uuidPattern.test(listening[1]) && noQuery(search)) {
     const root = `listening/attempts/${listening[1].toLowerCase()}`;
     const one = parse(z.object({attempt: listeningAttemptSchema}));
     const answers = z.record(z.string().regex(/^\d{1,2}$/), z.string().max(200).nullable()).refine(v => Object.keys(v).length <= 40);
     if (!listening[2]) return method === 'GET' ? route(root, one, {maxBytes: 2 * 1024 * 1024}) : null;
+    if (listening[2] === 'vocabulary') return method === 'GET' ? route(`${root}/vocabulary`, parse(testVocabularySchema)) : null;
+    if (listening[2] === 'vocabulary/list') return method === 'POST' ? route(`${root}/vocabulary/list`, parse(vocabularyListSchema), {input: vocabularyInput}) : null;
     if (listening[2] === 'answers' && method === 'PUT') {
       return route(`${root}/answers`, parse(z.object({revision: z.int().min(0), answers: z.record(z.string().regex(/^\d{1,2}$/), z.string().max(200)), server_time: z.string().max(64)})),
         {input: z.object({answers}).strict(), maxBody: 32 * 1024});

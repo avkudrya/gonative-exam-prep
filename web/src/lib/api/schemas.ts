@@ -226,6 +226,21 @@ export const vocabularySchema = z.object({
 });
 
 export const vocabularyListSchema = z.object({list: learningListSchema.nullable(), quota: learningQuotaSchema});
+export type LearningList = z.infer<typeof learningListSchema>;
+export type LearningQuota = z.infer<typeof learningQuotaSchema>;
+
+/** PLAN 5.5: words from a Reading or Listening attempt; a word from a wrong answer names its question. */
+export const testVocabularySchema = z.object({
+  words: z.array(z.object({
+    dictionary_id: z.int().positive(),
+    word: z.string().max(191),
+    translation: z.string().max(512).nullable(),
+    level: z.string().max(4).nullable(),
+    question: z.int().min(1).max(40).nullable(),
+  })).max(15),
+  list: learningListSchema.nullable(),
+  quota: learningQuotaSchema,
+});
 
 /** P4.5: a next step from the learner's own feedback; it points to their attempt or a library task, never to essay text. */
 export const recommendationKinds = ['rewrite', 'vocabulary_list', 'new_essay', 'reassess', 'practice'] as const;

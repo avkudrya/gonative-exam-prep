@@ -593,7 +593,61 @@
     },
     "resultsLink": "Took the exam? Enter your official result",
     "practiceShare": "In practice: {percent}% correct ({count, plural, one {# answer} other {# answers}} in 30 days).",
-    "practise": "Practise"
+    "practise": "Practise",
+    "sections": {
+      "writing": "Writing",
+      "reading": "Reading",
+      "listening": "Listening",
+      "speaking": "Speaking"
+    },
+    "jumpLabel": "Parts of the exam",
+    "readingEmpty": "Your Reading results appear here after your first test or section.",
+    "readingOpen": "Open Reading",
+    "listeningEmpty": "Your Listening results appear here after your first test or part.",
+    "listeningOpen": "Open Listening",
+    "testsTitle": "Full tests",
+    "readingTestsNote": "An approximate range comes only from a full test of 40 questions. It is not an official result.",
+    "listeningTestsNote": "An approximate range comes only from a full test on the strict timer. It is not an official result.",
+    "noFullTests": "No full tests yet: sections, parts and drills count by question type below.",
+    "testsChartLabel": "{part}: approximate ranges of the full tests, oldest to newest",
+    "score": "{correct} of {total}",
+    "noBand": "no range",
+    "typesTitle": "By question type",
+    "typesHint": "The last {window} answers of each type. A weak spot is under {percent}% correct once there are at least {min} answers.",
+    "typesCaption": "{part}: correct answers by question type",
+    "typeColumn": "Question type",
+    "correctColumn": "Correct",
+    "shareColumn": "Share",
+    "drillColumn": "Practice",
+    "weak": "Weak spot",
+    "drill": "Practise these questions",
+    "recentTitle": "Recent attempts",
+    "modeTest": "full test",
+    "modeDrill": "drill: {type}",
+    "speakingNote": "No band for Speaking: the feedback shows your mistakes, vocabulary and pace.",
+    "speakingEmpty": "Your Speaking history appears here after your first practice.",
+    "speakingOpen": "Open Speaking",
+    "mistakesTitle": "Frequent grammar mistakes",
+    "mistakesHint": "From the feedback on your last {count, plural, one {# attempt} other {# attempts}}.",
+    "noMistakes": "No grammar mistakes in the recent feedback.",
+    "times": "{count, plural, one {# time} other {# times}}",
+    "example": "Latest example",
+    "categories": {
+      "tense": "Tenses",
+      "verb_form": "Verb forms",
+      "agreement": "Subject–verb agreement",
+      "article": "Articles",
+      "preposition": "Prepositions",
+      "word_order": "Word order",
+      "plural": "Plurals",
+      "word_form": "Word forms",
+      "other": "Other grammar"
+    },
+    "speakingAnswers": "Vocabulary to improve: {notes}. Answers off the topic: {off} of {total}; not developed: {undeveloped} of {total}.",
+    "paceTitle": "Pace: words per minute and long pauses",
+    "attemptColumn": "Attempt",
+    "pace": "{wpm} wpm · {pauses, plural, one {# long pause} other {# long pauses}}",
+    "speakingHistory": "Speaking history"
   },
   "Results": {
     "title": "My exam results",
@@ -1242,7 +1296,12 @@
       "unauthenticated": "Your session has ended. Please sign in again.",
       "offline": "No connection. Your answers are kept in this browser; try again when you are online.",
       "unavailable": "Something went wrong. Please try again."
-    }
+    },
+    "drill": "drill: {type}",
+    "drillNoBand": "A drill has no band: it trains one question type on one text.",
+    "drillAgain": "More of these questions",
+    "toProgress": "Back to progress",
+    "otherExam": "This text is from {exam}: you have done all questions of this type in your exam."
   },
   "Listening": {
     "title": "IELTS Listening",
@@ -1350,7 +1409,11 @@
       "multiple_choice_multi": "Multiple choice (two answers)",
       "matching_features": "Matching",
       "map_labelling": "Map or plan labelling"
-    }
+    },
+    "drill": "drill: {type}",
+    "drillNoBand": "A drill has no band: it trains one question type on one part.",
+    "drillAgain": "More of these questions",
+    "toProgress": "Back to progress"
   },
   "Speaking": {
     "title": "IELTS Speaking",
@@ -1451,6 +1514,15 @@
       "unauthenticated": "Your session has ended. Please sign in again.",
       "offline": "No connection. Check the internet and try again.",
       "unavailable": "Something went wrong. Please try again."
+    }
+  },
+  "Drills": {
+    "start": "Practise",
+    "starting": "Opening…",
+    "errors": {
+      "none": "There are no questions of this type to practise yet.",
+      "off": "This part is switched off at the moment.",
+      "generic": "Could not open the practice. Try again."
     }
   }
 }

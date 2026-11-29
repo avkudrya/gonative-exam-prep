@@ -4,6 +4,7 @@ import {useCallback, useEffect, useMemo, useRef, useState} from 'react';
 import {Link, useRouter} from '../i18n/navigation';
 import type {FeedbackLanguage, ReadingAttempt, ReadingGroup, ReadingIndex, ReadingSummary} from '../lib/api/schemas';
 import {bff} from '../lib/bff-client';
+import {DrillButton} from './drill-button';
 
 /*
  * P7.4 (docs/phase-7/P7.1-reading-design.md §7): IELTS Reading as on the computer-delivered test — the passage on the left, the
@@ -126,7 +127,7 @@ export function ReadingHome({index, defaultExam}: {index: ReadingIndex; defaultE
       <ul className="attempts">
         {index.attempts.map(a => <li key={a.uuid}>
           <Link href={`/ielts/reading/${a.uuid}`}>
-            <span>{a.test.title}{a.mode === 'section' ? ` · ${t('part', {n: a.section ?? 0})}` : ''} · {a.submitted_at ? format.dateTime(new Date(a.submitted_at), {day: 'numeric', month: 'short'}) : ''}</span>
+            <span>{a.test.title}{modeSuffix(t, a)} · {a.submitted_at ? format.dateTime(new Date(a.submitted_at), {day: 'numeric', month: 'short'}) : ''}</span>
             <span>{scoreLine(a)}</span>
           </Link>
         </li>)}
@@ -134,6 +135,14 @@ export function ReadingHome({index, defaultExam}: {index: ReadingIndex; defaultE
     </section>}
     <p className="hint">{t('disclaimer')}</p>
   </section>;
+}
+
+/** « · Section 2» or « · Drill: Matching headings» after the test's title (PLAN 5.2). */
+function modeSuffix(t: ReturnType<typeof useTranslations>, a: {mode: string; section: number | null; question_type?: string | null}) {
+  if (a.mode === 'section') return ` · ${t('part', {n: a.section ?? 0})}`;
+  if (a.mode !== 'drill') return '';
+  const type = a.question_type ?? '';
+  return ` · ${t('drill', {type: t.has(`types.${type}`) ? t(`types.${type}`) : type})}`;
 }
 
 function scoreLine(a: ReadingSummary) {
@@ -265,7 +274,7 @@ export function Prompt({group, question, input}: {group: ReadingGroup; question:
 }
 
 /** Answering: the passage, the questions, the timer, the question map, autosave and the submit. */
-export function ReadingRunner({attempt}: {attempt: ReadingAttempt}) {
+export function ReadingRunner({attempt, profileExam = null}: {attempt: ReadingAttempt; profileExam?: string | null}) {
   const t = useTranslations('Reading');
   const router = useRouter();
   const sections = useMemo(() => attempt.sections ?? [], [attempt.sections]);
@@ -379,7 +388,7 @@ export function ReadingRunner({attempt}: {attempt: ReadingAttempt}) {
   return <section className="page reading-runner">
     <header className="reading-bar">
       <div>
-        <p className="eyebrow">{attempt.test.title}{attempt.mode === 'section' ? ` · ${t('part', {n: attempt.section ?? 0})}` : ''}</p>
+        <p className="eyebrow">{attempt.test.title}{modeSuffix(t, attempt)}</p>
         <p className={`reading-timer${left < 5 * 60 * 1000 ? ' warn' : ''}`} role="timer" aria-live="off">
           {left > 0 ? t('timeLeft', {time: minutes(left)}) : strict ? t('timeUpStrict') : t('timeUpSoft')}
         </p>
@@ -398,6 +407,8 @@ export function ReadingRunner({attempt}: {attempt: ReadingAttempt}) {
       <button type="button" role="tab" aria-selected={view === 'questions'} onClick={() => setView('questions')}>{t('tabQuestions')}</button>
     </div>
     {error && <p className="feedback error" role="alert">{t(`errors.${error}`)}</p>}
+    {attempt.mode === 'drill' && profileExam && attempt.test.exam_key !== profileExam
+      && <p className="hint">{t('otherExam', {exam: t.has(`exams.${attempt.test.exam_key}`) ? t(`exams.${attempt.test.exam_key}`) : attempt.test.exam_key})}</p>}
     <div className={`reading-columns show-${view}`}>
       <Passage section={section} marks={marks[part] ?? {}} onMark={mark}/>
       <div className="reading-questions">
@@ -459,7 +470,7 @@ export function ReadingReview({attempt, language}: {attempt: ReadingAttempt; lan
   if (!result || !section) return null;
   return <section className="page reading-review">
     <Link className="back" href="/ielts/reading">{t('back')}</Link>
-    <p className="eyebrow">{attempt.test.title}{attempt.mode === 'section' ? ` · ${t('part', {n: attempt.section ?? 0})}` : ''}</p>
+    <p className="eyebrow">{attempt.test.title}{modeSuffix(t, attempt)}</p>
     <h1>{t('reviewTitle')}</h1>
     <div className="reading-score" role="status">
       <p className="range"><span className="range-value">{t('score', {correct: result.correct, total: result.total})}</span><span className="range-note">{t('scoreNote')}</span></p>
@@ -469,6 +480,7 @@ export function ReadingReview({attempt, language}: {attempt: ReadingAttempt; lan
           <span className="range-note">{attempt.estimate.precision === 'approximate' ? t('approximate') : t('calibrated')}</span></p>
         : <p>{t('belowThreshold')}</p>)}
       {attempt.mode === 'section' && <p className="hint">{t('sectionNoBand')}</p>}
+      {attempt.mode === 'drill' && <p className="hint">{t('drillNoBand')}</p>}
     </div>
     <table className="reading-types">
       <caption>{t('byType')}</caption>
@@ -513,6 +525,9 @@ export function ReadingReview({attempt, language}: {attempt: ReadingAttempt; lan
       </div>
     </div>
     <p className="hint">{t('disclaimer')}</p>
-    <div className="actions"><Link className="button" href="/ielts/reading">{t('again')}</Link></div>
+    <div className="actions">
+      {attempt.mode === 'drill' && attempt.question_type && <DrillButton skill="reading" type={attempt.question_type} className="button primary" label={t('drillAgain')}/>}
+      <Link className="button" href={attempt.mode === 'drill' ? '/ielts/progress#reading' : '/ielts/reading'}>{attempt.mode === 'drill' ? t('toProgress') : t('again')}</Link>
+    </div>
   </section>;
 }

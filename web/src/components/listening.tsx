@@ -5,6 +5,7 @@ import {useCallback, useEffect, useMemo, useRef, useState} from 'react';
 import {Link, useRouter} from '../i18n/navigation';
 import type {FeedbackLanguage, ListeningAttempt, ListeningGroup, ListeningIndex, ListeningPart, ListeningSummary, ReadingGroup} from '../lib/api/schemas';
 import {bff} from '../lib/bff-client';
+import {DrillButton} from './drill-button';
 import {band, GroupHead, minutes, optionText, Prompt, QuestionInput, readStored, useLocal} from './reading';
 
 /*
@@ -124,7 +125,7 @@ export function ListeningHome({index}: {index: ListeningIndex}) {
       <ul className="attempts">
         {index.attempts.map(a => <li key={a.uuid}>
           <Link href={`/ielts/listening/${a.uuid}`}>
-            <span>{a.test.title}{a.mode === 'part' ? ` · ${t('part', {n: a.part ?? 0})}` : ''} · {a.submitted_at ? format.dateTime(new Date(a.submitted_at), {day: 'numeric', month: 'short'}) : ''}</span>
+            <span>{a.test.title}{modeSuffix(t, a)} · {a.submitted_at ? format.dateTime(new Date(a.submitted_at), {day: 'numeric', month: 'short'}) : ''}</span>
             <span>{scoreLine(a)}</span>
           </Link>
         </li>)}
@@ -133,6 +134,14 @@ export function ListeningHome({index}: {index: ListeningIndex}) {
     <p className="hint">{t('synthetic')}</p>
     <p className="hint">{t('disclaimer')}</p>
   </section>;
+}
+
+/** « · Part 2» or « · Drill: Map labelling» after the test's title (PLAN 5.2). */
+function modeSuffix(t: ReturnType<typeof useTranslations>, a: {mode: string; part: number | null; question_type?: string | null}) {
+  if (a.mode === 'part') return ` · ${t('part', {n: a.part ?? 0})}`;
+  if (a.mode !== 'drill') return '';
+  const type = a.question_type ?? '';
+  return ` · ${t('drill', {type: t.has(`types.${type}`) ? t(`types.${type}`) : type})}`;
 }
 
 function scoreLine(a: ListeningSummary) {
@@ -327,7 +336,7 @@ export function ListeningRunner({attempt: initial}: {attempt: ListeningAttempt})
   return <section className="page reading-runner listening-runner">
     <header className="reading-bar">
       <div>
-        <p className="eyebrow">{attempt.test.title}{attempt.mode === 'part' ? ` · ${t('part', {n: attempt.part ?? 0})}` : ''} · {strict ? t('modeStrictShort') : t('modeSoftShort')}</p>
+        <p className="eyebrow">{attempt.test.title}{modeSuffix(t, attempt)} · {strict ? t('modeStrictShort') : t('modeSoftShort')}</p>
         <p className="reading-timer" role="timer" aria-live="off">{status}</p>
       </div>
       <p className={`save-state ${saved}`} role="status">{t(`saved.${saved}`)}</p>
@@ -406,7 +415,7 @@ export function ListeningReview({attempt, language}: {attempt: ListeningAttempt;
   const strictFull = attempt.mode === 'test' && attempt.timer_mode === 'strict';
   return <section className="page reading-review listening-review">
     <Link className="back" href="/ielts/listening">{t('back')}</Link>
-    <p className="eyebrow">{attempt.test.title}{attempt.mode === 'part' ? ` · ${t('part', {n: attempt.part ?? 0})}` : ''} · {attempt.timer_mode === 'strict' ? t('modeStrictShort') : t('modeSoftShort')}</p>
+    <p className="eyebrow">{attempt.test.title}{modeSuffix(t, attempt)} · {attempt.timer_mode === 'strict' ? t('modeStrictShort') : t('modeSoftShort')}</p>
     <h1>{t('reviewTitle')}</h1>
     <div className="reading-score" role="status">
       <p className="range"><span className="range-value">{t('score', {correct: result.correct, total: result.total})}</span><span className="range-note">{t('scoreNote')}</span></p>
@@ -415,7 +424,7 @@ export function ListeningReview({attempt, language}: {attempt: ListeningAttempt;
           ≈ {band(attempt.estimate.low)}–{band(attempt.estimate.high)}</span>
           <span className="range-note">{attempt.estimate.precision === 'approximate' ? t('approximate') : t('calibrated')}</span></p>
         : <p>{t('belowThreshold')}</p>)}
-      {!strictFull && <p className="hint">{attempt.mode === 'part' ? t('partNoBand') : t('softNoBand')}</p>}
+      {!strictFull && <p className="hint">{attempt.mode === 'drill' ? t('drillNoBand') : attempt.mode === 'part' ? t('partNoBand') : t('softNoBand')}</p>}
     </div>
     {result.by_part.length > 1 && <table className="reading-types">
       <caption>{t('byPart')}</caption>
@@ -469,6 +478,9 @@ export function ListeningReview({attempt, language}: {attempt: ListeningAttempt;
     </div>
     <p className="hint">{t('synthetic')}</p>
     <p className="hint">{t('disclaimer')}</p>
-    <div className="actions"><Link className="button" href="/ielts/listening">{t('again')}</Link></div>
+    <div className="actions">
+      {attempt.mode === 'drill' && attempt.question_type && <DrillButton skill="listening" type={attempt.question_type} className="button primary" label={t('drillAgain')}/>}
+      <Link className="button" href={attempt.mode === 'drill' ? '/ielts/progress#listening' : '/ielts/listening'}>{attempt.mode === 'drill' ? t('toProgress') : t('again')}</Link>
+    </div>
   </section>;
 }

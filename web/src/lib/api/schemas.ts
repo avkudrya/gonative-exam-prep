@@ -414,8 +414,10 @@ const readingSectionSchema = z.object({position: z.int().min(1).max(3), title: z
 const readingBase = {
   uuid,
   status: z.enum(['started', 'submitted', 'abandoned']),
-  mode: z.enum(['test', 'section']),
+  mode: z.enum(['test', 'section', 'drill']),
   section: z.int().min(1).max(3).nullable(),
+  /** PLAN 5.2: the question type of a drill; null otherwise. Absent from an older backend. */
+  question_type: z.string().max(40).nullable().optional(),
   timer_mode: z.enum(['soft', 'strict']),
   duration_seconds: z.int().positive().max(14400),
   test: z.object({uuid, title: z.string().max(160), exam_key: key}),
@@ -489,8 +491,9 @@ const listeningPartSchema = z.object({
 const listeningBase = {
   uuid,
   status: z.enum(['started', 'submitted', 'abandoned']),
-  mode: z.enum(['test', 'part']),
+  mode: z.enum(['test', 'part', 'drill']),
   part: z.int().min(1).max(4).nullable(),
+  question_type: z.string().max(40).nullable().optional(),
   timer_mode: z.enum(['soft', 'strict']),
   duration_ms: z.int().positive().max(14400000),
   test: z.object({uuid, title: z.string().max(160)}),
@@ -605,3 +608,30 @@ export type SpeakingIndex = z.infer<typeof speakingIndexSchema>;
 export type SpeakingSummary = z.infer<typeof speakingSummarySchema>;
 export type SpeakingSettings = z.infer<typeof speakingSettingsSchema>;
 
+
+/*
+ * PLAN 5.1–5.2: progress beyond Writing. Reading and Listening by attempt and question type (a weak type can be drilled), the
+ * band of full tests only as a presented estimate (ADR-003); the Speaking history with its frequent mistakes, no band.
+ */
+const questionTypeSchema = z.object({type: z.string().max(40), correct: z.int().min(0), total: z.int().min(1), percent: z.int().min(0).max(100),
+  weak: z.boolean(), drill: z.boolean()});
+export const progressOverviewSchema = z.object({
+  rule: z.object({window: z.int().min(1), min_answers: z.int().min(1), weak_below_percent: z.int().min(1).max(100)}),
+  reading: z.object({enabled: z.boolean(), exam_key: key.nullable(), attempts: z.array(readingSummarySchema).max(20),
+    tests: z.array(readingSummarySchema).max(20), types: z.array(questionTypeSchema).max(30)}),
+  listening: z.object({enabled: z.boolean(), attempts: z.array(listeningSummarySchema).max(20), tests: z.array(listeningSummarySchema).max(20),
+    types: z.array(questionTypeSchema).max(30)}),
+  speaking: z.object({
+    enabled: z.boolean(),
+    attempts: z.array(speakingSummarySchema).max(20),
+    feedback_attempts: z.int().min(0),
+    mistakes: z.array(z.object({category: z.string().max(40), count: z.int().min(1),
+      example: z.object({quote: z.string().max(600), correction: z.string().max(600)})})).max(20),
+    vocabulary_notes: z.int().min(0),
+    answers: z.object({total: z.int().min(0), off_topic: z.int().min(0), undeveloped: z.int().min(0)}),
+    fluency: z.array(z.object({uuid, finished_at: isoOrNull, parts: z.array(z.object({part: z.int().min(1).max(3), words_per_minute: z.int().min(0).nullable(),
+      long_pauses: z.int().min(0)})).max(3)})).max(20),
+  }),
+});
+export type ProgressOverview = z.infer<typeof progressOverviewSchema>;
+export type QuestionTypeAccuracy = z.infer<typeof questionTypeSchema>;

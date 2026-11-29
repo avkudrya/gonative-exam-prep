@@ -2,7 +2,7 @@ import 'server-only';
 import {cookies} from 'next/headers';
 import {cache} from 'react';
 import {z} from 'zod';
-import {speakingAttemptSchema, speakingIndexSchema, listeningAttemptSchema, listeningIndexSchema, readingAttemptSchema, readingIndexSchema, writingSessionSchema, writingSessionsSchema, assessmentSchema, attemptSchema, attemptSummarySchema, catalogSchema, entitlementsSchema, identitySchema, practiceSessionSchema, practiceSkillsSchema, practiceTaskSchema, profileSchema, planSchema, recommendationSchema, reportedResultSchema, skillsSchema} from '../lib/api/schemas';
+import {progressOverviewSchema, speakingAttemptSchema, speakingIndexSchema, listeningAttemptSchema, listeningIndexSchema, readingAttemptSchema, readingIndexSchema, writingSessionSchema, writingSessionsSchema, assessmentSchema, attemptSchema, attemptSummarySchema, catalogSchema, entitlementsSchema, identitySchema, practiceSessionSchema, practiceSkillsSchema, practiceTaskSchema, profileSchema, planSchema, recommendationSchema, reportedResultSchema, skillsSchema} from '../lib/api/schemas';
 import {backend, BackendError, cookieName} from './upstream';
 import {writingTasks, type WritingTask} from '../lib/writing';
 
@@ -211,5 +211,15 @@ export async function speakingAttempt(uuid: string) {
   } catch (error) {
     if (error instanceof BackendError && error.status === 404) return null;
     throw error;
+  }
+}
+
+/** PLAN 5.1: Reading, Listening and Speaking on the progress page; `null` when the backend is older or it cannot be read. */
+export async function progressOverview() {
+  const token = await sessionToken();
+  try {
+    return progressOverviewSchema.parse(await backend('progress', 'GET', undefined, token ?? undefined, {maxBytes: 512 * 1024}));
+  } catch {
+    return null;
   }
 }

@@ -267,6 +267,10 @@ export function resolve(path: string, method: string, search: URLSearchParams): 
       maxBytes: 1024 * 1024,
     });
   }
+  // PLAN 5.2: a drill of one question type; the backend picks the section and creates (201) or returns the open attempt (200).
+  if (path === 'reading/drills' && method === 'POST' && noQuery(search)) {
+    return route(path, r => ({data: z.object({attempt: readingAttemptSchema}).parse(r), status: 201}), {input: z.object({type: z.string().max(40).regex(keyPattern)}).strict(), maxBytes: 1024 * 1024});
+  }
   const reading = /^reading\/attempts\/([^/]+)(?:\/(answers|submit|abandon))?$/.exec(path);
   if (reading && uuidPattern.test(reading[1]) && noQuery(search)) {
     const root = `reading/attempts/${reading[1].toLowerCase()}`;
@@ -288,6 +292,9 @@ export function resolve(path: string, method: string, search: URLSearchParams): 
         timer_mode: z.enum(['soft', 'strict'])}).strict(),
       maxBytes: 1024 * 1024,
     });
+  }
+  if (path === 'listening/drills' && method === 'POST' && noQuery(search)) {
+    return route(path, r => ({data: z.object({attempt: listeningAttemptSchema}).parse(r), status: 201}), {input: z.object({type: z.string().max(40).regex(keyPattern)}).strict(), maxBytes: 2 * 1024 * 1024});
   }
   const listening = /^listening\/attempts\/([^/]+)(?:\/(answers|submit|abandon))?$/.exec(path);
   if (listening && uuidPattern.test(listening[1]) && noQuery(search)) {

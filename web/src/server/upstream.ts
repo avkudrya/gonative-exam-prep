@@ -33,6 +33,8 @@ export const safeReasons = new Set([
   // Reading and Listening (P7.4, P7.10)
   'exams_reading_unavailable', 'exams_reading_quota_exhausted', 'exams_reading_test_unknown', 'exams_reading_not_open',
   'exams_listening_unavailable', 'exams_listening_quota_exhausted', 'exams_listening_test_unknown', 'exams_listening_not_open',
+  // PLAN 5.2: drills of one question type.
+  'exams_drill_none', 'exams_drill_type_invalid',
   // Speaking (P7.12)
   'exams_speaking_unavailable', 'exams_speaking_quota_exhausted', 'exams_speaking_test_unknown', 'exams_speaking_not_open',
   'exams_speaking_notice_required', 'exams_speaking_adaptive_unavailable', 'exams_speaking_recording_invalid', 'exams_speaking_recording_too_long',

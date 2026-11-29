@@ -6,7 +6,8 @@ import {Unavailable} from '../../../../../components/unavailable';
 import {Link} from '../../../../../i18n/navigation';
 import {requireMember} from '../../../../../server/access';
 import {PracticeButton} from '../../../../../components/practice-button';
-import {currentPlan, currentRecommendations, currentSkills, practiceSkills} from '../../../../../server/session';
+import {ObjectiveProgress, SpeakingProgress} from '../../../../../components/progress-parts';
+import {currentPlan, currentRecommendations, currentSkills, practiceSkills, progressOverview} from '../../../../../server/session';
 
 export async function generateMetadata({params}: {params: Promise<{locale: string}>}): Promise<Metadata> {
   const {locale} = await params;
@@ -16,7 +17,10 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
 const criteria = ['task_response', 'coherence_cohesion', 'lexical_resource', 'grammatical_range_accuracy'];
 const band = (value: number) => (Number.isInteger(value) ? String(value) : value.toFixed(1));
 
-/** Progress (K): the criteria trend as approximate ranges and the most frequent problems by skill. */
+/**
+ * Progress (K): Writing — the criteria trend as approximate ranges and the most frequent problems by skill; PLAN 5.1–5.2 —
+ * Reading and Listening by test and question type with drills of a weak type, the Speaking history and its frequent mistakes.
+ */
 export default async function Progress({params}: {params: Promise<{locale: string}>}) {
   const {locale} = await params;
   setRequestLocale(locale);
@@ -29,7 +33,7 @@ export default async function Progress({params}: {params: Promise<{locale: strin
     return <Unavailable locale={locale}/>;
   }
   // Next steps and the week are extras: the page stands without them if they cannot be loaded.
-  const [steps, plan, practice] = await Promise.all([currentRecommendations().catch(() => null), currentPlan().catch(() => null), practiceSkills()]);
+  const [steps, plan, practice, overview] = await Promise.all([currentRecommendations().catch(() => null), currentPlan().catch(() => null), practiceSkills(), progressOverview()]);
   const t = await getTranslations({locale, namespace: 'Progress'});
   const r = await getTranslations({locale, namespace: 'Result'});
   const format = await getFormatter({locale});
@@ -40,9 +44,17 @@ export default async function Progress({params}: {params: Promise<{locale: strin
   const issues = data.skills.filter(s => s.status !== 'ok');
   const skillName = (key: string) => (r.has(`skills.${key}`) ? r(`skills.${key}`) : key);
 
+  // A part is shown when it is on or the learner has used it; an older backend leaves only Writing.
+  const parts = overview ? (['reading', 'listening', 'speaking'] as const).filter(k => overview[k].enabled || overview[k].attempts.length > 0) : [];
+
   return <section className="page progress">
     <Link className="back" href="/ielts/writing">{t('back')}</Link>
     <h1>{t('title')}</h1>
+    {parts.length > 0 && <nav className="progress-jump" aria-label={t('jumpLabel')}>
+      {(['writing', ...parts] as const).map(k => <a key={k} href={`#${k}`}>{t(`sections.${k}`)}</a>)}
+    </nav>}
+    <section id="writing" className="progress-part" aria-labelledby={parts.length > 0 ? 'writing-title' : undefined}>
+    {parts.length > 0 && <h2 id="writing-title">{t('sections.writing')}</h2>}
     {essays.length === 0 ? <div className="notice-block">
       <p>{t('empty')}</p>
       <Link className="button primary" href="/ielts/writing/new">{t('start')}</Link>
@@ -96,6 +108,10 @@ export default async function Progress({params}: {params: Promise<{locale: strin
         </ul>}
       </section>
     </>}
+    </section>
+    {overview && parts.includes('reading') && <ObjectiveProgress skill="reading" data={overview.reading} rule={overview.rule} locale={locale}/>}
+    {overview && parts.includes('listening') && <ObjectiveProgress skill="listening" data={overview.listening} rule={overview.rule} locale={locale}/>}
+    {overview && parts.includes('speaking') && <SpeakingProgress data={overview.speaking} locale={locale}/>}
     <p className="progress-links"><Link href="/ielts/results">{t('resultsLink')}</Link></p>
   </section>;
 }

@@ -30,7 +30,7 @@ export default async function ReadingAttemptPage({params}: {params: Promise<{loc
   }
   if (!attempt) notFound();
   if (attempt.status === 'abandoned') return redirect({href: '/ielts/reading', locale});
-  if (attempt.status === 'started') return <ReadingRunner key={attempt.uuid} attempt={attempt}/>;
+  if (attempt.status === 'started') return <ReadingRunner key={attempt.uuid} attempt={attempt} profileExam={member.profile.target_exam_key}/>;
   const language = member.profile.feedback_language ?? (locale === 'ru' || locale === 'uk' ? locale : 'en');
   return <ReadingReview attempt={attempt} language={language}/>;
 }

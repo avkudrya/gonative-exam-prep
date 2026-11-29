@@ -414,6 +414,21 @@ th, td { border-bottom: 1px solid var(--line); padding: 6px 12px; text-align: le
 .trend-word.improving { color: var(--accent); }
 .trend-word.worsening { color: var(--danger); }
 .progress-links { margin-top: 24px; }
+/* PLAN 5.1–5.2: Reading, Listening and Speaking on the progress page */
+.progress-jump { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 4px 0 8px; }
+.progress-jump a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.progress-part { scroll-margin-top: 16px; }
+.progress-part + .progress-part { border-top: 1px solid var(--line); margin-top: 32px; }
+.progress-part h3 { font-size: 16px; margin: 20px 0 6px; }
+.progress-tests, .progress-attempts, .speaking-mistakes { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; font-size: 14px; }
+.progress-types tr.weak th { font-weight: 600; }
+.progress-types td:last-child { white-space: normal; }
+.speaking-mistakes li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+.speaking-mistakes p { margin: 4px 0 0; white-space: normal; }
+.speaking-mistakes + p { margin-top: 12px; }
+.speaking-pace caption { text-align: left; font-weight: 600; padding-bottom: 6px; }
+.drill-start { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.drill-start .feedback { flex-basis: 100%; }
 
 /* Official results */
 .results { max-width: 760px; }

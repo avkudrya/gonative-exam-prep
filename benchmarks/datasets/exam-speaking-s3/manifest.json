@@ -155,5 +155,10 @@
   "ownerAnswers": 12,
   "ownQuestionChars": 150
  },
- "sends": "write: the plan and the topics to avoid; review: the written test; voice: each line's text (examiner) and its audio (heard back); answers: our answers' text; trial: each answer's audio (Chirp 3), the Part 3 questions and the conversation's transcripts (mode B models), a question of the model's own (examiner's voice); judge: the conversation and the chosen question. The owner's recordings are sent to Chirp 3 and their transcripts to the mode B models and the judge; none of it is committed."
+ "sends": "write: the plan and the topics to avoid; review: the written test; voice: each line's text (examiner) and its audio (heard back); answers: our answers' text; trial: each answer's audio (Chirp 3), the Part 3 questions and the conversation's transcripts (mode B models), a question of the model's own (examiner's voice); judge: the conversation and the chosen question. The owner's recordings are sent to Chirp 3 and their transcripts to the mode B models and the judge; none of it is committed.",
+ "answers": {
+  "file": "answers.json",
+  "sha256": "3c0e96a68e3ee9b0020f525024636dfbb4ca38721e926a166cf3a5de8e378de7",
+  "added": "2026-11-29, as answersPlan says: 24 answers (12 normal, 12 weak) to the first six Part 3 questions of s1 and s2"
+ }
 }

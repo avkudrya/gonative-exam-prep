@@ -1,0 +1,94 @@
+{
+    "id": "exam-speaking-s3",
+    "timeoutMs": 12000,
+    "cells": {
+        "hk": {
+            "turns": 24,
+            "failed": 0,
+            "late": 0,
+            "prepared": 21,
+            "own": 3,
+            "fallback": 0,
+            "ended": 0,
+            "ms": {
+                "stt": {
+                    "n": 24,
+                    "median": 2596,
+                    "p90": 5534,
+                    "max": 6266
+                },
+                "llm": {
+                    "n": 24,
+                    "median": 1381,
+                    "p90": 2269,
+                    "max": 4590
+                },
+                "tts": {
+                    "n": 3,
+                    "median": 523,
+                    "p90": 1480,
+                    "max": 1480
+                },
+                "total": {
+                    "n": 24,
+                    "median": 5501,
+                    "p90": 7091,
+                    "max": 10124
+                }
+            },
+            "overTimeout": 0,
+            "judged": 24,
+            "allGood": 21,
+            "byCheck": {
+                "on_theme": 24,
+                "follows": 21,
+                "natural": 22,
+                "fair": 21
+            }
+        },
+        "gm": {
+            "turns": 24,
+            "failed": 0,
+            "late": 1,
+            "prepared": 17,
+            "own": 6,
+            "fallback": 1,
+            "ended": 0,
+            "ms": {
+                "stt": {
+                    "n": 24,
+                    "median": 2596,
+                    "p90": 5534,
+                    "max": 6266
+                },
+                "llm": {
+                    "n": 24,
+                    "median": 1465,
+                    "p90": 1963,
+                    "max": 7351
+                },
+                "tts": {
+                    "n": 6,
+                    "median": 485,
+                    "p90": 1199,
+                    "max": 1199
+                },
+                "total": {
+                    "n": 24,
+                    "median": 5115,
+                    "p90": 7332,
+                    "max": 12170
+                }
+            },
+            "overTimeout": 1,
+            "judged": 24,
+            "allGood": 21,
+            "byCheck": {
+                "on_theme": 24,
+                "follows": 23,
+                "natural": 23,
+                "fair": 22
+            }
+        }
+    }
+}

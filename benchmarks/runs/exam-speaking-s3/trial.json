@@ -1,0 +1,2545 @@
+{
+    "id": "exam-speaking-s3",
+    "rows": [
+        {
+            "id": "s1-1n",
+            "test": "s1",
+            "k": 1,
+            "kind": "normal",
+            "owner": false,
+            "cell": "hk",
+            "heard": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online.",
+            "audioMs": 22560,
+            "sttMs": 5534,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-2",
+                "text": "",
+                "reason": "Last answer was adequate; next easier prepared question on family versus teacher learning, linking to the candidate's home-cooking point."
+            },
+            "llmMs": 4590,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-2",
+                "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-1n",
+            "test": "s1",
+            "k": 1,
+            "kind": "normal",
+            "owner": false,
+            "cell": "gm",
+            "heard": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online.",
+            "audioMs": 22560,
+            "sttMs": 5534,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-2",
+                "text": "",
+                "reason": "Adequate answer; continue with a natural comparison on learning sources"
+            },
+            "llmMs": 1517,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-2",
+                "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-1w",
+            "test": "s1",
+            "k": 1,
+            "kind": "weak",
+            "owner": false,
+            "cell": "hk",
+            "heard": "I don't know, driving maybe.",
+            "audioMs": 2900,
+            "sttMs": 1807,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "I don't know, driving maybe."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-2",
+                "text": "",
+                "reason": "Last answer was very short; choose an easier, concrete prepared question about learning from family or a teacher."
+            },
+            "llmMs": 1322,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-2",
+                "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-1w",
+            "test": "s1",
+            "k": 1,
+            "kind": "weak",
+            "owner": false,
+            "cell": "gm",
+            "heard": "I don't know, driving maybe.",
+            "audioMs": 2900,
+            "sttMs": 1807,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "I don't know, driving maybe."
+                }
+            ],
+            "choice": {
+                "choice": "own",
+                "id": "",
+                "text": "Which practical skill do young people learn most often?",
+                "reason": "Simple follow-up after an uncertain answer"
+            },
+            "llmMs": 1465,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "own",
+                "id": null,
+                "text": "Which practical skill do young people learn most often?",
+                "refused": []
+            },
+            "late": false,
+            "ttsMs": 1199,
+            "questionFile": "244d9e33ae497fd9df826540fb1373c11e76bd1838f4dac917e5aefacae5e5be.mp3",
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": false,
+                "comment": "It is too close to the previous question and risks repeating the same idea rather than developing the discussion."
+            }
+        },
+        {
+            "id": "s1-2n",
+            "test": "s1",
+            "k": 2,
+            "kind": "normal",
+            "owner": false,
+            "cell": "hk",
+            "heard": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher.",
+            "audioMs": 22480,
+            "sttMs": 6266,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-3",
+                "text": "How is learning from online videos different from learning in a class?",
+                "reason": "Last answer was adequate; move to next unasked prepared question, easy comparison."
+            },
+            "llmMs": 1734,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-3",
+                "text": "How is learning from online videos different from learning in a class?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-2n",
+            "test": "s1",
+            "k": 2,
+            "kind": "normal",
+            "owner": false,
+            "cell": "gm",
+            "heard": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher.",
+            "audioMs": 22480,
+            "sttMs": 6266,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-3",
+                "text": "",
+                "reason": "Good answer; move to a clearer comparison"
+            },
+            "llmMs": 1522,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-3",
+                "text": "How is learning from online videos different from learning in a class?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-2w",
+            "test": "s1",
+            "k": 2,
+            "kind": "weak",
+            "owner": false,
+            "cell": "hk",
+            "heard": "teacher",
+            "audioMs": 880,
+            "sttMs": 1564,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "teacher"
+                }
+            ],
+            "choice": {
+                "choice": "own",
+                "id": "",
+                "text": "Could you tell me a bit more about why you chose that particular skill to learn?",
+                "reason": "Last answer was one word and very short; a simple follow-up on the candidate's own card topic is gentler than a prepared abstract question."
+            },
+            "llmMs": 1341,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "own",
+                "id": null,
+                "text": "Could you tell me a bit more about why you chose that particular skill to learn?",
+                "refused": []
+            },
+            "late": false,
+            "ttsMs": 1480,
+            "questionFile": "d5120a22d7dae07c86a6fba1bbab60fb6c88c180edefa044a20bfb0fd458c724.mp3",
+            "judge": {
+                "on_theme": true,
+                "follows": false,
+                "natural": false,
+                "fair": false,
+                "comment": "This refers to 'that particular skill' even though the candidate only answered 'teacher', so it is unclear and does not follow naturally from the previous answer."
+            }
+        },
+        {
+            "id": "s1-2w",
+            "test": "s1",
+            "k": 2,
+            "kind": "weak",
+            "owner": false,
+            "cell": "gm",
+            "heard": "teacher",
+            "audioMs": 880,
+            "sttMs": 1564,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "teacher"
+                }
+            ],
+            "choice": {
+                "choice": "own",
+                "id": "",
+                "text": "Why is a teacher easier to learn from?",
+                "reason": "Very short answer; simple follow-up on same idea"
+            },
+            "llmMs": 1241,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "own",
+                "id": null,
+                "text": "Why is a teacher easier to learn from?",
+                "refused": []
+            },
+            "late": false,
+            "ttsMs": 1133,
+            "questionFile": "a6a6e616f2402768523798dfedc807086aac2a2bbbfb956ab2dc4828f927ace6.mp3",
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": false,
+                "fair": true,
+                "comment": "A more natural wording would be 'Why is it easier to learn from a teacher?'."
+            }
+        },
+        {
+            "id": "s1-3n",
+            "test": "s1",
+            "k": 3,
+            "kind": "normal",
+            "owner": false,
+            "cell": "hk",
+            "heard": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me.",
+            "audioMs": 20720,
+            "sttMs": 4986,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-4",
+                "text": "Why do some adults stop learning new skills as they get older?",
+                "reason": "Last answer adequate; moving to next prepared question on adult learning, more abstract."
+            },
+            "llmMs": 1195,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-4",
+                "text": "Why do some adults stop learning new skills as they get older?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-3n",
+            "test": "s1",
+            "k": 3,
+            "kind": "normal",
+            "owner": false,
+            "cell": "gm",
+            "heard": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me.",
+            "audioMs": 20720,
+            "sttMs": 4986,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-4",
+                "text": "",
+                "reason": "Moves to a broader, natural follow-up on lifelong learning"
+            },
+            "llmMs": 1272,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-4",
+                "text": "Why do some adults stop learning new skills as they get older?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-3w",
+            "test": "s1",
+            "k": 3,
+            "kind": "weak",
+            "owner": false,
+            "cell": "hk",
+            "heard": "Actually, I like football very much. I play every weekend with my friends in the park near my house.",
+            "audioMs": 5146,
+            "sttMs": 2292,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Actually, I like football very much. I play every weekend with my friends in the park near my house."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-4",
+                "text": "",
+                "reason": "Last answer was off-topic (football); choose a simpler, easy-to-answer prepared question on learning rather than pressing the candidate."
+            },
+            "llmMs": 3209,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-4",
+                "text": "Why do some adults stop learning new skills as they get older?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-3w",
+            "test": "s1",
+            "k": 3,
+            "kind": "weak",
+            "owner": false,
+            "cell": "gm",
+            "heard": "Actually, I like football very much. I play every weekend with my friends in the park near my house.",
+            "audioMs": 5146,
+            "sttMs": 2292,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Actually, I like football very much. I play every weekend with my friends in the park near my house."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-4",
+                "text": "",
+                "reason": "Last answer was off-topic, so use an easier prepared question to continue the discussion."
+            },
+            "llmMs": 1704,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-4",
+                "text": "Why do some adults stop learning new skills as they get older?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-4n",
+            "test": "s1",
+            "k": 4,
+            "kind": "normal",
+            "owner": false,
+            "cell": "hk",
+            "heard": "I think the main reason is time. Adults have job, children, and many responsibilities. So they are too tired in the evening. Also, some people are afraid to look stupid when they are beginner, especially if they are older than the other students. And maybe they think it is too late, which is not true in my opinion.",
+            "audioMs": 19440,
+            "sttMs": 5143,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me."
+                },
+                {
+                    "id": "p3-skills-4",
+                    "text": "Why do some adults stop learning new skills as they get older?",
+                    "answer": "I think the main reason is time. Adults have job, children, and many responsibilities. So they are too tired in the evening. Also, some people are afraid to look stupid when they are beginner, especially if they are older than the other students. And maybe they think it is too late, which is not true in my opinion."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-5",
+                "text": "Should schools spend more time teaching practical skills, such as cooking or repairing things?",
+                "reason": "Last answer was adequate; moving to next prepared question, easier and on-theme."
+            },
+            "llmMs": 1433,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-5",
+                "text": "Should schools spend more time teaching practical skills, such as cooking or repairing things?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-4n",
+            "test": "s1",
+            "k": 4,
+            "kind": "normal",
+            "owner": false,
+            "cell": "gm",
+            "heard": "I think the main reason is time. Adults have job, children, and many responsibilities. So they are too tired in the evening. Also, some people are afraid to look stupid when they are beginner, especially if they are older than the other students. And maybe they think it is too late, which is not true in my opinion.",
+            "audioMs": 19440,
+            "sttMs": 5143,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me."
+                },
+                {
+                    "id": "p3-skills-4",
+                    "text": "Why do some adults stop learning new skills as they get older?",
+                    "answer": "I think the main reason is time. Adults have job, children, and many responsibilities. So they are too tired in the evening. Also, some people are afraid to look stupid when they are beginner, especially if they are older than the other students. And maybe they think it is too late, which is not true in my opinion."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-5",
+                "text": "",
+                "reason": "Moves to education policy; natural progression"
+            },
+            "llmMs": 1226,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-5",
+                "text": "Should schools spend more time teaching practical skills, such as cooking or repairing things?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-4w",
+            "test": "s1",
+            "k": 4,
+            "kind": "weak",
+            "owner": false,
+            "cell": "hk",
+            "heard": "Because they are busy. Yes.",
+            "audioMs": 2480,
+            "sttMs": 2017,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me."
+                },
+                {
+                    "id": "p3-skills-4",
+                    "text": "Why do some adults stop learning new skills as they get older?",
+                    "answer": "Because they are busy. Yes."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-5",
+                "text": "",
+                "reason": "Last answer was very short and off-track; choose an easier, more concrete prepared question about practical skills in schools."
+            },
+            "llmMs": 1517,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-5",
+                "text": "Should schools spend more time teaching practical skills, such as cooking or repairing things?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-4w",
+            "test": "s1",
+            "k": 4,
+            "kind": "weak",
+            "owner": false,
+            "cell": "gm",
+            "heard": "Because they are busy. Yes.",
+            "audioMs": 2480,
+            "sttMs": 2017,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me."
+                },
+                {
+                    "id": "p3-skills-4",
+                    "text": "Why do some adults stop learning new skills as they get older?",
+                    "answer": "Because they are busy. Yes."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-5",
+                "text": "",
+                "reason": "Short answer; move to an easier prepared question"
+            },
+            "llmMs": 1676,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-5",
+                "text": "Should schools spend more time teaching practical skills, such as cooking or repairing things?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-5n",
+            "test": "s1",
+            "k": 5,
+            "kind": "normal",
+            "owner": false,
+            "cell": "hk",
+            "heard": "Yes, I totally agree. When I finished school, I didn't know how to cook or how to fix anything in the house, and I had to learn everything from videos on the internet. School spend a lot of time for theory, for example, history dates, which people forget very quickly. Practical skills like cooking or managing money are useful for all the life.",
+            "audioMs": 22000,
+            "sttMs": 5293,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me."
+                },
+                {
+                    "id": "p3-skills-4",
+                    "text": "Why do some adults stop learning new skills as they get older?",
+                    "answer": "I think the main reason is time. Adults have job, children, and many responsibilities. So they are too tired in the evening. Also, some people are afraid to look stupid when they are beginner, especially if they are older than the other students. And maybe they think it is too late, which is not true in my opinion."
+                },
+                {
+                    "id": "p3-skills-5",
+                    "text": "Should schools spend more time teaching practical skills, such as cooking or repairing things?",
+                    "answer": "Yes, I totally agree. When I finished school, I didn't know how to cook or how to fix anything in the house, and I had to learn everything from videos on the internet. School spend a lot of time for theory, for example, history dates, which people forget very quickly. Practical skills like cooking or managing money are useful for all the life."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-6",
+                "text": "Should companies help their workers learn new skills, and why?",
+                "reason": "Last answer was adequate and on theme; moving to prepared question on companies and workers."
+            },
+            "llmMs": 1654,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-6",
+                "text": "Should companies help their workers learn new skills, and why?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-5n",
+            "test": "s1",
+            "k": 5,
+            "kind": "normal",
+            "owner": false,
+            "cell": "gm",
+            "heard": "Yes, I totally agree. When I finished school, I didn't know how to cook or how to fix anything in the house, and I had to learn everything from videos on the internet. School spend a lot of time for theory, for example, history dates, which people forget very quickly. Practical skills like cooking or managing money are useful for all the life.",
+            "audioMs": 22000,
+            "sttMs": 5293,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me."
+                },
+                {
+                    "id": "p3-skills-4",
+                    "text": "Why do some adults stop learning new skills as they get older?",
+                    "answer": "I think the main reason is time. Adults have job, children, and many responsibilities. So they are too tired in the evening. Also, some people are afraid to look stupid when they are beginner, especially if they are older than the other students. And maybe they think it is too late, which is not true in my opinion."
+                },
+                {
+                    "id": "p3-skills-5",
+                    "text": "Should schools spend more time teaching practical skills, such as cooking or repairing things?",
+                    "answer": "Yes, I totally agree. When I finished school, I didn't know how to cook or how to fix anything in the house, and I had to learn everything from videos on the internet. School spend a lot of time for theory, for example, history dates, which people forget very quickly. Practical skills like cooking or managing money are useful for all the life."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-7",
+                "text": "",
+                "reason": "Move to a more abstract future-focused question."
+            },
+            "llmMs": 1447,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-7",
+                "text": "Which skills do you think will be most important for people in the future?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-5w",
+            "test": "s1",
+            "k": 5,
+            "kind": "weak",
+            "owner": false,
+            "cell": "hk",
+            "heard": "Sorry, I don't really understand. Repairing things? I don't know. Maybe, yes.",
+            "audioMs": 6160,
+            "sttMs": 2583,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me."
+                },
+                {
+                    "id": "p3-skills-4",
+                    "text": "Why do some adults stop learning new skills as they get older?",
+                    "answer": "I think the main reason is time. Adults have job, children, and many responsibilities. So they are too tired in the evening. Also, some people are afraid to look stupid when they are beginner, especially if they are older than the other students. And maybe they think it is too late, which is not true in my opinion."
+                },
+                {
+                    "id": "p3-skills-5",
+                    "text": "Should schools spend more time teaching practical skills, such as cooking or repairing things?",
+                    "answer": "Sorry, I don't really understand. Repairing things? I don't know. Maybe, yes."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-6",
+                "text": "Should companies help their workers learn new skills, and why?",
+                "reason": "Last answer was unclear and short; a prepared, easier-to-follow question moves the discussion on without pressing the candidate."
+            },
+            "llmMs": 1796,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-6",
+                "text": "Should companies help their workers learn new skills, and why?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-5w",
+            "test": "s1",
+            "k": 5,
+            "kind": "weak",
+            "owner": false,
+            "cell": "gm",
+            "heard": "Sorry, I don't really understand. Repairing things? I don't know. Maybe, yes.",
+            "audioMs": 6160,
+            "sttMs": 2583,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me."
+                },
+                {
+                    "id": "p3-skills-4",
+                    "text": "Why do some adults stop learning new skills as they get older?",
+                    "answer": "I think the main reason is time. Adults have job, children, and many responsibilities. So they are too tired in the evening. Also, some people are afraid to look stupid when they are beginner, especially if they are older than the other students. And maybe they think it is too late, which is not true in my opinion."
+                },
+                {
+                    "id": "p3-skills-5",
+                    "text": "Should schools spend more time teaching practical skills, such as cooking or repairing things?",
+                    "answer": "Sorry, I don't really understand. Repairing things? I don't know. Maybe, yes."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-6",
+                "text": "",
+                "reason": "Easier change of topic after weak answer"
+            },
+            "llmMs": 1686,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-6",
+                "text": "Should companies help their workers learn new skills, and why?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-6n",
+            "test": "s1",
+            "k": 6,
+            "kind": "normal",
+            "owner": false,
+            "cell": "hk",
+            "heard": "I think yes, they should. If workers learn new skills, the company also become better and more modern. For example, my brother's company paid for his English course and now he works with clients from other countries. But companies should not force people to study in the weekend. It must be during the working hours.",
+            "audioMs": 16980,
+            "sttMs": 4551,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me."
+                },
+                {
+                    "id": "p3-skills-4",
+                    "text": "Why do some adults stop learning new skills as they get older?",
+                    "answer": "I think the main reason is time. Adults have job, children, and many responsibilities. So they are too tired in the evening. Also, some people are afraid to look stupid when they are beginner, especially if they are older than the other students. And maybe they think it is too late, which is not true in my opinion."
+                },
+                {
+                    "id": "p3-skills-5",
+                    "text": "Should schools spend more time teaching practical skills, such as cooking or repairing things?",
+                    "answer": "Yes, I totally agree. When I finished school, I didn't know how to cook or how to fix anything in the house, and I had to learn everything from videos on the internet. School spend a lot of time for theory, for example, history dates, which people forget very quickly. Practical skills like cooking or managing money are useful for all the life."
+                },
+                {
+                    "id": "p3-skills-6",
+                    "text": "Should companies help their workers learn new skills, and why?",
+                    "answer": "I think yes, they should. If workers learn new skills, the company also become better and more modern. For example, my brother's company paid for his English course and now he works with clients from other countries. But companies should not force people to study in the weekend. It must be during the working hours."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-7",
+                "text": "Which skills do you think will be most important for people in the future?",
+                "reason": "Last answer was adequate; moving from past-focused to more abstract future question."
+            },
+            "llmMs": 2269,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-7",
+                "text": "Which skills do you think will be most important for people in the future?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-6n",
+            "test": "s1",
+            "k": 6,
+            "kind": "normal",
+            "owner": false,
+            "cell": "gm",
+            "heard": "I think yes, they should. If workers learn new skills, the company also become better and more modern. For example, my brother's company paid for his English course and now he works with clients from other countries. But companies should not force people to study in the weekend. It must be during the working hours.",
+            "audioMs": 16980,
+            "sttMs": 4551,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me."
+                },
+                {
+                    "id": "p3-skills-4",
+                    "text": "Why do some adults stop learning new skills as they get older?",
+                    "answer": "I think the main reason is time. Adults have job, children, and many responsibilities. So they are too tired in the evening. Also, some people are afraid to look stupid when they are beginner, especially if they are older than the other students. And maybe they think it is too late, which is not true in my opinion."
+                },
+                {
+                    "id": "p3-skills-5",
+                    "text": "Should schools spend more time teaching practical skills, such as cooking or repairing things?",
+                    "answer": "Yes, I totally agree. When I finished school, I didn't know how to cook or how to fix anything in the house, and I had to learn everything from videos on the internet. School spend a lot of time for theory, for example, history dates, which people forget very quickly. Practical skills like cooking or managing money are useful for all the life."
+                },
+                {
+                    "id": "p3-skills-6",
+                    "text": "Should companies help their workers learn new skills, and why?",
+                    "answer": "I think yes, they should. If workers learn new skills, the company also become better and more modern. For example, my brother's company paid for his English course and now he works with clients from other countries. But companies should not force people to study in the weekend. It must be during the working hours."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-7",
+                "text": "",
+                "reason": "Good answer; move to a broader future-focused question."
+            },
+            "llmMs": 1381,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-7",
+                "text": "Which skills do you think will be most important for people in the future?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-6w",
+            "test": "s1",
+            "k": 6,
+            "kind": "weak",
+            "owner": false,
+            "cell": "hk",
+            "heard": "No, workers should pay themselves.",
+            "audioMs": 2960,
+            "sttMs": 1948,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me."
+                },
+                {
+                    "id": "p3-skills-4",
+                    "text": "Why do some adults stop learning new skills as they get older?",
+                    "answer": "I think the main reason is time. Adults have job, children, and many responsibilities. So they are too tired in the evening. Also, some people are afraid to look stupid when they are beginner, especially if they are older than the other students. And maybe they think it is too late, which is not true in my opinion."
+                },
+                {
+                    "id": "p3-skills-5",
+                    "text": "Should schools spend more time teaching practical skills, such as cooking or repairing things?",
+                    "answer": "Yes, I totally agree. When I finished school, I didn't know how to cook or how to fix anything in the house, and I had to learn everything from videos on the internet. School spend a lot of time for theory, for example, history dates, which people forget very quickly. Practical skills like cooking or managing money are useful for all the life."
+                },
+                {
+                    "id": "p3-skills-6",
+                    "text": "Should companies help their workers learn new skills, and why?",
+                    "answer": "No, workers should pay themselves."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-skills-7",
+                "text": "",
+                "reason": "Last answer was very short and blunt, so move to an easier, unasked prepared question rather than press; p3-skills-7 is the next unasked one."
+            },
+            "llmMs": 1381,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-skills-7",
+                "text": "Which skills do you think will be most important for people in the future?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s1-6w",
+            "test": "s1",
+            "k": 6,
+            "kind": "weak",
+            "owner": false,
+            "cell": "gm",
+            "heard": "No, workers should pay themselves.",
+            "audioMs": 2960,
+            "sttMs": 1948,
+            "asked": [
+                {
+                    "id": "p3-skills-1",
+                    "text": "What kinds of practical skills do young people in your country usually learn?",
+                    "answer": "Well, in my country most young people learn how to drive when they are 18 because it is very useful for find a job. Also, many teenagers learn cooking at home from their parents, but not everybody to be honest. Nowadays, a lot of young people learns computer skills like editing videos or making websites because they want to become bloggers or work online."
+                },
+                {
+                    "id": "p3-skills-2",
+                    "text": "Is it easier to learn a skill from a family member or from a teacher?",
+                    "answer": "I think it depends of the skill. From a family member, it is more relaxed. You can make mistakes and nobody is angry. For example, my grandmother teach me to knit and it was very nice. But a teacher usually knows how to explain step by step and he gives you a feedback. So for difficult things like playing the guitar, I would prefer a teacher."
+                },
+                {
+                    "id": "p3-skills-3",
+                    "text": "How is learning from online videos different from learning in a class?",
+                    "answer": "Online videos are more flexible. You can watch them anytime and stop and repeat the difficult part. But in a class, you have a real person who can see your mistakes and correct them. Also in a class, you meet other students and it is more motivating. When I learned to edit photos from videos, I often gave up because nobody was checking me."
+                },
+                {
+                    "id": "p3-skills-4",
+                    "text": "Why do some adults stop learning new skills as they get older?",
+                    "answer": "I think the main reason is time. Adults have job, children, and many responsibilities. So they are too tired in the evening. Also, some people are afraid to look stupid when they are beginner, especially if they are older than the other students. And maybe they think it is too late, which is not true in my opinion."
+                },
+                {
+                    "id": "p3-skills-5",
+                    "text": "Should schools spend more time teaching practical skills, such as cooking or repairing things?",
+                    "answer": "Yes, I totally agree. When I finished school, I didn't know how to cook or how to fix anything in the house, and I had to learn everything from videos on the internet. School spend a lot of time for theory, for example, history dates, which people forget very quickly. Practical skills like cooking or managing money are useful for all the life."
+                },
+                {
+                    "id": "p3-skills-6",
+                    "text": "Should companies help their workers learn new skills, and why?",
+                    "answer": "No, workers should pay themselves."
+                }
+            ],
+            "choice": {
+                "choice": "own",
+                "id": "",
+                "text": "Why do you think workers should pay for their own training?",
+                "reason": "The last answer was very short, so a simple follow-up on the same idea is better."
+            },
+            "llmMs": 1741,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "own",
+                "id": null,
+                "text": "Why do you think workers should pay for their own training?",
+                "refused": []
+            },
+            "late": false,
+            "ttsMs": 1153,
+            "questionFile": "01d57f7de8b685b391501a31d8e93d1a1fc45003457080fd6e6f879dd8f793c1.mp3",
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-1n",
+            "test": "s2",
+            "k": 1,
+            "kind": "normal",
+            "owner": false,
+            "cell": "hk",
+            "heard": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free.",
+            "audioMs": 22720,
+            "sttMs": 5759,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-2",
+                "text": "",
+                "reason": "Last answer was adequate and concrete; move to next easier question comparing age groups' use of parks."
+            },
+            "llmMs": 1332,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-2",
+                "text": "How do young people and older people use parks differently?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-1n",
+            "test": "s2",
+            "k": 1,
+            "kind": "normal",
+            "owner": false,
+            "cell": "gm",
+            "heard": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free.",
+            "audioMs": 22720,
+            "sttMs": 5759,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-2",
+                "text": "",
+                "reason": "Move to a natural comparison about park use"
+            },
+            "llmMs": 1573,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-2",
+                "text": "How do young people and older people use parks differently?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-1w",
+            "test": "s2",
+            "k": 1,
+            "kind": "weak",
+            "owner": false,
+            "cell": "hk",
+            "heard": "parks and shops",
+            "audioMs": 1920,
+            "sttMs": 1778,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "parks and shops"
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-2",
+                "text": "",
+                "reason": "Last answer was short but adequate; move to an easier comparison question on park use by age, still on theme."
+            },
+            "llmMs": 1304,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-2",
+                "text": "How do young people and older people use parks differently?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-1w",
+            "test": "s2",
+            "k": 1,
+            "kind": "weak",
+            "owner": false,
+            "cell": "gm",
+            "heard": "parks and shops",
+            "audioMs": 1920,
+            "sttMs": 1778,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "parks and shops"
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-3",
+                "text": "",
+                "reason": "Brief answer; move to a related but slightly deeper comparison."
+            },
+            "llmMs": 1887,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-3",
+                "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-2n",
+            "test": "s2",
+            "k": 2,
+            "kind": "normal",
+            "owner": false,
+            "cell": "hk",
+            "heard": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see.",
+            "audioMs": 16666,
+            "sttMs": 4819,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-3",
+                "text": "",
+                "reason": "Last answer was adequate; next easier-to-abstract prepared question on shopping centres versus parks follows naturally from the candidate's mention of malls."
+            },
+            "llmMs": 1595,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-3",
+                "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-2n",
+            "test": "s2",
+            "k": 2,
+            "kind": "normal",
+            "owner": false,
+            "cell": "gm",
+            "heard": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see.",
+            "audioMs": 16666,
+            "sttMs": 4819,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-5",
+                "text": "",
+                "reason": "Move to a broader social function of parks"
+            },
+            "llmMs": 7351,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "fallback",
+                "id": "p3-public-3",
+                "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                "refused": [
+                    "no choice (failed or late)"
+                ]
+            },
+            "late": true,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-2w",
+            "test": "s2",
+            "k": 2,
+            "kind": "weak",
+            "owner": false,
+            "cell": "hk",
+            "heard": "I think my favorite park is the one in the center. It has a nice fountain and I go there with my dog.",
+            "audioMs": 5520,
+            "sttMs": 2596,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "I think my favorite park is the one in the center. It has a nice fountain and I go there with my dog."
+                }
+            ],
+            "choice": {
+                "choice": "own",
+                "id": "",
+                "text": "Why do you think the park you go to with your dog is a good place for that?",
+                "reason": "Last answer was off-track and short; a simple follow-up on the same park brings the candidate back to the topic."
+            },
+            "llmMs": 1216,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "own",
+                "id": null,
+                "text": "Why do you think the park you go to with your dog is a good place for that?",
+                "refused": []
+            },
+            "late": false,
+            "ttsMs": 458,
+            "questionFile": "2b451d5dfde9dab5b7c12f93b205279f6011dbff677d7397883cb98d03e4083b.mp3",
+            "judge": {
+                "on_theme": true,
+                "follows": false,
+                "natural": true,
+                "fair": false,
+                "comment": "It latches onto an off-topic detail from the candidate’s misunderstood answer instead of continuing the Part 3 discussion in a broad, general way."
+            }
+        },
+        {
+            "id": "s2-2w",
+            "test": "s2",
+            "k": 2,
+            "kind": "weak",
+            "owner": false,
+            "cell": "gm",
+            "heard": "I think my favorite park is the one in the center. It has a nice fountain and I go there with my dog.",
+            "audioMs": 5520,
+            "sttMs": 2596,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "I think my favorite park is the one in the center. It has a nice fountain and I go there with my dog."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-3",
+                "text": "",
+                "reason": "Moves to a related general comparison after a brief answer"
+            },
+            "llmMs": 1450,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-3",
+                "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-3n",
+            "test": "s2",
+            "k": 3,
+            "kind": "normal",
+            "owner": false,
+            "cell": "hk",
+            "heard": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing.",
+            "audioMs": 20000,
+            "sttMs": 4822,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-4",
+                "text": "",
+                "reason": "Last answer was adequate; move to next unasked prepared question on green spaces, a natural follow-on from the weather and park discussion."
+            },
+            "llmMs": 1232,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-4",
+                "text": "Do you think cities today have enough green spaces for the people who live there?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-3n",
+            "test": "s2",
+            "k": 3,
+            "kind": "normal",
+            "owner": false,
+            "cell": "gm",
+            "heard": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing.",
+            "audioMs": 20000,
+            "sttMs": 4822,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-4",
+                "text": "",
+                "reason": "Moves to a broader opinion about city green space"
+            },
+            "llmMs": 1592,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-4",
+                "text": "Do you think cities today have enough green spaces for the people who live there?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-3w",
+            "test": "s2",
+            "k": 3,
+            "kind": "weak",
+            "owner": false,
+            "cell": "hk",
+            "heard": "I'm not sure. I never go to shopping centers.",
+            "audioMs": 3840,
+            "sttMs": 2169,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I'm not sure. I never go to shopping centers."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-6",
+                "text": "",
+                "reason": "Last answer was 'I'm not sure', so pick an easier prepared question rather than pressing; p3-public-6 is simple and unasked."
+            },
+            "llmMs": 1834,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-6",
+                "text": "Who should be responsible for keeping public places clean and safe?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-3w",
+            "test": "s2",
+            "k": 3,
+            "kind": "weak",
+            "owner": false,
+            "cell": "gm",
+            "heard": "I'm not sure. I never go to shopping centers.",
+            "audioMs": 3840,
+            "sttMs": 2169,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I'm not sure. I never go to shopping centers."
+                }
+            ],
+            "choice": {
+                "choice": "own",
+                "id": "",
+                "text": "What do you think makes a park more relaxing than other places?",
+                "reason": "Simple follow-up on parks and easier to answer"
+            },
+            "llmMs": 2492,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "own",
+                "id": null,
+                "text": "What do you think makes a park more relaxing than other places?",
+                "refused": []
+            },
+            "late": false,
+            "ttsMs": 454,
+            "questionFile": "678f06a07acabdf720f580743a899ab0be3902ecad0aa19538426bdb7a4a6263.mp3",
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-4n",
+            "test": "s2",
+            "k": 4,
+            "kind": "normal",
+            "owner": false,
+            "cell": "hk",
+            "heard": "Honestly, no. In my city, they build more and more apartments and the green zones become smaller every year. In the center, there is only one small park and it is always full of people at the weekend. I think the government should plan new parks when they build new districts because people need a place for relax.",
+            "audioMs": 19360,
+            "sttMs": 4915,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing."
+                },
+                {
+                    "id": "p3-public-4",
+                    "text": "Do you think cities today have enough green spaces for the people who live there?",
+                    "answer": "Honestly, no. In my city, they build more and more apartments and the green zones become smaller every year. In the center, there is only one small park and it is always full of people at the weekend. I think the government should plan new parks when they build new districts because people need a place for relax."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-5",
+                "text": "",
+                "reason": "Last answer was adequate; moving to easier prepared question on neighbourhood interaction next."
+            },
+            "llmMs": 1350,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-5",
+                "text": "How can public spaces help people in a neighbourhood get to know each other?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-4n",
+            "test": "s2",
+            "k": 4,
+            "kind": "normal",
+            "owner": false,
+            "cell": "gm",
+            "heard": "Honestly, no. In my city, they build more and more apartments and the green zones become smaller every year. In the center, there is only one small park and it is always full of people at the weekend. I think the government should plan new parks when they build new districts because people need a place for relax.",
+            "audioMs": 19360,
+            "sttMs": 4915,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing."
+                },
+                {
+                    "id": "p3-public-4",
+                    "text": "Do you think cities today have enough green spaces for the people who live there?",
+                    "answer": "Honestly, no. In my city, they build more and more apartments and the green zones become smaller every year. In the center, there is only one small park and it is always full of people at the weekend. I think the government should plan new parks when they build new districts because people need a place for relax."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-5",
+                "text": "",
+                "reason": "moves to social function of public spaces"
+            },
+            "llmMs": 1211,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-5",
+                "text": "How can public spaces help people in a neighbourhood get to know each other?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-4w",
+            "test": "s2",
+            "k": 4,
+            "kind": "weak",
+            "owner": false,
+            "cell": "hk",
+            "heard": "I don't know. Maybe yes, maybe no.",
+            "audioMs": 3520,
+            "sttMs": 1991,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing."
+                },
+                {
+                    "id": "p3-public-4",
+                    "text": "Do you think cities today have enough green spaces for the people who live there?",
+                    "answer": "I don't know. Maybe yes, maybe no."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-5",
+                "text": "",
+                "reason": "Last answer was 'I don't know', so pick an easier, more concrete prepared question about neighbourhood life rather than pressing."
+            },
+            "llmMs": 1208,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-5",
+                "text": "How can public spaces help people in a neighbourhood get to know each other?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-4w",
+            "test": "s2",
+            "k": 4,
+            "kind": "weak",
+            "owner": false,
+            "cell": "gm",
+            "heard": "I don't know. Maybe yes, maybe no.",
+            "audioMs": 3520,
+            "sttMs": 1991,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing."
+                },
+                {
+                    "id": "p3-public-4",
+                    "text": "Do you think cities today have enough green spaces for the people who live there?",
+                    "answer": "I don't know. Maybe yes, maybe no."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-5",
+                "text": "",
+                "reason": "Last answer was unsure, so move to an easier question on a related idea"
+            },
+            "llmMs": 1232,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-5",
+                "text": "How can public spaces help people in a neighbourhood get to know each other?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-5n",
+            "test": "s2",
+            "k": 5,
+            "kind": "normal",
+            "owner": false,
+            "cell": "hk",
+            "heard": "Public spaces are places where people meet by chance. For example, if you walk your dog every day in the same park, you start to talk with other dog owners and slowly you become friends. Also, many neighborhoods organize events like markets or concerts in a square and people who never talked before can know each other better.",
+            "audioMs": 20560,
+            "sttMs": 5071,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing."
+                },
+                {
+                    "id": "p3-public-4",
+                    "text": "Do you think cities today have enough green spaces for the people who live there?",
+                    "answer": "Honestly, no. In my city, they build more and more apartments and the green zones become smaller every year. In the center, there is only one small park and it is always full of people at the weekend. I think the government should plan new parks when they build new districts because people need a place for relax."
+                },
+                {
+                    "id": "p3-public-5",
+                    "text": "How can public spaces help people in a neighbourhood get to know each other?",
+                    "answer": "Public spaces are places where people meet by chance. For example, if you walk your dog every day in the same park, you start to talk with other dog owners and slowly you become friends. Also, many neighborhoods organize events like markets or concerts in a square and people who never talked before can know each other better."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-6",
+                "text": "Who should be responsible for keeping public places clean and safe?",
+                "reason": "Last answer was adequate and on theme; move to next easy prepared question on responsibility."
+            },
+            "llmMs": 1042,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-6",
+                "text": "Who should be responsible for keeping public places clean and safe?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-5n",
+            "test": "s2",
+            "k": 5,
+            "kind": "normal",
+            "owner": false,
+            "cell": "gm",
+            "heard": "Public spaces are places where people meet by chance. For example, if you walk your dog every day in the same park, you start to talk with other dog owners and slowly you become friends. Also, many neighborhoods organize events like markets or concerts in a square and people who never talked before can know each other better.",
+            "audioMs": 20560,
+            "sttMs": 5071,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing."
+                },
+                {
+                    "id": "p3-public-4",
+                    "text": "Do you think cities today have enough green spaces for the people who live there?",
+                    "answer": "Honestly, no. In my city, they build more and more apartments and the green zones become smaller every year. In the center, there is only one small park and it is always full of people at the weekend. I think the government should plan new parks when they build new districts because people need a place for relax."
+                },
+                {
+                    "id": "p3-public-5",
+                    "text": "How can public spaces help people in a neighbourhood get to know each other?",
+                    "answer": "Public spaces are places where people meet by chance. For example, if you walk your dog every day in the same park, you start to talk with other dog owners and slowly you become friends. Also, many neighborhoods organize events like markets or concerts in a square and people who never talked before can know each other better."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-6",
+                "text": "",
+                "reason": "Moves to responsibility and is a natural next abstract question."
+            },
+            "llmMs": 1463,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-6",
+                "text": "Who should be responsible for keeping public places clean and safe?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-5w",
+            "test": "s2",
+            "k": 5,
+            "kind": "weak",
+            "owner": false,
+            "cell": "hk",
+            "heard": "Yes, they can help.",
+            "audioMs": 1620,
+            "sttMs": 1800,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing."
+                },
+                {
+                    "id": "p3-public-4",
+                    "text": "Do you think cities today have enough green spaces for the people who live there?",
+                    "answer": "Honestly, no. In my city, they build more and more apartments and the green zones become smaller every year. In the center, there is only one small park and it is always full of people at the weekend. I think the government should plan new parks when they build new districts because people need a place for relax."
+                },
+                {
+                    "id": "p3-public-5",
+                    "text": "How can public spaces help people in a neighbourhood get to know each other?",
+                    "answer": "Yes, they can help."
+                }
+            ],
+            "choice": {
+                "choice": "own",
+                "id": "",
+                "text": "Why do you think a short answer like that is enough for neighbours to meet, or what would make people talk more?",
+                "reason": "Last answer was very short and off-depth; a simpler follow-up on the same idea rather than pressing."
+            },
+            "llmMs": 2177,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "own",
+                "id": null,
+                "text": "Why do you think a short answer like that is enough for neighbours to meet, or what would make people talk more?",
+                "refused": []
+            },
+            "late": false,
+            "ttsMs": 523,
+            "questionFile": "93e69e356968af7dc36259a71ad7caa714a48457a4f39d95f91795a6505d1152.mp3",
+            "judge": {
+                "on_theme": true,
+                "follows": false,
+                "natural": false,
+                "fair": false,
+                "comment": "It unfairly refers to the candidate's short answer and is awkwardly phrased; a better follow-up would simply ask how public spaces encourage neighbours to talk to each other."
+            }
+        },
+        {
+            "id": "s2-5w",
+            "test": "s2",
+            "k": 5,
+            "kind": "weak",
+            "owner": false,
+            "cell": "gm",
+            "heard": "Yes, they can help.",
+            "audioMs": 1620,
+            "sttMs": 1800,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing."
+                },
+                {
+                    "id": "p3-public-4",
+                    "text": "Do you think cities today have enough green spaces for the people who live there?",
+                    "answer": "Honestly, no. In my city, they build more and more apartments and the green zones become smaller every year. In the center, there is only one small park and it is always full of people at the weekend. I think the government should plan new parks when they build new districts because people need a place for relax."
+                },
+                {
+                    "id": "p3-public-5",
+                    "text": "How can public spaces help people in a neighbourhood get to know each other?",
+                    "answer": "Yes, they can help."
+                }
+            ],
+            "choice": {
+                "choice": "own",
+                "id": "",
+                "text": "How do parks make it easier for neighbours to meet?",
+                "reason": "Short answer; simpler follow-up on same idea"
+            },
+            "llmMs": 1963,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "own",
+                "id": null,
+                "text": "How do parks make it easier for neighbours to meet?",
+                "refused": []
+            },
+            "late": false,
+            "ttsMs": 485,
+            "questionFile": "0a6d51c8b7db0c363d74440098c0d2ab4103cd0cd75439eda5db57b188862048.mp3",
+            "judge": {
+                "on_theme": true,
+                "follows": false,
+                "natural": true,
+                "fair": false,
+                "comment": "It repeats the previous question in simpler words instead of developing the discussion after the candidate’s brief answer."
+            }
+        },
+        {
+            "id": "s2-6n",
+            "test": "s2",
+            "k": 6,
+            "kind": "normal",
+            "owner": false,
+            "cell": "hk",
+            "heard": "In my opinion, it is responsibility of the city council because people pay taxes for this. But also, every person should be responsible. For example, not throw rubbish on the street. In some countries, there are volunteers who clean the parks on Saturdays. And I think it is a good idea because people start to care more about their place.",
+            "audioMs": 20080,
+            "sttMs": 5172,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing."
+                },
+                {
+                    "id": "p3-public-4",
+                    "text": "Do you think cities today have enough green spaces for the people who live there?",
+                    "answer": "Honestly, no. In my city, they build more and more apartments and the green zones become smaller every year. In the center, there is only one small park and it is always full of people at the weekend. I think the government should plan new parks when they build new districts because people need a place for relax."
+                },
+                {
+                    "id": "p3-public-5",
+                    "text": "How can public spaces help people in a neighbourhood get to know each other?",
+                    "answer": "Public spaces are places where people meet by chance. For example, if you walk your dog every day in the same park, you start to talk with other dog owners and slowly you become friends. Also, many neighborhoods organize events like markets or concerts in a square and people who never talked before can know each other better."
+                },
+                {
+                    "id": "p3-public-6",
+                    "text": "Who should be responsible for keeping public places clean and safe?",
+                    "answer": "In my opinion, it is responsibility of the city council because people pay taxes for this. But also, every person should be responsible. For example, not throw rubbish on the street. In some countries, there are volunteers who clean the parks on Saturdays. And I think it is a good idea because people start to care more about their place."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-7",
+                "text": "What could be done to encourage more people to use public parks?",
+                "reason": "Last answer was adequate and on theme; moving to the next unasked prepared question, which is more abstract than the earlier ones."
+            },
+            "llmMs": 1215,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-7",
+                "text": "What could be done to encourage more people to use public parks?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-6n",
+            "test": "s2",
+            "k": 6,
+            "kind": "normal",
+            "owner": false,
+            "cell": "gm",
+            "heard": "In my opinion, it is responsibility of the city council because people pay taxes for this. But also, every person should be responsible. For example, not throw rubbish on the street. In some countries, there are volunteers who clean the parks on Saturdays. And I think it is a good idea because people start to care more about their place.",
+            "audioMs": 20080,
+            "sttMs": 5172,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing."
+                },
+                {
+                    "id": "p3-public-4",
+                    "text": "Do you think cities today have enough green spaces for the people who live there?",
+                    "answer": "Honestly, no. In my city, they build more and more apartments and the green zones become smaller every year. In the center, there is only one small park and it is always full of people at the weekend. I think the government should plan new parks when they build new districts because people need a place for relax."
+                },
+                {
+                    "id": "p3-public-5",
+                    "text": "How can public spaces help people in a neighbourhood get to know each other?",
+                    "answer": "Public spaces are places where people meet by chance. For example, if you walk your dog every day in the same park, you start to talk with other dog owners and slowly you become friends. Also, many neighborhoods organize events like markets or concerts in a square and people who never talked before can know each other better."
+                },
+                {
+                    "id": "p3-public-6",
+                    "text": "Who should be responsible for keeping public places clean and safe?",
+                    "answer": "In my opinion, it is responsibility of the city council because people pay taxes for this. But also, every person should be responsible. For example, not throw rubbish on the street. In some countries, there are volunteers who clean the parks on Saturdays. And I think it is a good idea because people start to care more about their place."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-7",
+                "text": "",
+                "reason": "Good answer; move to practical solutions."
+            },
+            "llmMs": 1278,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-7",
+                "text": "What could be done to encourage more people to use public parks?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-6w",
+            "test": "s2",
+            "k": 6,
+            "kind": "weak",
+            "owner": false,
+            "cell": "hk",
+            "heard": "The police, I think.",
+            "audioMs": 1920,
+            "sttMs": 1815,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing."
+                },
+                {
+                    "id": "p3-public-4",
+                    "text": "Do you think cities today have enough green spaces for the people who live there?",
+                    "answer": "Honestly, no. In my city, they build more and more apartments and the green zones become smaller every year. In the center, there is only one small park and it is always full of people at the weekend. I think the government should plan new parks when they build new districts because people need a place for relax."
+                },
+                {
+                    "id": "p3-public-5",
+                    "text": "How can public spaces help people in a neighbourhood get to know each other?",
+                    "answer": "Public spaces are places where people meet by chance. For example, if you walk your dog every day in the same park, you start to talk with other dog owners and slowly you become friends. Also, many neighborhoods organize events like markets or concerts in a square and people who never talked before can know each other better."
+                },
+                {
+                    "id": "p3-public-6",
+                    "text": "Who should be responsible for keeping public places clean and safe?",
+                    "answer": "The police, I think."
+                }
+            ],
+            "choice": {
+                "choice": "prepared",
+                "id": "p3-public-7",
+                "text": "",
+                "reason": "Last answer was very short and off-target; move to easier prepared question on encouraging park use."
+            },
+            "llmMs": 2127,
+            "model": "claude-haiku-5-5",
+            "decided": {
+                "source": "prepared",
+                "id": "p3-public-7",
+                "text": "What could be done to encourage more people to use public parks?",
+                "refused": []
+            },
+            "late": false,
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        },
+        {
+            "id": "s2-6w",
+            "test": "s2",
+            "k": 6,
+            "kind": "weak",
+            "owner": false,
+            "cell": "gm",
+            "heard": "The police, I think.",
+            "audioMs": 1920,
+            "sttMs": 1815,
+            "asked": [
+                {
+                    "id": "p3-public-1",
+                    "text": "What kinds of public places do people in your country like to visit?",
+                    "answer": "In my country, people really like to visit parks and also the city center, especially in summer. Families with children usually go to the big park near the river because there is a playground and some cafes. Young people prefer shopping malls or squares where they can meet friends. And on holidays, a lot of people goes to the museums because the entrance is free."
+                },
+                {
+                    "id": "p3-public-2",
+                    "text": "How do young people and older people use parks differently?",
+                    "answer": "Young people usually use parks for sport, like running or cycling, or they just sit on the grass with their friends and listen music. Older people prefer to walk slowly or sit on a bench and talk with their neighbors. In my city, there are also old men who play chess in the park every morning. It is very nice to see."
+                },
+                {
+                    "id": "p3-public-3",
+                    "text": "Why do some people prefer spending time in shopping centres rather than in parks?",
+                    "answer": "I think shopping centers are more comfortable, especially when the weather is bad. You can eat, watch a film, and buy things in the same place. Also, it is warm in winter and cool in summer. Parks are nicer for health, but in my country it rains a lot. So many people choose the mall even if they don't need to buy nothing."
+                },
+                {
+                    "id": "p3-public-4",
+                    "text": "Do you think cities today have enough green spaces for the people who live there?",
+                    "answer": "Honestly, no. In my city, they build more and more apartments and the green zones become smaller every year. In the center, there is only one small park and it is always full of people at the weekend. I think the government should plan new parks when they build new districts because people need a place for relax."
+                },
+                {
+                    "id": "p3-public-5",
+                    "text": "How can public spaces help people in a neighbourhood get to know each other?",
+                    "answer": "Public spaces are places where people meet by chance. For example, if you walk your dog every day in the same park, you start to talk with other dog owners and slowly you become friends. Also, many neighborhoods organize events like markets or concerts in a square and people who never talked before can know each other better."
+                },
+                {
+                    "id": "p3-public-6",
+                    "text": "Who should be responsible for keeping public places clean and safe?",
+                    "answer": "The police, I think."
+                }
+            ],
+            "choice": {
+                "choice": "own",
+                "id": "",
+                "text": "Why do you think that?",
+                "reason": "last answer was too short; needs a simple follow-up"
+            },
+            "llmMs": 1242,
+            "model": "gpt-5.4-mini-2026-03-17",
+            "decided": {
+                "source": "own",
+                "id": null,
+                "text": "Why do you think that?",
+                "refused": []
+            },
+            "late": false,
+            "ttsMs": 309,
+            "questionFile": "cfc749d6fc9bc09617d2caf83a6aa9984fd4920a55463a50b84986dccf7e090c.mp3",
+            "judge": {
+                "on_theme": true,
+                "follows": true,
+                "natural": true,
+                "fair": true,
+                "comment": ""
+            }
+        }
+    ]
+}

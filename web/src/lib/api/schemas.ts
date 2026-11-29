@@ -236,6 +236,8 @@ export const recommendationSchema = z.object({
   practice_task: z.object({uuid, topic: z.string().max(191).nullable()}).nullable(),
   finding_ids: z.array(z.string().max(64)).max(10),
   words: z.int().nonnegative().nullable(),
+  /** PLAN 5.3: a practice step from the speaking feedback; absent or null for steps from an essay. */
+  source: z.enum(['speaking']).nullable().optional(),
   created_at: isoOrNull,
 });
 
@@ -623,6 +625,9 @@ export const progressOverviewSchema = z.object({
     types: z.array(questionTypeSchema).max(30)}),
   speaking: z.object({
     enabled: z.boolean(),
+    /** PLAN 5.3: the feedback's mistakes as skill signals per 100 spoken words; absent from an older backend. */
+    skills: z.array(z.object({skill_key: z.string().max(96), status: z.enum(['focus', 'watch', 'ok']), per_100_words: z.number().min(0),
+      mistakes: z.int().min(0), trend: z.string().max(16), confidence: z.string().max(16)})).max(20).default([]),
     attempts: z.array(speakingSummarySchema).max(20),
     feedback_attempts: z.int().min(0),
     mistakes: z.array(z.object({category: z.string().max(40), count: z.int().min(1),

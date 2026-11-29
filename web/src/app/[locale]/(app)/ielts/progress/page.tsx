@@ -53,14 +53,16 @@ export default async function Progress({params}: {params: Promise<{locale: strin
     {parts.length > 0 && <nav className="progress-jump" aria-label={t('jumpLabel')}>
       {(['writing', ...parts] as const).map(k => <a key={k} href={`#${k}`}>{t(`sections.${k}`)}</a>)}
     </nav>}
+    {/* Next steps and the week come from writing and (PLAN 5.3) speech: shown without essays too once they hold something. */}
+    {steps && (essays.length > 0 || steps.length > 0) && <NextSteps initial={steps}/>}
+    {plan && (essays.length > 0 || plan.focus_skills.length > 0)
+      && <WeekPlan plan={plan} weekLabel={format.dateTime(new Date(`${plan.week_start}T00:00:00Z`), {day: 'numeric', month: 'long', timeZone: 'UTC'})}/>}
     <section id="writing" className="progress-part" aria-labelledby={parts.length > 0 ? 'writing-title' : undefined}>
     {parts.length > 0 && <h2 id="writing-title">{t('sections.writing')}</h2>}
     {essays.length === 0 ? <div className="notice-block">
       <p>{t('empty')}</p>
       <Link className="button primary" href="/ielts/writing/new">{t('start')}</Link>
     </div> : <>
-      {steps && <NextSteps initial={steps}/>}
-      {plan && <WeekPlan plan={plan} weekLabel={format.dateTime(new Date(`${plan.week_start}T00:00:00Z`), {day: 'numeric', month: 'long', timeZone: 'UTC'})}/>}
       <p className="score-note">{t('note', {count: essays.length})}</p>
       <section aria-labelledby="trend-title">
         <h2 id="trend-title">{t('trendTitle')}</h2>
@@ -111,7 +113,7 @@ export default async function Progress({params}: {params: Promise<{locale: strin
     </section>
     {overview && parts.includes('reading') && <ObjectiveProgress skill="reading" data={overview.reading} rule={overview.rule} locale={locale}/>}
     {overview && parts.includes('listening') && <ObjectiveProgress skill="listening" data={overview.listening} rule={overview.rule} locale={locale}/>}
-    {overview && parts.includes('speaking') && <SpeakingProgress data={overview.speaking} locale={locale}/>}
+    {overview && parts.includes('speaking') && <SpeakingProgress data={overview.speaking} locale={locale} practice={practice}/>}
     <p className="progress-links"><Link href="/ielts/results">{t('resultsLink')}</Link></p>
   </section>;
 }

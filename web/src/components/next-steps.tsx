@@ -36,7 +36,7 @@ export function NextSteps({initial}: {initial: Recommendation[]}) {
     switch (s.kind) {
       case 'rewrite': return t('rewrite', {count: s.finding_ids.length});
       case 'vocabulary_list': return t('vocabulary', {count: s.words ?? 0});
-      case 'practice': return t('practice', {skill: skillName(s.skill)});
+      case 'practice': return t(s.source === 'speaking' ? 'practiceSpeech' : 'practice', {skill: skillName(s.skill)});
       case 'new_essay': return s.practice_task?.topic ? t('newEssayTopic', {skill: skillName(s.skill), topic: s.practice_task.topic}) : t('newEssay', {skill: skillName(s.skill)});
       default: return t('reassess');
     }

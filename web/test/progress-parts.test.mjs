@@ -32,6 +32,8 @@ test('Progress of every part, and a drill of a weak question type', {timeout: 24
       ]},
     listening: {enabled: true, attempts: [], tests: [], types: []},
     speaking: {enabled: true,
+      skills: [{skill_key: 'grammar.articles', status: 'focus', per_100_words: 1.5, mistakes: 4, trend: 'improving', confidence: 'medium'},
+        {skill_key: 'grammar.prepositions', status: 'ok', per_100_words: 0.3, mistakes: 1, trend: 'new', confidence: 'low'}],
       attempts: [{uuid: randomUUID(), test: {uuid: randomUUID(), title: 'Speaking practice test 3'}, mode: 'part', part: 2, status: 'ready', created_at: iso(28), submitted_at: iso(28), finished_at: iso(28)}],
       feedback_attempts: 2,
       mistakes: [{category: 'tense', count: 3, example: {quote: 'I have read it last month', correction: 'I read it last month'}},
@@ -61,7 +63,10 @@ test('Progress of every part, and a drill of a weak question type', {timeout: 24
     if (path === 'entitlements') return json(200, {plan: 'free', period: {start: '2026-11-01', end: '2026-12-01'}, assessments: {limit: 2, used: 0, pending: 0, remaining: 2}, concurrent: 1});
     if (path.startsWith('attempts?')) return json(200, {attempts: [], page: 1, per_page: 5, total: 0});
     if (path === 'skills') return json(200, {skills: [], criteria_trend: []});
-    if (path === 'recommendations') return json(200, {recommendations: []});
+    // PLAN 5.3: without essays, a practice step from the speaking feedback.
+    if (path === 'recommendations') return json(200, {recommendations: [{uuid: randomUUID(), kind: 'practice', status: 'open', skill: 'grammar.articles', attempt: null,
+      practice_task: null, finding_ids: [], words: null, source: 'speaking', created_at: null}]});
+    if (path === 'practice/skills') return json(200, {skills: ['grammar.articles', 'vocabulary.collocations']});
     if (path === 'progress') return json(200, overview);
     if (path === 'reading/drills' && method === 'POST') {
       state.drills.push(body);
@@ -90,6 +95,9 @@ test('Progress of every part, and a drill of a weak question type', {timeout: 24
   await page.goto(`${origin}/en/ielts/progress`);
   const jump = page.getByRole('navigation', {name: 'Parts of the exam'});
   assert.deepEqual(await jump.getByRole('link').allTextContents(), ['Writing', 'Reading', 'Listening', 'Speaking']);
+  // Without essays the next steps still show a step from speech (PLAN 5.3).
+  const steps = page.getByRole('region', {name: 'What to do next'});
+  assert.deepEqual(await steps.locator('.step p').allTextContents(), ['Practise “Articles” with exercises from the bank: a frequent mistake in your spoken answers.']);
   // Writing without essays keeps its own empty state; the other parts stand on their own.
   await page.getByText('Your progress appears here after your first assessed essay.').waitFor();
 
@@ -118,6 +126,11 @@ test('Progress of every part, and a drill of a weak question type', {timeout: 24
   await speaking.getByText('No band for Speaking', {exact: false}).waitFor();
   await speaking.getByText('From the feedback on your last 2 attempts.').waitFor();
   assert.match(await speaking.locator('.speaking-mistakes li').nth(0).textContent(), /Tenses · 3 times.*Latest example: I have read it last month → I read it last month/);
+  // The same mistakes as skills per 100 spoken words, with practice from the bank where it can train them.
+  const spokenSkills = speaking.locator('.skill');
+  assert.equal(await spokenSkills.count(), 1, 'skills without a problem are not listed');
+  assert.match(await spokenSkills.first().textContent(), /Articles.*Work on this.*1\.5 per 100 spoken words.*improving/);
+  await spokenSkills.first().getByRole('button', {name: 'Practise'}).waitFor();
   await speaking.getByText('Vocabulary to improve: 3. Answers off the topic: 1 of 3; not developed: 1 of 3.').waitFor();
   assert.deepEqual(await speaking.locator('.speaking-pace tbody tr').nth(1).locator('td').allTextContents(), ['120 wpm · 1 long pause', '—', '—']);
   assert.match(await speaking.locator('.progress-attempts li').first().textContent(), /Speaking practice test 3 · Part 2 · .* · feedback ready/);

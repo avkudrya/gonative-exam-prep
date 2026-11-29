@@ -2,6 +2,7 @@ import {getFormatter, getTranslations} from 'next-intl/server';
 import {Link} from '../i18n/navigation';
 import type {ListeningSummary, ProgressOverview, QuestionTypeAccuracy, ReadingSummary} from '../lib/api/schemas';
 import {DrillButton} from './drill-button';
+import {PracticeButton} from './practice-button';
 import {RangeChart} from './range-chart';
 
 const band = (value: number) => (Number.isInteger(value) ? String(value) : value.toFixed(1));
@@ -70,12 +71,15 @@ export async function ObjectiveProgress({skill, data, rule, locale}: {
 }
 
 /** PLAN 5.1: the Speaking history and what its feedback finds most often. No band (ADR-003, P7.12 stage 1). */
-export async function SpeakingProgress({data, locale}: {data: ProgressOverview['speaking']; locale: string}) {
+export async function SpeakingProgress({data, locale, practice = []}: {data: ProgressOverview['speaking']; locale: string; practice?: string[]}) {
   const t = await getTranslations({locale, namespace: 'Progress'});
   const sp = await getTranslations({locale, namespace: 'Speaking'});
   const format = await getFormatter({locale});
   const date = (iso: string | null) => (iso ? format.dateTime(new Date(iso), {day: 'numeric', month: 'short'}) : '—');
   const category = (key: string) => (t.has(`categories.${key}`) ? t(`categories.${key}`) : key);
+  const r = await getTranslations({locale, namespace: 'Result'});
+  const skillName = (key: string) => (r.has(`skills.${key}`) ? r(`skills.${key}`) : key);
+  const issues = data.skills.filter(x => x.status !== 'ok');
 
   return <section id="speaking" className="progress-part" aria-labelledby="speaking-title">
     <h2 id="speaking-title">{t('sections.speaking')}</h2>
@@ -93,6 +97,21 @@ export async function SpeakingProgress({data, locale}: {data: ProgressOverview['
             <p className="hint">{t('example')}: <q>{m.example.quote}</q> → <q>{m.example.correction}</q></p>
           </li>)}
         </ul>}
+        {issues.length > 0 && <>
+          <h3>{t('speakingSkillsTitle')}</h3>
+          <p className="hint">{t('speakingSkillsHint')}</p>
+          <ul className="skills">{issues.map(skill => <li key={skill.skill_key} className={`skill ${skill.status}`}>
+            <div className="skill-head">
+              <span className="skill-name">{skillName(skill.skill_key)}</span>
+              <span className={`badge ${skill.status === 'focus' ? 'error' : 'weakness'}`}>{t(`status.${skill.status}`)}</span>
+            </div>
+            <p>{t('rateSpoken', {rate: skill.per_100_words.toFixed(1)})}
+              {skill.trend !== 'new' && <> · <span className={`trend-word ${skill.trend}`}>{t(`trends.${skill.trend}`)}</span></>}
+              {skill.confidence === 'low' && <> · <span className="hint">{t('fewAttempts')}</span></>}
+            </p>
+            {practice.includes(skill.skill_key) && <PracticeButton skill={skill.skill_key} className="text-button" label={t('practise')}/>}
+          </li>)}</ul>
+        </>}
         <p>{t('speakingAnswers', {notes: data.vocabulary_notes, off: data.answers.off_topic, undeveloped: data.answers.undeveloped, total: data.answers.total})}</p>
         {data.fluency.length > 0 && <div className="table-wrap"><table className="speaking-pace">
           <caption>{t('paceTitle')}</caption>

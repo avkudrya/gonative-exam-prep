@@ -1,169 +1,349 @@
 {
-  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s5.json and REPORT.md say.",
-  "test": {
-    "key": "s5",
-    "status": "draft",
-    "title": "Speaking practice test 5",
-    "examiner": {
-      "provider": "elevenlabs",
-      "voice": "WLKp2jV6nrS8aMkPPDRO",
-      "accent": "australian",
-      "gender": "male"
-    },
-    "frames": {
-      "opening": {
-        "id": "open",
-        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
-      },
-      "cardIntro": {
-        "id": "card-intro",
-        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
-      },
-      "cardStart": {
-        "id": "card-start",
-        "text": "Your minute is over. Please start talking now."
-      },
-      "cardStop": {
-        "id": "card-stop",
-        "text": "Thank you very much."
-      },
-      "closing": {
-        "id": "close",
-        "text": "Thank you. That is the end of the practice test."
-      }
-    },
-    "part1": [
-      {
-        "topic": "Where you live",
-        "intro": {
-          "id": "p1-home-intro",
-          "text": "Let's start with where you live."
+    "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s5.json and REPORT.md say.",
+    "test": {
+        "key": "s5",
+        "status": "draft",
+        "title": "Speaking practice test 5",
+        "examiner": {
+            "provider": "elevenlabs",
+            "voice": "WLKp2jV6nrS8aMkPPDRO",
+            "accent": "australian",
+            "gender": "male"
         },
-        "questions": [
-          {
-            "id": "p1-home-1",
-            "text": "Do you live in a house or a flat?"
-          },
-          {
-            "id": "p1-home-2",
-            "text": "Who do you live with at the moment?"
-          },
-          {
-            "id": "p1-home-3",
-            "text": "What do you like most about the area where you live?"
-          },
-          {
-            "id": "p1-home-4",
-            "text": "Is there anything you would change about your home if you could?"
-          }
-        ]
-      },
-      {
-        "topic": "Colours",
-        "intro": {
-          "id": "p1-colours-intro",
-          "text": "Now let's talk about colours."
+        "frames": {
+            "opening": {
+                "id": "open",
+                "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+                "audio": {
+                    "file": "exam/speaking/c30887f8b44898a85c35d552f8fce2f4e869ac427be77bf29066472a7430e0aa.mp3",
+                    "sha256": "c30887f8b44898a85c35d552f8fce2f4e869ac427be77bf29066472a7430e0aa",
+                    "bytes": 99980,
+                    "durationMs": 8240
+                }
+            },
+            "cardIntro": {
+                "id": "card-intro",
+                "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+                "audio": {
+                    "file": "exam/speaking/8d8d12f6ace2c5f7f10e0c6121037d5c2a43d48c465ddd255f0f017b655d158f.mp3",
+                    "sha256": "8d8d12f6ace2c5f7f10e0c6121037d5c2a43d48c465ddd255f0f017b655d158f",
+                    "bytes": 143180,
+                    "durationMs": 11840
+                }
+            },
+            "cardStart": {
+                "id": "card-start",
+                "text": "Your minute is over. Please start talking now.",
+                "audio": {
+                    "file": "exam/speaking/63912f3a252b8013c8e5585b9b17838842b01ba1fdd75d6e2ec499f454d3914b.mp3",
+                    "sha256": "63912f3a252b8013c8e5585b9b17838842b01ba1fdd75d6e2ec499f454d3914b",
+                    "bytes": 37484,
+                    "durationMs": 3040
+                }
+            },
+            "cardStop": {
+                "id": "card-stop",
+                "text": "Thank you very much.",
+                "audio": {
+                    "file": "exam/speaking/0f862f7aa367b8ab125ad7212b471ff14ee86f6f1a54f97fd3f804ef4872dd82.mp3",
+                    "sha256": "0f862f7aa367b8ab125ad7212b471ff14ee86f6f1a54f97fd3f804ef4872dd82",
+                    "bytes": 18188,
+                    "durationMs": 1440
+                }
+            },
+            "closing": {
+                "id": "close",
+                "text": "Thank you. That is the end of the practice test.",
+                "audio": {
+                    "file": "exam/speaking/f5c1bb1ebc451f56203b0b28b42480fcadde498938d2d699e27b8629a6cf212b.mp3",
+                    "sha256": "f5c1bb1ebc451f56203b0b28b42480fcadde498938d2d699e27b8629a6cf212b",
+                    "bytes": 38348,
+                    "durationMs": 3120
+                }
+            }
         },
-        "questions": [
-          {
-            "id": "p1-colours-1",
-            "text": "What is your favourite colour?"
-          },
-          {
-            "id": "p1-colours-2",
-            "text": "Are there any colours you never like to wear?"
-          },
-          {
-            "id": "p1-colours-3",
-            "text": "What colours would you choose for the walls of your bedroom?"
-          },
-          {
-            "id": "p1-colours-4",
-            "text": "Do colours ever change the way you feel?"
-          }
-        ]
-      },
-      {
-        "topic": "Sleep",
-        "intro": {
-          "id": "p1-sleep-intro",
-          "text": "Let's move on to talk about sleep."
+        "part1": [
+            {
+                "topic": "Where you live",
+                "intro": {
+                    "id": "p1-home-intro",
+                    "text": "Let's start with where you live.",
+                    "audio": {
+                        "file": "exam/speaking/9e4b47c52d2c9933c55b63623d81d59598bdd5864fa7bf8c57a2d0ea8c4248d0.mp3",
+                        "sha256": "9e4b47c52d2c9933c55b63623d81d59598bdd5864fa7bf8c57a2d0ea8c4248d0",
+                        "bytes": 25100,
+                        "durationMs": 2000
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-home-1",
+                        "text": "Do you live in a house or a flat?",
+                        "audio": {
+                            "file": "exam/speaking/8dd687fa14e0290ba221a558b3906b4149a21a3ef9fbc98ab887915be651c16a.mp3",
+                            "sha256": "8dd687fa14e0290ba221a558b3906b4149a21a3ef9fbc98ab887915be651c16a",
+                            "bytes": 29708,
+                            "durationMs": 2400
+                        }
+                    },
+                    {
+                        "id": "p1-home-2",
+                        "text": "Who do you live with at the moment?",
+                        "audio": {
+                            "file": "exam/speaking/06b195668153f060d7762b394154b27d9bbff4bc288baa28b52bfc485cc115b3.mp3",
+                            "sha256": "06b195668153f060d7762b394154b27d9bbff4bc288baa28b52bfc485cc115b3",
+                            "bytes": 22220,
+                            "durationMs": 1760
+                        }
+                    },
+                    {
+                        "id": "p1-home-3",
+                        "text": "What do you like most about the area where you live?",
+                        "audio": {
+                            "file": "exam/speaking/1fe084123f07f7efc45ea0a0eb43163dd0fd2ad5728ba5d9fd73101d638598f8.mp3",
+                            "sha256": "1fe084123f07f7efc45ea0a0eb43163dd0fd2ad5728ba5d9fd73101d638598f8",
+                            "bytes": 34604,
+                            "durationMs": 2800
+                        }
+                    },
+                    {
+                        "id": "p1-home-4",
+                        "text": "Is there anything you would change about your home if you could?",
+                        "audio": {
+                            "file": "exam/speaking/d6952cc8e25f233bffcf0e5eabd623d95ceababc3016b522bad0d62380a40ea4.mp3",
+                            "sha256": "d6952cc8e25f233bffcf0e5eabd623d95ceababc3016b522bad0d62380a40ea4",
+                            "bytes": 36620,
+                            "durationMs": 2960
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Colours",
+                "intro": {
+                    "id": "p1-colours-intro",
+                    "text": "Now let's talk about colours.",
+                    "audio": {
+                        "file": "exam/speaking/2f1716b280e495a714951531b8e0797625a20282ae56fe509aca99cac949f63e.mp3",
+                        "sha256": "2f1716b280e495a714951531b8e0797625a20282ae56fe509aca99cac949f63e",
+                        "bytes": 23948,
+                        "durationMs": 1920
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-colours-1",
+                        "text": "What is your favourite colour?",
+                        "audio": {
+                            "file": "exam/speaking/62879a6aa296d925d1e14b3a913d945482584a7fa739545e7bd8feafbe5d9c05.mp3",
+                            "sha256": "62879a6aa296d925d1e14b3a913d945482584a7fa739545e7bd8feafbe5d9c05",
+                            "bytes": 22220,
+                            "durationMs": 1760
+                        }
+                    },
+                    {
+                        "id": "p1-colours-2",
+                        "text": "Are there any colours you never like to wear?",
+                        "audio": {
+                            "file": "exam/speaking/4f0ffa85a9b6366bde173c6461ad3bdceb19c31b474deb5723a718f8b7c569e6.mp3",
+                            "sha256": "4f0ffa85a9b6366bde173c6461ad3bdceb19c31b474deb5723a718f8b7c569e6",
+                            "bytes": 30860,
+                            "durationMs": 2480
+                        }
+                    },
+                    {
+                        "id": "p1-colours-3",
+                        "text": "What colours would you choose for the walls of your bedroom?",
+                        "audio": {
+                            "file": "exam/speaking/6371e5480dc17c2cb54082cdfa65548d63cca15e191dfdb3551d39ad1d1eb5e4.mp3",
+                            "sha256": "6371e5480dc17c2cb54082cdfa65548d63cca15e191dfdb3551d39ad1d1eb5e4",
+                            "bytes": 38348,
+                            "durationMs": 3120
+                        }
+                    },
+                    {
+                        "id": "p1-colours-4",
+                        "text": "Do colours ever change the way you feel?",
+                        "audio": {
+                            "file": "exam/speaking/18c957c0c00c7147e64beb38fbd76ec5f49f0709db449e9a9cf0fc4bccfb9528.mp3",
+                            "sha256": "18c957c0c00c7147e64beb38fbd76ec5f49f0709db449e9a9cf0fc4bccfb9528",
+                            "bytes": 31724,
+                            "durationMs": 2560
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Sleep",
+                "intro": {
+                    "id": "p1-sleep-intro",
+                    "text": "Let's move on to talk about sleep.",
+                    "audio": {
+                        "file": "exam/speaking/1c89b5b93ce57c4173fc5cece8380f39e70e8297b6e3338bb113b1859af3c7bf.mp3",
+                        "sha256": "1c89b5b93ce57c4173fc5cece8380f39e70e8297b6e3338bb113b1859af3c7bf",
+                        "bytes": 27980,
+                        "durationMs": 2240
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-sleep-1",
+                        "text": "What time do you usually go to bed?",
+                        "audio": {
+                            "file": "exam/speaking/7613d8c1d31e709424f85b4f2c30545919823150e64a8845eb0820e56b643999.mp3",
+                            "sha256": "7613d8c1d31e709424f85b4f2c30545919823150e64a8845eb0820e56b643999",
+                            "bytes": 26828,
+                            "durationMs": 2160
+                        }
+                    },
+                    {
+                        "id": "p1-sleep-2",
+                        "text": "Do you find it easy to fall asleep at night?",
+                        "audio": {
+                            "file": "exam/speaking/b9f5f9f028871cdae194ef1bd820f07c49438c871b3b4b3aa778b6793b3bdc60.mp3",
+                            "sha256": "b9f5f9f028871cdae194ef1bd820f07c49438c871b3b4b3aa778b6793b3bdc60",
+                            "bytes": 32588,
+                            "durationMs": 2640
+                        }
+                    },
+                    {
+                        "id": "p1-sleep-3",
+                        "text": "Do you ever have a short sleep during the day?",
+                        "audio": {
+                            "file": "exam/speaking/0871fcbb62a1340de48bd5331aeeddc67c118616f47683dccfabd6c13467096a.mp3",
+                            "sha256": "0871fcbb62a1340de48bd5331aeeddc67c118616f47683dccfabd6c13467096a",
+                            "bytes": 31724,
+                            "durationMs": 2560
+                        }
+                    },
+                    {
+                        "id": "p1-sleep-4",
+                        "text": "Has the way you sleep changed since you were a child?",
+                        "audio": {
+                            "file": "exam/speaking/a62111af7e439fdc25f9197e9b098806669a5d8ba788a3869929522923632122.mp3",
+                            "sha256": "a62111af7e439fdc25f9197e9b098806669a5d8ba788a3869929522923632122",
+                            "bytes": 38348,
+                            "durationMs": 3120
+                        }
+                    }
+                ]
+            }
+        ],
+        "part2": {
+            "topic": "Describe a piece of technology that you find useful.",
+            "points": [
+                "what it is",
+                "when you got it",
+                "how often you use it and what you use it for",
+                "and explain why you find it so useful"
+            ],
+            "followUps": [
+                {
+                    "id": "p2-follow-1",
+                    "text": "Do your friends or family use the same kind of technology?",
+                    "audio": {
+                        "file": "exam/speaking/ebd7a382b930074d8c5964319df8f3a5e53dc77270c94a88fd0345b4411b4679.mp3",
+                        "sha256": "ebd7a382b930074d8c5964319df8f3a5e53dc77270c94a88fd0345b4411b4679",
+                        "bytes": 40364,
+                        "durationMs": 3280
+                    }
+                },
+                {
+                    "id": "p2-follow-2",
+                    "text": "Is there another piece of technology you would like to own?",
+                    "audio": {
+                        "file": "exam/speaking/a63a48d443bda7b983df0025d056e3db4af7b89387376eba88cbb38d3a35b7ea.mp3",
+                        "sha256": "a63a48d443bda7b983df0025d056e3db4af7b89387376eba88cbb38d3a35b7ea",
+                        "bytes": 37484,
+                        "durationMs": 3040
+                    }
+                }
+            ]
         },
-        "questions": [
-          {
-            "id": "p1-sleep-1",
-            "text": "What time do you usually go to bed?"
-          },
-          {
-            "id": "p1-sleep-2",
-            "text": "Do you find it easy to fall asleep at night?"
-          },
-          {
-            "id": "p1-sleep-3",
-            "text": "Do you ever have a short sleep during the day?"
-          },
-          {
-            "id": "p1-sleep-4",
-            "text": "Has the way you sleep changed since you were a child?"
-          }
-        ]
-      }
-    ],
-    "part2": {
-      "topic": "Describe a piece of technology that you find useful.",
-      "points": [
-        "what it is",
-        "when you got it",
-        "how often you use it and what you use it for",
-        "and explain why you find it so useful"
-      ],
-      "followUps": [
-        {
-          "id": "p2-follow-1",
-          "text": "Do your friends or family use the same kind of technology?"
-        },
-        {
-          "id": "p2-follow-2",
-          "text": "Is there another piece of technology you would like to own?"
+        "part3": {
+            "theme": "Technology in everyday life",
+            "intro": {
+                "id": "p3-intro",
+                "text": "We've talked about a piece of technology you find useful. Now let's discuss technology in everyday life more generally.",
+                "audio": {
+                    "file": "exam/speaking/a544aad9bf7681919c4f060a50f5c542367885f62a5757f15d2e71c614491583.mp3",
+                    "sha256": "a544aad9bf7681919c4f060a50f5c542367885f62a5757f15d2e71c614491583",
+                    "bytes": 84428,
+                    "durationMs": 6960
+                }
+            },
+            "questions": [
+                {
+                    "id": "p3-tech-1",
+                    "text": "What kinds of technology do most people use every day in your country?",
+                    "audio": {
+                        "file": "exam/speaking/d5ac98fc77ac6591f4e332b2f1ec2ec3cf8f3848c8afbaf2178af979e2048df5.mp3",
+                        "sha256": "d5ac98fc77ac6591f4e332b2f1ec2ec3cf8f3848c8afbaf2178af979e2048df5",
+                        "bytes": 51884,
+                        "durationMs": 4240
+                    }
+                },
+                {
+                    "id": "p3-tech-2",
+                    "text": "How is the way older people use technology different from the way younger people use it?",
+                    "audio": {
+                        "file": "exam/speaking/d52992a038ea6cab08c0d83cef5df224356fdce9fa1452d6af1da16a562908ad.mp3",
+                        "sha256": "d52992a038ea6cab08c0d83cef5df224356fdce9fa1452d6af1da16a562908ad",
+                        "bytes": 61388,
+                        "durationMs": 5040
+                    }
+                },
+                {
+                    "id": "p3-tech-3",
+                    "text": "In what ways has technology changed how people communicate with each other?",
+                    "audio": {
+                        "file": "exam/speaking/94a173393f04ad3e7be2ea49b6b0b9adb7353d2d2d6238061a5dcacfd2b1fbb5.mp3",
+                        "sha256": "94a173393f04ad3e7be2ea49b6b0b9adb7353d2d2d6238061a5dcacfd2b1fbb5",
+                        "bytes": 51020,
+                        "durationMs": 4160
+                    }
+                },
+                {
+                    "id": "p3-tech-4",
+                    "text": "Do you think people rely too much on technology in their daily lives?",
+                    "audio": {
+                        "file": "exam/speaking/fbfd99a81da3d62d9b3f6fb4cb947a279dfc3facbe768e7075f6493384e2309f.mp3",
+                        "sha256": "fbfd99a81da3d62d9b3f6fb4cb947a279dfc3facbe768e7075f6493384e2309f",
+                        "bytes": 49004,
+                        "durationMs": 4000
+                    }
+                },
+                {
+                    "id": "p3-tech-5",
+                    "text": "Should parents limit the time their children spend using screens?",
+                    "audio": {
+                        "file": "exam/speaking/5a216f9012eeda7accf38ae231be8000f1643333a70b7ad1c33ec9e72358282f.mp3",
+                        "sha256": "5a216f9012eeda7accf38ae231be8000f1643333a70b7ad1c33ec9e72358282f",
+                        "bytes": 46988,
+                        "durationMs": 3840
+                    }
+                },
+                {
+                    "id": "p3-tech-6",
+                    "text": "How might technology change the way people do housework in the future?",
+                    "audio": {
+                        "file": "exam/speaking/cfa421abc5e3fcdf6e189ffccf9b1ae6fbfab95c77d06317956682991d14f4bd.mp3",
+                        "sha256": "cfa421abc5e3fcdf6e189ffccf9b1ae6fbfab95c77d06317956682991d14f4bd",
+                        "bytes": 49004,
+                        "durationMs": 4000
+                    }
+                },
+                {
+                    "id": "p3-tech-7",
+                    "text": "What could people do to keep a healthy balance between technology and other activities?",
+                    "audio": {
+                        "file": "exam/speaking/273ea571ae6b2292204fbe8f90e259fe39b3e74d60cbc730a5a787dd96bc3350.mp3",
+                        "sha256": "273ea571ae6b2292204fbe8f90e259fe39b3e74d60cbc730a5a787dd96bc3350",
+                        "bytes": 64268,
+                        "durationMs": 5280
+                    }
+                }
+            ]
         }
-      ]
-    },
-    "part3": {
-      "theme": "Technology in everyday life",
-      "intro": {
-        "id": "p3-intro",
-        "text": "We've talked about a piece of technology you find useful. Now let's discuss technology in everyday life more generally."
-      },
-      "questions": [
-        {
-          "id": "p3-tech-1",
-          "text": "What kinds of technology do most people use every day in your country?"
-        },
-        {
-          "id": "p3-tech-2",
-          "text": "How is the way older people use technology different from the way younger people use it?"
-        },
-        {
-          "id": "p3-tech-3",
-          "text": "In what ways has technology changed how people communicate with each other?"
-        },
-        {
-          "id": "p3-tech-4",
-          "text": "Do you think people rely too much on technology in their daily lives?"
-        },
-        {
-          "id": "p3-tech-5",
-          "text": "Should parents limit the time their children spend using screens?"
-        },
-        {
-          "id": "p3-tech-6",
-          "text": "How might technology change the way people do housework in the future?"
-        },
-        {
-          "id": "p3-tech-7",
-          "text": "What could people do to keep a healthy balance between technology and other activities?"
-        }
-      ]
     }
-  }
 }

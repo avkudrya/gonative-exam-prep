@@ -1,173 +1,359 @@
 {
-  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s10.json and REPORT.md say.",
-  "test": {
-    "key": "s10",
-    "status": "draft",
-    "title": "Speaking practice test 10",
-    "examiner": {
-      "provider": "elevenlabs",
-      "voice": "7ceZgj78jCCeAW93ItNk",
-      "accent": "new_zealand",
-      "gender": "female"
-    },
-    "frames": {
-      "opening": {
-        "id": "open",
-        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
-      },
-      "cardIntro": {
-        "id": "card-intro",
-        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
-      },
-      "cardStart": {
-        "id": "card-start",
-        "text": "Your minute is over. Please start talking now."
-      },
-      "cardStop": {
-        "id": "card-stop",
-        "text": "Thank you very much."
-      },
-      "closing": {
-        "id": "close",
-        "text": "Thank you. That is the end of the practice test."
-      }
-    },
-    "part1": [
-      {
-        "topic": "Your studies or job",
-        "intro": {
-          "id": "p1-work-intro",
-          "text": "Let's start by talking about your work or your studies."
+    "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s10.json and REPORT.md say.",
+    "test": {
+        "key": "s10",
+        "status": "draft",
+        "title": "Speaking practice test 10",
+        "examiner": {
+            "provider": "elevenlabs",
+            "voice": "7ceZgj78jCCeAW93ItNk",
+            "accent": "new_zealand",
+            "gender": "female"
         },
-        "questions": [
-          {
-            "id": "p1-work-1",
-            "text": "Do you work, or are you a student at the moment?"
-          },
-          {
-            "id": "p1-work-2",
-            "text": "What do you like most about your job or your course?"
-          },
-          {
-            "id": "p1-work-3",
-            "text": "How do you usually get ready for a busy day of work or study?"
-          },
-          {
-            "id": "p1-work-4",
-            "text": "Is there anything you would like to change about your work or studies?"
-          }
-        ]
-      },
-      {
-        "topic": "Food",
-        "intro": {
-          "id": "p1-food-intro",
-          "text": "Let's talk about food."
+        "frames": {
+            "opening": {
+                "id": "open",
+                "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+                "audio": {
+                    "file": "exam/speaking/c5509bdb9c4dc12701cf48d6358ed038180abf21c2350e80279b0c111f1f5d43.mp3",
+                    "sha256": "c5509bdb9c4dc12701cf48d6358ed038180abf21c2350e80279b0c111f1f5d43",
+                    "bytes": 104588,
+                    "durationMs": 8640
+                }
+            },
+            "cardIntro": {
+                "id": "card-intro",
+                "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+                "audio": {
+                    "file": "exam/speaking/1067b999768bd0c209e5583e713f68655389d42d10182ab81b7c20d252b99288.mp3",
+                    "sha256": "1067b999768bd0c209e5583e713f68655389d42d10182ab81b7c20d252b99288",
+                    "bytes": 148940,
+                    "durationMs": 12320
+                }
+            },
+            "cardStart": {
+                "id": "card-start",
+                "text": "Your minute is over. Please start talking now.",
+                "audio": {
+                    "file": "exam/speaking/8e93bde3d00a22ca9815f28f4e0e612b611662741346193f2001faf5c88c6f17.mp3",
+                    "sha256": "8e93bde3d00a22ca9815f28f4e0e612b611662741346193f2001faf5c88c6f17",
+                    "bytes": 40364,
+                    "durationMs": 3280
+                }
+            },
+            "cardStop": {
+                "id": "card-stop",
+                "text": "Thank you very much.",
+                "audio": {
+                    "file": "exam/speaking/867af882c19d6ab24e6b86f712f706389f10fc8d9f9315ec3e6f45a4c990c74c.mp3",
+                    "sha256": "867af882c19d6ab24e6b86f712f706389f10fc8d9f9315ec3e6f45a4c990c74c",
+                    "bytes": 19340,
+                    "durationMs": 1520
+                }
+            },
+            "closing": {
+                "id": "close",
+                "text": "Thank you. That is the end of the practice test.",
+                "audio": {
+                    "file": "exam/speaking/189feb873c7faa6314b084a79872c2af2d02d175dc962ab33844b296585ce569.mp3",
+                    "sha256": "189feb873c7faa6314b084a79872c2af2d02d175dc962ab33844b296585ce569",
+                    "bytes": 41228,
+                    "durationMs": 3360
+                }
+            }
         },
-        "questions": [
-          {
-            "id": "p1-food-1",
-            "text": "What kind of food do you enjoy eating most?"
-          },
-          {
-            "id": "p1-food-2",
-            "text": "Do you usually eat at home or somewhere else?"
-          },
-          {
-            "id": "p1-food-3",
-            "text": "Is there any food you didn't like as a child but enjoy now?"
-          },
-          {
-            "id": "p1-food-4",
-            "text": "What new dish would you like to learn how to cook, and why?"
-          }
-        ]
-      },
-      {
-        "topic": "Mobile phones",
-        "intro": {
-          "id": "p1-phone-intro",
-          "text": "Now let's talk about mobile phones."
+        "part1": [
+            {
+                "topic": "Your studies or job",
+                "intro": {
+                    "id": "p1-work-intro",
+                    "text": "Let's start by talking about your work or your studies.",
+                    "audio": {
+                        "file": "exam/speaking/d9f1c03db4f8ecec0a69484abcc196aa0b9b599fe5af4dc28340b4574520125e.mp3",
+                        "sha256": "d9f1c03db4f8ecec0a69484abcc196aa0b9b599fe5af4dc28340b4574520125e",
+                        "bytes": 44108,
+                        "durationMs": 3600
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-work-1",
+                        "text": "Do you work, or are you a student at the moment?",
+                        "audio": {
+                            "file": "exam/speaking/d22690f01ccca435cba07b5edce47fe07b3c9e144008eb3b92d772ebac765f66.mp3",
+                            "sha256": "d22690f01ccca435cba07b5edce47fe07b3c9e144008eb3b92d772ebac765f66",
+                            "bytes": 41228,
+                            "durationMs": 3360
+                        }
+                    },
+                    {
+                        "id": "p1-work-2",
+                        "text": "What do you like most about your job or your course?",
+                        "audio": {
+                            "file": "exam/speaking/fe3e17d902173979b11d1b4eeb1f7a980169a16d4f4fcdd866991e36fb6b0321.mp3",
+                            "sha256": "fe3e17d902173979b11d1b4eeb1f7a980169a16d4f4fcdd866991e36fb6b0321",
+                            "bytes": 42380,
+                            "durationMs": 3440
+                        }
+                    },
+                    {
+                        "id": "p1-work-3",
+                        "text": "How do you usually get ready for a busy day of work or study?",
+                        "audio": {
+                            "file": "exam/speaking/2e7e5d850d9ba6f676650ff137e0e10a998c560255f82edf4864846c62e08839.mp3",
+                            "sha256": "2e7e5d850d9ba6f676650ff137e0e10a998c560255f82edf4864846c62e08839",
+                            "bytes": 48140,
+                            "durationMs": 3920
+                        }
+                    },
+                    {
+                        "id": "p1-work-4",
+                        "text": "Is there anything you would like to change about your work or studies?",
+                        "audio": {
+                            "file": "exam/speaking/12e6e4eaf79d7974035738103ca7d11d35384eb6401999efce8bfdc75c95e207.mp3",
+                            "sha256": "12e6e4eaf79d7974035738103ca7d11d35384eb6401999efce8bfdc75c95e207",
+                            "bytes": 46988,
+                            "durationMs": 3840
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Food",
+                "intro": {
+                    "id": "p1-food-intro",
+                    "text": "Let's talk about food.",
+                    "audio": {
+                        "file": "exam/speaking/9fa713a59117394810c84c7cfcfd3f047e5f5ca74d5aee6bcaad435dd17925cb.mp3",
+                        "sha256": "9fa713a59117394810c84c7cfcfd3f047e5f5ca74d5aee6bcaad435dd17925cb",
+                        "bytes": 20204,
+                        "durationMs": 1600
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-food-1",
+                        "text": "What kind of food do you enjoy eating most?",
+                        "audio": {
+                            "file": "exam/speaking/7946a1c36cc6579234bfa977d49e0c5893764d11aca272da790b2c95781d9ad8.mp3",
+                            "sha256": "7946a1c36cc6579234bfa977d49e0c5893764d11aca272da790b2c95781d9ad8",
+                            "bytes": 35468,
+                            "durationMs": 2880
+                        }
+                    },
+                    {
+                        "id": "p1-food-2",
+                        "text": "Do you usually eat at home or somewhere else?",
+                        "audio": {
+                            "file": "exam/speaking/fd0ebdef2874b774b96ab9d7a0438c53bde917c7a57155fc8aba92b35f062f82.mp3",
+                            "sha256": "fd0ebdef2874b774b96ab9d7a0438c53bde917c7a57155fc8aba92b35f062f82",
+                            "bytes": 41228,
+                            "durationMs": 3360
+                        }
+                    },
+                    {
+                        "id": "p1-food-3",
+                        "text": "Is there any food you didn't like as a child but enjoy now?",
+                        "audio": {
+                            "file": "exam/speaking/1d2fb87757301d085e6f92e022a99f72a1056be7774bec5366f86a334dabf587.mp3",
+                            "sha256": "1d2fb87757301d085e6f92e022a99f72a1056be7774bec5366f86a334dabf587",
+                            "bytes": 46988,
+                            "durationMs": 3840
+                        }
+                    },
+                    {
+                        "id": "p1-food-4",
+                        "text": "What new dish would you like to learn how to cook, and why?",
+                        "audio": {
+                            "file": "exam/speaking/c2fc0306888a0b50920f903c40905aeee98a5111bbbaeed158be2ffdc0c0f40b.mp3",
+                            "sha256": "c2fc0306888a0b50920f903c40905aeee98a5111bbbaeed158be2ffdc0c0f40b",
+                            "bytes": 43244,
+                            "durationMs": 3520
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Mobile phones",
+                "intro": {
+                    "id": "p1-phone-intro",
+                    "text": "Now let's talk about mobile phones.",
+                    "audio": {
+                        "file": "exam/speaking/c4b0527fdce1547d574d9299170bd1da546e6285eb30c54034cefdb9e4017c90.mp3",
+                        "sha256": "c4b0527fdce1547d574d9299170bd1da546e6285eb30c54034cefdb9e4017c90",
+                        "bytes": 29708,
+                        "durationMs": 2400
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-phone-1",
+                        "text": "How often do you use your mobile phone during the day?",
+                        "audio": {
+                            "file": "exam/speaking/cdb4d367f1af3eb3eb2409b2544a6535d8122ca35db22edc8619af275ad2ada6.mp3",
+                            "sha256": "cdb4d367f1af3eb3eb2409b2544a6535d8122ca35db22edc8619af275ad2ada6",
+                            "bytes": 38348,
+                            "durationMs": 3120
+                        }
+                    },
+                    {
+                        "id": "p1-phone-2",
+                        "text": "What do you mostly use your phone for?",
+                        "audio": {
+                            "file": "exam/speaking/94b871b4b99a058316484c6b20ab31a79bce85459b523262e44e0ef3fffa7e66.mp3",
+                            "sha256": "94b871b4b99a058316484c6b20ab31a79bce85459b523262e44e0ef3fffa7e66",
+                            "bytes": 28844,
+                            "durationMs": 2320
+                        }
+                    },
+                    {
+                        "id": "p1-phone-3",
+                        "text": "Have you ever tried to spend a whole day without your phone?",
+                        "audio": {
+                            "file": "exam/speaking/22123b2c1b697addb9c34e2747f6eaa63b46c87634ee76d04678a392eae28839.mp3",
+                            "sha256": "22123b2c1b697addb9c34e2747f6eaa63b46c87634ee76d04678a392eae28839",
+                            "bytes": 40364,
+                            "durationMs": 3280
+                        }
+                    },
+                    {
+                        "id": "p1-phone-4",
+                        "text": "Do you think you will use your phone differently in the future?",
+                        "audio": {
+                            "file": "exam/speaking/0b9a9f0145b3888f0c714be83b30df9654e4e6394ab64c32ab7388d422a00723.mp3",
+                            "sha256": "0b9a9f0145b3888f0c714be83b30df9654e4e6394ab64c32ab7388d422a00723",
+                            "bytes": 39500,
+                            "durationMs": 3200
+                        }
+                    }
+                ]
+            }
+        ],
+        "part2": {
+            "topic": "Describe a piece of good advice that someone gave you.",
+            "points": [
+                "who gave you the advice",
+                "when and where you received it",
+                "what the advice was",
+                "and explain why you think it was good advice"
+            ],
+            "followUps": [
+                {
+                    "id": "p2-follow-1",
+                    "text": "Have you ever passed this advice on to anyone else?",
+                    "audio": {
+                        "file": "exam/speaking/2686530abb8a0ae9c7c68eabc981efd441ca9ff86856b67f3cc7531ca59f56fb.mp3",
+                        "sha256": "2686530abb8a0ae9c7c68eabc981efd441ca9ff86856b67f3cc7531ca59f56fb",
+                        "bytes": 38348,
+                        "durationMs": 3120
+                    }
+                },
+                {
+                    "id": "p2-follow-2",
+                    "text": "Do you usually ask other people for advice?",
+                    "audio": {
+                        "file": "exam/speaking/74ddf66a034a8c3e12ce8538f32e4d60acc955483e0f12f29a3d49af70a27236.mp3",
+                        "sha256": "74ddf66a034a8c3e12ce8538f32e4d60acc955483e0f12f29a3d49af70a27236",
+                        "bytes": 36620,
+                        "durationMs": 2960
+                    }
+                }
+            ]
         },
-        "questions": [
-          {
-            "id": "p1-phone-1",
-            "text": "How often do you use your mobile phone during the day?"
-          },
-          {
-            "id": "p1-phone-2",
-            "text": "What do you mostly use your phone for?"
-          },
-          {
-            "id": "p1-phone-3",
-            "text": "Have you ever tried to spend a whole day without your phone?"
-          },
-          {
-            "id": "p1-phone-4",
-            "text": "Do you think you will use your phone differently in the future?"
-          }
-        ]
-      }
-    ],
-    "part2": {
-      "topic": "Describe a piece of good advice that someone gave you.",
-      "points": [
-        "who gave you the advice",
-        "when and where you received it",
-        "what the advice was",
-        "and explain why you think it was good advice"
-      ],
-      "followUps": [
-        {
-          "id": "p2-follow-1",
-          "text": "Have you ever passed this advice on to anyone else?"
-        },
-        {
-          "id": "p2-follow-2",
-          "text": "Do you usually ask other people for advice?"
+        "part3": {
+            "theme": "Advice and making decisions",
+            "intro": {
+                "id": "p3-intro",
+                "text": "We've talked about some good advice you received. Now let's discuss advice and making decisions more generally.",
+                "audio": {
+                    "file": "exam/speaking/d09419b0c6641079bcd759a752f7c5d0831e26102abef23e0d6677babf0f41fc.mp3",
+                    "sha256": "d09419b0c6641079bcd759a752f7c5d0831e26102abef23e0d6677babf0f41fc",
+                    "bytes": 77804,
+                    "durationMs": 6400
+                }
+            },
+            "questions": [
+                {
+                    "id": "p3-advice-1",
+                    "text": "Who do young people usually go to when they need advice?",
+                    "audio": {
+                        "file": "exam/speaking/6009e5b19f1cb5919e187beacc9383dbe8ff0a1acf819b03c1a41f8c0c630188.mp3",
+                        "sha256": "6009e5b19f1cb5919e187beacc9383dbe8ff0a1acf819b03c1a41f8c0c630188",
+                        "bytes": 43244,
+                        "durationMs": 3520
+                    }
+                },
+                {
+                    "id": "p3-advice-2",
+                    "text": "How is advice from friends different from advice from parents?",
+                    "audio": {
+                        "file": "exam/speaking/91e3c3e81051adb01fb29a08278550ce366b53554f8d8a41787003b1c7d1f55c.mp3",
+                        "sha256": "91e3c3e81051adb01fb29a08278550ce366b53554f8d8a41787003b1c7d1f55c",
+                        "bytes": 49004,
+                        "durationMs": 4000
+                    }
+                },
+                {
+                    "id": "p3-advice-3",
+                    "text": "Why do some people find it hard to accept advice from others?",
+                    "audio": {
+                        "file": "exam/speaking/f26a4e967caea26e77f8665a5bdd06e6e7e220b3061e494121dc81452d8e89f6.mp3",
+                        "sha256": "f26a4e967caea26e77f8665a5bdd06e6e7e220b3061e494121dc81452d8e89f6",
+                        "bytes": 46988,
+                        "durationMs": 3840
+                    }
+                },
+                {
+                    "id": "p3-advice-4",
+                    "text": "Is it better to make important decisions quickly or to take plenty of time?",
+                    "audio": {
+                        "file": "exam/speaking/c39ecaa7cc9ca81dbc2d59f6e99ea90eac6ac82bff7a110d6ad464669295dd70.mp3",
+                        "sha256": "c39ecaa7cc9ca81dbc2d59f6e99ea90eac6ac82bff7a110d6ad464669295dd70",
+                        "bytes": 59660,
+                        "durationMs": 4880
+                    }
+                },
+                {
+                    "id": "p3-advice-5",
+                    "text": "Do you think people today look online for advice more than they ask other people?",
+                    "audio": {
+                        "file": "exam/speaking/a2223d9ebe19380bd96bbd969d7b2fc1496b3cc390eec414b0ef44286abc42e0.mp3",
+                        "sha256": "a2223d9ebe19380bd96bbd969d7b2fc1496b3cc390eec414b0ef44286abc42e0",
+                        "bytes": 56780,
+                        "durationMs": 4640
+                    }
+                },
+                {
+                    "id": "p3-advice-6",
+                    "text": "How useful is advice from experts compared with advice from people with personal experience?",
+                    "audio": {
+                        "file": "exam/speaking/1b760dc2c845b6c3809e58ef49fa1849c8857d57f33a3ac7c712bb9f1cfd7703.mp3",
+                        "sha256": "1b760dc2c845b6c3809e58ef49fa1849c8857d57f33a3ac7c712bb9f1cfd7703",
+                        "bytes": 72044,
+                        "durationMs": 5920
+                    }
+                },
+                {
+                    "id": "p3-advice-7",
+                    "text": "Should schools teach young people how to make good decisions?",
+                    "audio": {
+                        "file": "exam/speaking/efb209e52bc641609582ca94bc6d25aff297b892f12aa90f8363f40137f81266.mp3",
+                        "sha256": "efb209e52bc641609582ca94bc6d25aff297b892f12aa90f8363f40137f81266",
+                        "bytes": 43244,
+                        "durationMs": 3520
+                    }
+                },
+                {
+                    "id": "p3-advice-8",
+                    "text": "How might the way people look for advice change in the future?",
+                    "audio": {
+                        "file": "exam/speaking/0320ed108fb0b911fae4bdf5f8e3bc732026acdf08d4690c46e8f30ddc6d7c04.mp3",
+                        "sha256": "0320ed108fb0b911fae4bdf5f8e3bc732026acdf08d4690c46e8f30ddc6d7c04",
+                        "bytes": 46124,
+                        "durationMs": 3760
+                    }
+                }
+            ]
         }
-      ]
-    },
-    "part3": {
-      "theme": "Advice and making decisions",
-      "intro": {
-        "id": "p3-intro",
-        "text": "We've talked about some good advice you received. Now let's discuss advice and making decisions more generally."
-      },
-      "questions": [
-        {
-          "id": "p3-advice-1",
-          "text": "Who do young people usually go to when they need advice?"
-        },
-        {
-          "id": "p3-advice-2",
-          "text": "How is advice from friends different from advice from parents?"
-        },
-        {
-          "id": "p3-advice-3",
-          "text": "Why do some people find it hard to accept advice from others?"
-        },
-        {
-          "id": "p3-advice-4",
-          "text": "Is it better to make important decisions quickly or to take plenty of time?"
-        },
-        {
-          "id": "p3-advice-5",
-          "text": "Do you think people today look online for advice more than they ask other people?"
-        },
-        {
-          "id": "p3-advice-6",
-          "text": "How useful is advice from experts compared with advice from people with personal experience?"
-        },
-        {
-          "id": "p3-advice-7",
-          "text": "Should schools teach young people how to make good decisions?"
-        },
-        {
-          "id": "p3-advice-8",
-          "text": "How might the way people look for advice change in the future?"
-        }
-      ]
     }
-  }
 }

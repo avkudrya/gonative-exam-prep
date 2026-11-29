@@ -1,173 +1,359 @@
 {
-  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s6.json and REPORT.md say.",
-  "test": {
-    "key": "s6",
-    "status": "draft",
-    "title": "Speaking practice test 6",
-    "examiner": {
-      "provider": "elevenlabs",
-      "voice": "A3TiUH9xcSptIzvOUBnB",
-      "accent": "new_zealand",
-      "gender": "female"
-    },
-    "frames": {
-      "opening": {
-        "id": "open",
-        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
-      },
-      "cardIntro": {
-        "id": "card-intro",
-        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
-      },
-      "cardStart": {
-        "id": "card-start",
-        "text": "Your minute is over. Please start talking now."
-      },
-      "cardStop": {
-        "id": "card-stop",
-        "text": "Thank you very much."
-      },
-      "closing": {
-        "id": "close",
-        "text": "Thank you. That is the end of the practice test."
-      }
-    },
-    "part1": [
-      {
-        "topic": "Your free time",
-        "intro": {
-          "id": "p1-free-intro",
-          "text": "Let's start with your free time."
+    "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s6.json and REPORT.md say.",
+    "test": {
+        "key": "s6",
+        "status": "draft",
+        "title": "Speaking practice test 6",
+        "examiner": {
+            "provider": "elevenlabs",
+            "voice": "A3TiUH9xcSptIzvOUBnB",
+            "accent": "new_zealand",
+            "gender": "female"
         },
-        "questions": [
-          {
-            "id": "p1-free-1",
-            "text": "What do you usually do in your free time?"
-          },
-          {
-            "id": "p1-free-2",
-            "text": "Do you have more free time now than you did a few years ago?"
-          },
-          {
-            "id": "p1-free-3",
-            "text": "Do you prefer to spend your free time alone or with other people?"
-          },
-          {
-            "id": "p1-free-4",
-            "text": "Is there a new activity you would like to try in your free time?"
-          }
-        ]
-      },
-      {
-        "topic": "Gifts",
-        "intro": {
-          "id": "p1-gifts-intro",
-          "text": "Now let's talk about gifts."
+        "frames": {
+            "opening": {
+                "id": "open",
+                "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+                "audio": {
+                    "file": "exam/speaking/46627a175ea7043dc300d645bba0421aa7a6df12b87a4170a35722f3750ad77d.mp3",
+                    "sha256": "46627a175ea7043dc300d645bba0421aa7a6df12b87a4170a35722f3750ad77d",
+                    "bytes": 99980,
+                    "durationMs": 8240
+                }
+            },
+            "cardIntro": {
+                "id": "card-intro",
+                "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+                "audio": {
+                    "file": "exam/speaking/ac1e06d78ef77b85ab01485c2dff477b5bd80908535c08e7f939f9bb54fdeacd.mp3",
+                    "sha256": "ac1e06d78ef77b85ab01485c2dff477b5bd80908535c08e7f939f9bb54fdeacd",
+                    "bytes": 144044,
+                    "durationMs": 11920
+                }
+            },
+            "cardStart": {
+                "id": "card-start",
+                "text": "Your minute is over. Please start talking now.",
+                "audio": {
+                    "file": "exam/speaking/9e0a6cad96a543eaeb32bfb9687ee2fc0119f4e7906c9753d46c9c632252959f.mp3",
+                    "sha256": "9e0a6cad96a543eaeb32bfb9687ee2fc0119f4e7906c9753d46c9c632252959f",
+                    "bytes": 39500,
+                    "durationMs": 3200
+                }
+            },
+            "cardStop": {
+                "id": "card-stop",
+                "text": "Thank you very much.",
+                "audio": {
+                    "file": "exam/speaking/9dfb27446ceaee4604fa9243b173c5aec00129ce73b3f1bcbf56046bec7e4ee8.mp3",
+                    "sha256": "9dfb27446ceaee4604fa9243b173c5aec00129ce73b3f1bcbf56046bec7e4ee8",
+                    "bytes": 18188,
+                    "durationMs": 1440
+                }
+            },
+            "closing": {
+                "id": "close",
+                "text": "Thank you. That is the end of the practice test.",
+                "audio": {
+                    "file": "exam/speaking/6437da264eedd8c0db78ef0874cffdb1e0e7931f26c29b307b57e2e6ee4de4ef.mp3",
+                    "sha256": "6437da264eedd8c0db78ef0874cffdb1e0e7931f26c29b307b57e2e6ee4de4ef",
+                    "bytes": 40364,
+                    "durationMs": 3280
+                }
+            }
         },
-        "questions": [
-          {
-            "id": "p1-gifts-1",
-            "text": "Do you enjoy giving gifts to other people?"
-          },
-          {
-            "id": "p1-gifts-2",
-            "text": "What was the last gift you bought for someone?"
-          },
-          {
-            "id": "p1-gifts-3",
-            "text": "Is it easy for you to choose gifts for your friends?"
-          },
-          {
-            "id": "p1-gifts-4",
-            "text": "Would you rather receive a useful gift or a fun gift?"
-          }
-        ]
-      },
-      {
-        "topic": "Walking",
-        "intro": {
-          "id": "p1-walking-intro",
-          "text": "Let's move on to talk about walking."
+        "part1": [
+            {
+                "topic": "Your free time",
+                "intro": {
+                    "id": "p1-free-intro",
+                    "text": "Let's start with your free time.",
+                    "audio": {
+                        "file": "exam/speaking/cee5a1e7d28f09a43c04537eabdc8ea4f7c369ad9c7d339a4ffc2cc920f60390.mp3",
+                        "sha256": "cee5a1e7d28f09a43c04537eabdc8ea4f7c369ad9c7d339a4ffc2cc920f60390",
+                        "bytes": 23084,
+                        "durationMs": 1840
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-free-1",
+                        "text": "What do you usually do in your free time?",
+                        "audio": {
+                            "file": "exam/speaking/25b65a2adc35716e10fd522f7f4ea349be4715ac4a371a764e3c25e304acfa86.mp3",
+                            "sha256": "25b65a2adc35716e10fd522f7f4ea349be4715ac4a371a764e3c25e304acfa86",
+                            "bytes": 28844,
+                            "durationMs": 2320
+                        }
+                    },
+                    {
+                        "id": "p1-free-2",
+                        "text": "Do you have more free time now than you did a few years ago?",
+                        "audio": {
+                            "file": "exam/speaking/34e58cb215f3a739f739bca342652b0e4bac10ab4814be3b8e0a448f87ae7cce.mp3",
+                            "sha256": "34e58cb215f3a739f739bca342652b0e4bac10ab4814be3b8e0a448f87ae7cce",
+                            "bytes": 41228,
+                            "durationMs": 3360
+                        }
+                    },
+                    {
+                        "id": "p1-free-3",
+                        "text": "Do you prefer to spend your free time alone or with other people?",
+                        "audio": {
+                            "file": "exam/speaking/2bfaf7f36a85edb7a2244416bf8ab19d6cd27d40a6450c4f5f0772e721b7d38f.mp3",
+                            "sha256": "2bfaf7f36a85edb7a2244416bf8ab19d6cd27d40a6450c4f5f0772e721b7d38f",
+                            "bytes": 48140,
+                            "durationMs": 3920
+                        }
+                    },
+                    {
+                        "id": "p1-free-4",
+                        "text": "Is there a new activity you would like to try in your free time?",
+                        "audio": {
+                            "file": "exam/speaking/ffa920cd9daa57d1345030988d2e8e9d7165684233fe5a7689893ed07d1c35bd.mp3",
+                            "sha256": "ffa920cd9daa57d1345030988d2e8e9d7165684233fe5a7689893ed07d1c35bd",
+                            "bytes": 41228,
+                            "durationMs": 3360
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Gifts",
+                "intro": {
+                    "id": "p1-gifts-intro",
+                    "text": "Now let's talk about gifts.",
+                    "audio": {
+                        "file": "exam/speaking/4f0bdd443ef45daa05e4c46333c8b20a36c0d8f1c3488dd23e11b93cec4042bd.mp3",
+                        "sha256": "4f0bdd443ef45daa05e4c46333c8b20a36c0d8f1c3488dd23e11b93cec4042bd",
+                        "bytes": 23084,
+                        "durationMs": 1840
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-gifts-1",
+                        "text": "Do you enjoy giving gifts to other people?",
+                        "audio": {
+                            "file": "exam/speaking/7bc28509d43c13202e94a029b7c37da8e67601553aacbc05018725a4310196c2.mp3",
+                            "sha256": "7bc28509d43c13202e94a029b7c37da8e67601553aacbc05018725a4310196c2",
+                            "bytes": 30860,
+                            "durationMs": 2480
+                        }
+                    },
+                    {
+                        "id": "p1-gifts-2",
+                        "text": "What was the last gift you bought for someone?",
+                        "audio": {
+                            "file": "exam/speaking/1bff7a7881a07aba2ed11470cde57f891a06859e6f4a5234b8a4f0714e574fa4.mp3",
+                            "sha256": "1bff7a7881a07aba2ed11470cde57f891a06859e6f4a5234b8a4f0714e574fa4",
+                            "bytes": 30860,
+                            "durationMs": 2480
+                        }
+                    },
+                    {
+                        "id": "p1-gifts-3",
+                        "text": "Is it easy for you to choose gifts for your friends?",
+                        "audio": {
+                            "file": "exam/speaking/12de16cc51e7991a2e87ac5aedcba53e830c587e85388cd8410461dc5a0455f1.mp3",
+                            "sha256": "12de16cc51e7991a2e87ac5aedcba53e830c587e85388cd8410461dc5a0455f1",
+                            "bytes": 35468,
+                            "durationMs": 2880
+                        }
+                    },
+                    {
+                        "id": "p1-gifts-4",
+                        "text": "Would you rather receive a useful gift or a fun gift?",
+                        "audio": {
+                            "file": "exam/speaking/8a6019cf04d0c9237ecd5eedbe1ab31200b4f71f832492e4425b147fc8f22ac8.mp3",
+                            "sha256": "8a6019cf04d0c9237ecd5eedbe1ab31200b4f71f832492e4425b147fc8f22ac8",
+                            "bytes": 45260,
+                            "durationMs": 3680
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Walking",
+                "intro": {
+                    "id": "p1-walking-intro",
+                    "text": "Let's move on to talk about walking.",
+                    "audio": {
+                        "file": "exam/speaking/9c3c059d19f7d636d2e7d3e3b6d34b76196f6272b65de61070b842b0ef930e55.mp3",
+                        "sha256": "9c3c059d19f7d636d2e7d3e3b6d34b76196f6272b65de61070b842b0ef930e55",
+                        "bytes": 26828,
+                        "durationMs": 2160
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-walking-1",
+                        "text": "How often do you go for a walk?",
+                        "audio": {
+                            "file": "exam/speaking/66dfa9fe962797f6b230ff41a7097ac354c3d6aed3710cddb9e1273cf52dc812.mp3",
+                            "sha256": "66dfa9fe962797f6b230ff41a7097ac354c3d6aed3710cddb9e1273cf52dc812",
+                            "bytes": 25100,
+                            "durationMs": 2000
+                        }
+                    },
+                    {
+                        "id": "p1-walking-2",
+                        "text": "Where do you like to walk near your home?",
+                        "audio": {
+                            "file": "exam/speaking/3a7069439a53dfa9c6eacd4ccdf7281cc64c860a236938ec4587a86d27a1cdd0.mp3",
+                            "sha256": "3a7069439a53dfa9c6eacd4ccdf7281cc64c860a236938ec4587a86d27a1cdd0",
+                            "bytes": 28844,
+                            "durationMs": 2320
+                        }
+                    },
+                    {
+                        "id": "p1-walking-3",
+                        "text": "Did you walk more or less when you were a child?",
+                        "audio": {
+                            "file": "exam/speaking/1e249ee142806ac451223e5c4e41060d3d74451ff3cdb0df60f69bcf1ebc473d.mp3",
+                            "sha256": "1e249ee142806ac451223e5c4e41060d3d74451ff3cdb0df60f69bcf1ebc473d",
+                            "bytes": 37484,
+                            "durationMs": 3040
+                        }
+                    },
+                    {
+                        "id": "p1-walking-4",
+                        "text": "Would you like to walk more in the future?",
+                        "audio": {
+                            "file": "exam/speaking/97dbff9d8453438ea021c2eb1fec34f236c7491e32f3855e637be2fddf3d98fe.mp3",
+                            "sha256": "97dbff9d8453438ea021c2eb1fec34f236c7491e32f3855e637be2fddf3d98fe",
+                            "bytes": 26828,
+                            "durationMs": 2160
+                        }
+                    }
+                ]
+            }
+        ],
+        "part2": {
+            "topic": "Describe a celebration or festival that you really enjoyed.",
+            "points": [
+                "what the celebration or festival was",
+                "when and where it took place",
+                "who you celebrated it with",
+                "and explain why you enjoyed it so much"
+            ],
+            "followUps": [
+                {
+                    "id": "p2-follow-1",
+                    "text": "Do you still take part in this celebration now?",
+                    "audio": {
+                        "file": "exam/speaking/c064134720d946e3215250dab84c03cbf00ecc66c6983ddf4d72ff802e413d70.mp3",
+                        "sha256": "c064134720d946e3215250dab84c03cbf00ecc66c6983ddf4d72ff802e413d70",
+                        "bytes": 31724,
+                        "durationMs": 2560
+                    }
+                },
+                {
+                    "id": "p2-follow-2",
+                    "text": "Would you like to celebrate it in the same way again?",
+                    "audio": {
+                        "file": "exam/speaking/7432f72b2de4e7e3d1177e248b004aa9340f0b82855dd2d56601da2a5ff6604e.mp3",
+                        "sha256": "7432f72b2de4e7e3d1177e248b004aa9340f0b82855dd2d56601da2a5ff6604e",
+                        "bytes": 33740,
+                        "durationMs": 2720
+                    }
+                }
+            ]
         },
-        "questions": [
-          {
-            "id": "p1-walking-1",
-            "text": "How often do you go for a walk?"
-          },
-          {
-            "id": "p1-walking-2",
-            "text": "Where do you like to walk near your home?"
-          },
-          {
-            "id": "p1-walking-3",
-            "text": "Did you walk more or less when you were a child?"
-          },
-          {
-            "id": "p1-walking-4",
-            "text": "Would you like to walk more in the future?"
-          }
-        ]
-      }
-    ],
-    "part2": {
-      "topic": "Describe a celebration or festival that you really enjoyed.",
-      "points": [
-        "what the celebration or festival was",
-        "when and where it took place",
-        "who you celebrated it with",
-        "and explain why you enjoyed it so much"
-      ],
-      "followUps": [
-        {
-          "id": "p2-follow-1",
-          "text": "Do you still take part in this celebration now?"
-        },
-        {
-          "id": "p2-follow-2",
-          "text": "Would you like to celebrate it in the same way again?"
+        "part3": {
+            "theme": "Celebrations and traditions",
+            "intro": {
+                "id": "p3-intro",
+                "text": "We've talked about a celebration you enjoyed. Now let's discuss celebrations and traditions more generally.",
+                "audio": {
+                    "file": "exam/speaking/3d762dd4662f654a019e6411b38f4056aa6601286c199e25e48a16f16a497789.mp3",
+                    "sha256": "3d762dd4662f654a019e6411b38f4056aa6601286c199e25e48a16f16a497789",
+                    "bytes": 74924,
+                    "durationMs": 6160
+                }
+            },
+            "questions": [
+                {
+                    "id": "p3-celebrate-1",
+                    "text": "What kinds of celebrations are most popular in your country?",
+                    "audio": {
+                        "file": "exam/speaking/42fc26f10fad4dba38a79c0f2460231bf222094d7bb77b50d8c8614419fb546d.mp3",
+                        "sha256": "42fc26f10fad4dba38a79c0f2460231bf222094d7bb77b50d8c8614419fb546d",
+                        "bytes": 42380,
+                        "durationMs": 3440
+                    }
+                },
+                {
+                    "id": "p3-celebrate-2",
+                    "text": "How are family celebrations different from large public festivals?",
+                    "audio": {
+                        "file": "exam/speaking/1e06302925e3e6abec8c0b0e35459639fa2899ecad69b85630a7ab5923a29ea2.mp3",
+                        "sha256": "1e06302925e3e6abec8c0b0e35459639fa2899ecad69b85630a7ab5923a29ea2",
+                        "bytes": 49868,
+                        "durationMs": 4080
+                    }
+                },
+                {
+                    "id": "p3-celebrate-3",
+                    "text": "Do young people and older people enjoy celebrations in the same way?",
+                    "audio": {
+                        "file": "exam/speaking/07bb0875135864a6eb9b8f0be124c75dd748222ec9a3a10d0363b6a3836c127d.mp3",
+                        "sha256": "07bb0875135864a6eb9b8f0be124c75dd748222ec9a3a10d0363b6a3836c127d",
+                        "bytes": 51884,
+                        "durationMs": 4240
+                    }
+                },
+                {
+                    "id": "p3-celebrate-4",
+                    "text": "How have the ways people celebrate changed over the last few decades?",
+                    "audio": {
+                        "file": "exam/speaking/370a3a59d8ebf43ef0483d3ba7d7c7b566a69592b304ff45fcdb155bc6341111.mp3",
+                        "sha256": "370a3a59d8ebf43ef0483d3ba7d7c7b566a69592b304ff45fcdb155bc6341111",
+                        "bytes": 51020,
+                        "durationMs": 4160
+                    }
+                },
+                {
+                    "id": "p3-celebrate-5",
+                    "text": "Why do you think some traditions slowly disappear over time?",
+                    "audio": {
+                        "file": "exam/speaking/84aa2a626b3461b8baa30a1bb069c1d7d8958f17393e26f4d1a369ed7c3d710d.mp3",
+                        "sha256": "84aa2a626b3461b8baa30a1bb069c1d7d8958f17393e26f4d1a369ed7c3d710d",
+                        "bytes": 46988,
+                        "durationMs": 3840
+                    }
+                },
+                {
+                    "id": "p3-celebrate-6",
+                    "text": "Is it important for children to learn about traditional celebrations?",
+                    "audio": {
+                        "file": "exam/speaking/41694868417ad596516b8df815eb361424a1417e3e0bf363852eb654bdfb3bba.mp3",
+                        "sha256": "41694868417ad596516b8df815eb361424a1417e3e0bf363852eb654bdfb3bba",
+                        "bytes": 46988,
+                        "durationMs": 3840
+                    }
+                },
+                {
+                    "id": "p3-celebrate-7",
+                    "text": "Do you think shops and businesses have too much influence on celebrations today?",
+                    "audio": {
+                        "file": "exam/speaking/c1c9efe9f983838909035f02f19b0e7664c2507828a92adf96b999786dc59c21.mp3",
+                        "sha256": "c1c9efe9f983838909035f02f19b0e7664c2507828a92adf96b999786dc59c21",
+                        "bytes": 54764,
+                        "durationMs": 4480
+                    }
+                },
+                {
+                    "id": "p3-celebrate-8",
+                    "text": "How might festivals and celebrations change in the future?",
+                    "audio": {
+                        "file": "exam/speaking/a24424d3d2c05506a02f6c5fed6f523f25081d9d92002e03b1d1767f17ca8496.mp3",
+                        "sha256": "a24424d3d2c05506a02f6c5fed6f523f25081d9d92002e03b1d1767f17ca8496",
+                        "bytes": 45260,
+                        "durationMs": 3680
+                    }
+                }
+            ]
         }
-      ]
-    },
-    "part3": {
-      "theme": "Celebrations and traditions",
-      "intro": {
-        "id": "p3-intro",
-        "text": "We've talked about a celebration you enjoyed. Now let's discuss celebrations and traditions more generally."
-      },
-      "questions": [
-        {
-          "id": "p3-celebrate-1",
-          "text": "What kinds of celebrations are most popular in your country?"
-        },
-        {
-          "id": "p3-celebrate-2",
-          "text": "How are family celebrations different from large public festivals?"
-        },
-        {
-          "id": "p3-celebrate-3",
-          "text": "Do young people and older people enjoy celebrations in the same way?"
-        },
-        {
-          "id": "p3-celebrate-4",
-          "text": "How have the ways people celebrate changed over the last few decades?"
-        },
-        {
-          "id": "p3-celebrate-5",
-          "text": "Why do you think some traditions slowly disappear over time?"
-        },
-        {
-          "id": "p3-celebrate-6",
-          "text": "Is it important for children to learn about traditional celebrations?"
-        },
-        {
-          "id": "p3-celebrate-7",
-          "text": "Do you think shops and businesses have too much influence on celebrations today?"
-        },
-        {
-          "id": "p3-celebrate-8",
-          "text": "How might festivals and celebrations change in the future?"
-        }
-      ]
     }
-  }
 }

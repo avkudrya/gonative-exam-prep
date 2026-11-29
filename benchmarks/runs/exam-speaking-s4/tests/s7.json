@@ -1,173 +1,359 @@
 {
-  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s7.json and REPORT.md say.",
-  "test": {
-    "key": "s7",
-    "status": "draft",
-    "title": "Speaking practice test 7",
-    "examiner": {
-      "provider": "xai",
-      "voice": "sal",
-      "accent": "north_american",
-      "gender": "male"
-    },
-    "frames": {
-      "opening": {
-        "id": "open",
-        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
-      },
-      "cardIntro": {
-        "id": "card-intro",
-        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
-      },
-      "cardStart": {
-        "id": "card-start",
-        "text": "Your minute is over. Please start talking now."
-      },
-      "cardStop": {
-        "id": "card-stop",
-        "text": "Thank you very much."
-      },
-      "closing": {
-        "id": "close",
-        "text": "Thank you. That is the end of the practice test."
-      }
-    },
-    "part1": [
-      {
-        "topic": "Work or studies",
-        "intro": {
-          "id": "p1-work-intro",
-          "text": "Let's start with your work or your studies."
+    "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s7.json and REPORT.md say.",
+    "test": {
+        "key": "s7",
+        "status": "draft",
+        "title": "Speaking practice test 7",
+        "examiner": {
+            "provider": "xai",
+            "voice": "sal",
+            "accent": "north_american",
+            "gender": "male"
         },
-        "questions": [
-          {
-            "id": "p1-work-1",
-            "text": "Do you work, or are you a student?"
-          },
-          {
-            "id": "p1-work-2",
-            "text": "What do you enjoy most about your work or studies?"
-          },
-          {
-            "id": "p1-work-3",
-            "text": "Is there anything you would like to change about your daily routine at work or school?"
-          },
-          {
-            "id": "p1-work-4",
-            "text": "Do you think you will continue in the same field in the future?"
-          }
-        ]
-      },
-      {
-        "topic": "Clothes",
-        "intro": {
-          "id": "p1-clothes-intro",
-          "text": "Now let's talk about clothes."
+        "frames": {
+            "opening": {
+                "id": "open",
+                "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+                "audio": {
+                    "file": "exam/speaking/b379a6331656cabde65424c386e818cdc43e6b4eb7e2f4730f63c9faec37fbc5.mp3",
+                    "sha256": "b379a6331656cabde65424c386e818cdc43e6b4eb7e2f4730f63c9faec37fbc5",
+                    "bytes": 85868,
+                    "durationMs": 7079
+                }
+            },
+            "cardIntro": {
+                "id": "card-intro",
+                "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+                "audio": {
+                    "file": "exam/speaking/d60814b8d3908299023c7ddbeb513f1f1da7714b7b1b2149ed782786af58afd6.mp3",
+                    "sha256": "d60814b8d3908299023c7ddbeb513f1f1da7714b7b1b2149ed782786af58afd6",
+                    "bytes": 127916,
+                    "durationMs": 10579
+                }
+            },
+            "cardStart": {
+                "id": "card-start",
+                "text": "Your minute is over. Please start talking now.",
+                "audio": {
+                    "file": "exam/speaking/cb1e17094291f2f4775dc213d96ba3de027cd09d777abd8fcb789f1e1d32d753.mp3",
+                    "sha256": "cb1e17094291f2f4775dc213d96ba3de027cd09d777abd8fcb789f1e1d32d753",
+                    "bytes": 35756,
+                    "durationMs": 2899
+                }
+            },
+            "cardStop": {
+                "id": "card-stop",
+                "text": "Thank you very much.",
+                "audio": {
+                    "file": "exam/speaking/3178479fba7883635e51bbd8f3a2c80bd7563a7a05451c57f685e74fd0c26b7c.mp3",
+                    "sha256": "3178479fba7883635e51bbd8f3a2c80bd7563a7a05451c57f685e74fd0c26b7c",
+                    "bytes": 16748,
+                    "durationMs": 1306
+                }
+            },
+            "closing": {
+                "id": "close",
+                "text": "Thank you. That is the end of the practice test.",
+                "audio": {
+                    "file": "exam/speaking/1aec239e039ee093f37b247b109fd0906c25d9b79e356278e3785e0a0dea7cd9.mp3",
+                    "sha256": "1aec239e039ee093f37b247b109fd0906c25d9b79e356278e3785e0a0dea7cd9",
+                    "bytes": 35756,
+                    "durationMs": 2899
+                }
+            }
         },
-        "questions": [
-          {
-            "id": "p1-clothes-1",
-            "text": "What kind of clothes do you usually wear?"
-          },
-          {
-            "id": "p1-clothes-2",
-            "text": "Do you dress differently for work and for your free time?"
-          },
-          {
-            "id": "p1-clothes-3",
-            "text": "Is there a piece of clothing you have kept for a long time?"
-          },
-          {
-            "id": "p1-clothes-4",
-            "text": "Do you think it is important to follow fashion?"
-          }
-        ]
-      },
-      {
-        "topic": "Plants and flowers",
-        "intro": {
-          "id": "p1-plants-intro",
-          "text": "Let's move on to plants and flowers."
+        "part1": [
+            {
+                "topic": "Work or studies",
+                "intro": {
+                    "id": "p1-work-intro",
+                    "text": "Let's start with your work or your studies.",
+                    "audio": {
+                        "file": "exam/speaking/7d41e283563de076bfc13f4be706f315cae733bcd02b62b7a3feb2470a5e084b.mp3",
+                        "sha256": "7d41e283563de076bfc13f4be706f315cae733bcd02b62b7a3feb2470a5e084b",
+                        "bytes": 32012,
+                        "durationMs": 2586
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-work-1",
+                        "text": "Do you work, or are you a student?",
+                        "audio": {
+                            "file": "exam/speaking/53fa6e18ff61fadff10f812f0f09e8d65e51c4d5780c2b39488dda5fc01898ae.mp3",
+                            "sha256": "53fa6e18ff61fadff10f812f0f09e8d65e51c4d5780c2b39488dda5fc01898ae",
+                            "bytes": 24524,
+                            "durationMs": 1959
+                        }
+                    },
+                    {
+                        "id": "p1-work-2",
+                        "text": "What do you enjoy most about your work or studies?",
+                        "audio": {
+                            "file": "exam/speaking/f6680bc8060e82a8989ca843fe02c2ae5e65e09fce280eaa6344b6726e8a9370.mp3",
+                            "sha256": "f6680bc8060e82a8989ca843fe02c2ae5e65e09fce280eaa6344b6726e8a9370",
+                            "bytes": 32012,
+                            "durationMs": 2586
+                        }
+                    },
+                    {
+                        "id": "p1-work-3",
+                        "text": "Is there anything you would like to change about your daily routine at work or school?",
+                        "audio": {
+                            "file": "exam/speaking/d5dab5e696041b0660b9a46859aca9e4b9dd2204831fe7e185b159bd2771021e.mp3",
+                            "sha256": "d5dab5e696041b0660b9a46859aca9e4b9dd2204831fe7e185b159bd2771021e",
+                            "bytes": 47564,
+                            "durationMs": 3866
+                        }
+                    },
+                    {
+                        "id": "p1-work-4",
+                        "text": "Do you think you will continue in the same field in the future?",
+                        "audio": {
+                            "file": "exam/speaking/2fd1827435b171a7131dc2d7994a9fdbfb293f2a876ca7340a090180383cbf2b.mp3",
+                            "sha256": "2fd1827435b171a7131dc2d7994a9fdbfb293f2a876ca7340a090180383cbf2b",
+                            "bytes": 35756,
+                            "durationMs": 2899
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Clothes",
+                "intro": {
+                    "id": "p1-clothes-intro",
+                    "text": "Now let's talk about clothes.",
+                    "audio": {
+                        "file": "exam/speaking/f7abdecfea818dcdc8d9efea5fbec4de6ce9a26e462cc1c0e2ad68648273667a.mp3",
+                        "sha256": "f7abdecfea818dcdc8d9efea5fbec4de6ce9a26e462cc1c0e2ad68648273667a",
+                        "bytes": 24524,
+                        "durationMs": 1959
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-clothes-1",
+                        "text": "What kind of clothes do you usually wear?",
+                        "audio": {
+                            "file": "exam/speaking/06c5a74fc6b0ea5df4fd551df717ba3f0f4d9e250b874f66b1d71204b2baf490.mp3",
+                            "sha256": "06c5a74fc6b0ea5df4fd551df717ba3f0f4d9e250b874f66b1d71204b2baf490",
+                            "bytes": 28268,
+                            "durationMs": 2272
+                        }
+                    },
+                    {
+                        "id": "p1-clothes-2",
+                        "text": "Do you dress differently for work and for your free time?",
+                        "audio": {
+                            "file": "exam/speaking/e5b60a8d5dfef5a6b6f39542f831fbf2b5ffe3ea5a44ce4f2fce4305ec40d0d3.mp3",
+                            "sha256": "e5b60a8d5dfef5a6b6f39542f831fbf2b5ffe3ea5a44ce4f2fce4305ec40d0d3",
+                            "bytes": 32012,
+                            "durationMs": 2586
+                        }
+                    },
+                    {
+                        "id": "p1-clothes-3",
+                        "text": "Is there a piece of clothing you have kept for a long time?",
+                        "audio": {
+                            "file": "exam/speaking/1b7765358fc305766157454f701b66a4aa1242605c7d32d4cb049049193eb915.mp3",
+                            "sha256": "1b7765358fc305766157454f701b66a4aa1242605c7d32d4cb049049193eb915",
+                            "bytes": 35756,
+                            "durationMs": 2899
+                        }
+                    },
+                    {
+                        "id": "p1-clothes-4",
+                        "text": "Do you think it is important to follow fashion?",
+                        "audio": {
+                            "file": "exam/speaking/9b752517000068dec621df675d0f13f31d11c48cb59cc616b59d38b68eac02ba.mp3",
+                            "sha256": "9b752517000068dec621df675d0f13f31d11c48cb59cc616b59d38b68eac02ba",
+                            "bytes": 32012,
+                            "durationMs": 2586
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Plants and flowers",
+                "intro": {
+                    "id": "p1-plants-intro",
+                    "text": "Let's move on to plants and flowers.",
+                    "audio": {
+                        "file": "exam/speaking/c4e9f9a9324819e1e33280a69ba57ab8b2e729c1f8b85611ffd442afd9d503e6.mp3",
+                        "sha256": "c4e9f9a9324819e1e33280a69ba57ab8b2e729c1f8b85611ffd442afd9d503e6",
+                        "bytes": 28268,
+                        "durationMs": 2272
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-plants-1",
+                        "text": "Do you have any plants in your home?",
+                        "audio": {
+                            "file": "exam/speaking/ee5e0005eabb68b7f6f78c33650e8bc9e0666ee7ca2f3fa2bc5fef2a9eb2414c.mp3",
+                            "sha256": "ee5e0005eabb68b7f6f78c33650e8bc9e0666ee7ca2f3fa2bc5fef2a9eb2414c",
+                            "bytes": 24524,
+                            "durationMs": 1959
+                        }
+                    },
+                    {
+                        "id": "p1-plants-2",
+                        "text": "Did you grow any plants when you were a child?",
+                        "audio": {
+                            "file": "exam/speaking/0b6fc3a42cf916f5f154114512601b2ff6c1a8c1ad1cf7745d1d3999c4a14dc5.mp3",
+                            "sha256": "0b6fc3a42cf916f5f154114512601b2ff6c1a8c1ad1cf7745d1d3999c4a14dc5",
+                            "bytes": 28268,
+                            "durationMs": 2272
+                        }
+                    },
+                    {
+                        "id": "p1-plants-3",
+                        "text": "Do people in your country often give flowers as a gift?",
+                        "audio": {
+                            "file": "exam/speaking/99c4a94bb15ff26d45facf98c82165d79614bfe60fb2a50b45450eb5b3a9581f.mp3",
+                            "sha256": "99c4a94bb15ff26d45facf98c82165d79614bfe60fb2a50b45450eb5b3a9581f",
+                            "bytes": 35756,
+                            "durationMs": 2899
+                        }
+                    },
+                    {
+                        "id": "p1-plants-4",
+                        "text": "Would you like to have a garden of your own in the future?",
+                        "audio": {
+                            "file": "exam/speaking/4986d47fbaa1ad5cbdb2021217dbac5b219e9e33c4ceefefb10f0da8ec6edd2f.mp3",
+                            "sha256": "4986d47fbaa1ad5cbdb2021217dbac5b219e9e33c4ceefefb10f0da8ec6edd2f",
+                            "bytes": 32012,
+                            "durationMs": 2586
+                        }
+                    }
+                ]
+            }
+        ],
+        "part2": {
+            "topic": "Describe a person you admire.",
+            "points": [
+                "who this person is",
+                "how you know or learned about this person",
+                "what this person has done",
+                "and explain why you admire this person"
+            ],
+            "followUps": [
+                {
+                    "id": "p2-follow-1",
+                    "text": "Do you often talk to other people about why you admire this person?",
+                    "audio": {
+                        "file": "exam/speaking/da82a4a32731cff4adaaf15e150ad9439e766d4628f89dd69e93a627b983bfde.mp3",
+                        "sha256": "da82a4a32731cff4adaaf15e150ad9439e766d4628f89dd69e93a627b983bfde",
+                        "bytes": 43820,
+                        "durationMs": 3552
+                    }
+                },
+                {
+                    "id": "p2-follow-2",
+                    "text": "Do other people you know admire this person too?",
+                    "audio": {
+                        "file": "exam/speaking/ba65659467474dd16d279ac5a30c062eb3a25935d3134f0a3071eb71cb794bdb.mp3",
+                        "sha256": "ba65659467474dd16d279ac5a30c062eb3a25935d3134f0a3071eb71cb794bdb",
+                        "bytes": 35756,
+                        "durationMs": 2899
+                    }
+                }
+            ]
         },
-        "questions": [
-          {
-            "id": "p1-plants-1",
-            "text": "Do you have any plants in your home?"
-          },
-          {
-            "id": "p1-plants-2",
-            "text": "Did you grow any plants when you were a child?"
-          },
-          {
-            "id": "p1-plants-3",
-            "text": "Do people in your country often give flowers as a gift?"
-          },
-          {
-            "id": "p1-plants-4",
-            "text": "Would you like to have a garden of your own in the future?"
-          }
-        ]
-      }
-    ],
-    "part2": {
-      "topic": "Describe a person you admire.",
-      "points": [
-        "who this person is",
-        "how you know or learned about this person",
-        "what this person has done",
-        "and explain why you admire this person"
-      ],
-      "followUps": [
-        {
-          "id": "p2-follow-1",
-          "text": "Do you often talk to other people about why you admire this person?"
-        },
-        {
-          "id": "p2-follow-2",
-          "text": "Do other people you know admire this person too?"
+        "part3": {
+            "theme": "Role models and influence",
+            "intro": {
+                "id": "p3-intro",
+                "text": "We've talked about a person you admire. Now let's discuss role models more generally.",
+                "audio": {
+                    "file": "exam/speaking/e9581bb1b33b23bbeaff05008ed810a3b17cd4568bb9844e57ef89c1ceb5d7e6.mp3",
+                    "sha256": "e9581bb1b33b23bbeaff05008ed810a3b17cd4568bb9844e57ef89c1ceb5d7e6",
+                    "bytes": 59084,
+                    "durationMs": 4832
+                }
+            },
+            "questions": [
+                {
+                    "id": "p3-role-1",
+                    "text": "Who do children usually look up to when they are young?",
+                    "audio": {
+                        "file": "exam/speaking/7a15de835fcf804b3f6e2c7792f53f33074d20913f30fc3987853f046a085390.mp3",
+                        "sha256": "7a15de835fcf804b3f6e2c7792f53f33074d20913f30fc3987853f046a085390",
+                        "bytes": 35756,
+                        "durationMs": 2899
+                    }
+                },
+                {
+                    "id": "p3-role-2",
+                    "text": "How are the role models of young people today different from those in the past?",
+                    "audio": {
+                        "file": "exam/speaking/98d1278322f416cfe8b473475d8008aa7f255ac9db98f08032ceb5f4e26b6886.mp3",
+                        "sha256": "98d1278322f416cfe8b473475d8008aa7f255ac9db98f08032ceb5f4e26b6886",
+                        "bytes": 47564,
+                        "durationMs": 3866
+                    }
+                },
+                {
+                    "id": "p3-role-3",
+                    "text": "Why do some people admire celebrities more than people in their own community?",
+                    "audio": {
+                        "file": "exam/speaking/c94b8a2f30e58f2de990fb7e7c313ca78d406c34307db8f2604b0856fe682732.mp3",
+                        "sha256": "c94b8a2f30e58f2de990fb7e7c313ca78d406c34307db8f2604b0856fe682732",
+                        "bytes": 47564,
+                        "durationMs": 3866
+                    }
+                },
+                {
+                    "id": "p3-role-4",
+                    "text": "How much influence do teachers have on the way young people think?",
+                    "audio": {
+                        "file": "exam/speaking/110c5814682ec760ef3219cbfb83416dd980cdb1f32ec3754b8a2f988badce17.mp3",
+                        "sha256": "110c5814682ec760ef3219cbfb83416dd980cdb1f32ec3754b8a2f988badce17",
+                        "bytes": 43820,
+                        "durationMs": 3552
+                    }
+                },
+                {
+                    "id": "p3-role-5",
+                    "text": "Do you think famous people have a duty to behave well in public?",
+                    "audio": {
+                        "file": "exam/speaking/4938da59c8afe8c63fdb8bf1c11351293cbb5b743a7c57970b731eae0fc8b963.mp3",
+                        "sha256": "4938da59c8afe8c63fdb8bf1c11351293cbb5b743a7c57970b731eae0fc8b963",
+                        "bytes": 39788,
+                        "durationMs": 3239
+                    }
+                },
+                {
+                    "id": "p3-role-6",
+                    "text": "Is it better to have a role model you know personally or a famous one?",
+                    "audio": {
+                        "file": "exam/speaking/b62c9737fb81b161e6b7ce9b8be92be3b48a2486285ba8ba03adf50ba679144f.mp3",
+                        "sha256": "b62c9737fb81b161e6b7ce9b8be92be3b48a2486285ba8ba03adf50ba679144f",
+                        "bytes": 47564,
+                        "durationMs": 3866
+                    }
+                },
+                {
+                    "id": "p3-role-7",
+                    "text": "What could be done to help young people find positive role models?",
+                    "audio": {
+                        "file": "exam/speaking/45d96e6b455385ce45911fdfb59c5013d6584858487d598edc3f6e89ba79a056.mp3",
+                        "sha256": "45d96e6b455385ce45911fdfb59c5013d6584858487d598edc3f6e89ba79a056",
+                        "bytes": 39788,
+                        "durationMs": 3239
+                    }
+                },
+                {
+                    "id": "p3-role-8",
+                    "text": "How do you think social media will change who people admire in the future?",
+                    "audio": {
+                        "file": "exam/speaking/2f86def1fa63e5af47e24cf8454c2b6484f1f8985bd0907b44645db14a0c0f6c.mp3",
+                        "sha256": "2f86def1fa63e5af47e24cf8454c2b6484f1f8985bd0907b44645db14a0c0f6c",
+                        "bytes": 43820,
+                        "durationMs": 3552
+                    }
+                }
+            ]
         }
-      ]
-    },
-    "part3": {
-      "theme": "Role models and influence",
-      "intro": {
-        "id": "p3-intro",
-        "text": "We've talked about a person you admire. Now let's discuss role models more generally."
-      },
-      "questions": [
-        {
-          "id": "p3-role-1",
-          "text": "Who do children usually look up to when they are young?"
-        },
-        {
-          "id": "p3-role-2",
-          "text": "How are the role models of young people today different from those in the past?"
-        },
-        {
-          "id": "p3-role-3",
-          "text": "Why do some people admire celebrities more than people in their own community?"
-        },
-        {
-          "id": "p3-role-4",
-          "text": "How much influence do teachers have on the way young people think?"
-        },
-        {
-          "id": "p3-role-5",
-          "text": "Do you think famous people have a duty to behave well in public?"
-        },
-        {
-          "id": "p3-role-6",
-          "text": "Is it better to have a role model you know personally or a famous one?"
-        },
-        {
-          "id": "p3-role-7",
-          "text": "What could be done to help young people find positive role models?"
-        },
-        {
-          "id": "p3-role-8",
-          "text": "How do you think social media will change who people admire in the future?"
-        }
-      ]
     }
-  }
 }

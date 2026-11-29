@@ -1,173 +1,359 @@
 {
-  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s4.json and REPORT.md say.",
-  "test": {
-    "key": "s4",
-    "status": "draft",
-    "title": "Speaking practice test 4",
-    "examiner": {
-      "provider": "elevenlabs",
-      "voice": "FF59babHL8N8gfTgtBMT",
-      "accent": "british",
-      "gender": "female"
-    },
-    "frames": {
-      "opening": {
-        "id": "open",
-        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
-      },
-      "cardIntro": {
-        "id": "card-intro",
-        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
-      },
-      "cardStart": {
-        "id": "card-start",
-        "text": "Your minute is over. Please start talking now."
-      },
-      "cardStop": {
-        "id": "card-stop",
-        "text": "Thank you very much."
-      },
-      "closing": {
-        "id": "close",
-        "text": "Thank you. That is the end of the practice test."
-      }
-    },
-    "part1": [
-      {
-        "topic": "Your daily routine",
-        "intro": {
-          "id": "p1-routine-intro",
-          "text": "Let's start with your daily routine."
+    "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s4.json and REPORT.md say.",
+    "test": {
+        "key": "s4",
+        "status": "draft",
+        "title": "Speaking practice test 4",
+        "examiner": {
+            "provider": "elevenlabs",
+            "voice": "FF59babHL8N8gfTgtBMT",
+            "accent": "british",
+            "gender": "female"
         },
-        "questions": [
-          {
-            "id": "p1-routine-1",
-            "text": "What does a typical weekday look like for you?"
-          },
-          {
-            "id": "p1-routine-2",
-            "text": "Which part of your day do you enjoy the most?"
-          },
-          {
-            "id": "p1-routine-3",
-            "text": "Do you prefer to plan your day carefully, or do you like to be flexible?"
-          },
-          {
-            "id": "p1-routine-4",
-            "text": "Is there anything you would like to change about your daily routine?"
-          }
-        ]
-      },
-      {
-        "topic": "Cooking",
-        "intro": {
-          "id": "p1-cooking-intro",
-          "text": "Now let's talk about cooking."
+        "frames": {
+            "opening": {
+                "id": "open",
+                "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+                "audio": {
+                    "file": "exam/speaking/1832b5235ded5020d8f6cefae4da286de25da6386299092b8e2880c811b72e0e.mp3",
+                    "sha256": "1832b5235ded5020d8f6cefae4da286de25da6386299092b8e2880c811b72e0e",
+                    "bytes": 106604,
+                    "durationMs": 8800
+                }
+            },
+            "cardIntro": {
+                "id": "card-intro",
+                "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+                "audio": {
+                    "file": "exam/speaking/8f82e05888389043506bd0bb020ea444aa3270f91d3ab009f0078850b094c86c.mp3",
+                    "sha256": "8f82e05888389043506bd0bb020ea444aa3270f91d3ab009f0078850b094c86c",
+                    "bytes": 144908,
+                    "durationMs": 12000
+                }
+            },
+            "cardStart": {
+                "id": "card-start",
+                "text": "Your minute is over. Please start talking now.",
+                "audio": {
+                    "file": "exam/speaking/33bd649652b440f5636d6a8d55882cbee121f49e23d224d8d86269ac360abdc9.mp3",
+                    "sha256": "33bd649652b440f5636d6a8d55882cbee121f49e23d224d8d86269ac360abdc9",
+                    "bytes": 39500,
+                    "durationMs": 3200
+                }
+            },
+            "cardStop": {
+                "id": "card-stop",
+                "text": "Thank you very much.",
+                "audio": {
+                    "file": "exam/speaking/de55fd95146fb00a56621076ede43edf4a2d5a4626aa0c2a3d306dedcbf5259a.mp3",
+                    "sha256": "de55fd95146fb00a56621076ede43edf4a2d5a4626aa0c2a3d306dedcbf5259a",
+                    "bytes": 19340,
+                    "durationMs": 1520
+                }
+            },
+            "closing": {
+                "id": "close",
+                "text": "Thank you. That is the end of the practice test.",
+                "audio": {
+                    "file": "exam/speaking/5fd9853068892c77475c30f6654a3cb2fab9ebe6bdb3a4a881f6dd24abe44ff3.mp3",
+                    "sha256": "5fd9853068892c77475c30f6654a3cb2fab9ebe6bdb3a4a881f6dd24abe44ff3",
+                    "bytes": 40364,
+                    "durationMs": 3280
+                }
+            }
         },
-        "questions": [
-          {
-            "id": "p1-cooking-1",
-            "text": "How often do you cook at home?"
-          },
-          {
-            "id": "p1-cooking-2",
-            "text": "Who usually does the cooking in your home?"
-          },
-          {
-            "id": "p1-cooking-3",
-            "text": "Is there a dish that you can cook really well?"
-          },
-          {
-            "id": "p1-cooking-4",
-            "text": "Would you like to learn to cook any new dishes?"
-          }
-        ]
-      },
-      {
-        "topic": "Sport",
-        "intro": {
-          "id": "p1-sport-intro",
-          "text": "Let's move on to talk about sport."
+        "part1": [
+            {
+                "topic": "Your daily routine",
+                "intro": {
+                    "id": "p1-routine-intro",
+                    "text": "Let's start with your daily routine.",
+                    "audio": {
+                        "file": "exam/speaking/8fdfef7f81a13e4a81a9df1e1641909ddf0f9c8a370b69a6d9c35749a6cf5ce9.mp3",
+                        "sha256": "8fdfef7f81a13e4a81a9df1e1641909ddf0f9c8a370b69a6d9c35749a6cf5ce9",
+                        "bytes": 27980,
+                        "durationMs": 2240
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-routine-1",
+                        "text": "What does a typical weekday look like for you?",
+                        "audio": {
+                            "file": "exam/speaking/fb88433e5aa7276eb2ddc6a1b7657fe0af4122dc1f5fa88d40e52d3dd1c93831.mp3",
+                            "sha256": "fb88433e5aa7276eb2ddc6a1b7657fe0af4122dc1f5fa88d40e52d3dd1c93831",
+                            "bytes": 33740,
+                            "durationMs": 2720
+                        }
+                    },
+                    {
+                        "id": "p1-routine-2",
+                        "text": "Which part of your day do you enjoy the most?",
+                        "audio": {
+                            "file": "exam/speaking/92c4daf779efbd50a82e87563e8545d73629a04e2adc8d6b4e1fbf882c60d898.mp3",
+                            "sha256": "92c4daf779efbd50a82e87563e8545d73629a04e2adc8d6b4e1fbf882c60d898",
+                            "bytes": 34604,
+                            "durationMs": 2800
+                        }
+                    },
+                    {
+                        "id": "p1-routine-3",
+                        "text": "Do you prefer to plan your day carefully, or do you like to be flexible?",
+                        "audio": {
+                            "file": "exam/speaking/7af123c7573c11e4cb4caa6b720deab9ca906039d6456fa368865bb1314c52e1.mp3",
+                            "sha256": "7af123c7573c11e4cb4caa6b720deab9ca906039d6456fa368865bb1314c52e1",
+                            "bytes": 56780,
+                            "durationMs": 4640
+                        }
+                    },
+                    {
+                        "id": "p1-routine-4",
+                        "text": "Is there anything you would like to change about your daily routine?",
+                        "audio": {
+                            "file": "exam/speaking/b650010b7e4c012b83cf04959398342a884c21dae12eba32483206ade864d9bd.mp3",
+                            "sha256": "b650010b7e4c012b83cf04959398342a884c21dae12eba32483206ade864d9bd",
+                            "bytes": 44108,
+                            "durationMs": 3600
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Cooking",
+                "intro": {
+                    "id": "p1-cooking-intro",
+                    "text": "Now let's talk about cooking.",
+                    "audio": {
+                        "file": "exam/speaking/12f4e8ea1e63b33ae8b1fce44b24f5c5fa7d22700ccf23bde6aedc6cdc097309.mp3",
+                        "sha256": "12f4e8ea1e63b33ae8b1fce44b24f5c5fa7d22700ccf23bde6aedc6cdc097309",
+                        "bytes": 23948,
+                        "durationMs": 1920
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-cooking-1",
+                        "text": "How often do you cook at home?",
+                        "audio": {
+                            "file": "exam/speaking/4c3e4a9a992ca161842762e7fb344c38b64dcd447fe89547ff54572fb3a5552b.mp3",
+                            "sha256": "4c3e4a9a992ca161842762e7fb344c38b64dcd447fe89547ff54572fb3a5552b",
+                            "bytes": 25100,
+                            "durationMs": 2000
+                        }
+                    },
+                    {
+                        "id": "p1-cooking-2",
+                        "text": "Who usually does the cooking in your home?",
+                        "audio": {
+                            "file": "exam/speaking/28b27c44346fff687fcef46aae76d796c770a83aaa5ef5de45a403acaf55e547.mp3",
+                            "sha256": "28b27c44346fff687fcef46aae76d796c770a83aaa5ef5de45a403acaf55e547",
+                            "bytes": 30860,
+                            "durationMs": 2480
+                        }
+                    },
+                    {
+                        "id": "p1-cooking-3",
+                        "text": "Is there a dish that you can cook really well?",
+                        "audio": {
+                            "file": "exam/speaking/d62bfae4d7f8dc029dfd4fed7567249f5cd9a4b7505ef5dc2e4541d4d99c7e1a.mp3",
+                            "sha256": "d62bfae4d7f8dc029dfd4fed7567249f5cd9a4b7505ef5dc2e4541d4d99c7e1a",
+                            "bytes": 35468,
+                            "durationMs": 2880
+                        }
+                    },
+                    {
+                        "id": "p1-cooking-4",
+                        "text": "Would you like to learn to cook any new dishes?",
+                        "audio": {
+                            "file": "exam/speaking/6b1a1cef61fc3e8a55b893b20b0c3e797035f2b7107ea4d5934c7b7483839815.mp3",
+                            "sha256": "6b1a1cef61fc3e8a55b893b20b0c3e797035f2b7107ea4d5934c7b7483839815",
+                            "bytes": 30860,
+                            "durationMs": 2480
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Sport",
+                "intro": {
+                    "id": "p1-sport-intro",
+                    "text": "Let's move on to talk about sport.",
+                    "audio": {
+                        "file": "exam/speaking/02e1a1e01259b4bc30ac5360dcd1fff33d6e41f10afde9ccee171b30b79f5e2a.mp3",
+                        "sha256": "02e1a1e01259b4bc30ac5360dcd1fff33d6e41f10afde9ccee171b30b79f5e2a",
+                        "bytes": 27980,
+                        "durationMs": 2240
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-sport-1",
+                        "text": "Do you play any sports at the moment?",
+                        "audio": {
+                            "file": "exam/speaking/154cd20b015727534bbcf98f41b7a1495cb6236539eedc21a931dede283c5736.mp3",
+                            "sha256": "154cd20b015727534bbcf98f41b7a1495cb6236539eedc21a931dede283c5736",
+                            "bytes": 27980,
+                            "durationMs": 2240
+                        }
+                    },
+                    {
+                        "id": "p1-sport-2",
+                        "text": "Which sports were popular at your school when you were younger?",
+                        "audio": {
+                            "file": "exam/speaking/d17f49d177358bd9fdb7366ec27d33f23a7eada798e15db8033ca07050d11d26.mp3",
+                            "sha256": "d17f49d177358bd9fdb7366ec27d33f23a7eada798e15db8033ca07050d11d26",
+                            "bytes": 39500,
+                            "durationMs": 3200
+                        }
+                    },
+                    {
+                        "id": "p1-sport-3",
+                        "text": "Do you prefer watching sport or taking part in it?",
+                        "audio": {
+                            "file": "exam/speaking/02a590b33421b52d1204bfbbd398af356ef83894bff3c7efeed6793518bbcbcf.mp3",
+                            "sha256": "02a590b33421b52d1204bfbbd398af356ef83894bff3c7efeed6793518bbcbcf",
+                            "bytes": 46124,
+                            "durationMs": 3760
+                        }
+                    },
+                    {
+                        "id": "p1-sport-4",
+                        "text": "Is there a sport you would like to try in the future?",
+                        "audio": {
+                            "file": "exam/speaking/650c9e2f768b1828f049340d40d81ab59139c502d5a2564fbadbdae0f509130c.mp3",
+                            "sha256": "650c9e2f768b1828f049340d40d81ab59139c502d5a2564fbadbdae0f509130c",
+                            "bytes": 36620,
+                            "durationMs": 2960
+                        }
+                    }
+                ]
+            }
+        ],
+        "part2": {
+            "topic": "Describe a time when you helped someone.",
+            "points": [
+                "who you helped",
+                "what the situation was",
+                "how you helped this person",
+                "and explain how you felt after helping them"
+            ],
+            "followUps": [
+                {
+                    "id": "p2-follow-1",
+                    "text": "Do you often help people in this way?",
+                    "audio": {
+                        "file": "exam/speaking/aa1d019f1db1330b7be7bc8654b5ef0b93cf2ffa37c0c8b7356d1b700096a5a9.mp3",
+                        "sha256": "aa1d019f1db1330b7be7bc8654b5ef0b93cf2ffa37c0c8b7356d1b700096a5a9",
+                        "bytes": 27980,
+                        "durationMs": 2240
+                    }
+                },
+                {
+                    "id": "p2-follow-2",
+                    "text": "Did the person thank you for your help?",
+                    "audio": {
+                        "file": "exam/speaking/c22c7b0886e36b79fe1d79db39a9c91420076d9138c8db669def338821be6865.mp3",
+                        "sha256": "c22c7b0886e36b79fe1d79db39a9c91420076d9138c8db669def338821be6865",
+                        "bytes": 27980,
+                        "durationMs": 2240
+                    }
+                }
+            ]
         },
-        "questions": [
-          {
-            "id": "p1-sport-1",
-            "text": "Do you play any sports at the moment?"
-          },
-          {
-            "id": "p1-sport-2",
-            "text": "Which sports were popular at your school when you were younger?"
-          },
-          {
-            "id": "p1-sport-3",
-            "text": "Do you prefer watching sport or taking part in it?"
-          },
-          {
-            "id": "p1-sport-4",
-            "text": "Is there a sport you would like to try in the future?"
-          }
-        ]
-      }
-    ],
-    "part2": {
-      "topic": "Describe a time when you helped someone.",
-      "points": [
-        "who you helped",
-        "what the situation was",
-        "how you helped this person",
-        "and explain how you felt after helping them"
-      ],
-      "followUps": [
-        {
-          "id": "p2-follow-1",
-          "text": "Do you often help people in this way?"
-        },
-        {
-          "id": "p2-follow-2",
-          "text": "Did the person thank you for your help?"
+        "part3": {
+            "theme": "Helping others and volunteering",
+            "intro": {
+                "id": "p3-intro",
+                "text": "We've talked about a time you helped someone. Now let's discuss helping others more generally.",
+                "audio": {
+                    "file": "exam/speaking/1e50ca31af92759949e29b36714f2bca2041f23863f77219608f087bf8953f97.mp3",
+                    "sha256": "1e50ca31af92759949e29b36714f2bca2041f23863f77219608f087bf8953f97",
+                    "bytes": 69164,
+                    "durationMs": 5680
+                }
+            },
+            "questions": [
+                {
+                    "id": "p3-helping-1",
+                    "text": "In what ways do people usually help their neighbours?",
+                    "audio": {
+                        "file": "exam/speaking/9ad5b2beb5ba56e6668d38958f6fb253dd13be5dc8626cd29378ae746d136997.mp3",
+                        "sha256": "9ad5b2beb5ba56e6668d38958f6fb253dd13be5dc8626cd29378ae746d136997",
+                        "bytes": 40364,
+                        "durationMs": 3280
+                    }
+                },
+                {
+                    "id": "p3-helping-2",
+                    "text": "What kinds of volunteer work are common where you live?",
+                    "audio": {
+                        "file": "exam/speaking/248f308d45db50cbfdf7e23b1939f44f5d3d6b366dca0a27bdb34148e58177d0.mp3",
+                        "sha256": "248f308d45db50cbfdf7e23b1939f44f5d3d6b366dca0a27bdb34148e58177d0",
+                        "bytes": 39500,
+                        "durationMs": 3200
+                    }
+                },
+                {
+                    "id": "p3-helping-3",
+                    "text": "Do you think people helped each other more in the past than they do today?",
+                    "audio": {
+                        "file": "exam/speaking/a24a933dfd613180f0cdbb48f4765435bf68d80213e703adc4b01c75cabf092d.mp3",
+                        "sha256": "a24a933dfd613180f0cdbb48f4765435bf68d80213e703adc4b01c75cabf092d",
+                        "bytes": 46988,
+                        "durationMs": 3840
+                    }
+                },
+                {
+                    "id": "p3-helping-4",
+                    "text": "Why do some people enjoy doing volunteer work?",
+                    "audio": {
+                        "file": "exam/speaking/076dcac7783646686b5e2b2b8daaa877f3203c17dcc9648aaa39918cf4e9e48e.mp3",
+                        "sha256": "076dcac7783646686b5e2b2b8daaa877f3203c17dcc9648aaa39918cf4e9e48e",
+                        "bytes": 39500,
+                        "durationMs": 3200
+                    }
+                },
+                {
+                    "id": "p3-helping-5",
+                    "text": "Should schools encourage young people to do volunteer work?",
+                    "audio": {
+                        "file": "exam/speaking/91aad82927475e5d9670d57b151e89bf9e3e463e16d7d168e4f6eca24e7f5e0d.mp3",
+                        "sha256": "91aad82927475e5d9670d57b151e89bf9e3e463e16d7d168e4f6eca24e7f5e0d",
+                        "bytes": 43244,
+                        "durationMs": 3520
+                    }
+                },
+                {
+                    "id": "p3-helping-6",
+                    "text": "How can technology make it easier for people to help others?",
+                    "audio": {
+                        "file": "exam/speaking/510548a0116ec9c8c853a4b8c9ca091ed6940e2fa1fc5e592c09856dc5ce361b.mp3",
+                        "sha256": "510548a0116ec9c8c853a4b8c9ca091ed6940e2fa1fc5e592c09856dc5ce361b",
+                        "bytes": 46124,
+                        "durationMs": 3760
+                    }
+                },
+                {
+                    "id": "p3-helping-7",
+                    "text": "Do you think companies have a responsibility to help their local community?",
+                    "audio": {
+                        "file": "exam/speaking/0cfa03bcfefc4305db2f79bbd1c5c971e210fd3815d2b5976900a9be37f3013d.mp3",
+                        "sha256": "0cfa03bcfefc4305db2f79bbd1c5c971e210fd3815d2b5976900a9be37f3013d",
+                        "bytes": 51884,
+                        "durationMs": 4240
+                    }
+                },
+                {
+                    "id": "p3-helping-8",
+                    "text": "How do you think volunteering might change in the future?",
+                    "audio": {
+                        "file": "exam/speaking/ede9ccdec4a9b8af46f09b4d5320710f9d0f0af8de1e6cbccc5db046c148a159.mp3",
+                        "sha256": "ede9ccdec4a9b8af46f09b4d5320710f9d0f0af8de1e6cbccc5db046c148a159",
+                        "bytes": 40364,
+                        "durationMs": 3280
+                    }
+                }
+            ]
         }
-      ]
-    },
-    "part3": {
-      "theme": "Helping others and volunteering",
-      "intro": {
-        "id": "p3-intro",
-        "text": "We've talked about a time you helped someone. Now let's discuss helping others more generally."
-      },
-      "questions": [
-        {
-          "id": "p3-helping-1",
-          "text": "In what ways do people usually help their neighbours?"
-        },
-        {
-          "id": "p3-helping-2",
-          "text": "What kinds of volunteer work are common where you live?"
-        },
-        {
-          "id": "p3-helping-3",
-          "text": "Do you think people helped each other more in the past than they do today?"
-        },
-        {
-          "id": "p3-helping-4",
-          "text": "Why do some people enjoy doing volunteer work?"
-        },
-        {
-          "id": "p3-helping-5",
-          "text": "Should schools encourage young people to do volunteer work?"
-        },
-        {
-          "id": "p3-helping-6",
-          "text": "How can technology make it easier for people to help others?"
-        },
-        {
-          "id": "p3-helping-7",
-          "text": "Do you think companies have a responsibility to help their local community?"
-        },
-        {
-          "id": "p3-helping-8",
-          "text": "How do you think volunteering might change in the future?"
-        }
-      ]
     }
-  }
 }

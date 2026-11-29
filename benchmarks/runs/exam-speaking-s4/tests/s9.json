@@ -1,173 +1,359 @@
 {
-  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s9.json and REPORT.md say.",
-  "test": {
-    "key": "s9",
-    "status": "draft",
-    "title": "Speaking practice test 9",
-    "examiner": {
-      "provider": "elevenlabs",
-      "voice": "HF0hjxElqeS2vwmlzj6g",
-      "accent": "british",
-      "gender": "male"
-    },
-    "frames": {
-      "opening": {
-        "id": "open",
-        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
-      },
-      "cardIntro": {
-        "id": "card-intro",
-        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
-      },
-      "cardStart": {
-        "id": "card-start",
-        "text": "Your minute is over. Please start talking now."
-      },
-      "cardStop": {
-        "id": "card-stop",
-        "text": "Thank you very much."
-      },
-      "closing": {
-        "id": "close",
-        "text": "Thank you. That is the end of the practice test."
-      }
-    },
-    "part1": [
-      {
-        "topic": "Your home",
-        "intro": {
-          "id": "p1-home-intro",
-          "text": "Let's start with your home."
+    "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s9.json and REPORT.md say.",
+    "test": {
+        "key": "s9",
+        "status": "draft",
+        "title": "Speaking practice test 9",
+        "examiner": {
+            "provider": "elevenlabs",
+            "voice": "HF0hjxElqeS2vwmlzj6g",
+            "accent": "british",
+            "gender": "male"
         },
-        "questions": [
-          {
-            "id": "p1-home-1",
-            "text": "Do you live in a house or a flat?"
-          },
-          {
-            "id": "p1-home-2",
-            "text": "Which room in your home do you like the most?"
-          },
-          {
-            "id": "p1-home-3",
-            "text": "What would you like to change about your home?"
-          },
-          {
-            "id": "p1-home-4",
-            "text": "Would you like to live in the same home for many years?"
-          }
-        ]
-      },
-      {
-        "topic": "Public transport",
-        "intro": {
-          "id": "p1-transport-intro",
-          "text": "Now let's talk about public transport."
+        "frames": {
+            "opening": {
+                "id": "open",
+                "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+                "audio": {
+                    "file": "exam/speaking/800a638066c0eff36750f284dcf9df4c5c90a2f724c6bed321a14276ef000731.mp3",
+                    "sha256": "800a638066c0eff36750f284dcf9df4c5c90a2f724c6bed321a14276ef000731",
+                    "bytes": 95084,
+                    "durationMs": 7840
+                }
+            },
+            "cardIntro": {
+                "id": "card-intro",
+                "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+                "audio": {
+                    "file": "exam/speaking/190ed71c12d44a173e0002601cfca95168f9f10efd6a0392b00736d4ab1f3ffc.mp3",
+                    "sha256": "190ed71c12d44a173e0002601cfca95168f9f10efd6a0392b00736d4ab1f3ffc",
+                    "bytes": 132524,
+                    "durationMs": 10960
+                }
+            },
+            "cardStart": {
+                "id": "card-start",
+                "text": "Your minute is over. Please start talking now.",
+                "audio": {
+                    "file": "exam/speaking/288c9989062dd18e7f91ac4320bab2a92369bf85744df1529a8c2840e3029dd1.mp3",
+                    "sha256": "288c9989062dd18e7f91ac4320bab2a92369bf85744df1529a8c2840e3029dd1",
+                    "bytes": 36620,
+                    "durationMs": 2960
+                }
+            },
+            "cardStop": {
+                "id": "card-stop",
+                "text": "Thank you very much.",
+                "audio": {
+                    "file": "exam/speaking/58fc8d5e6992ff84d48029462b75a298f93c358f40faec024acc04d3c1a23d7e.mp3",
+                    "sha256": "58fc8d5e6992ff84d48029462b75a298f93c358f40faec024acc04d3c1a23d7e",
+                    "bytes": 18188,
+                    "durationMs": 1440
+                }
+            },
+            "closing": {
+                "id": "close",
+                "text": "Thank you. That is the end of the practice test.",
+                "audio": {
+                    "file": "exam/speaking/030a7f5e4fe97be50c9aa9fab60d057483e8c15b9b2ff051e1961d71d44db559.mp3",
+                    "sha256": "030a7f5e4fe97be50c9aa9fab60d057483e8c15b9b2ff051e1961d71d44db559",
+                    "bytes": 35468,
+                    "durationMs": 2880
+                }
+            }
         },
-        "questions": [
-          {
-            "id": "p1-transport-1",
-            "text": "How often do you use public transport?"
-          },
-          {
-            "id": "p1-transport-2",
-            "text": "What kind of public transport do you use most?"
-          },
-          {
-            "id": "p1-transport-3",
-            "text": "Is public transport easy to use where you live?"
-          },
-          {
-            "id": "p1-transport-4",
-            "text": "What could make public transport more pleasant for passengers?"
-          }
-        ]
-      },
-      {
-        "topic": "Hobbies",
-        "intro": {
-          "id": "p1-hobbies-intro",
-          "text": "Let's move on to talk about hobbies."
+        "part1": [
+            {
+                "topic": "Your home",
+                "intro": {
+                    "id": "p1-home-intro",
+                    "text": "Let's start with your home.",
+                    "audio": {
+                        "file": "exam/speaking/631eda845bc6a23e3e7f9f829d5e4f2e36f2bbef5d705ddf8e165c120f96c083.mp3",
+                        "sha256": "631eda845bc6a23e3e7f9f829d5e4f2e36f2bbef5d705ddf8e165c120f96c083",
+                        "bytes": 19340,
+                        "durationMs": 1520
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-home-1",
+                        "text": "Do you live in a house or a flat?",
+                        "audio": {
+                            "file": "exam/speaking/fd7567d89fdab426d182a03dcf2752a056e7ed8fca660758e1afb22966abe0aa.mp3",
+                            "sha256": "fd7567d89fdab426d182a03dcf2752a056e7ed8fca660758e1afb22966abe0aa",
+                            "bytes": 26828,
+                            "durationMs": 2160
+                        }
+                    },
+                    {
+                        "id": "p1-home-2",
+                        "text": "Which room in your home do you like the most?",
+                        "audio": {
+                            "file": "exam/speaking/6cd1c7da497dca0cc213c38885ed2e928a3baf6e556f2dcf62605a57d07fc3a7.mp3",
+                            "sha256": "6cd1c7da497dca0cc213c38885ed2e928a3baf6e556f2dcf62605a57d07fc3a7",
+                            "bytes": 29708,
+                            "durationMs": 2400
+                        }
+                    },
+                    {
+                        "id": "p1-home-3",
+                        "text": "What would you like to change about your home?",
+                        "audio": {
+                            "file": "exam/speaking/43dd6e578ba67a1b894bbd2d14ebd691340e4eb3abadb8181794812acb39437d.mp3",
+                            "sha256": "43dd6e578ba67a1b894bbd2d14ebd691340e4eb3abadb8181794812acb39437d",
+                            "bytes": 26828,
+                            "durationMs": 2160
+                        }
+                    },
+                    {
+                        "id": "p1-home-4",
+                        "text": "Would you like to live in the same home for many years?",
+                        "audio": {
+                            "file": "exam/speaking/a5304412de03b94c1d0013c855b78c6b44f8c12f5ac951d2e55c9790fd84b647.mp3",
+                            "sha256": "a5304412de03b94c1d0013c855b78c6b44f8c12f5ac951d2e55c9790fd84b647",
+                            "bytes": 35468,
+                            "durationMs": 2880
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Public transport",
+                "intro": {
+                    "id": "p1-transport-intro",
+                    "text": "Now let's talk about public transport.",
+                    "audio": {
+                        "file": "exam/speaking/c4095d01e7e0fd5449468bb3c6c8bb2e5543b9379a1a4b9957e9158d5d750695.mp3",
+                        "sha256": "c4095d01e7e0fd5449468bb3c6c8bb2e5543b9379a1a4b9957e9158d5d750695",
+                        "bytes": 26828,
+                        "durationMs": 2160
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-transport-1",
+                        "text": "How often do you use public transport?",
+                        "audio": {
+                            "file": "exam/speaking/d2ca471b7105e524fbdc689d43a2470031ac3c51d60273eab0ec5cb5704ec1a8.mp3",
+                            "sha256": "d2ca471b7105e524fbdc689d43a2470031ac3c51d60273eab0ec5cb5704ec1a8",
+                            "bytes": 29708,
+                            "durationMs": 2400
+                        }
+                    },
+                    {
+                        "id": "p1-transport-2",
+                        "text": "What kind of public transport do you use most?",
+                        "audio": {
+                            "file": "exam/speaking/c8851797e151b67f7dd9032534435469668335824026e8502cff43c8373df559.mp3",
+                            "sha256": "c8851797e151b67f7dd9032534435469668335824026e8502cff43c8373df559",
+                            "bytes": 34604,
+                            "durationMs": 2800
+                        }
+                    },
+                    {
+                        "id": "p1-transport-3",
+                        "text": "Is public transport easy to use where you live?",
+                        "audio": {
+                            "file": "exam/speaking/e3299819c4ede24b86849ee02a26f88ca302ab054416a52c333467c038bbaf62.mp3",
+                            "sha256": "e3299819c4ede24b86849ee02a26f88ca302ab054416a52c333467c038bbaf62",
+                            "bytes": 33740,
+                            "durationMs": 2720
+                        }
+                    },
+                    {
+                        "id": "p1-transport-4",
+                        "text": "What could make public transport more pleasant for passengers?",
+                        "audio": {
+                            "file": "exam/speaking/a4b0a5db9512b3484ccf7b1c5e7490fe26672a111f67b86e5e3f2419e260f329.mp3",
+                            "sha256": "a4b0a5db9512b3484ccf7b1c5e7490fe26672a111f67b86e5e3f2419e260f329",
+                            "bytes": 41228,
+                            "durationMs": 3360
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Hobbies",
+                "intro": {
+                    "id": "p1-hobbies-intro",
+                    "text": "Let's move on to talk about hobbies.",
+                    "audio": {
+                        "file": "exam/speaking/fdd89f9d8f9cb02eab9e02b9b22d4f3e5f01335e44007505b605caf216777433.mp3",
+                        "sha256": "fdd89f9d8f9cb02eab9e02b9b22d4f3e5f01335e44007505b605caf216777433",
+                        "bytes": 26828,
+                        "durationMs": 2160
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-hobbies-1",
+                        "text": "What do you like to do in your free time?",
+                        "audio": {
+                            "file": "exam/speaking/215a6dc160daf53675edcd36506b094e48b550c71adf532824937b8c122b5d07.mp3",
+                            "sha256": "215a6dc160daf53675edcd36506b094e48b550c71adf532824937b8c122b5d07",
+                            "bytes": 23948,
+                            "durationMs": 1920
+                        }
+                    },
+                    {
+                        "id": "p1-hobbies-2",
+                        "text": "Did you have a different hobby when you were a child?",
+                        "audio": {
+                            "file": "exam/speaking/779ff9fdaf683ac031e53c1feb103254075c32747ee8195ce6d5d46d63078627.mp3",
+                            "sha256": "779ff9fdaf683ac031e53c1feb103254075c32747ee8195ce6d5d46d63078627",
+                            "bytes": 30860,
+                            "durationMs": 2480
+                        }
+                    },
+                    {
+                        "id": "p1-hobbies-3",
+                        "text": "Do you prefer hobbies you do alone or with other people?",
+                        "audio": {
+                            "file": "exam/speaking/a43f0998a045dd7fc67786c537b077a2a085d5051ece5441bd55888cc36ace06.mp3",
+                            "sha256": "a43f0998a045dd7fc67786c537b077a2a085d5051ece5441bd55888cc36ace06",
+                            "bytes": 41228,
+                            "durationMs": 3360
+                        }
+                    },
+                    {
+                        "id": "p1-hobbies-4",
+                        "text": "Is there a new hobby you would like to try in the future?",
+                        "audio": {
+                            "file": "exam/speaking/fbdfdcbe8b828a192af7607256bb7a673d67938ea35a9635728fa808bac31fc9.mp3",
+                            "sha256": "fbdfdcbe8b828a192af7607256bb7a673d67938ea35a9635728fa808bac31fc9",
+                            "bytes": 33740,
+                            "durationMs": 2720
+                        }
+                    }
+                ]
+            }
+        ],
+        "part2": {
+            "topic": "Describe an old object that you have kept for a long time.",
+            "points": [
+                "what the object is",
+                "how you got it",
+                "where you keep it now",
+                "and explain why you have kept it for so long"
+            ],
+            "followUps": [
+                {
+                    "id": "p2-follow-1",
+                    "text": "Do other people in your family like to keep old things too?",
+                    "audio": {
+                        "file": "exam/speaking/87a434a2e3c11ea5aa4b165d6d4e887a5ebb3ae5f6640598aec6979fcb67bf30.mp3",
+                        "sha256": "87a434a2e3c11ea5aa4b165d6d4e887a5ebb3ae5f6640598aec6979fcb67bf30",
+                        "bytes": 37484,
+                        "durationMs": 3040
+                    }
+                },
+                {
+                    "id": "p2-follow-2",
+                    "text": "Would you ever give this object to someone else?",
+                    "audio": {
+                        "file": "exam/speaking/f4b18e9ed7ff0e9645c1edf031003bcf3b807ebbf2dc404a5819e742588572e2.mp3",
+                        "sha256": "f4b18e9ed7ff0e9645c1edf031003bcf3b807ebbf2dc404a5819e742588572e2",
+                        "bytes": 31724,
+                        "durationMs": 2560
+                    }
+                }
+            ]
         },
-        "questions": [
-          {
-            "id": "p1-hobbies-1",
-            "text": "What do you like to do in your free time?"
-          },
-          {
-            "id": "p1-hobbies-2",
-            "text": "Did you have a different hobby when you were a child?"
-          },
-          {
-            "id": "p1-hobbies-3",
-            "text": "Do you prefer hobbies you do alone or with other people?"
-          },
-          {
-            "id": "p1-hobbies-4",
-            "text": "Is there a new hobby you would like to try in the future?"
-          }
-        ]
-      }
-    ],
-    "part2": {
-      "topic": "Describe an old object that you have kept for a long time.",
-      "points": [
-        "what the object is",
-        "how you got it",
-        "where you keep it now",
-        "and explain why you have kept it for so long"
-      ],
-      "followUps": [
-        {
-          "id": "p2-follow-1",
-          "text": "Do other people in your family like to keep old things too?"
-        },
-        {
-          "id": "p2-follow-2",
-          "text": "Would you ever give this object to someone else?"
+        "part3": {
+            "theme": "Possessions and buying new things",
+            "intro": {
+                "id": "p3-intro",
+                "text": "We've talked about an old object you have kept. Now let's discuss possessions and buying new things more generally.",
+                "audio": {
+                    "file": "exam/speaking/4aefb1f09df1c8affbd141ccd471737bea09dba107d83ad07d5a21bb9ca3ce14.mp3",
+                    "sha256": "4aefb1f09df1c8affbd141ccd471737bea09dba107d83ad07d5a21bb9ca3ce14",
+                    "bytes": 76940,
+                    "durationMs": 6320
+                }
+            },
+            "questions": [
+                {
+                    "id": "p3-possessions-1",
+                    "text": "What kinds of things do people usually keep for a long time?",
+                    "audio": {
+                        "file": "exam/speaking/158b7590743c28b788351ef0028e9348c6fda883699e6e74cd895e7b151d1008.mp3",
+                        "sha256": "158b7590743c28b788351ef0028e9348c6fda883699e6e74cd895e7b151d1008",
+                        "bytes": 41228,
+                        "durationMs": 3360
+                    }
+                },
+                {
+                    "id": "p3-possessions-2",
+                    "text": "How are the things young people own different from the things older people own?",
+                    "audio": {
+                        "file": "exam/speaking/e34b6926a9f15dcaa12b516b15f5b1b2c24462fe27af856689e641661217544d.mp3",
+                        "sha256": "e34b6926a9f15dcaa12b516b15f5b1b2c24462fe27af856689e641661217544d",
+                        "bytes": 49868,
+                        "durationMs": 4080
+                    }
+                },
+                {
+                    "id": "p3-possessions-3",
+                    "text": "Why do some people find it hard to throw things away?",
+                    "audio": {
+                        "file": "exam/speaking/67932b01cbaac39faa0dc0d97193840e67d5e8bc95656c27e210ff7f325ee280.mp3",
+                        "sha256": "67932b01cbaac39faa0dc0d97193840e67d5e8bc95656c27e210ff7f325ee280",
+                        "bytes": 38348,
+                        "durationMs": 3120
+                    }
+                },
+                {
+                    "id": "p3-possessions-4",
+                    "text": "Why do many people buy new things even when their old ones still work?",
+                    "audio": {
+                        "file": "exam/speaking/bb3e1ff7c4e0ef52a9e747619398404e256815ccb12d3b276655c2e2f19659a8.mp3",
+                        "sha256": "bb3e1ff7c4e0ef52a9e747619398404e256815ccb12d3b276655c2e2f19659a8",
+                        "bytes": 51884,
+                        "durationMs": 4240
+                    }
+                },
+                {
+                    "id": "p3-possessions-5",
+                    "text": "Do you think people today own more things than people did in the past?",
+                    "audio": {
+                        "file": "exam/speaking/b02758af15c3c1675d96cdcfb8bf0b6357b32c87250caaba756bfdc3443afc2b.mp3",
+                        "sha256": "b02758af15c3c1675d96cdcfb8bf0b6357b32c87250caaba756bfdc3443afc2b",
+                        "bytes": 46124,
+                        "durationMs": 3760
+                    }
+                },
+                {
+                    "id": "p3-possessions-6",
+                    "text": "Is it better to repair old things or to replace them with new ones?",
+                    "audio": {
+                        "file": "exam/speaking/5e36d5c7ba6ec84033559b79f95e391f4cab05ae2b95e1916cbdea1b555d9812.mp3",
+                        "sha256": "5e36d5c7ba6ec84033559b79f95e391f4cab05ae2b95e1916cbdea1b555d9812",
+                        "bytes": 49868,
+                        "durationMs": 4080
+                    }
+                },
+                {
+                    "id": "p3-possessions-7",
+                    "text": "How much do you think advertising affects what people choose to buy?",
+                    "audio": {
+                        "file": "exam/speaking/7079266dddf97de5f10da949563de2530abf614e85f92508d47ccc521ce60c75.mp3",
+                        "sha256": "7079266dddf97de5f10da949563de2530abf614e85f92508d47ccc521ce60c75",
+                        "bytes": 44108,
+                        "durationMs": 3600
+                    }
+                },
+                {
+                    "id": "p3-possessions-8",
+                    "text": "Do you think people will own fewer things in the future?",
+                    "audio": {
+                        "file": "exam/speaking/38c1145cac09736ba7af9bb6780d8af8bac0da36e7c25b51f6ee54489beaff1c.mp3",
+                        "sha256": "38c1145cac09736ba7af9bb6780d8af8bac0da36e7c25b51f6ee54489beaff1c",
+                        "bytes": 36620,
+                        "durationMs": 2960
+                    }
+                }
+            ]
         }
-      ]
-    },
-    "part3": {
-      "theme": "Possessions and buying new things",
-      "intro": {
-        "id": "p3-intro",
-        "text": "We've talked about an old object you have kept. Now let's discuss possessions and buying new things more generally."
-      },
-      "questions": [
-        {
-          "id": "p3-possessions-1",
-          "text": "What kinds of things do people usually keep for a long time?"
-        },
-        {
-          "id": "p3-possessions-2",
-          "text": "How are the things young people own different from the things older people own?"
-        },
-        {
-          "id": "p3-possessions-3",
-          "text": "Why do some people find it hard to throw things away?"
-        },
-        {
-          "id": "p3-possessions-4",
-          "text": "Why do many people buy new things even when their old ones still work?"
-        },
-        {
-          "id": "p3-possessions-5",
-          "text": "Do you think people today own more things than people did in the past?"
-        },
-        {
-          "id": "p3-possessions-6",
-          "text": "Is it better to repair old things or to replace them with new ones?"
-        },
-        {
-          "id": "p3-possessions-7",
-          "text": "How much do you think advertising affects what people choose to buy?"
-        },
-        {
-          "id": "p3-possessions-8",
-          "text": "Do you think people will own fewer things in the future?"
-        }
-      ]
     }
-  }
 }

@@ -1,173 +1,359 @@
 {
-  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s8.json and REPORT.md say.",
-  "test": {
-    "key": "s8",
-    "status": "draft",
-    "title": "Speaking practice test 8",
-    "examiner": {
-      "provider": "elevenlabs",
-      "voice": "w9rPM8AIZle60Nbpw7nl",
-      "accent": "australian",
-      "gender": "female"
-    },
-    "frames": {
-      "opening": {
-        "id": "open",
-        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
-      },
-      "cardIntro": {
-        "id": "card-intro",
-        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
-      },
-      "cardStart": {
-        "id": "card-start",
-        "text": "Your minute is over. Please start talking now."
-      },
-      "cardStop": {
-        "id": "card-stop",
-        "text": "Thank you very much."
-      },
-      "closing": {
-        "id": "close",
-        "text": "Thank you. That is the end of the practice test."
-      }
-    },
-    "part1": [
-      {
-        "topic": "Your neighbourhood",
-        "intro": {
-          "id": "p1-neighbourhood-intro",
-          "text": "Let's start with the area where you live."
+    "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s8.json and REPORT.md say.",
+    "test": {
+        "key": "s8",
+        "status": "draft",
+        "title": "Speaking practice test 8",
+        "examiner": {
+            "provider": "elevenlabs",
+            "voice": "w9rPM8AIZle60Nbpw7nl",
+            "accent": "australian",
+            "gender": "female"
         },
-        "questions": [
-          {
-            "id": "p1-neighbourhood-1",
-            "text": "What kind of neighbourhood do you live in?"
-          },
-          {
-            "id": "p1-neighbourhood-2",
-            "text": "How long have you lived there?"
-          },
-          {
-            "id": "p1-neighbourhood-3",
-            "text": "What do you like most about your neighbourhood?"
-          },
-          {
-            "id": "p1-neighbourhood-4",
-            "text": "How would you like your neighbourhood to change in the future?"
-          }
-        ]
-      },
-      {
-        "topic": "Social media",
-        "intro": {
-          "id": "p1-social-intro",
-          "text": "Now let's talk about social media."
+        "frames": {
+            "opening": {
+                "id": "open",
+                "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+                "audio": {
+                    "file": "exam/speaking/6b424e58c7f018352ee4520b06022f06669268f4415be5d924d6d8812b595667.mp3",
+                    "sha256": "6b424e58c7f018352ee4520b06022f06669268f4415be5d924d6d8812b595667",
+                    "bytes": 99980,
+                    "durationMs": 8240
+                }
+            },
+            "cardIntro": {
+                "id": "card-intro",
+                "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+                "audio": {
+                    "file": "exam/speaking/699b4bdef02e04e1f13a8c44fe760e977a43f1636bde37035302a06f335fb2a8.mp3",
+                    "sha256": "699b4bdef02e04e1f13a8c44fe760e977a43f1636bde37035302a06f335fb2a8",
+                    "bytes": 141164,
+                    "durationMs": 11680
+                }
+            },
+            "cardStart": {
+                "id": "card-start",
+                "text": "Your minute is over. Please start talking now.",
+                "audio": {
+                    "file": "exam/speaking/724b3347d3bf8034f6053503407f7f6bdec1be77e190cc727394bd22ea4b8a3a.mp3",
+                    "sha256": "724b3347d3bf8034f6053503407f7f6bdec1be77e190cc727394bd22ea4b8a3a",
+                    "bytes": 37484,
+                    "durationMs": 3040
+                }
+            },
+            "cardStop": {
+                "id": "card-stop",
+                "text": "Thank you very much.",
+                "audio": {
+                    "file": "exam/speaking/3552b6e5cc06d70dc540f9ddadbc182b65993f5653446f7281349ba0cb31dd6d.mp3",
+                    "sha256": "3552b6e5cc06d70dc540f9ddadbc182b65993f5653446f7281349ba0cb31dd6d",
+                    "bytes": 18188,
+                    "durationMs": 1440
+                }
+            },
+            "closing": {
+                "id": "close",
+                "text": "Thank you. That is the end of the practice test.",
+                "audio": {
+                    "file": "exam/speaking/19023313036501cf72ffda5d61584cb1243d07a6f07caf17dd81f3a73fe96be7.mp3",
+                    "sha256": "19023313036501cf72ffda5d61584cb1243d07a6f07caf17dd81f3a73fe96be7",
+                    "bytes": 38348,
+                    "durationMs": 3120
+                }
+            }
         },
-        "questions": [
-          {
-            "id": "p1-social-1",
-            "text": "Which social media apps do you use most often?"
-          },
-          {
-            "id": "p1-social-2",
-            "text": "How much time do you spend on social media each day?"
-          },
-          {
-            "id": "p1-social-3",
-            "text": "What kind of things do you usually post or share online?"
-          },
-          {
-            "id": "p1-social-4",
-            "text": "Do you think you use social media more or less than you did a few years ago?"
-          }
-        ]
-      },
-      {
-        "topic": "Animals",
-        "intro": {
-          "id": "p1-animals-intro",
-          "text": "Let's move on to talk about animals."
+        "part1": [
+            {
+                "topic": "Your neighbourhood",
+                "intro": {
+                    "id": "p1-neighbourhood-intro",
+                    "text": "Let's start with the area where you live.",
+                    "audio": {
+                        "file": "exam/speaking/b41b0e937f2ef75eb625111717d63d951599d1f8c4533491809ab48c228f1aa5.mp3",
+                        "sha256": "b41b0e937f2ef75eb625111717d63d951599d1f8c4533491809ab48c228f1aa5",
+                        "bytes": 27980,
+                        "durationMs": 2240
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-neighbourhood-1",
+                        "text": "What kind of neighbourhood do you live in?",
+                        "audio": {
+                            "file": "exam/speaking/0dc391ea1530d3e17f869181ca3a714a0edf22fa97bb2b2b7d2c94260d87695a.mp3",
+                            "sha256": "0dc391ea1530d3e17f869181ca3a714a0edf22fa97bb2b2b7d2c94260d87695a",
+                            "bytes": 25964,
+                            "durationMs": 2080
+                        }
+                    },
+                    {
+                        "id": "p1-neighbourhood-2",
+                        "text": "How long have you lived there?",
+                        "audio": {
+                            "file": "exam/speaking/33111f323623bae968d5e87ba70bad09ef481b8d9b6750091249783a81b2a7ea.mp3",
+                            "sha256": "33111f323623bae968d5e87ba70bad09ef481b8d9b6750091249783a81b2a7ea",
+                            "bytes": 20204,
+                            "durationMs": 1600
+                        }
+                    },
+                    {
+                        "id": "p1-neighbourhood-3",
+                        "text": "What do you like most about your neighbourhood?",
+                        "audio": {
+                            "file": "exam/speaking/29b6063d1c445406452dfd6d4d23a2e9aa890915a01dce547f22aea7c2a905c5.mp3",
+                            "sha256": "29b6063d1c445406452dfd6d4d23a2e9aa890915a01dce547f22aea7c2a905c5",
+                            "bytes": 29708,
+                            "durationMs": 2400
+                        }
+                    },
+                    {
+                        "id": "p1-neighbourhood-4",
+                        "text": "How would you like your neighbourhood to change in the future?",
+                        "audio": {
+                            "file": "exam/speaking/e787767b72173fca0b4961802cab53dc4e0fa507d69a1cdae7930f3b20b4eb30.mp3",
+                            "sha256": "e787767b72173fca0b4961802cab53dc4e0fa507d69a1cdae7930f3b20b4eb30",
+                            "bytes": 38348,
+                            "durationMs": 3120
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Social media",
+                "intro": {
+                    "id": "p1-social-intro",
+                    "text": "Now let's talk about social media.",
+                    "audio": {
+                        "file": "exam/speaking/1b97de58000ae0677860957c87d804ccec1ec310210581ed810a5571b2212849.mp3",
+                        "sha256": "1b97de58000ae0677860957c87d804ccec1ec310210581ed810a5571b2212849",
+                        "bytes": 25964,
+                        "durationMs": 2080
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-social-1",
+                        "text": "Which social media apps do you use most often?",
+                        "audio": {
+                            "file": "exam/speaking/57ad94cb0d75fe68841529ea72f236aa9f25ee5e395c2a524f242c4314f748e9.mp3",
+                            "sha256": "57ad94cb0d75fe68841529ea72f236aa9f25ee5e395c2a524f242c4314f748e9",
+                            "bytes": 37484,
+                            "durationMs": 3040
+                        }
+                    },
+                    {
+                        "id": "p1-social-2",
+                        "text": "How much time do you spend on social media each day?",
+                        "audio": {
+                            "file": "exam/speaking/c8f899c7902885b6ee7a89a0bd7c589317f1efe260deb3e9262dd26ddfdbbf8e.mp3",
+                            "sha256": "c8f899c7902885b6ee7a89a0bd7c589317f1efe260deb3e9262dd26ddfdbbf8e",
+                            "bytes": 37484,
+                            "durationMs": 3040
+                        }
+                    },
+                    {
+                        "id": "p1-social-3",
+                        "text": "What kind of things do you usually post or share online?",
+                        "audio": {
+                            "file": "exam/speaking/5f59cd1925ec0e0089eb6c79a78df9980ef609b7c2461dfab34db10a2d31270b.mp3",
+                            "sha256": "5f59cd1925ec0e0089eb6c79a78df9980ef609b7c2461dfab34db10a2d31270b",
+                            "bytes": 44108,
+                            "durationMs": 3600
+                        }
+                    },
+                    {
+                        "id": "p1-social-4",
+                        "text": "Do you think you use social media more or less than you did a few years ago?",
+                        "audio": {
+                            "file": "exam/speaking/2616392816ecd3c549eda40f9b1636df26340dfae6a544ddd33cb7a0ebe7bb9b.mp3",
+                            "sha256": "2616392816ecd3c549eda40f9b1636df26340dfae6a544ddd33cb7a0ebe7bb9b",
+                            "bytes": 57644,
+                            "durationMs": 4720
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Animals",
+                "intro": {
+                    "id": "p1-animals-intro",
+                    "text": "Let's move on to talk about animals.",
+                    "audio": {
+                        "file": "exam/speaking/d1b98c47805ebbf0aa0e7baaa7278741c6f3bc6191bfb4ff698ea3831b05d4b8.mp3",
+                        "sha256": "d1b98c47805ebbf0aa0e7baaa7278741c6f3bc6191bfb4ff698ea3831b05d4b8",
+                        "bytes": 27980,
+                        "durationMs": 2240
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-animals-1",
+                        "text": "Do you have a pet at the moment?",
+                        "audio": {
+                            "file": "exam/speaking/1cbfbef02c8707e76e548d8c4ed18bb5f468cc9271b0c6870109d9830a4edfa6.mp3",
+                            "sha256": "1cbfbef02c8707e76e548d8c4ed18bb5f468cc9271b0c6870109d9830a4edfa6",
+                            "bytes": 23948,
+                            "durationMs": 1920
+                        }
+                    },
+                    {
+                        "id": "p1-animals-2",
+                        "text": "Which animal do you like the most?",
+                        "audio": {
+                            "file": "exam/speaking/645d2e831b3fa4ff8e69aad62d71c9ad925928378bb0e8888596f0923a7f0c43.mp3",
+                            "sha256": "645d2e831b3fa4ff8e69aad62d71c9ad925928378bb0e8888596f0923a7f0c43",
+                            "bytes": 26828,
+                            "durationMs": 2160
+                        }
+                    },
+                    {
+                        "id": "p1-animals-3",
+                        "text": "Are there many wild animals in the area where you live?",
+                        "audio": {
+                            "file": "exam/speaking/df131ece0c19ac9080e8c8ba5d9002c593ef610a140ca92ffaff34f990cc5d71.mp3",
+                            "sha256": "df131ece0c19ac9080e8c8ba5d9002c593ef610a140ca92ffaff34f990cc5d71",
+                            "bytes": 37484,
+                            "durationMs": 3040
+                        }
+                    },
+                    {
+                        "id": "p1-animals-4",
+                        "text": "Did you have any pets when you were a child?",
+                        "audio": {
+                            "file": "exam/speaking/e04b8d08427073ab306ba95d2c4b7502cd2edd7f718a166dc6dbbfeb91cde68d.mp3",
+                            "sha256": "e04b8d08427073ab306ba95d2c4b7502cd2edd7f718a166dc6dbbfeb91cde68d",
+                            "bytes": 28844,
+                            "durationMs": 2320
+                        }
+                    }
+                ]
+            }
+        ],
+        "part2": {
+            "topic": "Describe a goal you worked hard to achieve.",
+            "points": [
+                "what the goal was",
+                "why it was important to you",
+                "what you did to achieve it",
+                "and explain how you felt when you achieved it"
+            ],
+            "followUps": [
+                {
+                    "id": "p2-follow-1",
+                    "text": "Did anyone help you reach this goal?",
+                    "audio": {
+                        "file": "exam/speaking/0c14bef9227dd5328590994936307373af799ec40da0aa21f9746b0ccb232f22.mp3",
+                        "sha256": "0c14bef9227dd5328590994936307373af799ec40da0aa21f9746b0ccb232f22",
+                        "bytes": 28844,
+                        "durationMs": 2320
+                    }
+                },
+                {
+                    "id": "p2-follow-2",
+                    "text": "Is there another goal you are working towards now?",
+                    "audio": {
+                        "file": "exam/speaking/2523a6e888a2e7c258407435815f879635324873b1462f9ce4ff787653682f36.mp3",
+                        "sha256": "2523a6e888a2e7c258407435815f879635324873b1462f9ce4ff787653682f36",
+                        "bytes": 32588,
+                        "durationMs": 2640
+                    }
+                }
+            ]
         },
-        "questions": [
-          {
-            "id": "p1-animals-1",
-            "text": "Do you have a pet at the moment?"
-          },
-          {
-            "id": "p1-animals-2",
-            "text": "Which animal do you like the most?"
-          },
-          {
-            "id": "p1-animals-3",
-            "text": "Are there many wild animals in the area where you live?"
-          },
-          {
-            "id": "p1-animals-4",
-            "text": "Did you have any pets when you were a child?"
-          }
-        ]
-      }
-    ],
-    "part2": {
-      "topic": "Describe a goal you worked hard to achieve.",
-      "points": [
-        "what the goal was",
-        "why it was important to you",
-        "what you did to achieve it",
-        "and explain how you felt when you achieved it"
-      ],
-      "followUps": [
-        {
-          "id": "p2-follow-1",
-          "text": "Did anyone help you reach this goal?"
-        },
-        {
-          "id": "p2-follow-2",
-          "text": "Is there another goal you are working towards now?"
+        "part3": {
+            "theme": "Ambition and success",
+            "intro": {
+                "id": "p3-intro",
+                "text": "We've talked about a goal you worked hard to achieve. Now let's discuss ambition and success more generally.",
+                "audio": {
+                    "file": "exam/speaking/89be23f45747d96a26ba4d7b42a7340cf7135ca372b3b46e64a02eea449183a5.mp3",
+                    "sha256": "89be23f45747d96a26ba4d7b42a7340cf7135ca372b3b46e64a02eea449183a5",
+                    "bytes": 77804,
+                    "durationMs": 6400
+                }
+            },
+            "questions": [
+                {
+                    "id": "p3-ambition-1",
+                    "text": "What kinds of goals do young people in your country usually have?",
+                    "audio": {
+                        "file": "exam/speaking/e1083f4838a267b0676c4268a1033afcce7d55f75ba5ded9292bd23b237f60a8.mp3",
+                        "sha256": "e1083f4838a267b0676c4268a1033afcce7d55f75ba5ded9292bd23b237f60a8",
+                        "bytes": 46124,
+                        "durationMs": 3760
+                    }
+                },
+                {
+                    "id": "p3-ambition-2",
+                    "text": "How are the goals of young people different from those of older people?",
+                    "audio": {
+                        "file": "exam/speaking/3c5c94a5628526ef6c778253833a2e79a9445eb14f118ecef6de4540e0fc42e7.mp3",
+                        "sha256": "3c5c94a5628526ef6c778253833a2e79a9445eb14f118ecef6de4540e0fc42e7",
+                        "bytes": 48140,
+                        "durationMs": 3920
+                    }
+                },
+                {
+                    "id": "p3-ambition-3",
+                    "text": "Why are some people more ambitious than others?",
+                    "audio": {
+                        "file": "exam/speaking/f3af08f1a2e4677e5a3ec4753e7849ebe848f5f0b1909b6690a5f0ff2bcf4615.mp3",
+                        "sha256": "f3af08f1a2e4677e5a3ec4753e7849ebe848f5f0b1909b6690a5f0ff2bcf4615",
+                        "bytes": 36620,
+                        "durationMs": 2960
+                    }
+                },
+                {
+                    "id": "p3-ambition-4",
+                    "text": "Is it better to set small goals or big goals in life?",
+                    "audio": {
+                        "file": "exam/speaking/d209eb50f30f3c70835544e7ed85421e7b8df60886fee10412fe7ca6d4096714.mp3",
+                        "sha256": "d209eb50f30f3c70835544e7ed85421e7b8df60886fee10412fe7ca6d4096714",
+                        "bytes": 49004,
+                        "durationMs": 4000
+                    }
+                },
+                {
+                    "id": "p3-ambition-5",
+                    "text": "Do you think parents should push their children to be successful?",
+                    "audio": {
+                        "file": "exam/speaking/1fbcbf49b9bf72bc10e26d0351bf6b3cd8a662cad668aed5796afa93a9c7c534.mp3",
+                        "sha256": "1fbcbf49b9bf72bc10e26d0351bf6b3cd8a662cad668aed5796afa93a9c7c534",
+                        "bytes": 41228,
+                        "durationMs": 3360
+                    }
+                },
+                {
+                    "id": "p3-ambition-6",
+                    "text": "Do you think success is mostly about having a well-paid job?",
+                    "audio": {
+                        "file": "exam/speaking/2fcd401c2a0b4d93a9d155a4342390b081cfbf1ca70705c39da0152976d9be34.mp3",
+                        "sha256": "2fcd401c2a0b4d93a9d155a4342390b081cfbf1ca70705c39da0152976d9be34",
+                        "bytes": 44108,
+                        "durationMs": 3600
+                    }
+                },
+                {
+                    "id": "p3-ambition-7",
+                    "text": "What could schools do to help students set and reach their goals?",
+                    "audio": {
+                        "file": "exam/speaking/d542abfcf8418bc0a4409051be217d9374b6f979a22887d569187e6f60729cca.mp3",
+                        "sha256": "d542abfcf8418bc0a4409051be217d9374b6f979a22887d569187e6f60729cca",
+                        "bytes": 49004,
+                        "durationMs": 4000
+                    }
+                },
+                {
+                    "id": "p3-ambition-8",
+                    "text": "How might people's idea of success change in the future?",
+                    "audio": {
+                        "file": "exam/speaking/deecac27421e2094a98b901fda8d550973b5da6782cc6666eb2deebed552d115.mp3",
+                        "sha256": "deecac27421e2094a98b901fda8d550973b5da6782cc6666eb2deebed552d115",
+                        "bytes": 44108,
+                        "durationMs": 3600
+                    }
+                }
+            ]
         }
-      ]
-    },
-    "part3": {
-      "theme": "Ambition and success",
-      "intro": {
-        "id": "p3-intro",
-        "text": "We've talked about a goal you worked hard to achieve. Now let's discuss ambition and success more generally."
-      },
-      "questions": [
-        {
-          "id": "p3-ambition-1",
-          "text": "What kinds of goals do young people in your country usually have?"
-        },
-        {
-          "id": "p3-ambition-2",
-          "text": "How are the goals of young people different from those of older people?"
-        },
-        {
-          "id": "p3-ambition-3",
-          "text": "Why are some people more ambitious than others?"
-        },
-        {
-          "id": "p3-ambition-4",
-          "text": "Is it better to set small goals or big goals in life?"
-        },
-        {
-          "id": "p3-ambition-5",
-          "text": "Do you think parents should push their children to be successful?"
-        },
-        {
-          "id": "p3-ambition-6",
-          "text": "Do you think success is mostly about having a well-paid job?"
-        },
-        {
-          "id": "p3-ambition-7",
-          "text": "What could schools do to help students set and reach their goals?"
-        },
-        {
-          "id": "p3-ambition-8",
-          "text": "How might people's idea of success change in the future?"
-        }
-      ]
     }
-  }
 }

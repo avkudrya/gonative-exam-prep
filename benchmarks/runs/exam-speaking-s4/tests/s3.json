@@ -1,173 +1,359 @@
 {
-  "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s3.json and REPORT.md say.",
-  "test": {
-    "key": "s3",
-    "status": "draft",
-    "title": "Speaking practice test 3",
-    "examiner": {
-      "provider": "elevenlabs",
-      "voice": "1HGaTm3UFxAyxae5H0GU",
-      "accent": "new_zealand",
-      "gender": "male"
-    },
-    "frames": {
-      "opening": {
-        "id": "open",
-        "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics."
-      },
-      "cardIntro": {
-        "id": "card-intro",
-        "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes."
-      },
-      "cardStart": {
-        "id": "card-start",
-        "text": "Your minute is over. Please start talking now."
-      },
-      "cardStop": {
-        "id": "card-stop",
-        "text": "Thank you very much."
-      },
-      "closing": {
-        "id": "close",
-        "text": "Thank you. That is the end of the practice test."
-      }
-    },
-    "part1": [
-      {
-        "topic": "Work or studies",
-        "intro": {
-          "id": "p1-work-intro",
-          "text": "Let's start by talking about your work or your studies."
+    "about": "Round exam-speaking-s4: written by claude-opus-5-5 (exam-speak-write-1), form ok; edited by hand after the review only as review/s3.json and REPORT.md say.",
+    "test": {
+        "key": "s3",
+        "status": "draft",
+        "title": "Speaking practice test 3",
+        "examiner": {
+            "provider": "elevenlabs",
+            "voice": "1HGaTm3UFxAyxae5H0GU",
+            "accent": "new_zealand",
+            "gender": "male"
         },
-        "questions": [
-          {
-            "id": "p1-work-1",
-            "text": "Do you work, or are you a student at the moment?"
-          },
-          {
-            "id": "p1-work-2",
-            "text": "What do you enjoy most about your work or your studies?"
-          },
-          {
-            "id": "p1-work-3",
-            "text": "Is there anything you find difficult about it?"
-          },
-          {
-            "id": "p1-work-4",
-            "text": "What would you like to do in the future, and why?"
-          }
-        ]
-      },
-      {
-        "topic": "Reading",
-        "intro": {
-          "id": "p1-reading-intro",
-          "text": "Now let's talk about reading."
+        "frames": {
+            "opening": {
+                "id": "open",
+                "text": "Hello, and welcome to your speaking practice. In the first part, I will ask you some questions about yourself and about everyday topics.",
+                "audio": {
+                    "file": "exam/speaking/8d8294660792081a4ffe1b27661eb3fb5e353ec26d19701679c3aca32a24bf2a.mp3",
+                    "sha256": "8d8294660792081a4ffe1b27661eb3fb5e353ec26d19701679c3aca32a24bf2a",
+                    "bytes": 97100,
+                    "durationMs": 8000
+                }
+            },
+            "cardIntro": {
+                "id": "card-intro",
+                "text": "Now let's move on to the second part. I'm going to show you a card with a topic. You have one minute to get ready, and you can make notes if you like. Then please talk about the topic for up to two minutes.",
+                "audio": {
+                    "file": "exam/speaking/c6e962e4fe35f240297d83279d34dc34d0852d40af726a85f3f0e92a6a9d2e2b.mp3",
+                    "sha256": "c6e962e4fe35f240297d83279d34dc34d0852d40af726a85f3f0e92a6a9d2e2b",
+                    "bytes": 140300,
+                    "durationMs": 11600
+                }
+            },
+            "cardStart": {
+                "id": "card-start",
+                "text": "Your minute is over. Please start talking now.",
+                "audio": {
+                    "file": "exam/speaking/a754bee2dfa9df531c69a3e0893b5fb8d4c892cd3fdf0912f333b6a882ce7d7d.mp3",
+                    "sha256": "a754bee2dfa9df531c69a3e0893b5fb8d4c892cd3fdf0912f333b6a882ce7d7d",
+                    "bytes": 36620,
+                    "durationMs": 2960
+                }
+            },
+            "cardStop": {
+                "id": "card-stop",
+                "text": "Thank you very much.",
+                "audio": {
+                    "file": "exam/speaking/3172988531ee149e0f2deaedca93049ffc569da6a2b148b6902f18891436c6e0.mp3",
+                    "sha256": "3172988531ee149e0f2deaedca93049ffc569da6a2b148b6902f18891436c6e0",
+                    "bytes": 19340,
+                    "durationMs": 1520
+                }
+            },
+            "closing": {
+                "id": "close",
+                "text": "Thank you. That is the end of the practice test.",
+                "audio": {
+                    "file": "exam/speaking/1491b5952fd619b42cd04a10c2b036169c80e6bf826ae24063ce7bcba8b42f26.mp3",
+                    "sha256": "1491b5952fd619b42cd04a10c2b036169c80e6bf826ae24063ce7bcba8b42f26",
+                    "bytes": 37484,
+                    "durationMs": 3040
+                }
+            }
         },
-        "questions": [
-          {
-            "id": "p1-reading-1",
-            "text": "How often do you read for pleasure?"
-          },
-          {
-            "id": "p1-reading-2",
-            "text": "Do you prefer reading paper books or reading on a screen?"
-          },
-          {
-            "id": "p1-reading-3",
-            "text": "Where is your favourite place to read?"
-          },
-          {
-            "id": "p1-reading-4",
-            "text": "Did you read more when you were a child than you do now?"
-          }
-        ]
-      },
-      {
-        "topic": "Neighbours",
-        "intro": {
-          "id": "p1-neighbours-intro",
-          "text": "Let's move on to talk about your neighbours."
+        "part1": [
+            {
+                "topic": "Work or studies",
+                "intro": {
+                    "id": "p1-work-intro",
+                    "text": "Let's start by talking about your work or your studies.",
+                    "audio": {
+                        "file": "exam/speaking/7c08e6db7882610b2710b04876c16cd413b940adba478472b534c8bd6d6d1126.mp3",
+                        "sha256": "7c08e6db7882610b2710b04876c16cd413b940adba478472b534c8bd6d6d1126",
+                        "bytes": 41228,
+                        "durationMs": 3360
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-work-1",
+                        "text": "Do you work, or are you a student at the moment?",
+                        "audio": {
+                            "file": "exam/speaking/969fea92e25997152df8cbbfad1e9778bced9378ace5165c51a3f785f3250dd1.mp3",
+                            "sha256": "969fea92e25997152df8cbbfad1e9778bced9378ace5165c51a3f785f3250dd1",
+                            "bytes": 38348,
+                            "durationMs": 3120
+                        }
+                    },
+                    {
+                        "id": "p1-work-2",
+                        "text": "What do you enjoy most about your work or your studies?",
+                        "audio": {
+                            "file": "exam/speaking/b70539ed2c90e8128773a893f679cadb990ecbcc9bea5e759057a384cb3ea9af.mp3",
+                            "sha256": "b70539ed2c90e8128773a893f679cadb990ecbcc9bea5e759057a384cb3ea9af",
+                            "bytes": 43244,
+                            "durationMs": 3520
+                        }
+                    },
+                    {
+                        "id": "p1-work-3",
+                        "text": "Is there anything you find difficult about it?",
+                        "audio": {
+                            "file": "exam/speaking/05319ad4506853a5f53b88c15ea83712ec34e2d3f33f0b8b094b2462d8ecefed.mp3",
+                            "sha256": "05319ad4506853a5f53b88c15ea83712ec34e2d3f33f0b8b094b2462d8ecefed",
+                            "bytes": 31724,
+                            "durationMs": 2560
+                        }
+                    },
+                    {
+                        "id": "p1-work-4",
+                        "text": "What would you like to do in the future, and why?",
+                        "audio": {
+                            "file": "exam/speaking/2ff95478d17e4593cf20f3254cda91f65aa06f0f4d9788f57ceec3bb9fed9b60.mp3",
+                            "sha256": "2ff95478d17e4593cf20f3254cda91f65aa06f0f4d9788f57ceec3bb9fed9b60",
+                            "bytes": 36620,
+                            "durationMs": 2960
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Reading",
+                "intro": {
+                    "id": "p1-reading-intro",
+                    "text": "Now let's talk about reading.",
+                    "audio": {
+                        "file": "exam/speaking/9ea0e7a3a1692c517cb689959d66d7222e423c6050a6480acf13976c4823881b.mp3",
+                        "sha256": "9ea0e7a3a1692c517cb689959d66d7222e423c6050a6480acf13976c4823881b",
+                        "bytes": 22220,
+                        "durationMs": 1760
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-reading-1",
+                        "text": "How often do you read for pleasure?",
+                        "audio": {
+                            "file": "exam/speaking/884a625022b96b28a92dc2432ce3032320a3455b1064c015677acf598d9c5af4.mp3",
+                            "sha256": "884a625022b96b28a92dc2432ce3032320a3455b1064c015677acf598d9c5af4",
+                            "bytes": 26828,
+                            "durationMs": 2160
+                        }
+                    },
+                    {
+                        "id": "p1-reading-2",
+                        "text": "Do you prefer reading paper books or reading on a screen?",
+                        "audio": {
+                            "file": "exam/speaking/5ad538ba9ea84027f321f77fb003a090f942d48d5502270d6b146ac186d29b05.mp3",
+                            "sha256": "5ad538ba9ea84027f321f77fb003a090f942d48d5502270d6b146ac186d29b05",
+                            "bytes": 44108,
+                            "durationMs": 3600
+                        }
+                    },
+                    {
+                        "id": "p1-reading-3",
+                        "text": "Where is your favourite place to read?",
+                        "audio": {
+                            "file": "exam/speaking/636c8ea28f484bd7a3b95d0dbe80c3c04f910e1b1451a37ac628c02f1ab49565.mp3",
+                            "sha256": "636c8ea28f484bd7a3b95d0dbe80c3c04f910e1b1451a37ac628c02f1ab49565",
+                            "bytes": 26828,
+                            "durationMs": 2160
+                        }
+                    },
+                    {
+                        "id": "p1-reading-4",
+                        "text": "Did you read more when you were a child than you do now?",
+                        "audio": {
+                            "file": "exam/speaking/c211e3292e182b67ba73db05fb7a2b5d2d315722d31c6aec9b845c620b253349.mp3",
+                            "sha256": "c211e3292e182b67ba73db05fb7a2b5d2d315722d31c6aec9b845c620b253349",
+                            "bytes": 39500,
+                            "durationMs": 3200
+                        }
+                    }
+                ]
+            },
+            {
+                "topic": "Neighbours",
+                "intro": {
+                    "id": "p1-neighbours-intro",
+                    "text": "Let's move on to talk about your neighbours.",
+                    "audio": {
+                        "file": "exam/speaking/429e957620c4cfb920eb923d210ed98d7d5ae768a62eea682436aa2a005d149d.mp3",
+                        "sha256": "429e957620c4cfb920eb923d210ed98d7d5ae768a62eea682436aa2a005d149d",
+                        "bytes": 27980,
+                        "durationMs": 2240
+                    }
+                },
+                "questions": [
+                    {
+                        "id": "p1-neighbours-1",
+                        "text": "Do you know the people who live near you?",
+                        "audio": {
+                            "file": "exam/speaking/16ca05b6f4ea277081e60b50f1b2c673b9dcd4345e7c293c14d08619b38375d3.mp3",
+                            "sha256": "16ca05b6f4ea277081e60b50f1b2c673b9dcd4345e7c293c14d08619b38375d3",
+                            "bytes": 26828,
+                            "durationMs": 2160
+                        }
+                    },
+                    {
+                        "id": "p1-neighbours-2",
+                        "text": "How often do you talk to your neighbours?",
+                        "audio": {
+                            "file": "exam/speaking/44f77b3640eb2b017374e92a1a61741388f07413b0f784bca0e404fceb9d4581.mp3",
+                            "sha256": "44f77b3640eb2b017374e92a1a61741388f07413b0f784bca0e404fceb9d4581",
+                            "bytes": 26828,
+                            "durationMs": 2160
+                        }
+                    },
+                    {
+                        "id": "p1-neighbours-3",
+                        "text": "Have your neighbours ever helped you with something?",
+                        "audio": {
+                            "file": "exam/speaking/e80c5fe85fe732fb14bb20640403918a1e1eeaa0d5eb794411bac10ecd595ccc.mp3",
+                            "sha256": "e80c5fe85fe732fb14bb20640403918a1e1eeaa0d5eb794411bac10ecd595ccc",
+                            "bytes": 28844,
+                            "durationMs": 2320
+                        }
+                    },
+                    {
+                        "id": "p1-neighbours-4",
+                        "text": "What makes someone a good neighbour, in your opinion?",
+                        "audio": {
+                            "file": "exam/speaking/94e8c6297be1931bf8927ba37a9a1d3223b05b825242936de288eb9a99cf06e5.mp3",
+                            "sha256": "94e8c6297be1931bf8927ba37a9a1d3223b05b825242936de288eb9a99cf06e5",
+                            "bytes": 38348,
+                            "durationMs": 3120
+                        }
+                    }
+                ]
+            }
+        ],
+        "part2": {
+            "topic": "Describe a book or a film that made you think.",
+            "points": [
+                "what the book or film was",
+                "when and how you came across it",
+                "what it was about",
+                "and explain why it made you think"
+            ],
+            "followUps": [
+                {
+                    "id": "p2-follow-1",
+                    "text": "Would you recommend it to your friends?",
+                    "audio": {
+                        "file": "exam/speaking/a37a1cc97956691efd294145d4ee277f4221bae40942bacde63e941f2bbebbe1.mp3",
+                        "sha256": "a37a1cc97956691efd294145d4ee277f4221bae40942bacde63e941f2bbebbe1",
+                        "bytes": 25100,
+                        "durationMs": 2000
+                    }
+                },
+                {
+                    "id": "p2-follow-2",
+                    "text": "Have you read or watched it more than once?",
+                    "audio": {
+                        "file": "exam/speaking/1e376c38208d0857ec23d2c9efe6ff9a0b52242cf6185f4731946b33fc221319.mp3",
+                        "sha256": "1e376c38208d0857ec23d2c9efe6ff9a0b52242cf6185f4731946b33fc221319",
+                        "bytes": 31724,
+                        "durationMs": 2560
+                    }
+                }
+            ]
         },
-        "questions": [
-          {
-            "id": "p1-neighbours-1",
-            "text": "Do you know the people who live near you?"
-          },
-          {
-            "id": "p1-neighbours-2",
-            "text": "How often do you talk to your neighbours?"
-          },
-          {
-            "id": "p1-neighbours-3",
-            "text": "Have your neighbours ever helped you with something?"
-          },
-          {
-            "id": "p1-neighbours-4",
-            "text": "What makes someone a good neighbour, in your opinion?"
-          }
-        ]
-      }
-    ],
-    "part2": {
-      "topic": "Describe a book or a film that made you think.",
-      "points": [
-        "what the book or film was",
-        "when and how you came across it",
-        "what it was about",
-        "and explain why it made you think"
-      ],
-      "followUps": [
-        {
-          "id": "p2-follow-1",
-          "text": "Would you recommend it to your friends?"
-        },
-        {
-          "id": "p2-follow-2",
-          "text": "Have you read or watched it more than once?"
+        "part3": {
+            "theme": "Books, films and stories",
+            "intro": {
+                "id": "p3-intro",
+                "text": "We've talked about a book or film that made you think. Now let's discuss stories more generally.",
+                "audio": {
+                    "file": "exam/speaking/fea2b7aa793ea0b780d74ad2dfe6a3f2448ecb3edabd770261bf73e412c03f91.mp3",
+                    "sha256": "fea2b7aa793ea0b780d74ad2dfe6a3f2448ecb3edabd770261bf73e412c03f91",
+                    "bytes": 68300,
+                    "durationMs": 5600
+                }
+            },
+            "questions": [
+                {
+                    "id": "p3-stories-1",
+                    "text": "What kinds of stories do people in your country enjoy most?",
+                    "audio": {
+                        "file": "exam/speaking/15f7a0b3cbe894fa6ca76ffc1b6e493babd98567b282aa409066495c300220cd.mp3",
+                        "sha256": "15f7a0b3cbe894fa6ca76ffc1b6e493babd98567b282aa409066495c300220cd",
+                        "bytes": 44108,
+                        "durationMs": 3600
+                    }
+                },
+                {
+                    "id": "p3-stories-2",
+                    "text": "How are the films that young people like different from the films that older people like?",
+                    "audio": {
+                        "file": "exam/speaking/f2c81a5d43230869dc4ca102d9b94acbfcb7fa357a9a36522d9a0640708e74b5.mp3",
+                        "sha256": "f2c81a5d43230869dc4ca102d9b94acbfcb7fa357a9a36522d9a0640708e74b5",
+                        "bytes": 57644,
+                        "durationMs": 4720
+                    }
+                },
+                {
+                    "id": "p3-stories-3",
+                    "text": "Why do you think many people prefer watching a film to reading the book?",
+                    "audio": {
+                        "file": "exam/speaking/a23c3877df76edb58523cd5dc1a3c2a3230fbbd1e3efb259b89ecb09bde49b06.mp3",
+                        "sha256": "a23c3877df76edb58523cd5dc1a3c2a3230fbbd1e3efb259b89ecb09bde49b06",
+                        "bytes": 51020,
+                        "durationMs": 4160
+                    }
+                },
+                {
+                    "id": "p3-stories-4",
+                    "text": "Do you think stories told to children can teach them important lessons?",
+                    "audio": {
+                        "file": "exam/speaking/717d549eeb112356c8a2dfbb700fe72e439a4fdcfab71a3d6233f3813d7e0163.mp3",
+                        "sha256": "717d549eeb112356c8a2dfbb700fe72e439a4fdcfab71a3d6233f3813d7e0163",
+                        "bytes": 51020,
+                        "durationMs": 4160
+                    }
+                },
+                {
+                    "id": "p3-stories-5",
+                    "text": "How has the way people watch films changed in recent years?",
+                    "audio": {
+                        "file": "exam/speaking/5b0164ca1817f6457fdb3603726a453a746dfc2db43506be0dd5d02d39f3010f.mp3",
+                        "sha256": "5b0164ca1817f6457fdb3603726a453a746dfc2db43506be0dd5d02d39f3010f",
+                        "bytes": 44108,
+                        "durationMs": 3600
+                    }
+                },
+                {
+                    "id": "p3-stories-6",
+                    "text": "Is it better for films to entertain people or to make them think?",
+                    "audio": {
+                        "file": "exam/speaking/dc803b442bacad1cfad4a41209ec39d94d17fa62b995f36052f2b9a611209a8d.mp3",
+                        "sha256": "dc803b442bacad1cfad4a41209ec39d94d17fa62b995f36052f2b9a611209a8d",
+                        "bytes": 51020,
+                        "durationMs": 4160
+                    }
+                },
+                {
+                    "id": "p3-stories-7",
+                    "text": "Do you think people will still read printed books in the future?",
+                    "audio": {
+                        "file": "exam/speaking/abdcdaa2af45eb1b34bb91f31931c2b0c5eda319dfd50e55ddd9b281e2ce560f.mp3",
+                        "sha256": "abdcdaa2af45eb1b34bb91f31931c2b0c5eda319dfd50e55ddd9b281e2ce560f",
+                        "bytes": 40364,
+                        "durationMs": 3280
+                    }
+                },
+                {
+                    "id": "p3-stories-8",
+                    "text": "What could schools do to help children enjoy reading more?",
+                    "audio": {
+                        "file": "exam/speaking/39d23efc0b128ef1e2434c410fca6dd86647e49bd409c616a28196c6b879e46f.mp3",
+                        "sha256": "39d23efc0b128ef1e2434c410fca6dd86647e49bd409c616a28196c6b879e46f",
+                        "bytes": 43244,
+                        "durationMs": 3520
+                    }
+                }
+            ]
         }
-      ]
-    },
-    "part3": {
-      "theme": "Books, films and stories",
-      "intro": {
-        "id": "p3-intro",
-        "text": "We've talked about a book or film that made you think. Now let's discuss stories more generally."
-      },
-      "questions": [
-        {
-          "id": "p3-stories-1",
-          "text": "What kinds of stories do people in your country enjoy most?"
-        },
-        {
-          "id": "p3-stories-2",
-          "text": "How are the films that young people like different from the films that older people like?"
-        },
-        {
-          "id": "p3-stories-3",
-          "text": "Why do you think many people prefer watching a film to reading the book?"
-        },
-        {
-          "id": "p3-stories-4",
-          "text": "Do you think stories told to children can teach them important lessons?"
-        },
-        {
-          "id": "p3-stories-5",
-          "text": "How has the way people watch films changed in recent years?"
-        },
-        {
-          "id": "p3-stories-6",
-          "text": "Is it better for films to entertain people or to make them think?"
-        },
-        {
-          "id": "p3-stories-7",
-          "text": "Do you think people will still read printed books in the future?"
-        },
-        {
-          "id": "p3-stories-8",
-          "text": "What could schools do to help children enjoy reading more?"
-        }
-      ]
     }
-  }
 }

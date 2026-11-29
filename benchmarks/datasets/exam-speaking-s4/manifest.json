@@ -1,0 +1,220 @@
+{
+ "id": "exam-speaking-s4",
+ "purpose": "Round S4 of Speaking (P7.12 §23): the set, 8 more tests s3-s10 through the pipeline of round S3 (write, form, review, my reading, voice, heard back). With v1 (s1, s2) a library of 10. Part 3 in mode A; no mode B in this round.",
+ "approved": "DRAFT — waiting for the owner's «да» with a cap",
+ "budgetUsd": 6.0,
+ "promptVersions": {
+  "write": "exam-speak-write-1"
+ },
+ "routes": {
+  "write": {
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "reasoning_effort": "high",
+   "max_output_tokens": 6000,
+   "timeout": 900
+  },
+  "review": {
+   "provider": "openai",
+   "model": "gpt-5.4",
+   "reasoning_effort": "medium",
+   "max_output_tokens": 3000,
+   "timeout": 600
+  },
+  "judge": {
+   "provider": "openai",
+   "model": "gpt-5.4",
+   "reasoning_effort": "none",
+   "max_output_tokens": 300,
+   "timeout": 180
+  }
+ },
+ "followUp": [],
+ "timeoutMs": 12000,
+ "transcriber": {
+  "provider": "google",
+  "model": "chirp_3",
+  "location": "us",
+  "usdPerMinute": 0.024
+ },
+ "voicingCheck": "each voiced line heard back by OpenAI gpt-4o-transcribe ($0.006/min, as Listening); at most one word error per ten words",
+ "avoid": [
+  "Weekends",
+  "Rainy days",
+  "Describe a trip you remember well.",
+  "Travel and tourism",
+  "Music",
+  "Mornings",
+  "Describe a useful skill you learned outside school.",
+  "Learning new skills",
+  "Shopping",
+  "Photographs",
+  "Describe a park or another public place in your area that you like to visit.",
+  "Public spaces in cities"
+ ],
+ "tests": [
+  {
+   "key": "s3",
+   "examiner": {
+    "name": "Max",
+    "provider": "elevenlabs",
+    "voice": "1HGaTm3UFxAyxae5H0GU",
+    "accent": "new_zealand",
+    "gender": "male"
+   },
+   "plan": {
+    "part1": [
+     "Work or studies",
+     "Reading",
+     "Neighbours"
+    ],
+    "card": "a book or a film that made the candidate think",
+    "theme": "Books, films and stories"
+   }
+  },
+  {
+   "key": "s4",
+   "examiner": {
+    "name": "Jodi",
+    "provider": "elevenlabs",
+    "voice": "FF59babHL8N8gfTgtBMT",
+    "accent": "british",
+    "gender": "female"
+   },
+   "plan": {
+    "part1": [
+     "Your daily routine",
+     "Cooking",
+     "Sport"
+    ],
+    "card": "a time the candidate helped someone",
+    "theme": "Helping others and volunteering"
+   }
+  },
+  {
+   "key": "s5",
+   "examiner": {
+    "name": "Paul",
+    "provider": "elevenlabs",
+    "voice": "WLKp2jV6nrS8aMkPPDRO",
+    "accent": "australian",
+    "gender": "male"
+   },
+   "plan": {
+    "part1": [
+     "Where you live",
+     "Colours",
+     "Sleep"
+    ],
+    "card": "a piece of technology the candidate finds useful",
+    "theme": "Technology in everyday life"
+   }
+  },
+  {
+   "key": "s6",
+   "examiner": {
+    "name": "Cassandra",
+    "provider": "elevenlabs",
+    "voice": "A3TiUH9xcSptIzvOUBnB",
+    "accent": "new_zealand",
+    "gender": "female"
+   },
+   "plan": {
+    "part1": [
+     "Your free time",
+     "Gifts",
+     "Walking"
+    ],
+    "card": "a celebration or festival the candidate enjoyed",
+    "theme": "Celebrations and traditions"
+   }
+  },
+  {
+   "key": "s7",
+   "examiner": {
+    "name": "Sal",
+    "provider": "xai",
+    "voice": "sal",
+    "accent": "north_american",
+    "gender": "male"
+   },
+   "plan": {
+    "part1": [
+     "Work or studies",
+     "Clothes",
+     "Plants and flowers"
+    ],
+    "card": "a person the candidate admires",
+    "theme": "Role models and influence"
+   }
+  },
+  {
+   "key": "s8",
+   "examiner": {
+    "name": "Kate",
+    "provider": "elevenlabs",
+    "voice": "w9rPM8AIZle60Nbpw7nl",
+    "accent": "australian",
+    "gender": "female"
+   },
+   "plan": {
+    "part1": [
+     "Your neighbourhood",
+     "Social media",
+     "Animals"
+    ],
+    "card": "a goal the candidate worked hard to achieve",
+    "theme": "Ambition and success"
+   }
+  },
+  {
+   "key": "s9",
+   "examiner": {
+    "name": "Jamie",
+    "provider": "elevenlabs",
+    "voice": "HF0hjxElqeS2vwmlzj6g",
+    "accent": "british",
+    "gender": "male"
+   },
+   "plan": {
+    "part1": [
+     "Your home",
+     "Public transport",
+     "Hobbies"
+    ],
+    "card": "an old object the candidate has kept for a long time",
+    "theme": "Possessions and buying new things"
+   }
+  },
+  {
+   "key": "s10",
+   "examiner": {
+    "name": "Jessie",
+    "provider": "elevenlabs",
+    "voice": "7ceZgj78jCCeAW93ItNk",
+    "accent": "new_zealand",
+    "gender": "female"
+   },
+   "plan": {
+    "part1": [
+     "Your studies or job",
+     "Food",
+     "Mobile phones"
+    ],
+    "card": "a piece of good advice the candidate received",
+    "theme": "Advice and making decisions"
+   }
+  }
+ ],
+ "voices": {},
+ "sizes": {
+  "saidPerTest": 31,
+  "charsPerSaid": 90,
+  "answers": 0,
+  "charsPerAnswer": 0,
+  "ownerAnswers": 0,
+  "ownQuestionChars": 0
+ },
+ "calibration": "round S3: the author wrote 1.9k output tokens a test ($0.045), the review cost $0.012-0.016, an ElevenLabs test voiced $0.31; write and review limits set at about 3x what they used",
+ "sends": "write: the plan and the topics to avoid; review: the written test; voice: each line's text (examiner) and its audio (heard back). No learner's or owner's data."
+}

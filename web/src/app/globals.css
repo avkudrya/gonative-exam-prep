@@ -663,6 +663,7 @@ th, td { border-bottom: 1px solid var(--line); padding: 6px 12px; text-align: le
 .speaking-level span { display: block; height: 100%; background: var(--accent); transition: width 120ms linear; }
 .speaking-item { margin: 16px 0; }
 .speaking-question { font-size: 18px; margin: 8px 0; }
+.speaking-line { font-style: italic; color: var(--muted); margin: 8px 0; }
 .speaking-tools, .speaking-answered { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
 .speaking-card textarea { display: block; width: 100%; margin: 6px 0; font: inherit; padding: 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); }
 .speaking-recording { margin: 12px 0; }

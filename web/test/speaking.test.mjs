@@ -13,8 +13,13 @@ const TEST = {uuid: randomUUID(), title: fixture.title};
 
 test('Speaking: notice, one part recorded answer by answer, the submit and the feedback', {timeout: 240000}, async t => {
   const state = {settings: {retention: 'delete_after_feedback', notice_accepted: false}, attempt: null, uploads: [], polls: 0};
+  // The examiner's lines come in order; without a voiced file (a review test) the page passes over them.
+  const line = l => ({key: l.id, part: 2, kind: 'line', topic: null, text: l.text, card: null, audio: null, audio_ms: null});
   const items = [
+    line(fixture.frames.cardIntro),
     {key: 'card', part: 2, kind: 'card', topic: null, text: fixture.part2.topic, card: {points: fixture.part2.points}, audio: null, audio_ms: null},
+    line(fixture.frames.cardStart),
+    line(fixture.frames.cardStop),
     ...fixture.part2.followUps.map(q => ({key: q.id, part: 2, kind: 'question', topic: null, text: q.text, card: null, audio: null, audio_ms: null})),
   ];
   const view = () => {

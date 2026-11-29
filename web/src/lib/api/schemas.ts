@@ -551,7 +551,7 @@ const speakingFeedbackSchema = z.union([
 const speakingItemSchema = z.object({
   key: z.string().max(32),
   part: z.int().min(1).max(3),
-  kind: z.enum(['question', 'card']),
+  kind: z.enum(['question', 'card', 'line']),
   topic: z.string().max(200).nullable(),
   text: z.string().max(1000).nullable(),
   card: z.object({points: z.array(z.string().max(300)).max(6)}).nullable(),
@@ -578,7 +578,7 @@ export const speakingAttemptSchema = speakingSummarySchema.extend({
   repeats_per_question: z.int().min(0).max(3),
   max_seconds: z.record(z.enum(['1', '2', '3']), z.int().positive().max(600)),
   recordings_deleted: z.boolean(),
-  items: z.array(speakingItemSchema).max(40),
+  items: z.array(speakingItemSchema).max(60),
   // Only the parts of the attempt (zod 4: z.record over an enum would require all three).
   fluency: z.partialRecord(z.enum(['1', '2', '3']), speakingPartFluencySchema).nullable(),
 });

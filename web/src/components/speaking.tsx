@@ -190,15 +190,22 @@ function useRecorder() {
   return {open, start, stop, level};
 }
 
-type Phase = 'check' | 'question' | 'prepare' | 'recording' | 'uploading' | 'answered' | 'done';
+type Phase = 'check' | 'line' | 'question' | 'prepare' | 'recording' | 'uploading' | 'answered' | 'done';
 
-/** One attempt: a microphone check, then each question in order with its answer uploaded at once. */
+/** The examiner's lines around the Part 2 talk: played inside the card's step, not in the flow (P7.12 §22). */
+const TALK_LINES = new Set(['card-start', 'card-stop']);
+const answerable = (i: SpeakingItem) => i.kind !== 'line';
+
+/**
+ * One attempt: a microphone check, then everything the examiner says in order: a line is played and nothing is recorded after
+ * it (a line without a file is skipped); after a question the recording starts; each answer is uploaded at once.
+ */
 export function SpeakingRunner({attempt: initial}: {attempt: SpeakingAttempt}) {
   const t = useTranslations('Speaking');
   const router = useRouter();
   const mic = useRecorder();
   const [attempt, setAttempt] = useState(initial);
-  const firstOpen = initial.items.findIndex(i => !i.answer);
+  const firstOpen = initial.items.findIndex(i => answerable(i) && !i.answer);
   const [at, setAt] = useState(firstOpen === -1 ? initial.items.length : firstOpen);
   const [phase, setPhase] = useState<Phase>('check');
   const [elapsed, setElapsed] = useState(0);
@@ -214,9 +221,17 @@ export function SpeakingRunner({attempt: initial}: {attempt: SpeakingAttempt}) {
   const item: SpeakingItem | undefined = attempt.items[at];
   const limit = item?.kind === 'card' ? TALK_MS : ANSWER_MS;
 
+  const lineAudio = useCallback((key: string) => attempt.items.find(i => i.kind === 'line' && i.key === key)?.audio ?? null, [attempt.items]);
+
   const finish = useCallback(async () => {
     const recorded = await mic.stop();
     if (!recorded || !item) return;
+    const thanks = item.kind === 'card' ? lineAudio('card-stop') : null;
+    if (thanks && audio.current) {
+      audio.current.onended = null;
+      audio.current.src = thanks;
+      void audio.current.play().catch(() => undefined);
+    }
     setPhase('uploading');
     const form = new FormData();
     form.append('recording', recorded.blob, recorded.blob.type.includes('mp4') ? 'answer.m4a' : 'answer.webm');
@@ -242,7 +257,7 @@ export function SpeakingRunner({attempt: initial}: {attempt: SpeakingAttempt}) {
     }
     setAttempt(result.data!.attempt);
     setPhase('answered');
-  }, [mic, item, limit, repeats, textShown, attempt.uuid]);
+  }, [mic, item, limit, repeats, textShown, attempt.uuid, lineAudio]);
 
   const record = useCallback(() => {
     setError('');
@@ -254,10 +269,38 @@ export function SpeakingRunner({attempt: initial}: {attempt: SpeakingAttempt}) {
     setPhase('recording');
   }, [mic]);
 
-  /** The examiner asks question i (or Part 2's card opens its preparation minute); the recording starts when the question ends. */
+  /** After the preparation minute the examiner says the talk may start; the recording starts when the line ends. */
+  const startTalk = useCallback(() => {
+    const line = lineAudio('card-start');
+    if (!line || !audio.current) return record();
+    setPhase('line');
+    audio.current.src = line;
+    audio.current.onended = () => record();
+    void audio.current.play().catch(() => record());
+  }, [lineAudio, record]);
+
+  // askAt goes on by itself when a line ends; the ref holds the latest askAt for that callback.
+  const goOn = useRef<(i: number) => void>(() => undefined);
+
+  /**
+   * The examiner goes on from item i: a line is played, then the next item; a question is asked and the recording starts when
+   * it ends; Part 2's card opens its preparation minute. Lines without a file and the talk's own lines are passed over.
+   */
   const askAt = useCallback((i: number) => {
-    const next = attempt.items[i];
+    let j = i;
+    while (attempt.items[j]?.kind === 'line' && (!attempt.items[j].audio || TALK_LINES.has(attempt.items[j].key))) j++;
+    const next = attempt.items[j];
+    setAt(j);
     if (!next) return setPhase('done');
+    if (next.kind === 'line') {
+      setPhase('line');
+      if (audio.current) {
+        audio.current.src = next.audio!;
+        audio.current.onended = () => goOn.current(j + 1);
+        void audio.current.play().catch(() => goOn.current(j + 1));
+      }
+      return;
+    }
     if (next.kind === 'card') {
       setElapsed(0);
       phaseStarted.current = Date.now();
@@ -273,9 +316,10 @@ export function SpeakingRunner({attempt: initial}: {attempt: SpeakingAttempt}) {
   }, [attempt.items, record]);
 
   // The latest values for the timer, which depends on the phase only (the level changes every frame).
-  const latest = useRef({finish, record, limit, kind: item?.kind, level: mic.level});
+  const latest = useRef({finish, record, startTalk, limit, kind: item?.kind, level: mic.level});
   useEffect(() => {
-    latest.current = {finish, record, limit, kind: item?.kind, level: mic.level};
+    latest.current = {finish, record, startTalk, limit, kind: item?.kind, level: mic.level};
+    goOn.current = askAt;
   });
 
   // Timers: the answer's limit, the end after a pause once the learner has spoken; Part 2's preparation minute.
@@ -285,7 +329,7 @@ export function SpeakingRunner({attempt: initial}: {attempt: SpeakingAttempt}) {
       const now = latest.current;
       const ms = Date.now() - phaseStarted.current;
       setElapsed(ms);
-      if (phase === 'prepare' && ms >= PREPARE_MS) now.record();
+      if (phase === 'prepare' && ms >= PREPARE_MS) now.startTalk();
       if (phase === 'recording') {
         if (ms >= now.limit) void now.finish();
         if (now.kind === 'question') {
@@ -317,9 +361,7 @@ export function SpeakingRunner({attempt: initial}: {attempt: SpeakingAttempt}) {
     setTextShown(false);
     setNotes('');
     setError('');
-    const n = at + 1;
-    setAt(n);
-    askAt(n);
+    askAt(at + 1);
   }
 
   async function repeat() {
@@ -345,6 +387,9 @@ export function SpeakingRunner({attempt: initial}: {attempt: SpeakingAttempt}) {
   }
 
   const header = item ? t('part', {n: item.part}) : '';
+  const questions = attempt.items.filter(answerable);
+  const asked = Math.max(1, attempt.items.slice(0, at + 1).filter(answerable).length);
+  const more = attempt.items.slice(at + 1).some(answerable);
   return <section className="page speaking-runner">
     <audio ref={audio} preload="auto" hidden/>
     <h1>{attempt.test.title}{attempt.mode === 'part' ? ` · ${t('part', {n: attempt.part ?? 0})}` : ''}</h1>
@@ -356,7 +401,8 @@ export function SpeakingRunner({attempt: initial}: {attempt: SpeakingAttempt}) {
       {checkUrl && <><audio controls src={checkUrl}/><button type="button" className="button primary" onClick={() => askAt(at)}>{t('micOk')}</button></>}
     </section>}
     {phase !== 'check' && phase !== 'done' && item && <section className="speaking-item" aria-live="polite">
-      <p className="muted">{header} · {t('progress', {n: at + 1, total: attempt.items.length})}</p>
+      <p className="muted">{header} · {t('progress', {n: asked, total: questions.length})}</p>
+      {item.kind === 'line' && <p className="speaking-line" role="status">{item.text ?? t('examinerSpeaking')}</p>}
       {item.kind === 'card' && <div className="speaking-card">
         <p><strong>{item.text}</strong></p>
         <p>{t('youShouldSay')}</p>
@@ -364,7 +410,7 @@ export function SpeakingRunner({attempt: initial}: {attempt: SpeakingAttempt}) {
         {phase === 'prepare' && <>
           <label>{t('notes')}<textarea value={notes} onChange={e => setNotes(e.target.value)} rows={5}/></label>
           <p role="timer">{t('prepareLeft', {time: seconds(Math.max(0, PREPARE_MS - elapsed))})}</p>
-          <button type="button" className="button primary" onClick={record}>{t('startSpeaking')}</button>
+          <button type="button" className="button primary" onClick={startTalk}>{t('startSpeaking')}</button>
         </>}
       </div>}
       {item.kind === 'question' && <>
@@ -384,11 +430,11 @@ export function SpeakingRunner({attempt: initial}: {attempt: SpeakingAttempt}) {
       {phase === 'answered' && <div className="speaking-answered">
         {!error && <p role="status">{t('saved')}</p>}
         {attempt.can_rerecord && <button type="button" className="button" onClick={() => (item.kind === 'card' ? record() : askAt(at))}>{t('rerecord')}</button>}
-        <button type="button" className="button primary" onClick={next}>{at + 1 >= attempt.items.length ? t('toSubmit') : t('next')}</button>
+        <button type="button" className="button primary" onClick={next}>{more ? t('next') : t('toSubmit')}</button>
       </div>}
     </section>}
     {phase === 'done' && <section className="speaking-done">
-      <p>{t('allAnswered', {n: attempt.items.filter(i => i.answer).length, total: attempt.items.length})}</p>
+      <p>{t('allAnswered', {n: questions.filter(i => i.answer).length, total: questions.length})}</p>
       <button type="button" className="button primary" onClick={() => void submit()}>{t('submit')}</button>
     </section>}
     {error && <p className="feedback error" role="alert">{t(`errors.${error}`)}</p>}
@@ -437,7 +483,7 @@ export function SpeakingReview({attempt}: {attempt: SpeakingAttempt}) {
       <p className="hint">{t('pronunciationNote')}</p>
     </section>}
     <ol className="speaking-answers">
-      {attempt.items.map(item => <li key={item.key}>
+      {attempt.items.filter(answerable).map(item => <li key={item.key}>
         <p className="muted">{t('part', {n: item.part})}</p>
         <p><strong>{item.text}</strong></p>
         {item.answer?.recording && <audio controls preload="none" src={item.answer.recording}/>}

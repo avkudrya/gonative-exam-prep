@@ -89,3 +89,16 @@ test('fluency counts words a minute of speaking time and long pauses', () => {
   assert.deepEqual(fluency(120, 60_000, [800, 2100, 3500, 2000]), {words: 120, speakingMs: 60_000, wordsPerMinute: 120, longPauses: 2});
   assert.equal(fluency(4, 3_000, []).wordsPerMinute, null, 'too short to say');
 });
+
+test('library v1: the pilot s1 and s2 are published, well formed, rotate the examiners and every line is voiced', () => {
+  const lib = JSON.parse(readFileSync(new URL('../library/ielts-speaking.v1.json', import.meta.url), 'utf8')) as {libraryKey: string; version: string; tests: SpeakingTest[]};
+  assert.deepEqual([lib.libraryKey, lib.version, lib.tests.map(t => t.key)], ['ielts-speaking', 'v1', ['s1', 's2']]);
+  assert.deepEqual(checkSpeakingLibrary(lib.tests), []);
+  for (const t of lib.tests) {
+    assert.equal(t.status, 'published');
+    for (const {said} of speakingSaid(t)) {
+      assert.ok(said.audio && /^exam\/speaking\/[0-9a-f]{64}\.mp3$/.test(said.audio.file) && said.audio.file.includes(said.audio.sha256) && said.audio.bytes > 0, `${t.key} ${said.id} voiced`);
+    }
+  }
+  assert.deepEqual(lib.tests.map(t => [t.examiner.accent, t.examiner.gender]), [['british', 'male'], ['australian', 'female']]);
+});

@@ -1,0 +1,141 @@
+{
+ "format": "xe6-manifest/1",
+ "step": "b-opus2",
+ "model": "claude-opus-5-5",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "medium",
+ "chunk": 10,
+ "no_pilot": true,
+ "submit": "only under docs/phase-4/xe6/b-opus2-authorization.json",
+ "base_requests_sha256": "688782e43bb3bde213c324196117c652ba62878d7751aab4569a6114010ca892",
+ "haiku_checked_sha256": "b61557eb26f7f803cf757cd956ea71fe48a9ffc48e6173d19aa0dce486a12d6c",
+ "prompt_file": "scripts/xe6/prompts/b-opus-review.md",
+ "prompt_sha256": "bebb7aabc4a0d8c34df227336f7c2d1a6b4c361212da2ad5a05bd72c5bd3245f",
+ "requests_sha256": "018f2a7ca6d35d624d3628edc30e1c9c1356f7ab2312199117d7335045c9151a",
+ "requests_file": "tmp/xe6/b-opus2-requests.jsonl",
+ "scope": {
+  "items": 8,
+  "requests": 7,
+  "why": {
+   "check": 8
+  },
+  "grammar_practice_items": 5
+ },
+ "price_usd_per_mtok": {
+  "input": 2,
+  "output": 10
+ },
+ "estimate": {
+  "expected_output_tokens": 2080,
+  "worst_output_tokens": 15300
+ },
+ "requests": [
+  {
+   "custom_id": "xe6p-be-get-used-to-g02-1",
+   "topic": "be-get-used-to",
+   "gp": true,
+   "items": [
+    39938
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "why": {
+    "check": 1
+   },
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe6p-comparatives-superlatives-g05-1",
+   "topic": "comparatives-superlatives",
+   "gp": true,
+   "items": [
+    40679
+   ],
+   "types": [
+    "gap_choice"
+   ],
+   "why": {
+    "check": 1
+   },
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe6p-present-continuous-g03-1",
+   "topic": "present-continuous",
+   "gp": true,
+   "items": [
+    43931
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "why": {
+    "check": 1
+   },
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe6p-present-continuous-g04-1",
+   "topic": "present-continuous",
+   "gp": true,
+   "items": [
+    44352
+   ],
+   "types": [
+    "gap_choice"
+   ],
+   "why": {
+    "check": 1
+   },
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe6p-reflexive-pronouns-g02-1",
+   "topic": "reflexive-pronouns",
+   "gp": true,
+   "items": [
+    39854
+   ],
+   "types": [
+    "multiple_choice"
+   ],
+   "why": {
+    "check": 1
+   },
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe6p-relative-advanced-x01-1",
+   "topic": "relative-advanced",
+   "gp": false,
+   "items": [
+    49593,
+    49604
+   ],
+   "types": [
+    "error_correction"
+   ],
+   "why": {
+    "check": 2
+   },
+   "max_tokens": 2700
+  },
+  {
+   "custom_id": "xe6p-relative-clauses-x06-1",
+   "topic": "relative-clauses",
+   "gp": false,
+   "items": [
+    40419
+   ],
+   "types": [
+    "multiple_choice"
+   ],
+   "why": {
+    "check": 1
+   },
+   "max_tokens": 2100
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "xe6-manifest/1",
+ "step": "a-opus2",
+ "model": "claude-opus-5-5",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "medium",
+ "chunk": 10,
+ "no_pilot": true,
+ "submit": "only under docs/phase-4/xe6/a-opus2-authorization.json",
+ "base_requests_sha256": "bfb5ba6244930f9185c17d79bd1fe9ea5a292ddec80962a9a00ea6f277034974",
+ "prompt_file": "scripts/xe6/prompts/a-opus-review.md",
+ "prompt_sha256": "4f178d4ba7a14f39ea48a134aba0f5afa95ea9f42d3b33b2d8109d7de9ad60a0",
+ "requests_sha256": "a871240aadd149a66ffcedae9372b43a19af8a12a3eef2bec094162465bb7762",
+ "requests_file": "tmp/xe6/a-opus2-requests.jsonl",
+ "scope": {
+  "items": 18,
+  "requests": 3
+ },
+ "price_usd_per_mtok": {
+  "input": 2,
+  "output": 10
+ },
+ "estimate": {
+  "expected_output_tokens": 4680,
+  "worst_output_tokens": 15300
+ },
+ "requests": [
+  {
+   "custom_id": "xe6r-comparatives-superlatives-x03-1",
+   "topic": "comparatives-superlatives",
+   "gp": false,
+   "items": [
+    2154,
+    2155,
+    2156,
+    2157,
+    2158,
+    2159,
+    2160,
+    2162,
+    2163,
+    2164
+   ],
+   "max_tokens": 7500
+  },
+  {
+   "custom_id": "xe6r-comparatives-superlatives-x03-2",
+   "topic": "comparatives-superlatives",
+   "gp": false,
+   "items": [
+    2165,
+    2166,
+    2167,
+    2168,
+    2169,
+    7653,
+    7959
+   ],
+   "max_tokens": 5700
+  },
+  {
+   "custom_id": "xe6r-complex-sentences-x09-1",
+   "topic": "complex-sentences",
+   "gp": false,
+   "items": [
+    27619
+   ],
+   "max_tokens": 2100
+  }
+ ]
+}

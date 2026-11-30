@@ -9,7 +9,7 @@
  *   poll   — the batch status
  *   fetch  — results → tmp/xe6/<step>-results.jsonl, actual cost from usage → docs/phase-4/xe6/<step>-costs.json
  *
- * usage: node --import tsx scripts/xe6/run-batch.ts <mode> <step>      (step: a-opus | b-haiku | b-opus | b-opus2 | b-opus-base)
+ * usage: node --import tsx scripts/xe6/run-batch.ts <mode> <step>      (step: a-opus | a-opus2 | b-haiku | b-opus | b-opus2 | b-opus-base)
  * The API key is read from MultiAdmin's .env (CLAUDE_API_KEY or ANTHROPIC_API_KEY) and never printed.
  */
 import Anthropic from '@anthropic-ai/sdk';
@@ -18,7 +18,7 @@ import {readFileSync, writeFileSync} from 'node:fs';
 
 const MULTIADMIN_ENV = '/Users/avkudrya/Documents/Projects/My/MultiVerse/MultiAdmin/.env';
 const [mode, step] = process.argv.slice(2);
-const STEPS = ['a-opus', 'b-haiku', 'b-opus', 'b-opus2', 'b-opus-base'];
+const STEPS = ['a-opus', 'a-opus2', 'b-haiku', 'b-opus', 'b-opus2', 'b-opus-base'];
 if (!['count', 'submit', 'poll', 'fetch'].includes(mode) || !STEPS.includes(step)) {
   throw new Error(`usage: run-batch.ts count|submit|poll|fetch ${STEPS.join('|')}`);
 }

@@ -1,0 +1,400 @@
+{
+ "format": "xe7-manifest/1",
+ "step": "XE-7 (Opus on the items rv4 edits)",
+ "model": "claude-opus-5-5",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "medium",
+ "chunk": 20,
+ "no_pilot": true,
+ "rv4_bundle_sha256": "4c2b099bda9a0955ac0a0160e17df98fc406c241c07b4e563bdda973a5f2ded9",
+ "export": {
+  "exported_at": "2026-11-30T23:24:44+00:00",
+  "edited_state": "before_rv4"
+ },
+ "prompt_file": "scripts/xe7/prompts/opus-review.md",
+ "prompt_sha256": "73144c770f88298ad9920bfb32b8c0e7459413728161aa48dc9326db0f2a1ffe",
+ "requests_sha256": "a31446e98f3ad9da799afeb6b32c4383d85f648e5685c00d1abdb0dba1a47ced",
+ "requests_file": "tmp/xe7/opus-requests.jsonl",
+ "scope": {
+  "items": 102,
+  "requests": 33,
+  "with_current_texts": 56
+ },
+ "price_usd_per_mtok": {
+  "input": 2,
+  "output": 10
+ },
+ "estimate": {
+  "expected_output_tokens": 26520,
+  "worst_output_tokens": 110700
+ },
+ "requests": [
+  {
+   "custom_id": "xe7o-articles-01",
+   "topic": "articles",
+   "items": [
+    461,
+    477,
+    8337
+   ],
+   "with_current": 3,
+   "max_tokens": 3300
+  },
+  {
+   "custom_id": "xe7o-be-get-used-to-01",
+   "topic": "be-get-used-to",
+   "items": [
+    39941,
+    40324,
+    41022,
+    41133,
+    48129,
+    48301
+   ],
+   "with_current": 0,
+   "max_tokens": 5100
+  },
+  {
+   "custom_id": "xe7o-comparatives-superlatives-01",
+   "topic": "comparatives-superlatives",
+   "items": [
+    1536,
+    1548,
+    2158,
+    39740
+   ],
+   "with_current": 3,
+   "max_tokens": 3900
+  },
+  {
+   "custom_id": "xe7o-complex-sentences-01",
+   "topic": "complex-sentences",
+   "items": [
+    41458,
+    45345,
+    45433
+   ],
+   "with_current": 2,
+   "max_tokens": 3300
+  },
+  {
+   "custom_id": "xe7o-concession-advanced-01",
+   "topic": "concession-advanced",
+   "items": [
+    49573,
+    49596,
+    49630,
+    49931,
+    49942,
+    49969,
+    49996,
+    50006,
+    50011
+   ],
+   "with_current": 9,
+   "max_tokens": 6900
+  },
+  {
+   "custom_id": "xe7o-conditionals-01",
+   "topic": "conditionals",
+   "items": [
+    7302,
+    7734,
+    28073
+   ],
+   "with_current": 3,
+   "max_tokens": 3300
+  },
+  {
+   "custom_id": "xe7o-conditionals-second-01",
+   "topic": "conditionals-second",
+   "items": [
+    45494
+   ],
+   "with_current": 1,
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe7o-countable-quantifiers-01",
+   "topic": "countable-quantifiers",
+   "items": [
+    43476
+   ],
+   "with_current": 1,
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe7o-formal-informal-register-01",
+   "topic": "formal-informal-register",
+   "items": [
+    38476,
+    45921
+   ],
+   "with_current": 0,
+   "max_tokens": 2700
+  },
+  {
+   "custom_id": "xe7o-future-continuous-perfect-01",
+   "topic": "future-continuous-perfect",
+   "items": [
+    38075,
+    38648,
+    38692,
+    38759,
+    47079,
+    47092,
+    48086,
+    48107,
+    48250,
+    48391,
+    48392
+   ],
+   "with_current": 0,
+   "max_tokens": 8100
+  },
+  {
+   "custom_id": "xe7o-future-forms-01",
+   "topic": "future-forms",
+   "items": [
+    6626,
+    7642
+   ],
+   "with_current": 2,
+   "max_tokens": 2700
+  },
+  {
+   "custom_id": "xe7o-future-in-the-past-01",
+   "topic": "future-in-the-past",
+   "items": [
+    39821,
+    40287,
+    40985
+   ],
+   "with_current": 0,
+   "max_tokens": 3300
+  },
+  {
+   "custom_id": "xe7o-gerund-infinitive-01",
+   "topic": "gerund-infinitive",
+   "items": [
+    4154,
+    4155
+   ],
+   "with_current": 2,
+   "max_tokens": 2700
+  },
+  {
+   "custom_id": "xe7o-gerund-infinitive-meaning-01",
+   "topic": "gerund-infinitive-meaning",
+   "items": [
+    37870,
+    37902,
+    38440,
+    38502,
+    38573,
+    38661,
+    45638,
+    46749
+   ],
+   "with_current": 6,
+   "max_tokens": 6300
+  },
+  {
+   "custom_id": "xe7o-indefinite-pronouns-01",
+   "topic": "indefinite-pronouns",
+   "items": [
+    43234,
+    43380,
+    43382,
+    43909
+   ],
+   "with_current": 0,
+   "max_tokens": 3900
+  },
+  {
+   "custom_id": "xe7o-inversion-01",
+   "topic": "inversion",
+   "items": [
+    48801,
+    48952,
+    49311
+   ],
+   "with_current": 1,
+   "max_tokens": 3300
+  },
+  {
+   "custom_id": "xe7o-modal-obligation-advice-01",
+   "topic": "modal-obligation-advice",
+   "items": [
+    43192,
+    43221,
+    43320,
+    43328,
+    43521,
+    43596,
+    43671,
+    43689,
+    46249,
+    46386
+   ],
+   "with_current": 10,
+   "max_tokens": 7500
+  },
+  {
+   "custom_id": "xe7o-modal-verbs-01",
+   "topic": "modal-verbs",
+   "items": [
+    8923
+   ],
+   "with_current": 1,
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe7o-passive-advanced-01",
+   "topic": "passive-advanced",
+   "items": [
+    45262
+   ],
+   "with_current": 1,
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe7o-past-perfect-01",
+   "topic": "past-perfect",
+   "items": [
+    45723
+   ],
+   "with_current": 0,
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe7o-present-continuous-01",
+   "topic": "present-continuous",
+   "items": [
+    43834,
+    44009,
+    44313,
+    46750,
+    47287
+   ],
+   "with_current": 5,
+   "max_tokens": 4500
+  },
+  {
+   "custom_id": "xe7o-present-perfect-01",
+   "topic": "present-perfect",
+   "items": [
+    47230
+   ],
+   "with_current": 1,
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe7o-present-simple-vs-continuous-01",
+   "topic": "present-simple-vs-continuous",
+   "items": [
+    45275
+   ],
+   "with_current": 0,
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe7o-question-forms-01",
+   "topic": "question-forms",
+   "items": [
+    43403,
+    43426
+   ],
+   "with_current": 0,
+   "max_tokens": 2700
+  },
+  {
+   "custom_id": "xe7o-question-tags-01",
+   "topic": "question-tags",
+   "items": [
+    38276
+   ],
+   "with_current": 0,
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe7o-reflexive-pronouns-01",
+   "topic": "reflexive-pronouns",
+   "items": [
+    40842,
+    40970
+   ],
+   "with_current": 0,
+   "max_tokens": 2700
+  },
+  {
+   "custom_id": "xe7o-reported-questions-01",
+   "topic": "reported-questions",
+   "items": [
+    45613,
+    47166
+   ],
+   "with_current": 0,
+   "max_tokens": 2700
+  },
+  {
+   "custom_id": "xe7o-reported-statements-01",
+   "topic": "reported-statements",
+   "items": [
+    45452
+   ],
+   "with_current": 0,
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe7o-so-such-01",
+   "topic": "so-such",
+   "items": [
+    40021
+   ],
+   "with_current": 0,
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe7o-subject-verb-agreement-01",
+   "topic": "subject-verb-agreement",
+   "items": [
+    45420
+   ],
+   "with_current": 0,
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe7o-verb-patterns-01",
+   "topic": "verb-patterns",
+   "items": [
+    47111
+   ],
+   "with_current": 0,
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe7o-wish-if-only-01",
+   "topic": "wish-if-only",
+   "items": [
+    46358,
+    46899,
+    47142,
+    47266
+   ],
+   "with_current": 4,
+   "max_tokens": 3900
+  },
+  {
+   "custom_id": "xe7o-word-formation-01",
+   "topic": "word-formation",
+   "items": [
+    45489,
+    46050
+   ],
+   "with_current": 1,
+   "max_tokens": 2700
+  }
+ ]
+}

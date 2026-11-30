@@ -1,0 +1,1033 @@
+{
+ "format": "xe7-scope/1",
+ "rv4_bundle_sha256": "4c2b099bda9a0955ac0a0160e17df98fc406c241c07b4e563bdda973a5f2ded9",
+ "source": "MultiAdmin origin/main ca12c3a4 resources/data/edu/bank-revision-v4.json",
+ "edited": [
+  {
+   "id": 461,
+   "topic": "articles",
+   "type": "gap_fill",
+   "cefr": "A1",
+   "before_hash": "df91af98a8117474af10d8b6111cb05e3efb7632459572de92dd262c656e6b9d",
+   "after_hash": "c257ca285c0f7f1e5e573b00b2da127ae5892d56e7b0b33180a92d36dc85df3d",
+   "wg_reason": "zero article before 'clouds' also accepted; gap 1 still tests 'The sun'; gate: Opus: 'some clouds' is also correct"
+  },
+  {
+   "id": 477,
+   "topic": "articles",
+   "type": "error_correction",
+   "cefr": "A2",
+   "before_hash": "8959babbe89d75d49054391f1e61dcf0d4b3554f0e08bf36797573fe518e368e",
+   "after_hash": "832d7679fe2091db05f4dc32d7e932ed12d4ff5f7a855a52e0e5bdc7ebbf5b1d",
+   "wg_reason": "plural 'oceans' is an equally correct fix"
+  },
+  {
+   "id": 1536,
+   "topic": "comparatives-superlatives",
+   "type": "error_correction",
+   "cefr": "A2",
+   "before_hash": "b4acff2aadef355d8dff86825f95b09d2aad2850a400269506833c2e83bf7a36",
+   "after_hash": "84da4506b0e33cc4be98636e958f72e842171cfbd571c0a9618ba908f4cb287e",
+   "wg_reason": "missing answers added: a lot cleverer, a bit cleverer, much more clever, far more clever, a lot more clever"
+  },
+  {
+   "id": 1548,
+   "topic": "comparatives-superlatives",
+   "type": "error_correction",
+   "cefr": "B1",
+   "before_hash": "e5864461d1c1cd5f9e6a71f9397874610d99636b5aa580a3a0020264dae831c1",
+   "after_hash": "09dc558e48a96b7b3e2cc87b077d740fcb44d184d906c0f1bac033bb8bccc5e8",
+   "wg_reason": "missing answers added: much more, a lot more"
+  },
+  {
+   "id": 2158,
+   "topic": "comparatives-superlatives",
+   "type": "word_forms",
+   "cefr": "A2",
+   "before_hash": "b37b8f89e24cbee8d6ca8f60c445f9c5f578f49e2de143b823a496b2b229b436",
+   "after_hash": "79692c80d2d6c18d872f03eaebed6748f43d3fd0c285d45b18bad568932fed9a",
+   "wg_reason": "missing answers added: the handsomest"
+  },
+  {
+   "id": 4154,
+   "topic": "gerund-infinitive",
+   "type": "error_correction",
+   "cefr": "B1",
+   "before_hash": "1a8adb865f77dd3d11a9467725c6ee469263c5673ab563b2dbbb3991df9409e0",
+   "after_hash": "154ce1b2328c1b128f51b15f5badd27831b74807b0b00827f0b4fc9c40da9b00",
+   "wg_reason": "'so as to' is an equally correct purpose phrase"
+  },
+  {
+   "id": 4155,
+   "topic": "gerund-infinitive",
+   "type": "error_correction",
+   "cefr": "B2",
+   "before_hash": "b008d62ddd2cb0faec5e8e5b0a153b2293b9efbf07431c1ad4b76c6f23d2b752",
+   "after_hash": "f6440ffca43f1c9d83553bac9d38e98f2a60b5da0ffddb21d1e2e4ecc01f3b9d",
+   "wg_reason": "'in order to' is an equally correct purpose phrase"
+  },
+  {
+   "id": 6626,
+   "topic": "future-forms",
+   "type": "gap_fill",
+   "cefr": "A2",
+   "before_hash": "94c8c6c0c09b4abfb62c4bd7d2ea5f61dc31ec95820a5264e9cb1aa78e5beff2",
+   "after_hash": "35a42864ace9199f3a0f3664ace3e69b2dace807159a6537145367f153c56b8d",
+   "wg_reason": "two-line exchange with a decision at the moment of speaking (spec: will vs going to only there); keeps future-forms gap_fill A2 at 10"
+  },
+  {
+   "id": 7302,
+   "topic": "conditionals",
+   "type": "multiple_choice",
+   "cefr": "B2",
+   "before_hash": "ae644c9faa593031833fe32c09ea42a1b96494afdef17706564f41b0fc9a3945",
+   "after_hash": "0c988def9231cf0a51e44bca31dfefc525fb6c7494c0a182f7f9ec5ea0430b07",
+   "wg_reason": "present offer rules out the third conditional"
+  },
+  {
+   "id": 7642,
+   "topic": "future-forms",
+   "type": "error_correction",
+   "cefr": "B1",
+   "before_hash": "0128aebe81fac699d2b23a532660327363c4aabd1a15a01873d3da5fc37244e2",
+   "after_hash": "e802fe213e715b4846da2ae7d63e8dc564f79ecb75e0cc40903717921e2d4ef6",
+   "wg_reason": "missing answers added: going"
+  },
+  {
+   "id": 7734,
+   "topic": "conditionals",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "afa8f0ed7c2969dc141e56ae650da83ea9dde001efab77a08be6b21b40d6fb25",
+   "after_hash": "0859a66b597e941982c9e652e5ab7c95ab412fd142ec189862a8a1ddc07324f3",
+   "wg_reason": "present time in the if-clause rules out the mixed 'had practised'; gate: Opus: past continuous 'were practising' also fits the unreal present"
+  },
+  {
+   "id": 8337,
+   "topic": "articles",
+   "type": "error_correction",
+   "cefr": "A1",
+   "before_hash": "be55d3afdd71f750245242658493bca79d879d1325834ebd24407eea4af531cc",
+   "after_hash": "0cdba3896ed2839698bd085236c9c92b64b910404c60afbf13c2a7108bcb0005",
+   "wg_reason": "'near a beach' is also a correct fix"
+  },
+  {
+   "id": 8923,
+   "topic": "modal-verbs",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "bb9168276ccb14137a5b984f45b10012dee9dddcb8d639baf821d046d2d090e6",
+   "after_hash": "18d5b88bf4f28954840485826cc0bd6a6303db12a2696b5b0e0b2ba13c2e4ff8",
+   "wg_reason": "missing answers added: managed to"
+  },
+  {
+   "id": 28073,
+   "topic": "conditionals",
+   "type": "multiple_choice",
+   "cefr": "B2",
+   "before_hash": "645ec368388b05d25ee5743de3afe2f86e4c7fbfc23c021598064017334079a3",
+   "after_hash": "5b470e8f0b3c9182e72cd1286ddd87103f0e5c74de283a7db63bea9bb2c13b1d",
+   "wg_reason": "'at the time' rules out the present result 'would feel'"
+  },
+  {
+   "id": 37870,
+   "topic": "gerund-infinitive-meaning",
+   "type": "error_correction",
+   "cefr": "B2",
+   "before_hash": "08bd51f68179560cd8f6289745ee37ee08552fabdafa4fe4032e28b9eacebfcb",
+   "after_hash": "162087e91fed22827afb27780fbd3a8974a10e5e323d26394100de2c9706f987",
+   "wg_reason": "missing answers added: having seen"
+  },
+  {
+   "id": 37902,
+   "topic": "gerund-infinitive-meaning",
+   "type": "error_correction",
+   "cefr": "B2",
+   "before_hash": "0e9edb0e9d9b3d121607fdd84124878d03f1cbeabb4f058bff6c50662720f085",
+   "after_hash": "02739d4c620d20398953affe86073b9808ae3b385589e9f40da206ad60f320ac",
+   "wg_reason": "missing answers added: having met"
+  },
+  {
+   "id": 38075,
+   "topic": "future-continuous-perfect",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "3a2e2a77c96bacd1cb436a2c5eb2fa3d2607df589aef36224b0934423655ab61",
+   "after_hash": "becbb0e3834b7815b19aafba8fa9980daf665d1cc79966b10bf25b3f13c323db",
+   "wg_reason": "'already' cue rules out will + base and will be + -ing"
+  },
+  {
+   "id": 38276,
+   "topic": "question-tags",
+   "type": "gap_choice",
+   "cefr": "B2",
+   "before_hash": "6ae650a9d9d452875565f32cad0024547b4db6c650a6bff3fc33d3d6b57afecf",
+   "after_hash": "f2f6fd67ae62b8ab8e782ff603534d30716ac30ab2e95db0f9ac1a88cabf40e1",
+   "wg_reason": "same-polarity 'am I' replaced by the wrong 'don't I'"
+  },
+  {
+   "id": 38440,
+   "topic": "gerund-infinitive-meaning",
+   "type": "error_correction",
+   "cefr": "B2",
+   "before_hash": "956fe2f5ebabff7d0b46496eac92b03e8f0f1e0e331a185f3c0d41e8092a367e",
+   "after_hash": "9f898418484d3e27ae88a24974b6b8b13586536fe1a84da847d8b1e339cea661",
+   "wg_reason": "missing answers added: having bought"
+  },
+  {
+   "id": 38476,
+   "topic": "formal-informal-register",
+   "type": "multiple_choice",
+   "cefr": "B1",
+   "before_hash": "9e825c1b4ef254367aad4a962c601bea2700d5d5127849a3ffe949df44bbcee2",
+   "after_hash": "de5bf1caeced50e5d1967635239ff5f1b4c9042dc02011f65b8f62b869febd53",
+   "wg_reason": "second formal option replaced by the ungrammatical 'wonder'"
+  },
+  {
+   "id": 38502,
+   "topic": "gerund-infinitive-meaning",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "a4528887421bf74d103f8abb81dbb83467945fab73233b452713b572b2f745be",
+   "after_hash": "e7b2b9c96b9e126d81adcc7598bb15134272be1a4e7b473e41ed66052715941a",
+   "wg_reason": "context shows the same activity continues"
+  },
+  {
+   "id": 38573,
+   "topic": "gerund-infinitive-meaning",
+   "type": "error_correction",
+   "cefr": "B2",
+   "before_hash": "b20f898fc76e67c93e4c4fdcd0eec6697d8ee5702dddbcaaa1f1c1c213e32484",
+   "after_hash": "7bc5dec7a4fd904a9b4f3eab68c434970a7c9bafff2deab7f65b4ca45a2f3162",
+   "wg_reason": "missing answers added: having visited"
+  },
+  {
+   "id": 38648,
+   "topic": "future-continuous-perfect",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "c560284ead1ffc77ae14ac466a675784782d5aa7d908adf5018930233953ec86",
+   "after_hash": "1c2a36597e029a5223d778d548d21de805ae3f6fdf5795929fc2cc19b7c29a08",
+   "wg_reason": "'already' cue"
+  },
+  {
+   "id": 38661,
+   "topic": "gerund-infinitive-meaning",
+   "type": "error_correction",
+   "cefr": "B2",
+   "before_hash": "c953313d682a5e4ad6699e3df8a25b9a3a882448735db24af0be6021b84a0487",
+   "after_hash": "ff3fec2d2e1822a3af12c290cfd56a863087282ce281679e4075206bad701b1c",
+   "wg_reason": "missing answers added: having locked"
+  },
+  {
+   "id": 38692,
+   "topic": "future-continuous-perfect",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "d0e768c4ff323094f09d7c232c811d39d5de763004f1fe42cf8c686d2640ae54",
+   "after_hash": "aa916e4940312bc0dd333ebd7152f21ee3255bed241a3760aa5c7211697d912b",
+   "wg_reason": "'already' cue"
+  },
+  {
+   "id": 38759,
+   "topic": "future-continuous-perfect",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "e3fc98c792d6970e109f6129633c41997111abaa594362fef0afa28bc16c6017",
+   "after_hash": "ed109699b05d70820f96955aa956d521b4b41f3ed8bcd36b5297d718e10f0dbc",
+   "wg_reason": "'already' cue"
+  },
+  {
+   "id": 39740,
+   "topic": "comparatives-superlatives",
+   "type": "gap_choice",
+   "cefr": "A2",
+   "before_hash": "221408ffbccc85cb81d5d17d98ec81fd932b9e5fb4351f3136ba04e3f753addd",
+   "after_hash": "dd359bb8d64c652c2825a5bfda5db3b3a2a7eeab75a503ebe7f23be30d025c99",
+   "wg_reason": "'more happy' (also correct) replaced by the double comparative error"
+  },
+  {
+   "id": 39821,
+   "topic": "future-in-the-past",
+   "type": "gap_choice",
+   "cefr": "B2",
+   "before_hash": "2d415e8759ce3c850a7f70c973f7f7f5bd51f3e0c48d0263b61481cc313e23c0",
+   "after_hash": "95a2eef6ca54226694ce12280afddc9a346c29b02f417172ad8f8dc8370e558e",
+   "wg_reason": "the outcome is past, so 'will' is ruled out"
+  },
+  {
+   "id": 39941,
+   "topic": "be-get-used-to",
+   "type": "multiple_choice",
+   "cefr": "B1",
+   "before_hash": "3d1e658968e8793403a99c614b365938f14abd15a4e05226ab2574f94109bb21",
+   "after_hash": "6aa495cf15cfb90f763b1d2703fe2c9af513e0e01f2cd478b87de2d848d74c33",
+   "wg_reason": "definite past time rules out 'is used to'"
+  },
+  {
+   "id": 40021,
+   "topic": "so-such",
+   "type": "multiple_choice",
+   "cefr": "B1",
+   "before_hash": "499791d589dcad92544df837832ea359903e7aa48312f78653636a79f2e41d93",
+   "after_hash": "c4e5053b5bb7d58c94d582f2ad50572d7443b7af765b49d1c052feb78da6b9c6",
+   "wg_reason": "'such a noise' (defensible) replaced by the wrong 'a such'"
+  },
+  {
+   "id": 40287,
+   "topic": "future-in-the-past",
+   "type": "multiple_choice",
+   "cefr": "B2",
+   "before_hash": "6fa0f340acc1c4384783950d5fd0b6e345d4627a91c915f5982cf105a1d874a0",
+   "after_hash": "de8ccb796ebf6ee587833500cea1d2cab47dd518f9d34599d5d0f5d5d430b78a",
+   "wg_reason": "'opened' (defensible belief) replaced by 'has'"
+  },
+  {
+   "id": 40324,
+   "topic": "be-get-used-to",
+   "type": "multiple_choice",
+   "cefr": "B2",
+   "before_hash": "744b08c7d7bfce33d7d8c0cf7762029f02be8c15135bc89d45fad52942503a8e",
+   "after_hash": "b260ef4d3cc5cb843d5e102941c91b9dfe4deabc43d6c4161f9504429f4fd209",
+   "wg_reason": "'am used to' replaced by 'got used to', wrong with 'since'"
+  },
+  {
+   "id": 40842,
+   "topic": "reflexive-pronouns",
+   "type": "error_correction",
+   "cefr": "B1",
+   "before_hash": "bf10288c20c2feac1dc4e3ac2cc29ed46f824e54f816fad8800fa9a83b744a53",
+   "after_hash": "f1c1b39abbb8a68d5306c4c9e1dde57cae847783916d06cd9b2e2e78e6b08490",
+   "wg_reason": "'kissed' with no pronoun is also correct; gate: Opus: 'kissed one another' also correct"
+  },
+  {
+   "id": 40970,
+   "topic": "reflexive-pronouns",
+   "type": "multiple_choice",
+   "cefr": "A2",
+   "before_hash": "d5376e377dc349e9bdc38359fee33ea88c18860b6800a7eb13600562c9b63893",
+   "after_hash": "be460f3c8ee68074b5d2be8aa79bab92423614208edbfc0377ff5d9622f413f1",
+   "wg_reason": "emphatic 'all herself' replaced by the wrong 'of herself'"
+  },
+  {
+   "id": 40985,
+   "topic": "future-in-the-past",
+   "type": "gap_choice",
+   "cefr": "B2",
+   "before_hash": "d7ec414fb82035735f3701d9b4a1d5f744656b438d3b74178cbcc3521b9299bb",
+   "after_hash": "fbd280a9fe1e6d2927a327645f2ffb507ce2256c5bccbe316e3eda71aebb57ad",
+   "wg_reason": "the play is past, so 'will' is ruled out"
+  },
+  {
+   "id": 41022,
+   "topic": "be-get-used-to",
+   "type": "multiple_choice",
+   "cefr": "B2",
+   "before_hash": "dceab1be2a6221ce0ca5488a3c37c71c2dbe987e05d0cdbeb2ce8e4855d28280",
+   "after_hash": "4a30f9198d08f598c5bbe9463882ea0c4a4c602c8b997bc211bd7f48cdeb87f8",
+   "wg_reason": "definite past time rules out 'has got used to'"
+  },
+  {
+   "id": 41133,
+   "topic": "be-get-used-to",
+   "type": "multiple_choice",
+   "cefr": "B1",
+   "before_hash": "ee75b7e7fcda1c928246fb36086f3cc128827431c093559e2063c433c3e3bc54",
+   "after_hash": "20a102c1fe68633673a61da1751a877bad0e760c80c9edfa4065d32d2cfe0e74",
+   "wg_reason": "time phrase moved so it frames the change, not a present state"
+  },
+  {
+   "id": 41458,
+   "topic": "complex-sentences",
+   "type": "gap_choice",
+   "cefr": "B2",
+   "before_hash": "10841004fa79e44ad5dca76fbba1cc0aefe2c559e08bf522363e1d32ecf07b69",
+   "after_hash": "b16e373220ad0e21742d61011a0c2b46d1fd854d5a9153fc21facfb10e49283b",
+   "wg_reason": "'although' (also takes a clause) replaced by 'despite'"
+  },
+  {
+   "id": 43192,
+   "topic": "modal-obligation-advice",
+   "type": "error_correction",
+   "cefr": "A2",
+   "before_hash": "078cd86bf4494812cc87830ff3f25d83e2e240180d28631da1015f275b6869bb",
+   "after_hash": "7049ad4e1f57c70a020bcd53f1eeb3885137a6e7d036095659421ff89b229bda",
+   "wg_reason": "missing answers added: have to buy"
+  },
+  {
+   "id": 43221,
+   "topic": "modal-obligation-advice",
+   "type": "error_correction",
+   "cefr": "A2",
+   "before_hash": "0b5e511f8f3db0eedfb75154a426b4a631ec80dafba720e04de76c79173cb178",
+   "after_hash": "8be7b6208ee1c23a01a538ce1a39ae8048e19c5f3d1e068db73e4c82391937da",
+   "wg_reason": "missing answers added: ought to arrive"
+  },
+  {
+   "id": 43234,
+   "topic": "indefinite-pronouns",
+   "type": "multiple_choice",
+   "cefr": "A2",
+   "before_hash": "0df81211e7fed442a67984107d907ef0c9e97ed4938ad7117cc028febffc24ff",
+   "after_hash": "1e8a72a121cbc10825e3d3b884c5876b08b043808e1471494c283169ac73ede0",
+   "wg_reason": "'nobody' (grammatical) replaced by 'anything'"
+  },
+  {
+   "id": 43320,
+   "topic": "modal-obligation-advice",
+   "type": "error_correction",
+   "cefr": "A2",
+   "before_hash": "204ddcaee5478847a7c73e3cc3739ef281ee2cbaa97621b92b5af8d053767210",
+   "after_hash": "41bbc75478664efe3c4175d826802dc81e75c02afeb587b79d772797a482c6c7",
+   "wg_reason": "missing answers added: ought to stay"
+  },
+  {
+   "id": 43328,
+   "topic": "modal-obligation-advice",
+   "type": "error_correction",
+   "cefr": "A2",
+   "before_hash": "2198a426489e7b3e71f9b83698bd175c4e5677dbbcff858bf29ddefd8f9e38bf",
+   "after_hash": "d9d31d1b14449d0a67a31aafd0b78d16f9ef9fbe46588f2b46f483a954dfe4b7",
+   "wg_reason": "missing answers added: have to buy"
+  },
+  {
+   "id": 43380,
+   "topic": "indefinite-pronouns",
+   "type": "gap_choice",
+   "cefr": "A2",
+   "before_hash": "2cc8681f3d580062f0a6e9ec744c0bc7f3c50c757310002a3c7a0d216cb29f07",
+   "after_hash": "95c111ce6a0740618809d00f4bf85ad8b92ad1a4e8529cc1601dbf5ef0f2450b",
+   "wg_reason": "'no one' (grammatical) replaced by 'anything'"
+  },
+  {
+   "id": 43382,
+   "topic": "indefinite-pronouns",
+   "type": "multiple_choice",
+   "cefr": "A2",
+   "before_hash": "2d02caa148738c950722fd93704a78d65b64d38979308ab3899e53eb0fcd2e1e",
+   "after_hash": "8365dd79b366243944ff2ca9de8e0445e7e1f3b2535378550c62973b9260b225",
+   "wg_reason": "'Nobody' (grammatical) replaced by 'Something'"
+  },
+  {
+   "id": 43403,
+   "topic": "question-forms",
+   "type": "gap_choice",
+   "cefr": "A2",
+   "before_hash": "32db03650672439ba7af4f777be6705be75b95547a57be8094b4a4f1f9c3b9d3",
+   "after_hash": "ef831e0b1a8fed3163f9de1ad0c8e2dc9c88457fd16d472b47b3137345f009c2",
+   "wg_reason": "emphatic 'did give' replaced by the wrong 'did gave'"
+  },
+  {
+   "id": 43426,
+   "topic": "question-forms",
+   "type": "multiple_choice",
+   "cefr": "A2",
+   "before_hash": "3972f6d9895ba2c6a0746aaeab7e1997028b7381ee188172fa9bbc8e7b9aba77",
+   "after_hash": "555ecf699ba5ac39693a0dd5ce1b3ad30bee80dfb3f65f90ded0d57728b2c236",
+   "wg_reason": "emphatic 'does water' replaced by the wrong 'do water'"
+  },
+  {
+   "id": 43476,
+   "topic": "countable-quantifiers",
+   "type": "error_correction",
+   "cefr": "A1",
+   "before_hash": "4432afece9f5e2d440e460197e2380501dd258ba1c0215660e32b1b356fca7eb",
+   "after_hash": "c79cf35b678eda9c23b7f07664461c365cf34a74c25bdbdf1ff427f0eabfe4d5",
+   "wg_reason": "missing answers added: the information"
+  },
+  {
+   "id": 43521,
+   "topic": "modal-obligation-advice",
+   "type": "error_correction",
+   "cefr": "A2",
+   "before_hash": "4d9b040a230c23c3eda76dd7ed788d23bff8eba7dd39495f30771c01a0050101",
+   "after_hash": "44b649721f27299349f6e9e5601e9a81cc4957a50fcffda77747b05855c7ee47",
+   "wg_reason": "missing answers added: ought to check"
+  },
+  {
+   "id": 43596,
+   "topic": "modal-obligation-advice",
+   "type": "error_correction",
+   "cefr": "A2",
+   "before_hash": "58f7c9e8221628c0ad6c69a8a0b0f668f5f0c8bf2da3ac67593e17462b1c1840",
+   "after_hash": "3159e6d7617460ad129c07a537f1e7c39270bd7a20cac1adc69355a0da73a5ad",
+   "wg_reason": "missing answers added: have to pay"
+  },
+  {
+   "id": 43671,
+   "topic": "modal-obligation-advice",
+   "type": "error_correction",
+   "cefr": "A2",
+   "before_hash": "677079168e6e9e3101bb781f6acf798a02b8c98f172e7fa2d2f5a6c1241b8001",
+   "after_hash": "b9dcd0425035bca6f7c06a6e40fca87eb84a669faefe0b2740a97edd34b9b767",
+   "wg_reason": "missing answers added: ought to practise, should practice"
+  },
+  {
+   "id": 43689,
+   "topic": "modal-obligation-advice",
+   "type": "error_correction",
+   "cefr": "A2",
+   "before_hash": "6a2b17ce00e6c360f4a1b219edfbf21afcfd882eef5fdd20a16e22ad7e315dbd",
+   "after_hash": "20debfaf0c9c2c067280e0825a601f7e7d3d1780f9593cf600798f2dab54d8fa",
+   "wg_reason": "missing answers added: have to stay"
+  },
+  {
+   "id": 43834,
+   "topic": "present-continuous",
+   "type": "gap_fill",
+   "cefr": "A1",
+   "before_hash": "890a308f825a7dc2fdac222d0548ba74219d1372b69e30e92a20bafc94c14f12",
+   "after_hash": "774b729e3aadb2330c0bae5dde483030cb8d32da08422019ea3a517419cc8775",
+   "wg_reason": "missing answers added: 's explaining"
+  },
+  {
+   "id": 43909,
+   "topic": "indefinite-pronouns",
+   "type": "multiple_choice",
+   "cefr": "A2",
+   "before_hash": "995aa38b114e71aea95aa97e9a7ab559ec3f58f11a3deb7756145e276c5a7711",
+   "after_hash": "7abf4f79867577843c8e36640cd9eee8b27b2d02673b969663f532d3476ea5c4",
+   "wg_reason": "'nobody' (grammatical) replaced by 'something'"
+  },
+  {
+   "id": 44009,
+   "topic": "present-continuous",
+   "type": "gap_fill",
+   "cefr": "A1",
+   "before_hash": "ae8aedcedc254eb8bed6a3900e3f10bfebf3a069afcf009b3492e2808e1b0fb6",
+   "after_hash": "9fc40bfb8e763d367f46ee7011fc06309596ddf2b79f0904e105075e980d7590",
+   "wg_reason": "missing answers added: 's painting"
+  },
+  {
+   "id": 44313,
+   "topic": "present-continuous",
+   "type": "gap_fill",
+   "cefr": "A2",
+   "before_hash": "eca391322a0fed75c7eb038a5136e648ae9a880b8787048e6583f11de9818c4d",
+   "after_hash": "3806665360ee7321ac5461c2e98ccd5020a4563f4b45226ed35b359d4f642d07",
+   "wg_reason": "missing answers added: 's preparing"
+  },
+  {
+   "id": 45262,
+   "topic": "passive-advanced",
+   "type": "transformation",
+   "cefr": "B2",
+   "before_hash": "01fcd1ff97ae9c89c5c9076fcc8f2e8e7e5249e1abed207e695f8fe0d8ab2cf1",
+   "after_hash": "a7891a21ca35955a8379115f71085058d3d01280d993f22a5adc8dfb5458a9f3",
+   "wg_reason": "missing answers added: We were being told about new books."
+  },
+  {
+   "id": 45275,
+   "topic": "present-simple-vs-continuous",
+   "type": "error_correction",
+   "cefr": "A2",
+   "before_hash": "02def6b55448d397d8ded8fdd61e6137c996385cff6c25be87c065e45f27575b",
+   "after_hash": "93d7917bd31a4c21f24afe39339886ef5cbe1ac85edad0334c620d2be0b6f544",
+   "wg_reason": "'now' rules out the habitual fix"
+  },
+  {
+   "id": 45345,
+   "topic": "complex-sentences",
+   "type": "error_correction",
+   "cefr": "B1",
+   "before_hash": "0a14f2f33ae1c7ee301cc97ab441ddc481f2881be627b07547c407aad2f22d6f",
+   "after_hash": "989435be6f2a0e0047de910f6314a2253b404a319523e22d24951bce1f0f1daa",
+   "wg_reason": "missing answers added: In spite of the fact that the bride was nervous, In spite of the bride being nervous"
+  },
+  {
+   "id": 45420,
+   "topic": "subject-verb-agreement",
+   "type": "gap_fill",
+   "cefr": "B1",
+   "before_hash": "1148cad0fa970ef59fabc1713dfe6b1364144fd1254630fc96fc8719866fa352",
+   "after_hash": "91b27868f6a55079615ee7ad0257e84299cec2560cbe5092d37436a481327bfa",
+   "wg_reason": "'now' rules out 'were'"
+  },
+  {
+   "id": 45433,
+   "topic": "complex-sentences",
+   "type": "error_correction",
+   "cefr": "B1",
+   "before_hash": "13931e1a4a73bbcf81fdab39a8208d09d9daeefd791be9356e7c902322ccba48",
+   "after_hash": "6341cd67f496a623b2286cc40c475a40cf6fc39538f7f98c211aae1b73b49f8d",
+   "wg_reason": "missing answers added: In spite of the fact that the flowers were beautiful, In spite of the flowers being beautiful"
+  },
+  {
+   "id": 45452,
+   "topic": "reported-statements",
+   "type": "ordering",
+   "cefr": "B1",
+   "before_hash": "16471d8c92244324f1fa333db6fc442970584441d9c5c9a2ee24f5edcfcc02d0",
+   "after_hash": "e90e7ffc246d5d77e34e9cebb644e893c247718942fb6ce4be0cc176304b676a",
+   "wg_reason": "second natural order accepted"
+  },
+  {
+   "id": 45489,
+   "topic": "word-formation",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "1a97811f6f73af77e727ff7397b9db02035443f47db3a481c6971a8ea8ceca55",
+   "after_hash": "f88f0fe803904b65a896621c28d14dfb1a55087587825c676b7ac3b9aec84f22",
+   "wg_reason": "praise rules out 'unimpressive'"
+  },
+  {
+   "id": 45494,
+   "topic": "conditionals-second",
+   "type": "gap_fill",
+   "cefr": "B1",
+   "before_hash": "1b072c4f6cad50a4f3ec70f1d16c50fe4d415ef32861314928b1580fe9243b5f",
+   "after_hash": "923c1afc322def6c04f152e49cfe1cf5bb18cd0bbba5ee3ce589fcc490170b52",
+   "wg_reason": "missing answers added: were working"
+  },
+  {
+   "id": 45613,
+   "topic": "reported-questions",
+   "type": "transformation",
+   "cefr": "B1",
+   "before_hash": "2bd03a445b2daee777ac0c06152ce0af9f00f3a0b5a046429e3652371659da38",
+   "after_hash": "b8eaa9e70170ceab7c0c5f242a74016cf9bb11d1cd6e9ded9ae1a19edd2f14a9",
+   "wg_reason": "unshifted tense also accepted (still pending)"
+  },
+  {
+   "id": 45638,
+   "topic": "gerund-infinitive-meaning",
+   "type": "error_correction",
+   "cefr": "B2",
+   "before_hash": "2eece2178d3b34627b9554deb6514c1d33b240b5871b8430d883af6d6d1ecd32",
+   "after_hash": "211f9c3182fef517bfefc6a0956a055ae65a9757f1bac3f848145092cc1832fb",
+   "wg_reason": "missing answers added: having met"
+  },
+  {
+   "id": 45723,
+   "topic": "past-perfect",
+   "type": "error_correction",
+   "cefr": "B1",
+   "before_hash": "3a94cb600d9b3c59caca568947914e1f5c1baa94fa7aa641f86aa5bacff3dc4d",
+   "after_hash": "7bac156047adc76001a34abdaf7f281c2e5d5844c61fc31dbb20090f1acdccaf",
+   "wg_reason": "'yet when' rules out the past simple fix"
+  },
+  {
+   "id": 45921,
+   "topic": "formal-informal-register",
+   "type": "multiple_choice",
+   "cefr": "B2",
+   "before_hash": "5300730593f514f5ca79a0448bdfbbe80651f31b34fa1adfacd09857127cb917",
+   "after_hash": "7389ae857b761e3527564fbbeaed5a36f008e5467ec5825848683a502b63ce71",
+   "wg_reason": "'tell me of' (defensible) replaced by 'speak'"
+  },
+  {
+   "id": 46050,
+   "topic": "word-formation",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "620f077b3ff7c8a92d4807896e18d3d6d732bbe008a94b8656f077527c083e5e",
+   "after_hash": "1c7718615347e96a3f135b0b48a8708953f4538f6d2f6444d56a3a31a4497770",
+   "wg_reason": "missing answers added: improvements"
+  },
+  {
+   "id": 46249,
+   "topic": "modal-obligation-advice",
+   "type": "error_correction",
+   "cefr": "A2",
+   "before_hash": "764ad0579854b21fda5c071915879970fd603d10c87315ec79d59d8c880e848d",
+   "after_hash": "df0540acf426957b0bc73bdda496dcd6bd34d44865c2fe29fe0b7a6cdf951dcd",
+   "wg_reason": "missing answers added: have to practise, must practice"
+  },
+  {
+   "id": 46358,
+   "topic": "wish-if-only",
+   "type": "error_correction",
+   "cefr": "B2",
+   "before_hash": "82c380277c8c4eff9a892e795202edee5f848df5d096bbdc5d6a3768797f9360",
+   "after_hash": "794d8fddb2a4e4ef2223052e516fcee57538a7e75900b6230c5d909a688167b4",
+   "wg_reason": "missing answers added: was able to, were able to"
+  },
+  {
+   "id": 46386,
+   "topic": "modal-obligation-advice",
+   "type": "error_correction",
+   "cefr": "B1",
+   "before_hash": "85e27fd9d585f26aa4fa0297238cfae5cb10ecb25d77642fb91ee2fecd7e9436",
+   "after_hash": "29317762c70172326fe648fe5655bcaa47e9c843d6a42352236f264c25ff859d",
+   "wg_reason": "missing answers added: don't need to"
+  },
+  {
+   "id": 46749,
+   "topic": "gerund-infinitive-meaning",
+   "type": "multiple_choice",
+   "cefr": "B2",
+   "before_hash": "b3814d146c6ec7631458c245d7202be6766d7fcc9e4727a4ae0271a9a9af6798",
+   "after_hash": "a6a0d2df30d87a9b6742a42150fbff0a34da98405c41ca3e246bddcb166a9ecf",
+   "wg_reason": "contradictory context removed: the same talk continues"
+  },
+  {
+   "id": 46750,
+   "topic": "present-continuous",
+   "type": "gap_fill",
+   "cefr": "A2",
+   "before_hash": "b3876106a773f1d3402a6eb4b5762d3650e75f4d8754bce557da901376919a6f",
+   "after_hash": "b7b04fa699418684efe549742f0c9035a4e1e5831e53ac64158c4ebeed326083",
+   "wg_reason": "missing answers added: 's looking"
+  },
+  {
+   "id": 46899,
+   "topic": "wish-if-only",
+   "type": "error_correction",
+   "cefr": "B2",
+   "before_hash": "c8670ed6c9aecde83d625887b52ecd303da148cba31d2da1807e0bf0802d9ee5",
+   "after_hash": "0a13785f595321726b94a8f3e1586f44dffcc348e56a15cf31817a6cccd7cc4c",
+   "wg_reason": "missing answers added: was able to, were able to"
+  },
+  {
+   "id": 47079,
+   "topic": "future-continuous-perfect",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "ddff8554c7f391608538225318a448aa7501cfb2cbe946d8f50357089b45e213",
+   "after_hash": "4ffc132d8a022dc22ebfcc403a832a06425c444695937c4dece3b0fa57564765",
+   "wg_reason": "'already' cue"
+  },
+  {
+   "id": 47092,
+   "topic": "future-continuous-perfect",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "df4f54f0413317b723815edd1b774b866e6c89289f91964a0dd3efc36055bad3",
+   "after_hash": "b8dc9939365c223ec481d1d5e00df60bb1c17c40744722705dc8e3444c0a4b7d",
+   "wg_reason": "'already' cue"
+  },
+  {
+   "id": 47111,
+   "topic": "verb-patterns",
+   "type": "error_correction",
+   "cefr": "B1",
+   "before_hash": "e28a4745d43a296a56adef2de78ce7f7a26a55449938b51f97dbab1a122c377c",
+   "after_hash": "2db0960a7d9fb1f96354e4363f2ebb5dbc00984bbd398c6a20d854d5f0504e5f",
+   "wg_reason": "replacing the marked 'to meet' needs 'to meeting'"
+  },
+  {
+   "id": 47142,
+   "topic": "wish-if-only",
+   "type": "error_correction",
+   "cefr": "B2",
+   "before_hash": "e67cc070ec32f0fb4f3dccf54064b5e15d561ec5f04183f42378c435aa70aaa3",
+   "after_hash": "1bf74940baca10813018ffc6a605b948769bc921c9d3747fd7c0d7c04bccb00f",
+   "wg_reason": "missing answers added: would work"
+  },
+  {
+   "id": 47166,
+   "topic": "reported-questions",
+   "type": "transformation",
+   "cefr": "B1",
+   "before_hash": "e8fa5acd0e353275fab5ca9f537ffaafa6b4f788af369b95450fa0308ca1f59c",
+   "after_hash": "ddf2d9a1091a82617b731241fc3b2fd573d2c382ebbe7a392977db5d455528e7",
+   "wg_reason": "unshifted tense also accepted (still true)"
+  },
+  {
+   "id": 47230,
+   "topic": "present-perfect",
+   "type": "gap_fill",
+   "cefr": "B1",
+   "before_hash": "f1a8d1e6be85da03d4feb3059a364ebb18549a5aa1b5774b22632f6ee52fbe79",
+   "after_hash": "4de49af2c22647a22f3701710ef531507820ba22ab4fa6f4aec0209b822448ec",
+   "wg_reason": "missing answers added: 's"
+  },
+  {
+   "id": 47266,
+   "topic": "wish-if-only",
+   "type": "error_correction",
+   "cefr": "B2",
+   "before_hash": "f60a909e01db7dcbd34ed99e7acb4e1710f6458470a1ec1c845dd66462fa30ba",
+   "after_hash": "72c2674054e6bbfb8cca86aefd6ea1861540582441d5e094e3115c624d6dd3be",
+   "wg_reason": "missing answers added: was able to, were able to"
+  },
+  {
+   "id": 47287,
+   "topic": "present-continuous",
+   "type": "gap_fill",
+   "cefr": "A2",
+   "before_hash": "f8d0150930a58c1f1ecbe3d7a416709823fc970ed9e0eb9968f81901bca50ed9",
+   "after_hash": "da20c91929655f70057ee73d1376bc2136887f915772d642e6c5697b957f230d",
+   "wg_reason": "missing answers added: 's preparing"
+  },
+  {
+   "id": 48086,
+   "topic": "future-continuous-perfect",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "0ac738d9fac0cdd408a772c7ae274526155681b79179dfb20854a4655437cf64",
+   "after_hash": "f6e7a8a6ebde0069b486429a7559918c50e5e5cbc23703093b8cc59550112db0",
+   "wg_reason": "'already' cue"
+  },
+  {
+   "id": 48107,
+   "topic": "future-continuous-perfect",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "1b5b98c3e892821697914c3e72d2b6a89f2fc1c11316a37c42e1ce7005e4a114",
+   "after_hash": "a2dcd7ab5617b26e55d677974d77068c185f86391500c322d975f83a68a31b97",
+   "wg_reason": "'already' cue"
+  },
+  {
+   "id": 48129,
+   "topic": "be-get-used-to",
+   "type": "gap_choice",
+   "cefr": "B2",
+   "before_hash": "2f1b6aed4f7443e9633322518312d958f5eb69c8da06e453b32d00fd9f61677c",
+   "after_hash": "aa2b037aecb2cca7933ef718c03bcff83382581bd28ed4d97b7c69bac89ab68a",
+   "wg_reason": "definite past time rules out 'has got used to'"
+  },
+  {
+   "id": 48250,
+   "topic": "future-continuous-perfect",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "984b46f56ed2002820230143f55a7d73083d6212d559475c392f1bccb4bf8bf6",
+   "after_hash": "3c770d8e966e57e3c285db4ca36066fc9335bd717a66ad95c328259942ac9916",
+   "wg_reason": "'already' cue; gate: Haiku / Opus: contracted forms added as in the parallel items"
+  },
+  {
+   "id": 48301,
+   "topic": "be-get-used-to",
+   "type": "gap_choice",
+   "cefr": "B2",
+   "before_hash": "ba7d509526cea8d15699b944026fbcdf9143fd659ff87922423a8052b52aa01a",
+   "after_hash": "6732141d92683a1281e4df7b7f1840c1d67e6e4a9040d6cd5bb449e9d5b454b3",
+   "wg_reason": "distractor 'got used to' replaced by the ungrammatical 'get used to'"
+  },
+  {
+   "id": 48391,
+   "topic": "future-continuous-perfect",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "f50b2fc458737d09616acd86dcf273908f7537fc69c325e3489c5343d5861d0e",
+   "after_hash": "621fd8b939110af38d1c4a5df2421561346690e9d90df506a0c3cbf2f828845a",
+   "wg_reason": "'already' cue"
+  },
+  {
+   "id": 48392,
+   "topic": "future-continuous-perfect",
+   "type": "gap_fill",
+   "cefr": "B2",
+   "before_hash": "f55432c15309cbf3785f1c8fa2bb085f29db8660dc7dea82a536f10fde8ae408",
+   "after_hash": "78a9639368598a217be3805a23654d6fe43d98204e2ed1f5a27148a6e7aa2eac",
+   "wg_reason": "'already' cue; gate: Haiku / Opus: contracted forms added"
+  },
+  {
+   "id": 48801,
+   "topic": "inversion",
+   "type": "multiple_choice",
+   "cefr": "C1",
+   "before_hash": "16fc847599ef1ddc166ad43fb21e1a95fdce044d788fbce227e2763a9d40f1c9",
+   "after_hash": "c1a77dc9decd9fa5589989010bd57b895efa07c579de8ee43197714bee9c4aeb",
+   "wg_reason": "'left' rules out 'did' (did + left is wrong)"
+  },
+  {
+   "id": 48952,
+   "topic": "inversion",
+   "type": "multiple_choice",
+   "cefr": "C1",
+   "before_hash": "4cfbc4b3c18bc24bda60aff1793c20cabb5876a2f1330443ddaa0b165abdfc83",
+   "after_hash": "3e89167b4b08db08586806795ce5c0846de98247f21200f76ac30c2534f26413",
+   "wg_reason": "'pitched' rules out 'did' (did + pitched is wrong)"
+  },
+  {
+   "id": 49311,
+   "topic": "inversion",
+   "type": "transformation",
+   "cefr": "C1",
+   "before_hash": "cc2a7a1aba25a5a0e70248ee13cf652c8603acf39651879286d2649c4288d768",
+   "after_hash": "8d300a097c5dc121e7e1eef98a3078c911b8d1ffc6a60cabbe9af380333c3870",
+   "wg_reason": "missing answers added: Not only did she finish the report quickly, but also presented it confidently at the office., Not only did she finish the report quickly, but she presented it confidently at the office too.; gate: Haiku: 'but also presented' lacks a subject after the inverted clause; that added answer removed"
+  },
+  {
+   "id": 49573,
+   "topic": "concession-advanced",
+   "type": "error_correction",
+   "cefr": "C1",
+   "before_hash": "0df86aeea2faaaf2907404f26549dd5c92e99c5b5ee32ddc7c99353de0117709",
+   "after_hash": "59c0e7f365a8077cac7f601f4993aa5621673594a40197fd3be4ae108a35504c",
+   "wg_reason": "missing answers added: As much as I love"
+  },
+  {
+   "id": 49596,
+   "topic": "concession-advanced",
+   "type": "error_correction",
+   "cefr": "C1",
+   "before_hash": "16a6f71cb73cdcdd7375648b5093e7087c2cd607d077a4137a3e83cc86184b51",
+   "after_hash": "8c956ba4d3e0ba63dd162ee684cbba8ddd275259eaf7db97ebbf9f2e35763af3",
+   "wg_reason": "missing answers added: Hard though he tried; gate: Opus: other natural concessive repairs"
+  },
+  {
+   "id": 49630,
+   "topic": "concession-advanced",
+   "type": "error_correction",
+   "cefr": "C1",
+   "before_hash": "2bad989c71c16df06e616198cc4531c1aea6a7a8f9bb7c502457fb0b57251696",
+   "after_hash": "a0751c813baec65f7bda8f004c84551fac8a261539780c0d638f3cb4b9de8610",
+   "wg_reason": "missing answers added: Hard though the teacher tried; gate: Opus: other natural concessive repair"
+  },
+  {
+   "id": 49931,
+   "topic": "concession-advanced",
+   "type": "error_correction",
+   "cefr": "C1",
+   "before_hash": "fb03fcf8ad9a5511d7324c4933acd5b563c2550a16f40ac5fc8b69ddb6bdfcb7",
+   "after_hash": "30fe198395424ba3dc2dbbc1a966ab93dad8dcb38ccaec85f24cd77d8d655fe4",
+   "wg_reason": "missing answers added: Hard though he tried; gate: Opus: other natural concessive repairs"
+  },
+  {
+   "id": 49942,
+   "topic": "concession-advanced",
+   "type": "error_correction",
+   "cefr": "C1",
+   "before_hash": "1af339a8db982e13f61b955b1b9f16488cf865aef5c3fa0fdce372f25d408be1",
+   "after_hash": "eba5ea35a50c2f3eed39ec0f99d16ee6bc4d9bd06e9b8d83c1f1bc1ac2b55008",
+   "wg_reason": "missing answers added: Given the doctor was running late"
+  },
+  {
+   "id": 49969,
+   "topic": "concession-advanced",
+   "type": "error_correction",
+   "cefr": "C1",
+   "before_hash": "64fbc252fcf39de665c0f60811d6faafd8cb3b28f30836b5c31e9cc5ad8f91bf",
+   "after_hash": "b0d5e490279da36b06dbdddc767d3e78c02c1ab99ac95d18a733acc859ca2289",
+   "wg_reason": "missing answers added: As much as"
+  },
+  {
+   "id": 49996,
+   "topic": "concession-advanced",
+   "type": "error_correction",
+   "cefr": "C1",
+   "before_hash": "b64b1d59d98d296014fb38ea5dc432bd82ea81babcdbd1e254b895c06389c897",
+   "after_hash": "cd9a493a9c6ebacd030eece1353b65638cc5b6f70484275bab2fa3be1f9d16c9",
+   "wg_reason": "missing answers added: As much as; gate: Opus: ordinary concessive conjunctions also repair 'Much that'"
+  },
+  {
+   "id": 50006,
+   "topic": "concession-advanced",
+   "type": "error_correction",
+   "cefr": "C1",
+   "before_hash": "cedb3abb5fd486ced4f1a3a1d53886e36e643470934dc85157277cf9b81dca0b",
+   "after_hash": "068b6814f21776ae0c53b4dae7a71cc75ab972017b15d58ad1b42dc20884c160",
+   "wg_reason": "missing answers added: As much as"
+  },
+  {
+   "id": 50011,
+   "topic": "concession-advanced",
+   "type": "error_correction",
+   "cefr": "C1",
+   "before_hash": "dfb906fdcbd861513fb59129515ec17309a116067425c862068e2799f63ef97f",
+   "after_hash": "818b909dcc27f99c741167f6e5bb55c59c0bc393f4bfc4acd66616ed4a66dae6",
+   "wg_reason": "missing answers added: Given he had prepared thoroughly"
+  }
+ ],
+ "retired_by_rv4": [
+  377,
+  399,
+  400,
+  428,
+  1079,
+  3133,
+  5848,
+  6711,
+  7484,
+  7940,
+  8290,
+  8419,
+  8724,
+  8742,
+  8908,
+  22869,
+  23182,
+  26885,
+  26886,
+  27114,
+  27258,
+  27305,
+  27347,
+  27352,
+  27438,
+  27482,
+  27560,
+  27571,
+  27605,
+  27673,
+  27750,
+  28118,
+  28481,
+  28649,
+  30835,
+  30896,
+  37892,
+  38231,
+  38346,
+  38397,
+  38406,
+  38547,
+  38608,
+  38726,
+  38792,
+  38849,
+  39719,
+  40179,
+  40226,
+  40276,
+  40692,
+  40694,
+  40840,
+  40871,
+  40951,
+  40964,
+  41093,
+  41144,
+  41189,
+  41605,
+  41619,
+  41671,
+  43250,
+  43266,
+  43354,
+  43427,
+  43525,
+  43590,
+  43678,
+  43739,
+  43785,
+  43951,
+  43995,
+  44050,
+  44191,
+  44338,
+  44380,
+  44381,
+  45274,
+  45299,
+  45633,
+  45668,
+  45697,
+  45709,
+  46159,
+  46184,
+  46220,
+  46230,
+  46288,
+  46331,
+  46400,
+  46554,
+  46917,
+  46948,
+  47063,
+  47113,
+  47262,
+  47294,
+  48146,
+  48154,
+  48276,
+  48325,
+  48360,
+  49162,
+  49414
+ ],
+ "spec_updates": []
+}

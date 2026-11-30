@@ -1,0 +1,93 @@
+{
+ "format": "xe6-estimate/1",
+ "first_tokens_per_item": {
+  "expected": 196,
+  "worst": 400
+ },
+ "steps": {
+  "a-opus": {
+   "all": {
+    "items": 2338,
+    "requests": 121,
+    "input_tokens": 1691640,
+    "expected_usd": 9.46,
+    "worst_usd": 17.53
+   },
+   "grammar_practice": {
+    "items": 417,
+    "requests": 22,
+    "input_tokens": 304909,
+    "expected_usd": 1.69,
+    "worst_usd": 3.14
+   }
+  },
+  "b-haiku": {
+   "all": {
+    "items": 7997,
+    "requests": 467,
+    "input_tokens": 3871190,
+    "expected_usd": 1.59,
+    "worst_usd": 3.93
+   },
+   "grammar_practice": {
+    "items": 5387,
+    "requests": 301,
+    "input_tokens": 2483551,
+    "expected_usd": 1.07,
+    "worst_usd": 2.53
+   }
+  },
+  "b-opus": {
+   "all": {
+    "items": 7997,
+    "requests": 467,
+    "input_tokens": 3693272,
+    "expected_usd": 31.31,
+    "worst_usd": 63.62
+   },
+   "grammar_practice": {
+    "items": 5387,
+    "requests": 301,
+    "input_tokens": 2358573,
+    "expected_usd": 20.84,
+    "worst_usd": 42.27
+   }
+  }
+ },
+ "summary": {
+  "all": {
+   "A": {
+    "items": 2338,
+    "expected_usd": 9.46,
+    "worst_usd": 17.53
+   },
+   "B": {
+    "items": 7997,
+    "expected_usd": 32.9,
+    "worst_usd": 67.55
+   },
+   "A+B": {
+    "items": 10335,
+    "expected_usd": 42.36,
+    "worst_usd": 85.08
+   }
+  },
+  "grammar_practice": {
+   "A": {
+    "items": 417,
+    "expected_usd": 1.69,
+    "worst_usd": 3.14
+   },
+   "B": {
+    "items": 5387,
+    "expected_usd": 21.91,
+    "worst_usd": 44.8
+   },
+   "A+B": {
+    "items": 5804,
+    "expected_usd": 23.6,
+    "worst_usd": 47.94
+   }
+  }
+ }
+}

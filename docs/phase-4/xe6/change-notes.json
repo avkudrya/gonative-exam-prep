@@ -1,0 +1,167 @@
+{
+ "format": "xe6-change-notes/1",
+ "topics": {
+  "articles": {
+   "reviewed_against": 1,
+   "now": 2,
+   "items": 388,
+   "patches": [
+    {
+     "round": "N5",
+     "file": "docs/phase-2/grammar-n5/patches/articles.json",
+     "from": 1,
+     "to": 2
+    }
+   ],
+   "note": "Our texts were reviewed against version 1; the specification above is version 2. Changes since then:\n- v1 -> v2 (WG round N5; CEFR range A1-B1 -> A1-B2): N5: B2 article uses — the + adjective for a group of people (the rich, the elderly), the + nationality adjectives in -sh / -ch / -ese / -ss, hospital / prison / church / court for their main purpose vs as a building (go to prison / go to the prison to visit), at sea vs by the sea and the home of + another person, and the proper-name exceptions of the reviewed B2 bank items (compass regions, acronyms, named buildings). Sections changed: ambiguity_rules, common_errors, exercise_constraints, reference_examples, scope, summary, uses."
+  },
+  "comparatives-superlatives": {
+   "reviewed_against": 1,
+   "now": 2,
+   "items": 174,
+   "patches": [
+    {
+     "round": "N5",
+     "file": "docs/phase-2/grammar-n5/patches/comparatives-superlatives.json",
+     "from": 1,
+     "to": 2
+    }
+   ],
+   "note": "Our texts were reviewed against version 1; the specification above is version 2. Changes since then:\n- v1 -> v2 (WG round N5; CEFR range A2-A2 -> A2-B1): N5: comparative constructions of B1 — the … the …, repeated comparatives (more and more, bigger and bigger), comparative adverbs (more carefully, faster, harder) and much / far / a lot / a bit + comparative as a tested point. Sections changed: ambiguity_rules, common_errors, exercise_constraints, forms, reference_examples, scope, summary, uses."
+  },
+  "complex-sentences": {
+   "reviewed_against": 1,
+   "now": 4,
+   "items": 240,
+   "patches": [
+    {
+     "round": "C1",
+     "file": "docs/phase-2/grammar-c1/patches/complex-sentences.json",
+     "from": 1,
+     "to": 2
+    },
+    {
+     "round": "C1p2",
+     "file": "docs/phase-2/grammar-c1/p2/patches/complex-sentences.json",
+     "from": 2,
+     "to": 3
+    },
+    {
+     "round": "C1v",
+     "file": "docs/phase-2/grammar-c1/topup3/patches/complex-sentences.json",
+     "from": 3,
+     "to": 4
+    }
+   ],
+   "note": "Our texts were reviewed against version 1; the specification above is version 4. Changes since then:\n- v1 -> v2 (WG round C1; CEFR range B1-B2 -> B1-C1): C1: range only. The new C1 subtopic participle-clauses (Being / Having been + past participle, Not having + past participle, conjunction + past participle, same subject) links its items to this parent. The parent keeps its B2 basics (-ing, Having + past participle, Not + -ing, past participle); the boundary is stated in scope and coverage notes. Sections changed: scope.\n- v2 -> v3 (WG round C1p2; CEFR range B1-C1 -> B1-C1): C1 P2: boundary only (the range is already B1–C1 after P1). The new C1 subtopic concession-advanced (fronted adjective + as / though, much as, albeit, notwithstanding, given that, in that) links its items to this parent; the boundary is stated in scope and coverage notes. Sections changed: exercise_constraints, scope.\n- v3 -> v4 (WG round C1v; CEFR range B1-C1 -> B1-C1): C1 top-up 3: text fixes from the deferred C1 P2 spec-gate findings (haiku 1 B1–B2 ordering rule (ambiguity_rules ordering-swap)); no range, use, level or cell change Sections changed: ambiguity_rules, exercise_constraints."
+  },
+  "conditionals": {
+   "reviewed_against": 2,
+   "now": 3,
+   "items": 239,
+   "patches": [
+    {
+     "round": "C1",
+     "file": "docs/phase-2/grammar-c1/patches/conditionals.json",
+     "from": 2,
+     "to": 3
+    }
+   ],
+   "note": "Our texts were reviewed against version 2; the specification above is version 3. Changes since then:\n- v2 -> v3 (WG round C1; CEFR range A2-B2 -> A2-C1): C1: range only. The new C1 subtopic conditionals-advanced (inverted conditionals, if + should, were to, but for, on condition that) links its items to this parent. Every entry that called inversion or if + should B2 recognition now points to the subtopic. Sections changed: ambiguity_rules, exercise_constraints, forms, scope, summary."
+  },
+  "future-forms": {
+   "reviewed_against": 1,
+   "now": 3,
+   "items": 128,
+   "patches": [
+    {
+     "round": "C1p2",
+     "file": "docs/phase-2/grammar-c1/p2/patches/future-forms.json",
+     "from": 1,
+     "to": 2
+    },
+    {
+     "round": "C1v",
+     "file": "docs/phase-2/grammar-c1/topup3/patches/future-forms.json",
+     "from": 2,
+     "to": 3
+    }
+   ],
+   "note": "Our texts were reviewed against version 1; the specification above is version 3. Changes since then:\n- v1 -> v2 (WG round C1p2; CEFR range A2-B1 -> A2-C1): C1 P2: range only. The new C1 subtopic future-advanced (be to, was / were to (have), be due to / set to, on the point of / on the verge of, be about to) links its items to this parent. The exclusion of be to / be about to now points to the subtopic. Sections changed: scope, summary.\n- v2 -> v3 (WG round C1v; CEFR range A2-C1 -> A2-C1): C1 top-up 3: text fixes from the deferred C1 P2 spec-gate findings (opus 0 common_errors/0 will for plans; haiku 1 signal word Which will you …?); no range, use, level or cell change Sections changed: common_errors, uses."
+  },
+  "gerund-infinitive": {
+   "reviewed_against": 1,
+   "now": 2,
+   "items": 282,
+   "patches": [
+    {
+     "round": "N5",
+     "file": "docs/phase-2/grammar-n5/patches/gerund-infinitive.json",
+     "from": 1,
+     "to": 2
+    }
+   ],
+   "note": "Our texts were reviewed against version 1; the specification above is version 2. Changes since then:\n- v1 -> v2 (WG round N5; CEFR range B1-B2 -> A2-B2): N5: range only. The subtopic verb-patterns widens to A2–B1 (patch verb-patterns), and a parent range is the union of its subtopic ranges (GS rule), so gerund-infinitive becomes A2–B2. Its own uses and cells are unchanged; at A2 it shows the items of verb-patterns (linked to the parent) and the reviewed items already labelled A2 in this topic. Sections changed: exercise_constraints, summary."
+  },
+  "modal-verbs": {
+   "reviewed_against": 4,
+   "now": 6,
+   "items": 460,
+   "patches": [
+    {
+     "round": "C1p2",
+     "file": "docs/phase-2/grammar-c1/p2/patches/modal-verbs.json",
+     "from": 4,
+     "to": 5
+    },
+    {
+     "round": "C1v",
+     "file": "docs/phase-2/grammar-c1/topup3/patches/modal-verbs.json",
+     "from": 5,
+     "to": 6
+    }
+   ],
+   "note": "Our texts were reviewed against version 4; the specification above is version 6. Changes since then:\n- v4 -> v5 (WG round C1p2; CEFR range A1-B2 -> A1-B2): C1 P2: boundary only, no range change. be to (plans, arrangements, formal instructions) is tested in the C1 subtopic future-forms › future-advanced; the bank has no item of this topic with be to. The form pattern lost the unused will be to (the source itself marks You will be to make a report as not used). Sections changed: exercise_constraints, forms, scope.\n- v5 -> v6 (WG round C1v; CEFR range A1-B2 -> A1-B2): C1 top-up 3: text fixes from the deferred C1 P2 spec-gate findings (haiku 0 needn't have / didn't need to (high); haiku 4 could see / hear exception wording); no range, use, level or cell change Sections changed: ambiguity_rules."
+  },
+  "passive-voice": {
+   "reviewed_against": 1,
+   "now": 2,
+   "items": 309,
+   "patches": [
+    {
+     "round": "C1",
+     "file": "docs/phase-2/grammar-c1/patches/passive-voice.json",
+     "from": 1,
+     "to": 2
+    }
+   ],
+   "note": "Our texts were reviewed against version 1; the specification above is version 2. Changes since then:\n- v1 -> v2 (WG round C1; CEFR range B1-B2 -> B1-C1): C1: range only. The new C1 subtopic passive-complex (perfect passive infinitive after reporting verbs and seem / appear, be made / seen / heard to, be allowed to) links its items to this parent. The boundary is stated in scope and constraints; the false claim about ergative verbs in the summary and scope is corrected. Sections changed: exercise_constraints, forms, scope, summary."
+  },
+  "relative-clauses": {
+   "reviewed_against": 1,
+   "now": 4,
+   "items": 118,
+   "patches": [
+    {
+     "round": "N5",
+     "file": "docs/phase-2/grammar-n5/patches/relative-clauses.json",
+     "from": 1,
+     "to": 2
+    },
+    {
+     "round": "C1p2",
+     "file": "docs/phase-2/grammar-c1/p2/patches/relative-clauses.json",
+     "from": 2,
+     "to": 3
+    },
+    {
+     "round": "C1v",
+     "file": "docs/phase-2/grammar-c1/topup3/patches/relative-clauses.json",
+     "from": 3,
+     "to": 4
+    }
+   ],
+   "note": "Our texts were reviewed against version 1; the specification above is version 4. Changes since then:\n- v1 -> v2 (WG round N5; CEFR range B1-B1 -> B1-B2): N5 (owner 2026-11-26: all 11 items): relative adverbs where / when / why after a noun of place, time or reason at B1 (excluded until now; B1 gap_choice / multiple_choice top-up), and B2 relative clauses — a preposition before which / whom in formal English and reduced relative clauses with -ing / past participle. Sentential which stays B1. Sections changed: ambiguity_rules, common_errors, exercise_constraints, forms, reference_examples, scope, summary, uses.\n- v2 -> v3 (WG round C1p2; CEFR range B1-B2 -> B1-C1): C1 P2: range only. The new C1 subtopic relative-advanced (whoever / whatever / whichever, -ever concession, whereby, which + noun, the extent to which) links its items to this parent. The exclusions and the coverage note about whoever / whatever now point to the subtopic and to the C1 topic cleft-sentences. Sections changed: scope, summary.\n- v3 -> v4 (WG round C1v; CEFR range B1-C1 -> B1-C1): C1 top-up 3: text fixes from the deferred C1 P2 spec-gate findings (opus 0 forms/9 example is an embedded question; opus 3 unnatural example uses/1 (also forms/4); haiku 0 grounding of who_object; haiku 1 which after superlatives); no range, use, level or cell change Sections changed: ambiguity_rules, forms, uses."
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "step": "XE-7 (Opus: the 102 items rv4 edits, 33 requests, no pilot); exact worst $1.5797",
+ "requests_sha256": "a31446e98f3ad9da799afeb6b32c4383d85f648e5685c00d1abdb0dba1a47ced",
+ "prompt_sha256": "73144c770f88298ad9920bfb32b8c0e7459413728161aa48dc9326db0f2a1ffe",
+ "limit_usd": "1.80",
+ "round_limit_usd": "1.80",
+ "owner": "2026-11-30: «да, XE-7, до $1.80» — one round yes (ADR-004); opus and, if needed, opus2 within this limit",
+ "condition": "send only after WG applies rv4 and check-after.py finds the fresh export equal to tmp/xe7/after-items.json",
+ "budget": "Exam Prep, Phase 4 (separate from the WG limit)"
+}

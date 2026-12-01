@@ -1,0 +1,548 @@
+{
+ "format": "xe8-manifest/1",
+ "step": "b-opus-base",
+ "model": "claude-opus-5-5",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "medium",
+ "chunk": 20,
+ "no_pilot": true,
+ "submit": "never: input measurement only",
+ "export": {
+  "exported_at": "2026-12-01T16:00:52+00:00",
+  "scanned_at": "2026-12-01T16:00:43+00:00"
+ },
+ "moves_bundle_sha256": "0baf3710ecaf1c3d05038b1ec4a93b283c9af675bb11955a144de76f79359f27",
+ "prompt_file": "scripts/xe8/prompts/b-opus-review.md",
+ "prompt_sha256": "cf2e7a6f4752eb58b7ed679cfdafb406f223cf425c3613866fdd90966c6b7108",
+ "requests_sha256": "ccc53d78c3c807d6a04d89684cb77aa8353729515d18bf98366af94ce5efc076",
+ "requests_file": "tmp/xe8/b-opus-base-requests.jsonl",
+ "scope": {
+  "all": {
+   "items": 286,
+   "requests": 16,
+   "approx_input_tokens": 112578,
+   "expected_output_tokens": 74360,
+   "worst_output_tokens": 174600
+  },
+  "grammar_practice": {
+   "items": 224,
+   "requests": 12,
+   "approx_input_tokens": 85294,
+   "expected_output_tokens": 58240,
+   "worst_output_tokens": 135900
+  }
+ },
+ "price_usd_per_mtok": {
+  "input": 2,
+  "output": 10
+ },
+ "estimate": {
+  "note": "Input approximated at 3 characters per token; count_tokens replaces it.",
+  "expected_output_tokens": 74360
+ },
+ "requests": [
+  {
+   "custom_id": "xe8o-irregular-verbs-g01",
+   "topic": "irregular-verbs",
+   "gp": true,
+   "items": [
+    50519,
+    50520,
+    50521,
+    50523,
+    50526,
+    50527,
+    50528,
+    50529,
+    50532,
+    50534,
+    50535,
+    50536,
+    50537,
+    50538,
+    50539,
+    50540,
+    50542,
+    50543,
+    50545,
+    50546
+   ],
+   "types": [
+    "gap_choice",
+    "gap_fill",
+    "multiple_choice"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 7248
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-g02",
+   "topic": "irregular-verbs",
+   "gp": true,
+   "items": [
+    50547,
+    50549,
+    50550,
+    50551,
+    50553,
+    50554,
+    50555,
+    50556,
+    50557,
+    50558,
+    50559,
+    50560,
+    50561,
+    50564,
+    50565,
+    50566,
+    50567,
+    50568,
+    50569,
+    50570
+   ],
+   "types": [
+    "gap_choice",
+    "gap_fill",
+    "multiple_choice"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 7173
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-g03",
+   "topic": "irregular-verbs",
+   "gp": true,
+   "items": [
+    50571,
+    50572,
+    50573,
+    50574,
+    50575,
+    50576,
+    50577,
+    50578,
+    50580,
+    50581,
+    50582,
+    50583,
+    50585,
+    50586,
+    50587,
+    50588,
+    50589,
+    50590,
+    50591,
+    50592
+   ],
+   "types": [
+    "gap_choice",
+    "gap_fill",
+    "multiple_choice"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 7193
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-g04",
+   "topic": "irregular-verbs",
+   "gp": true,
+   "items": [
+    50594,
+    50595,
+    50599,
+    50600,
+    50601,
+    50602,
+    50604,
+    50606,
+    50607,
+    50610,
+    50612,
+    50613,
+    50614,
+    50615,
+    50616,
+    50617,
+    50618,
+    50619,
+    50620,
+    50621
+   ],
+   "types": [
+    "gap_choice",
+    "gap_fill",
+    "multiple_choice"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 7168
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-g05",
+   "topic": "irregular-verbs",
+   "gp": true,
+   "items": [
+    50622,
+    50623,
+    50624,
+    50625,
+    50626,
+    50627,
+    50628,
+    50629,
+    50630,
+    50631,
+    50632,
+    50634,
+    50635,
+    50636,
+    50637,
+    50638,
+    50639,
+    50640,
+    50641,
+    50642
+   ],
+   "types": [
+    "gap_choice",
+    "gap_fill",
+    "multiple_choice"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 7269
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-g06",
+   "topic": "irregular-verbs",
+   "gp": true,
+   "items": [
+    50643,
+    50644,
+    50645,
+    50646,
+    50647,
+    50649,
+    50650,
+    50651,
+    50652,
+    50653,
+    50654,
+    50655,
+    50656,
+    50657,
+    50658,
+    50659,
+    50660,
+    50661,
+    50662,
+    50663
+   ],
+   "types": [
+    "gap_choice",
+    "gap_fill",
+    "multiple_choice"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 7198
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-g07",
+   "topic": "irregular-verbs",
+   "gp": true,
+   "items": [
+    50664,
+    50665,
+    50666,
+    50667,
+    50668,
+    50669,
+    50670,
+    50672,
+    50673,
+    50676,
+    50677,
+    50678,
+    50679,
+    50680,
+    50682,
+    50683,
+    50684,
+    50685,
+    50686,
+    50687
+   ],
+   "types": [
+    "gap_choice",
+    "gap_fill",
+    "multiple_choice"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 7178
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-g08",
+   "topic": "irregular-verbs",
+   "gp": true,
+   "items": [
+    50688,
+    50689,
+    50690,
+    50692,
+    50693,
+    50694,
+    50695,
+    50696,
+    50698,
+    50699,
+    50700,
+    50702,
+    50703,
+    50704,
+    50705,
+    50706,
+    50707,
+    50708,
+    50709,
+    50710
+   ],
+   "types": [
+    "gap_choice",
+    "gap_fill",
+    "multiple_choice"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 7255
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-g09",
+   "topic": "irregular-verbs",
+   "gp": true,
+   "items": [
+    50711,
+    50712,
+    50713,
+    50715,
+    50716,
+    50717,
+    50718,
+    50719,
+    50720,
+    50721,
+    50722,
+    50723,
+    50724,
+    50725,
+    50726,
+    50728,
+    50729,
+    50730,
+    50731,
+    50732
+   ],
+   "types": [
+    "gap_choice",
+    "gap_fill",
+    "multiple_choice"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 7244
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-g10",
+   "topic": "irregular-verbs",
+   "gp": true,
+   "items": [
+    50734,
+    50735,
+    50736,
+    50737,
+    50738,
+    50739,
+    50740,
+    50742,
+    50743,
+    50744,
+    50746,
+    50747,
+    50749,
+    50750,
+    50751,
+    50752,
+    50754,
+    50755,
+    50756,
+    50757
+   ],
+   "types": [
+    "gap_choice",
+    "gap_fill",
+    "multiple_choice"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 7226
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-g11",
+   "topic": "irregular-verbs",
+   "gp": true,
+   "items": [
+    50758,
+    50759,
+    50761,
+    50762,
+    50763,
+    50764,
+    50765,
+    50766,
+    50767,
+    50769,
+    50770,
+    50771,
+    50772,
+    50773,
+    50775,
+    50776,
+    50777,
+    50778,
+    50779,
+    50780
+   ],
+   "types": [
+    "gap_choice",
+    "gap_fill",
+    "multiple_choice"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 7218
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-g12",
+   "topic": "irregular-verbs",
+   "gp": true,
+   "items": [
+    50781,
+    50784,
+    50785,
+    50786
+   ],
+   "types": [
+    "gap_choice",
+    "gap_fill"
+   ],
+   "max_tokens": 3900,
+   "approx_input_tokens": 5924
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-x01",
+   "topic": "irregular-verbs",
+   "gp": false,
+   "items": [
+    50522,
+    50524,
+    50525,
+    50530,
+    50531,
+    50533,
+    50541,
+    50544,
+    50548,
+    50552,
+    50562,
+    50563,
+    50579,
+    50584,
+    50593,
+    50596,
+    50597,
+    50598,
+    50603,
+    50605
+   ],
+   "types": [
+    "error_correction"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 7045
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-x02",
+   "topic": "irregular-verbs",
+   "gp": false,
+   "items": [
+    50608,
+    50609,
+    50611,
+    50633,
+    50648,
+    50671,
+    50674,
+    50675,
+    50681,
+    50691,
+    50697,
+    50701,
+    50714,
+    50727,
+    50733,
+    50741,
+    50745,
+    50748,
+    50753,
+    50760
+   ],
+   "types": [
+    "error_correction"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 7001
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-x03",
+   "topic": "irregular-verbs",
+   "gp": false,
+   "items": [
+    50768,
+    50774,
+    50782,
+    50783,
+    50787,
+    50788,
+    50789,
+    50790,
+    50791,
+    50792,
+    50793,
+    50794,
+    50795,
+    50796,
+    50797,
+    50798,
+    50799,
+    50800,
+    50801,
+    50802
+   ],
+   "types": [
+    "error_correction",
+    "word_forms"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 7435
+  },
+  {
+   "custom_id": "xe8o-irregular-verbs-x04",
+   "topic": "irregular-verbs",
+   "gp": false,
+   "items": [
+    50803,
+    50804
+   ],
+   "types": [
+    "word_forms"
+   ],
+   "max_tokens": 2700,
+   "approx_input_tokens": 5803
+  }
+ ]
+}

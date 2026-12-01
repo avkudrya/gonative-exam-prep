@@ -1,0 +1,301 @@
+{
+ "format": "xe8-manifest/1",
+ "step": "a-opus",
+ "model": "claude-opus-5-5",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "medium",
+ "chunk": 20,
+ "no_pilot": true,
+ "submit": "only under docs/phase-4/xe8/<step>-authorization.json",
+ "export": {
+  "exported_at": "2026-12-01T16:00:52+00:00",
+  "scanned_at": "2026-12-01T16:00:43+00:00"
+ },
+ "moves_bundle_sha256": "0baf3710ecaf1c3d05038b1ec4a93b283c9af675bb11955a144de76f79359f27",
+ "prompt_file": "scripts/xe8/prompts/a-opus-review.md",
+ "prompt_sha256": "824d79e49712790f88b2b677664fa9073419e60daa99442a2921c0dfaf32f07b",
+ "requests_sha256": "91f39936b1cd1d53c3183bedc17b6eb242d95e7135c2b81ebead89447aca7d0e",
+ "requests_file": "tmp/xe8/a-opus-requests.jsonl",
+ "scope": {
+  "all": {
+   "items": 159,
+   "requests": 8,
+   "approx_input_tokens": 84091,
+   "expected_output_tokens": 41340,
+   "worst_output_tokens": 96000
+  },
+  "grammar_practice": {
+   "items": 0,
+   "requests": 0,
+   "approx_input_tokens": 0,
+   "expected_output_tokens": 0,
+   "worst_output_tokens": 0
+  }
+ },
+ "price_usd_per_mtok": {
+  "input": 2,
+  "output": 10
+ },
+ "estimate": {
+  "note": "Input approximated at 3 characters per token; count_tokens replaces it.",
+  "expected_output_tokens": 41340
+ },
+ "requests": [
+  {
+   "custom_id": "xe8a-irregular-verbs-x01",
+   "topic": "irregular-verbs",
+   "gp": false,
+   "items": [
+    1923,
+    1926,
+    1928,
+    1930,
+    1931,
+    1932,
+    1933,
+    1934,
+    1935,
+    1937,
+    1938,
+    1939,
+    1943,
+    1948,
+    1949,
+    1951,
+    1952,
+    1953,
+    1954,
+    1955
+   ],
+   "types": [
+    "word_forms"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 10442
+  },
+  {
+   "custom_id": "xe8a-irregular-verbs-x02",
+   "topic": "irregular-verbs",
+   "gp": false,
+   "items": [
+    1956,
+    1958,
+    1959,
+    1960,
+    1961,
+    1962,
+    1963,
+    1964,
+    1965,
+    1966,
+    1967,
+    1970,
+    1971,
+    1973,
+    1974,
+    1975,
+    1976,
+    1979,
+    1980,
+    1981
+   ],
+   "types": [
+    "word_forms"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 10419
+  },
+  {
+   "custom_id": "xe8a-irregular-verbs-x03",
+   "topic": "irregular-verbs",
+   "gp": false,
+   "items": [
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1989,
+    1994,
+    1996,
+    1998,
+    1999,
+    2001,
+    2003,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2013
+   ],
+   "types": [
+    "word_forms"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 10422
+  },
+  {
+   "custom_id": "xe8a-irregular-verbs-x04",
+   "topic": "irregular-verbs",
+   "gp": false,
+   "items": [
+    2016,
+    2017,
+    2024,
+    2030,
+    2032,
+    2034,
+    2037,
+    2039,
+    2040,
+    2044,
+    2045,
+    2049,
+    2051,
+    2054,
+    2056,
+    2057,
+    2058,
+    2064,
+    2065,
+    2066
+   ],
+   "types": [
+    "word_forms"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 10709
+  },
+  {
+   "custom_id": "xe8a-irregular-verbs-x05",
+   "topic": "irregular-verbs",
+   "gp": false,
+   "items": [
+    2067,
+    2068,
+    2069,
+    2070,
+    2071,
+    2072,
+    2073,
+    2074,
+    2075,
+    2076,
+    2077,
+    2078,
+    2079,
+    2080,
+    2081,
+    2082,
+    2083,
+    2084,
+    2085,
+    2086
+   ],
+   "types": [
+    "word_forms"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 10610
+  },
+  {
+   "custom_id": "xe8a-irregular-verbs-x06",
+   "topic": "irregular-verbs",
+   "gp": false,
+   "items": [
+    2087,
+    2088,
+    2089,
+    2090,
+    2091,
+    2092,
+    2093,
+    2094,
+    2095,
+    2097,
+    2098,
+    2099,
+    2100,
+    2101,
+    2102,
+    2103,
+    2104,
+    2105,
+    2106,
+    2107
+   ],
+   "types": [
+    "word_forms"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 10583
+  },
+  {
+   "custom_id": "xe8a-irregular-verbs-x07",
+   "topic": "irregular-verbs",
+   "gp": false,
+   "items": [
+    2109,
+    2110,
+    2111,
+    2112,
+    2113,
+    2114,
+    2115,
+    2116,
+    2117,
+    2119,
+    2120,
+    2121,
+    2122,
+    2123,
+    2124,
+    2125,
+    2126,
+    2127,
+    2128,
+    2129
+   ],
+   "types": [
+    "word_forms"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 10758
+  },
+  {
+   "custom_id": "xe8a-irregular-verbs-x08",
+   "topic": "irregular-verbs",
+   "gp": false,
+   "items": [
+    2130,
+    2131,
+    2132,
+    2133,
+    2134,
+    2135,
+    2136,
+    2137,
+    2138,
+    2139,
+    2140,
+    2141,
+    2142,
+    2143,
+    2144,
+    2145,
+    2146,
+    2147,
+    2148
+   ],
+   "types": [
+    "word_forms"
+   ],
+   "max_tokens": 12000,
+   "approx_input_tokens": 10148
+  }
+ ]
+}

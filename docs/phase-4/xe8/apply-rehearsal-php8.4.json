@@ -1,6 +1,6 @@
 {
     "php": "8.4.8",
-    "bundle_sha256": "88256bfda7daf02957ce52335242d1e1be282d32a94c5f596a11a7078ecf8e8f",
+    "bundle_sha256": "109940d1d812cf7626bbc2928e798e1a5f0c9605088c17b26cc271b48681ebe5",
     "scope": {
         "items": 445,
         "topics": 2,
@@ -9,17 +9,17 @@
     },
     "preview": {
         "apply": false,
-        "bundle_sha256": "88256bfda7daf02957ce52335242d1e1be282d32a94c5f596a11a7078ecf8e8f",
-        "state_token": "f3d935d40ac4a6119ca59a802402f993f71e1581d8625e2d37e583c44597c414",
-        "items": 444,
+        "bundle_sha256": "109940d1d812cf7626bbc2928e798e1a5f0c9605088c17b26cc271b48681ebe5",
+        "state_token": "484bb915f3d675ea77661a81a7e3a73b12241a1a710ecb354a629438951aa22f",
+        "items": 445,
         "ru_mode": {
-            "new": 285,
+            "new": 286,
             "replace": 159
         },
-        "rows": 1332,
+        "rows": 1335,
         "rows_replaced": 477,
-        "rows_inserted": 855,
-        "reviews": 1332,
+        "rows_inserted": 858,
+        "reviews": 1335,
         "topics": 1,
         "created": 0,
         "existing": 0,
@@ -29,51 +29,51 @@
     "writes_after_refusal": 0,
     "apply": {
         "apply": true,
-        "bundle_sha256": "88256bfda7daf02957ce52335242d1e1be282d32a94c5f596a11a7078ecf8e8f",
-        "state_token": "f3d935d40ac4a6119ca59a802402f993f71e1581d8625e2d37e583c44597c414",
-        "items": 444,
+        "bundle_sha256": "109940d1d812cf7626bbc2928e798e1a5f0c9605088c17b26cc271b48681ebe5",
+        "state_token": "484bb915f3d675ea77661a81a7e3a73b12241a1a710ecb354a629438951aa22f",
+        "items": 445,
         "ru_mode": {
-            "new": 285,
+            "new": 286,
             "replace": 159
         },
-        "rows": 1332,
+        "rows": 1335,
         "rows_replaced": 477,
-        "rows_inserted": 855,
-        "reviews": 1332,
+        "rows_inserted": 858,
+        "reviews": 1335,
         "topics": 1,
-        "created": 444,
+        "created": 445,
         "existing": 0,
-        "shown": 1332,
-        "seconds": 1.5
+        "shown": 1335,
+        "seconds": 1.9
     },
     "preview_after": {
         "created": 0,
-        "existing": 444,
-        "shown": 1332,
-        "seconds": 0.8
+        "existing": 445,
+        "shown": 1335,
+        "seconds": 1.2
     },
     "replay": {
         "created": 0,
-        "existing": 444
+        "existing": 445
     },
     "rows_after": [
         {
             "language": "en",
             "provenance": "ai_generated",
             "status": "ai_cross_reviewed",
-            "n": 444
+            "n": 445
         },
         {
             "language": "ru",
             "provenance": "ai_generated",
             "status": "ai_cross_reviewed",
-            "n": 444
+            "n": 445
         },
         {
             "language": "uk",
             "provenance": "ai_generated",
             "status": "ai_cross_reviewed",
-            "n": 444
+            "n": 445
         }
     ],
     "reviews_after": [
@@ -90,7 +90,7 @@
         {
             "reason": "explanations_xe8",
             "status": "ai_cross_reviewed",
-            "n": 1332
+            "n": 1335
         }
     ],
     "unchanged": "items, topics and specifications unchanged",
@@ -99,28 +99,22 @@
         "items": 445,
         "locales": {
             "en": {
-                "current": 444,
-                "missing": 1,
-                "missing_grammar_practice": 1,
-                "causes": {
-                    "no_text": 1
-                }
+                "current": 445,
+                "missing": 0,
+                "missing_grammar_practice": 0,
+                "causes": []
             },
             "ru": {
-                "current": 444,
-                "missing": 1,
-                "missing_grammar_practice": 1,
-                "causes": {
-                    "no_text": 1
-                }
+                "current": 445,
+                "missing": 0,
+                "missing_grammar_practice": 0,
+                "causes": []
             },
             "uk": {
-                "current": 444,
-                "missing": 1,
-                "missing_grammar_practice": 1,
-                "causes": {
-                    "no_text": 1
-                }
+                "current": 445,
+                "missing": 0,
+                "missing_grammar_practice": 0,
+                "causes": []
             }
         }
     },

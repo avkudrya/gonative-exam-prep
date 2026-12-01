@@ -1,0 +1,56 @@
+{
+ "format": "xe8-manifest/1",
+ "step": "c-opus",
+ "model": "claude-opus-5-5",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "medium",
+ "no_pilot": true,
+ "submit": "only under docs/phase-4/xe8/c-opus-authorization.json",
+ "rv6_hashes": {
+  "1949": "01a876f5",
+  "2126": "ef60ed72",
+  "50659": "06e5e0b7"
+ },
+ "prompt_file": "scripts/xe8/prompts/a-opus-review.md + scripts/xe7/prompts/opus-review.md",
+ "prompt_sha256": "6ad10de2cbe17598c06d4c50617e62c40e1ae1350e1e382d8bfeb311f9164df0",
+ "requests_sha256": "95ec699c0bf4b3965218694a17ba309df4c4f8654465e45ec610b1b2ce03dfa3",
+ "requests_file": "tmp/xe8/c-opus-requests.jsonl",
+ "scope": {
+  "all": {
+   "items": 3,
+   "requests": 2
+  }
+ },
+ "price_usd_per_mtok": {
+  "input": 2,
+  "output": 10
+ },
+ "estimate": {
+  "expected_output_tokens": 780,
+  "worst_output_tokens": 4800
+ },
+ "requests": [
+  {
+   "custom_id": "xe8c-irregular-verbs-forms",
+   "topic": "irregular-verbs",
+   "gp": false,
+   "items": [
+    1949,
+    2126
+   ],
+   "max_tokens": 2700,
+   "prompt_sha256": "824d79e49712790f88b2b677664fa9073419e60daa99442a2921c0dfaf32f07b"
+  },
+  {
+   "custom_id": "xe8c-irregular-verbs-edited",
+   "topic": "irregular-verbs",
+   "gp": true,
+   "items": [
+    50659
+   ],
+   "max_tokens": 2100,
+   "prompt_sha256": "73144c770f88298ad9920bfb32b8c0e7459413728161aa48dc9326db0f2a1ffe"
+  }
+ ]
+}

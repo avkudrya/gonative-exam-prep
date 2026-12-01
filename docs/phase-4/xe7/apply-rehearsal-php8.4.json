@@ -1,0 +1,151 @@
+{
+    "php": "8.4.8",
+    "bundle_sha256": "cc2977333e03d5b73a9ac133d74b6a7d5cea7ecb544fedf72164aa2fb2b47af1",
+    "scope": {
+        "items": 102,
+        "topics": 36,
+        "explanation_rows_before": 168,
+        "earlier_reviews": 186
+    },
+    "preview": {
+        "apply": false,
+        "bundle_sha256": "cc2977333e03d5b73a9ac133d74b6a7d5cea7ecb544fedf72164aa2fb2b47af1",
+        "state_token": "23f21f6cddab1c302582cb152a9f6c22328d5adf3a556560bee0842fd0a95be3",
+        "items": 101,
+        "ru_mode": {
+            "new": 46,
+            "replace": 47,
+            "teacher_keep": 8
+        },
+        "rows": 303,
+        "rows_replaced": 165,
+        "rows_inserted": 138,
+        "reviews": 303,
+        "topics": 33,
+        "created": 0,
+        "existing": 0,
+        "seconds": 0
+    },
+    "stale_token": "explanations_preview_state_changed",
+    "writes_after_refusal": 0,
+    "apply": {
+        "apply": true,
+        "bundle_sha256": "cc2977333e03d5b73a9ac133d74b6a7d5cea7ecb544fedf72164aa2fb2b47af1",
+        "state_token": "23f21f6cddab1c302582cb152a9f6c22328d5adf3a556560bee0842fd0a95be3",
+        "items": 101,
+        "ru_mode": {
+            "new": 46,
+            "replace": 47,
+            "teacher_keep": 8
+        },
+        "rows": 303,
+        "rows_replaced": 165,
+        "rows_inserted": 138,
+        "reviews": 303,
+        "topics": 33,
+        "created": 101,
+        "existing": 0,
+        "shown": 303,
+        "seconds": 0.4
+    },
+    "preview_after": {
+        "created": 0,
+        "existing": 101,
+        "shown": 303,
+        "seconds": 0.2
+    },
+    "replay": {
+        "created": 0,
+        "existing": 101
+    },
+    "rows_after": [
+        {
+            "language": "en",
+            "provenance": "ai_generated",
+            "status": "ai_cross_reviewed",
+            "n": 102
+        },
+        {
+            "language": "ru",
+            "provenance": "ai_generated",
+            "status": "ai_cross_reviewed",
+            "n": 94
+        },
+        {
+            "language": "ru",
+            "provenance": "imported:mnemonic",
+            "status": "ai_cross_reviewed",
+            "n": 8
+        },
+        {
+            "language": "uk",
+            "provenance": "ai_generated",
+            "status": "ai_cross_reviewed",
+            "n": 102
+        }
+    ],
+    "reviews_after": [
+        {
+            "reason": "explanations_xe1",
+            "status": "ai_cross_reviewed",
+            "n": 12
+        },
+        {
+            "reason": "explanations_xe2",
+            "status": "ai_cross_reviewed",
+            "n": 27
+        },
+        {
+            "reason": "explanations_xe3",
+            "status": "ai_cross_reviewed",
+            "n": 3
+        },
+        {
+            "reason": "explanations_xe4",
+            "status": "ai_cross_reviewed",
+            "n": 3
+        },
+        {
+            "reason": "explanations_xe6",
+            "status": "ai_cross_reviewed",
+            "n": 141
+        },
+        {
+            "reason": "explanations_xe7",
+            "status": "ai_cross_reviewed",
+            "n": 303
+        }
+    ],
+    "unchanged": "items, topics and specifications unchanged",
+    "replaced_rows_keep_ids": "yes",
+    "coverage_after": {
+        "items": 102,
+        "locales": {
+            "en": {
+                "current": 101,
+                "missing": 1,
+                "missing_grammar_practice": 0,
+                "causes": {
+                    "other": 1
+                }
+            },
+            "ru": {
+                "current": 101,
+                "missing": 1,
+                "missing_grammar_practice": 0,
+                "causes": {
+                    "other": 1
+                }
+            },
+            "uk": {
+                "current": 101,
+                "missing": 1,
+                "missing_grammar_practice": 0,
+                "causes": {
+                    "other": 1
+                }
+            }
+        }
+    },
+    "earlier_reviews_untouched": "yes"
+}

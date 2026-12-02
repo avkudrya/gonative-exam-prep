@@ -16,5 +16,6 @@
     "packages/**/*.ts",
     "scripts/**/*.ts",
     "benchmarks/**/*.ts"
-  ]
+  ],
+  "exclude": ["packages/product-sso/route.ts"]
 }

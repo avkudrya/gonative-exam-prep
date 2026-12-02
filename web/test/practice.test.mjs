@@ -199,14 +199,21 @@ test('Practice from the bank: start from next steps and feedback, one question a
   await linked.getByText('2/5 · 50%').waitFor();
   assert.equal(await linked.getByText('private').count(), 0);
   await page.goto(`${origin}/en/ielts/progress`);
-  const target = `https://grammar-practice.mnemonicwords.app/en/self-practice/from-exams/${step.uuid}`;
+  const handoffDestination = locale => {
+    const origin = 'https://grammar-practice.mnemonicwords.app';
+    const path = `/${locale}/self-practice/from-exams/${step.uuid}`;
+    return process.env.NEXT_PUBLIC_PRODUCT_SSO_ENABLED === '1'
+      ? `${origin}/api/product-sso/start?source=exams&to=${encodeURIComponent(path)}`
+      : `${origin}${path}`;
+  };
+  const target = handoffDestination('en');
   await page.route(target, route => route.fulfill({body: 'Grammar Practice test destination'}));
   await page.locator('.next-steps').getByRole('button', {name: 'Start'}).click();
   await page.waitForURL(target);
   assert.equal(state.sessions.size, 2, 'handoff never opens a new legacy Exams session');
   assert.deepEqual(state.starts.at(-1), {skill_key: 'vocabulary.collocations', attempt_uuid: attempt, recommendation_uuid: step.uuid});
   await page.goto(`${origin}/uk/ielts/progress`);
-  const ukTarget = target.replace('/en/', '/uk/');
+  const ukTarget = handoffDestination('uk');
   await page.route(ukTarget, route => route.fulfill({body: 'Місце призначення тесту Grammar Practice'}));
   await page.locator('.next-steps button').first().click();
   await page.waitForURL(ukTarget);

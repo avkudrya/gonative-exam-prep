@@ -4,6 +4,7 @@ import {useRef, useState} from 'react';
 import {useRouter} from '../i18n/navigation';
 import type {PracticeSession} from '../lib/api/schemas';
 import {bff} from '../lib/bff-client';
+import {productSsoHref} from '../../../packages/product-sso/paths';
 
 /** An explicit click resolves the owned recommendation before leaving Exams. */
 export function PracticeButton({skill, attempt, recommendation, className = 'button', label}: {skill: string; attempt?: string | null; recommendation?: string; className?: string; label?: string}) {
@@ -30,7 +31,7 @@ export function PracticeButton({skill, attempt, recommendation, className = 'but
     if ('grammar_practice' in result.data) {
       const reference = result.data.grammar_practice.reference;
       const suffix = reference ? `/from-exams/${reference}` : '';
-      window.location.assign(`https://grammar-practice.mnemonicwords.app/${locale === 'ru' || locale === 'uk' ? locale : 'en'}/self-practice${suffix}`);
+      window.location.assign(productSsoHref('exams', 'grammar_practice', `/${locale === 'ru' || locale === 'uk' ? locale : 'en'}/self-practice${suffix}`));
       return;
     }
     router.push(`/ielts/practice/${result.data.session.uuid}`);

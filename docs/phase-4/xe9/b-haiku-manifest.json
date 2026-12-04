@@ -1,0 +1,373 @@
+{
+ "format": "xe9-manifest/1",
+ "step": "b-haiku",
+ "model": "claude-haiku-5-5",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "high",
+ "chunk": 20,
+ "no_pilot": true,
+ "submit": "only under docs/phase-4/xe9/<step>-authorization.json",
+ "export": {
+  "source": "local-preliminary",
+  "exported_at": "2026-12-04T23:38:38+00:00",
+  "scanned_at": null
+ },
+ "prompt_file": "scripts/xe9/prompts/b-haiku-review.md",
+ "prompt_sha256": "6ce5e3886aa4f255306305ef3d64287a2b7d8f98cf0983a9070c30ce0d848ab5",
+ "requests_sha256": "61aa979a341cecb31c785ea04d803fa777fe5d52d9989faccd1e1f394296ab81",
+ "requests_file": "tmp/xe9/b-haiku-requests.jsonl",
+ "scope": {
+  "all": {
+   "items": 170,
+   "requests": 13,
+   "approx_input_tokens": 88083,
+   "expected_output_tokens": 119000,
+   "worst_output_tokens": 416000
+  },
+  "grammar_practice": {
+   "items": 170,
+   "requests": 13,
+   "approx_input_tokens": 88083,
+   "expected_output_tokens": 119000,
+   "worst_output_tokens": 416000
+  }
+ },
+ "price_usd_per_mtok": {
+  "input": 0.05,
+  "output": 0.25
+ },
+ "estimate": {
+  "note": "Input approximated at 3 characters per token; count_tokens replaces it.",
+  "expected_output_tokens": 119000
+ },
+ "requests": [
+  {
+   "custom_id": "xe9h-conditionals-second-g01",
+   "topic": "conditionals-second",
+   "gp": true,
+   "items": [
+    50807,
+    50833,
+    50853,
+    50862,
+    50876
+   ],
+   "types": [
+    "multiple_choice"
+   ],
+   "max_tokens": 32000,
+   "approx_input_tokens": 4188
+  },
+  {
+   "custom_id": "xe9h-future-advanced-g01",
+   "topic": "future-advanced",
+   "gp": true,
+   "items": [
+    50819,
+    50827,
+    50829,
+    50836,
+    50840,
+    50844,
+    50852,
+    50858,
+    50868,
+    50875,
+    50884,
+    50885,
+    50887,
+    50895,
+    50897,
+    50912,
+    50913,
+    50918,
+    50927,
+    50937
+   ],
+   "types": [
+    "gap_choice"
+   ],
+   "max_tokens": 32000,
+   "approx_input_tokens": 9034
+  },
+  {
+   "custom_id": "xe9h-future-advanced-g02",
+   "topic": "future-advanced",
+   "gp": true,
+   "items": [
+    50950,
+    50969,
+    50971
+   ],
+   "types": [
+    "gap_choice"
+   ],
+   "max_tokens": 32000,
+   "approx_input_tokens": 7388
+  },
+  {
+   "custom_id": "xe9h-inversion-g01",
+   "topic": "inversion",
+   "gp": true,
+   "items": [
+    50849,
+    50959
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "max_tokens": 32000,
+   "approx_input_tokens": 6750
+  },
+  {
+   "custom_id": "xe9h-modal-obligation-advice-g01",
+   "topic": "modal-obligation-advice",
+   "gp": true,
+   "items": [
+    50809,
+    50813,
+    50817,
+    50825,
+    50837,
+    50848,
+    50854,
+    50881,
+    50921,
+    50923,
+    50930,
+    50931,
+    50933,
+    50942,
+    50953,
+    50956,
+    50967,
+    50972,
+    50974
+   ],
+   "types": [
+    "gap_choice",
+    "multiple_choice"
+   ],
+   "max_tokens": 32000,
+   "approx_input_tokens": 6538
+  },
+  {
+   "custom_id": "xe9h-participle-clauses-g01",
+   "topic": "participle-clauses",
+   "gp": true,
+   "items": [
+    50814,
+    50820,
+    50843,
+    50845,
+    50855,
+    50863,
+    50865,
+    50873,
+    50878,
+    50880,
+    50883,
+    50911,
+    50919,
+    50922,
+    50940,
+    50951,
+    50954,
+    50960,
+    50962,
+    50968
+   ],
+   "types": [
+    "gap_choice"
+   ],
+   "max_tokens": 32000,
+   "approx_input_tokens": 7674
+  },
+  {
+   "custom_id": "xe9h-question-forms-g01",
+   "topic": "question-forms",
+   "gp": true,
+   "items": [
+    50808,
+    50816,
+    50818,
+    50821,
+    50828,
+    50846,
+    50851,
+    50886,
+    50890,
+    50914,
+    50924,
+    50928,
+    50932,
+    50939,
+    50943,
+    50945,
+    50955,
+    50963
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "max_tokens": 32000,
+   "approx_input_tokens": 6520
+  },
+  {
+   "custom_id": "xe9h-unreal-past-advanced-g01",
+   "topic": "unreal-past-advanced",
+   "gp": true,
+   "items": [
+    50812,
+    50815,
+    50830,
+    50831,
+    50834,
+    50835,
+    50838,
+    50847,
+    50856,
+    50859,
+    50860,
+    50866,
+    50870,
+    50872,
+    50874,
+    50882,
+    50892,
+    50899,
+    50900,
+    50906
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "max_tokens": 32000,
+   "approx_input_tokens": 7882
+  },
+  {
+   "custom_id": "xe9h-unreal-past-advanced-g02",
+   "topic": "unreal-past-advanced",
+   "gp": true,
+   "items": [
+    50907,
+    50910,
+    50917,
+    50935,
+    50946,
+    50949,
+    50952,
+    50970,
+    50973
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "max_tokens": 32000,
+   "approx_input_tokens": 6971
+  },
+  {
+   "custom_id": "xe9h-used-to-would-g01",
+   "topic": "used-to-would",
+   "gp": true,
+   "items": [
+    50826
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "max_tokens": 32000,
+   "approx_input_tokens": 6460
+  },
+  {
+   "custom_id": "xe9h-verb-patterns-g01",
+   "topic": "verb-patterns",
+   "gp": true,
+   "items": [
+    50805,
+    50806,
+    50810,
+    50811,
+    50822,
+    50823,
+    50824,
+    50832,
+    50839,
+    50841,
+    50842,
+    50850,
+    50857,
+    50861,
+    50864,
+    50867,
+    50869,
+    50871,
+    50877,
+    50879
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "max_tokens": 32000,
+   "approx_input_tokens": 6382
+  },
+  {
+   "custom_id": "xe9h-verb-patterns-g02",
+   "topic": "verb-patterns",
+   "gp": true,
+   "items": [
+    50888,
+    50889,
+    50891,
+    50893,
+    50894,
+    50896,
+    50898,
+    50901,
+    50902,
+    50903,
+    50904,
+    50905,
+    50908,
+    50909,
+    50915,
+    50916,
+    50920,
+    50925,
+    50926,
+    50929
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "max_tokens": 32000,
+   "approx_input_tokens": 6382
+  },
+  {
+   "custom_id": "xe9h-verb-patterns-g03",
+   "topic": "verb-patterns",
+   "gp": true,
+   "items": [
+    50934,
+    50936,
+    50938,
+    50941,
+    50944,
+    50947,
+    50948,
+    50957,
+    50958,
+    50961,
+    50964,
+    50965,
+    50966
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "max_tokens": 32000,
+   "approx_input_tokens": 5914
+  }
+ ]
+}

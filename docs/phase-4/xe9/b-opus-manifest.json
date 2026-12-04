@@ -1,0 +1,388 @@
+{
+ "format": "xe9-manifest/1",
+ "step": "b-opus",
+ "model": "claude-opus-5-5",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "medium",
+ "chunk": 20,
+ "no_pilot": true,
+ "submit": "only under docs/phase-4/xe9/b-opus-authorization.json",
+ "base_requests_sha256": "2b5ea58f8420805e1bf9c71e25b4c4afd4bf90ca2558184933a18588eee44951",
+ "haiku_checked_sha256": "b761afe928cd46dda2fbf1beedd533f27216e527921d0b06463195a15f55560c",
+ "prompt_file": "scripts/xe9/prompts/b-opus-review.md",
+ "prompt_sha256": "e925aa3ea22b3c85601cc6829fe06462eab146ca3b051020554979d8a2b78ef0",
+ "requests_sha256": "ca3ef1bfed072c50637ee3921540f5c7db09489b5eccce46eaa208d7facf0d74",
+ "requests_file": "tmp/xe9/b-opus-requests.jsonl",
+ "scope": {
+  "items": 170,
+  "requests": 13,
+  "why": {
+   "check": 170
+  },
+  "grammar_practice_items": 170
+ },
+ "price_usd_per_mtok": {
+  "input": 2,
+  "output": 10
+ },
+ "estimate": {
+  "expected_output_tokens": 44200,
+  "worst_output_tokens": 112800
+ },
+ "requests": [
+  {
+   "custom_id": "xe9o-conditionals-second-g01",
+   "topic": "conditionals-second",
+   "gp": true,
+   "items": [
+    50807,
+    50833,
+    50853,
+    50862,
+    50876
+   ],
+   "types": [
+    "multiple_choice"
+   ],
+   "why": {
+    "check": 5
+   },
+   "max_tokens": 4500
+  },
+  {
+   "custom_id": "xe9o-future-advanced-g01",
+   "topic": "future-advanced",
+   "gp": true,
+   "items": [
+    50819,
+    50827,
+    50829,
+    50836,
+    50840,
+    50844,
+    50852,
+    50858,
+    50868,
+    50875,
+    50884,
+    50885,
+    50887,
+    50895,
+    50897,
+    50912,
+    50913,
+    50918,
+    50927,
+    50937
+   ],
+   "types": [
+    "gap_choice"
+   ],
+   "why": {
+    "check": 20
+   },
+   "max_tokens": 12000
+  },
+  {
+   "custom_id": "xe9o-future-advanced-g02",
+   "topic": "future-advanced",
+   "gp": true,
+   "items": [
+    50950,
+    50969,
+    50971
+   ],
+   "types": [
+    "gap_choice"
+   ],
+   "why": {
+    "check": 3
+   },
+   "max_tokens": 3300
+  },
+  {
+   "custom_id": "xe9o-inversion-g01",
+   "topic": "inversion",
+   "gp": true,
+   "items": [
+    50849,
+    50959
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "why": {
+    "check": 2
+   },
+   "max_tokens": 2700
+  },
+  {
+   "custom_id": "xe9o-modal-obligation-advice-g01",
+   "topic": "modal-obligation-advice",
+   "gp": true,
+   "items": [
+    50809,
+    50813,
+    50817,
+    50825,
+    50837,
+    50848,
+    50854,
+    50881,
+    50921,
+    50923,
+    50930,
+    50931,
+    50933,
+    50942,
+    50953,
+    50956,
+    50967,
+    50972,
+    50974
+   ],
+   "types": [
+    "gap_choice",
+    "multiple_choice"
+   ],
+   "why": {
+    "check": 19
+   },
+   "max_tokens": 12000
+  },
+  {
+   "custom_id": "xe9o-participle-clauses-g01",
+   "topic": "participle-clauses",
+   "gp": true,
+   "items": [
+    50814,
+    50820,
+    50843,
+    50845,
+    50855,
+    50863,
+    50865,
+    50873,
+    50878,
+    50880,
+    50883,
+    50911,
+    50919,
+    50922,
+    50940,
+    50951,
+    50954,
+    50960,
+    50962,
+    50968
+   ],
+   "types": [
+    "gap_choice"
+   ],
+   "why": {
+    "check": 20
+   },
+   "max_tokens": 12000
+  },
+  {
+   "custom_id": "xe9o-question-forms-g01",
+   "topic": "question-forms",
+   "gp": true,
+   "items": [
+    50808,
+    50816,
+    50818,
+    50821,
+    50828,
+    50846,
+    50851,
+    50886,
+    50890,
+    50914,
+    50924,
+    50928,
+    50932,
+    50939,
+    50943,
+    50945,
+    50955,
+    50963
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "why": {
+    "check": 18
+   },
+   "max_tokens": 12000
+  },
+  {
+   "custom_id": "xe9o-unreal-past-advanced-g01",
+   "topic": "unreal-past-advanced",
+   "gp": true,
+   "items": [
+    50812,
+    50815,
+    50830,
+    50831,
+    50834,
+    50835,
+    50838,
+    50847,
+    50856,
+    50859,
+    50860,
+    50866,
+    50870,
+    50872,
+    50874,
+    50882,
+    50892,
+    50899,
+    50900,
+    50906
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "why": {
+    "check": 20
+   },
+   "max_tokens": 12000
+  },
+  {
+   "custom_id": "xe9o-unreal-past-advanced-g02",
+   "topic": "unreal-past-advanced",
+   "gp": true,
+   "items": [
+    50907,
+    50910,
+    50917,
+    50935,
+    50946,
+    50949,
+    50952,
+    50970,
+    50973
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "why": {
+    "check": 9
+   },
+   "max_tokens": 6900
+  },
+  {
+   "custom_id": "xe9o-used-to-would-g01",
+   "topic": "used-to-would",
+   "gp": true,
+   "items": [
+    50826
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "why": {
+    "check": 1
+   },
+   "max_tokens": 2100
+  },
+  {
+   "custom_id": "xe9o-verb-patterns-g01",
+   "topic": "verb-patterns",
+   "gp": true,
+   "items": [
+    50805,
+    50806,
+    50810,
+    50811,
+    50822,
+    50823,
+    50824,
+    50832,
+    50839,
+    50841,
+    50842,
+    50850,
+    50857,
+    50861,
+    50864,
+    50867,
+    50869,
+    50871,
+    50877,
+    50879
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "why": {
+    "check": 20
+   },
+   "max_tokens": 12000
+  },
+  {
+   "custom_id": "xe9o-verb-patterns-g02",
+   "topic": "verb-patterns",
+   "gp": true,
+   "items": [
+    50888,
+    50889,
+    50891,
+    50893,
+    50894,
+    50896,
+    50898,
+    50901,
+    50902,
+    50903,
+    50904,
+    50905,
+    50908,
+    50909,
+    50915,
+    50916,
+    50920,
+    50925,
+    50926,
+    50929
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "why": {
+    "check": 20
+   },
+   "max_tokens": 12000
+  },
+  {
+   "custom_id": "xe9o-verb-patterns-g03",
+   "topic": "verb-patterns",
+   "gp": true,
+   "items": [
+    50934,
+    50936,
+    50938,
+    50941,
+    50944,
+    50947,
+    50948,
+    50957,
+    50958,
+    50961,
+    50964,
+    50965,
+    50966
+   ],
+   "types": [
+    "gap_fill"
+   ],
+   "why": {
+    "check": 13
+   },
+   "max_tokens": 9300
+  }
+ ]
+}

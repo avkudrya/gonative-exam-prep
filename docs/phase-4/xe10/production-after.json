@@ -1,0 +1,103 @@
+{
+ "format": "xe10-production-after/1",
+ "note": "Read-only production scan after the XE-10 write (scripts/xe10/scan-missing.php, SELECT in a READ ONLY transaction). No texts.",
+ "summary": {
+  "scanned_at": "2026-12-05T01:29:44+00:00",
+  "grammar_items": 20192,
+  "all_current": 20192,
+  "missing": 0,
+  "by_part": [],
+  "by_cause": [],
+  "locale_states": {
+   "en": {
+    "current": 20192
+   },
+   "ru": {
+    "current": 20192
+   },
+   "uk": {
+    "current": 20192
+   }
+  },
+  "gp": {
+   "eligible_shape": 15437,
+   "missing": 0,
+   "by_part": []
+  },
+  "missing_by_topic": [],
+  "problems": []
+ },
+ "items": {
+  "50825": {
+   "locales": {
+    "en": "current",
+    "ru": "current",
+    "uk": "current"
+   },
+   "reasons": [
+    "explanations_xe10"
+   ],
+   "content_hash": "fdd0ed3f20e7a31c15e42c6d044cb72231ddf6be59f72b757af13c87ec9e9c5a"
+  },
+  "50953": {
+   "locales": {
+    "en": "current",
+    "ru": "current",
+    "uk": "current"
+   },
+   "reasons": [
+    "explanations_xe10"
+   ],
+   "content_hash": "1e7a416646f7efc102ac29b2d333857abccc11f2b189f8106f3586870714b65f"
+  },
+  "50826": {
+   "locales": {
+    "en": "current",
+    "ru": "current",
+    "uk": "current"
+   },
+   "reasons": [
+    "explanations_xe9"
+   ],
+   "content_hash": "1aa449c17bcacc48c71955f8ad0815b5b7b007fa937900dd4619b2a5bc6cf31c"
+  }
+ },
+ "gp_cells": {
+  "modal-obligation-advice/multiple_choice/A2": {
+   "eligible": 28,
+   "current": 28
+  },
+  "modal-obligation-advice/gap_choice/A2": {
+   "eligible": 23,
+   "current": 23
+  }
+ },
+ "gptopup_current": 170,
+ "owner_server_output": {
+  "apply": {
+   "state_token": "0e6c830e710eda93e44fc35dc2989af5aad51764bcf5fd704b370127c4c7f145",
+   "created": 2,
+   "existing": 0,
+   "shown": 6,
+   "rows_inserted": 6,
+   "rows_replaced": 0,
+   "reviews": 6
+  },
+  "repeat_preview": {
+   "state_token": "10861bb213cff426c50daafdb0ecead159e9588c6d4b147ab42dec7155071837",
+   "created": 0,
+   "existing": 2,
+   "shown": 6
+  },
+  "explanations_coverage": {
+   "items": 20192,
+   "grammar_practice": 11881,
+   "current_per_locale": 20192,
+   "missing_per_locale": 0
+  },
+  "backup": {
+   "path": "/home/gonativealex/deploy-backups/exams-xe10-before.IzlEYlMa/xe10-before.sql",
+   "sha256": "e1fd8b57dec27185bbd134034d12618f431506b10f25414609b92537e7471450"
+  }
+ }
+}

@@ -1,3 +1,9 @@
+> **Temporary files and session cleanup**
+>
+> - Create one named, project-specific temporary directory per task with `mktemp -d`. Track the exact paths you create and reuse the directory for retries. Avoid duplicating `node_modules`, `vendor`, or large datasets when existing copies suffice.
+> - Before the final response, save requested outputs, required evidence, and rollback copies in the project's appropriate durable locations. Stop disposable processes you started for the task and remove its verified disposable files. Use scoped cleanup with `trap` or `finally` where practical. Before removing a Git worktree with `git worktree remove`, check for uncommitted changes, local-only commits, and shared Git objects.
+> - At session start, check known temporary paths from interrupted tasks for this project. Remove only exact paths whose ownership, inactivity, and disposability you can verify. Preserve backups, unique work, and files used by other sessions. Record any paths you keep and why in the handoff. Keep `/private/tmp` and `$TMPDIR` cleanup scoped to verified paths.
+
 # GoNative Exam Prep — правила для агентов
 
 Здесь только правила работы. Статус, решения и журнал ведутся в [PLAN.md](PLAN.md):

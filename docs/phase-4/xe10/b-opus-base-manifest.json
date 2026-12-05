@@ -1,0 +1,61 @@
+{
+ "format": "xe10-manifest/1",
+ "step": "b-opus-base",
+ "model": "claude-opus-5-5",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "medium",
+ "chunk": 20,
+ "no_pilot": true,
+ "submit": "never: input measurement only",
+ "export": {
+  "source": "production",
+  "exported_at": "2026-12-05T01:10:32+00:00",
+  "scanned_at": "2026-12-05T01:10:30+00:00"
+ },
+ "prompt_file": "scripts/xe10/prompts/b-opus-review.md",
+ "prompt_sha256": "e925aa3ea22b3c85601cc6829fe06462eab146ca3b051020554979d8a2b78ef0",
+ "requests_sha256": "5d9f474c945ac16d15d51c48feea742ae6a97163e3138fc18095e623bb309892",
+ "requests_file": "tmp/xe10/b-opus-base-requests.jsonl",
+ "scope": {
+  "all": {
+   "items": 2,
+   "requests": 1,
+   "approx_input_tokens": 5001,
+   "expected_output_tokens": 520,
+   "worst_output_tokens": 2700
+  },
+  "grammar_practice": {
+   "items": 2,
+   "requests": 1,
+   "approx_input_tokens": 5001,
+   "expected_output_tokens": 520,
+   "worst_output_tokens": 2700
+  }
+ },
+ "price_usd_per_mtok": {
+  "input": 2,
+  "output": 10
+ },
+ "estimate": {
+  "note": "Input approximated at 3 characters per token; count_tokens replaces it.",
+  "expected_output_tokens": 520
+ },
+ "requests": [
+  {
+   "custom_id": "xe10o-modal-obligation-advice-g01",
+   "topic": "modal-obligation-advice",
+   "gp": true,
+   "items": [
+    50825,
+    50953
+   ],
+   "types": [
+    "gap_choice",
+    "multiple_choice"
+   ],
+   "max_tokens": 2700,
+   "approx_input_tokens": 5001
+  }
+ ]
+}

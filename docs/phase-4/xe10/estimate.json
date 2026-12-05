@@ -1,0 +1,55 @@
+{
+ "format": "xe10-estimate/1",
+ "first_tokens_per_item": {
+  "expected": 196,
+  "worst": 400
+ },
+ "steps": {
+  "b-haiku": {
+   "source": "production",
+   "all": {
+    "items": 2,
+    "requests": 1,
+    "input_tokens": 5663,
+    "expected_usd": 0.0006,
+    "worst_usd": 0.0083
+   },
+   "grammar_practice": {
+    "items": 2,
+    "requests": 1,
+    "input_tokens": 5663,
+    "expected_usd": 0.0006,
+    "worst_usd": 0.0083
+   }
+  },
+  "b-opus": {
+   "source": "production",
+   "all": {
+    "items": 2,
+    "requests": 1,
+    "input_tokens": 5727,
+    "expected_usd": 0.0174,
+    "worst_usd": 0.0401
+   },
+   "grammar_practice": {
+    "items": 2,
+    "requests": 1,
+    "input_tokens": 5727,
+    "expected_usd": 0.0174,
+    "worst_usd": 0.0401
+   }
+  }
+ },
+ "summary": {
+  "all": {
+   "items": 2,
+   "expected_usd": 0.02,
+   "worst_usd": 0.05
+  },
+  "grammar_practice": {
+   "items": 2,
+   "expected_usd": 0.02,
+   "worst_usd": 0.05
+  }
+ }
+}

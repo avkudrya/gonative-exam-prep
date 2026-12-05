@@ -1,0 +1,61 @@
+{
+ "format": "xe10-manifest/1",
+ "step": "b-haiku",
+ "model": "claude-haiku-5-5",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "high",
+ "chunk": 20,
+ "no_pilot": true,
+ "submit": "only under docs/phase-4/xe10/<step>-authorization.json",
+ "export": {
+  "source": "production",
+  "exported_at": "2026-12-05T01:10:32+00:00",
+  "scanned_at": "2026-12-05T01:10:30+00:00"
+ },
+ "prompt_file": "scripts/xe10/prompts/b-haiku-review.md",
+ "prompt_sha256": "6ce5e3886aa4f255306305ef3d64287a2b7d8f98cf0983a9070c30ce0d848ab5",
+ "requests_sha256": "8d00fef5397f7cb55c2974d768d303ee76f05798d8d79dc57c37b0e6d6be18c8",
+ "requests_file": "tmp/xe10/b-haiku-requests.jsonl",
+ "scope": {
+  "all": {
+   "items": 2,
+   "requests": 1,
+   "approx_input_tokens": 4966,
+   "expected_output_tokens": 1400,
+   "worst_output_tokens": 32000
+  },
+  "grammar_practice": {
+   "items": 2,
+   "requests": 1,
+   "approx_input_tokens": 4966,
+   "expected_output_tokens": 1400,
+   "worst_output_tokens": 32000
+  }
+ },
+ "price_usd_per_mtok": {
+  "input": 0.05,
+  "output": 0.25
+ },
+ "estimate": {
+  "note": "Input approximated at 3 characters per token; count_tokens replaces it.",
+  "expected_output_tokens": 1400
+ },
+ "requests": [
+  {
+   "custom_id": "xe10h-modal-obligation-advice-g01",
+   "topic": "modal-obligation-advice",
+   "gp": true,
+   "items": [
+    50825,
+    50953
+   ],
+   "types": [
+    "gap_choice",
+    "multiple_choice"
+   ],
+   "max_tokens": 32000,
+   "approx_input_tokens": 4966
+  }
+ ]
+}

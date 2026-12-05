@@ -1,0 +1,145 @@
+{
+ "format": "xe9-production-after/1",
+ "note": "Read-only production scan after the XE-9 write (scripts/xe9/scan-missing.php, SELECT in a READ ONLY transaction). No texts.",
+ "summary": {
+  "scanned_at": "2026-12-05T00:25:53+00:00",
+  "grammar_items": 20192,
+  "all_current": 20190,
+  "missing": 2,
+  "by_part": {
+   "B": 2
+  },
+  "by_cause": {
+   "no_stale_row": 2
+  },
+  "locale_states": {
+   "en": {
+    "current": 20190,
+    "none": 2
+   },
+   "ru": {
+    "current": 20190,
+    "none": 2
+   },
+   "uk": {
+    "current": 20190,
+    "none": 2
+   }
+  },
+  "gp": {
+   "eligible_shape": 15437,
+   "missing": 2,
+   "by_part": {
+    "B": 2
+   }
+  },
+  "missing_by_topic": {
+   "modal-obligation-advice": {
+    "n": 2,
+    "A": 0,
+    "gp": 2,
+    "spec": 1,
+    "cefr": {
+     "A2": 2
+    }
+   }
+  },
+  "problems": []
+ },
+ "missing_ids": [
+  50825,
+  50953
+ ],
+ "gptopup_range": {
+  "items": 170,
+  "reasons": {
+   "explanations_xe9": 168,
+   "none": 2
+  },
+  "cells": {
+   "conditionals-second/multiple_choice/B1": {
+    "items": 5,
+    "current": 5
+   },
+   "future-advanced/gap_choice/C1": {
+    "items": 23,
+    "current": 23
+   },
+   "inversion/gap_fill/C1": {
+    "items": 2,
+    "current": 2
+   },
+   "modal-obligation-advice/gap_choice/A2": {
+    "items": 7,
+    "current": 6
+   },
+   "modal-obligation-advice/multiple_choice/A2": {
+    "items": 12,
+    "current": 11
+   },
+   "participle-clauses/gap_choice/C1": {
+    "items": 20,
+    "current": 20
+   },
+   "question-forms/gap_fill/A1": {
+    "items": 18,
+    "current": 18
+   },
+   "unreal-past-advanced/gap_fill/C1": {
+    "items": 29,
+    "current": 29
+   },
+   "used-to-would/gap_fill/B1": {
+    "items": 1,
+    "current": 1
+   },
+   "verb-patterns/gap_fill/A2": {
+    "items": 38,
+    "current": 38
+   },
+   "verb-patterns/gap_fill/B1": {
+    "items": 15,
+    "current": 15
+   }
+  }
+ },
+ "gp_cells_short_of_forecast": {
+  "modal-obligation-advice/multiple_choice/A2": {
+   "eligible": 28,
+   "current": 27
+  },
+  "modal-obligation-advice/gap_choice/A2": {
+   "eligible": 23,
+   "current": 22
+  }
+ },
+ "owner_server_output": {
+  "apply": {
+   "state_token": "cc6f5c0dcadee86582b48af4d319c9fa11dfdd2ca1964015c9550a4483a44f2f",
+   "created": 168,
+   "existing": 0,
+   "shown": 504,
+   "rows_inserted": 504,
+   "rows_replaced": 0,
+   "reviews": 504
+  },
+  "repeat_preview": {
+   "state_token": "4b53ae9b0a88ab6a8f414f3655b6dd2f94e09aacc786e7e02f46b5d24e2a2f70",
+   "created": 0,
+   "existing": 168,
+   "shown": 504
+  },
+  "explanations_coverage": {
+   "items": 20192,
+   "grammar_practice": 11881,
+   "current_per_locale": 20190,
+   "missing_per_locale": 2,
+   "missing_grammar_practice": 2,
+   "topic": "modal-obligation-advice"
+  },
+  "backup": {
+   "path": "/home/gonativealex/deploy-backups/exams-xe9-before.0inPjfgf/xe9-before.sql",
+   "sha256": "a8dae84d77e90f7f6a49d02d8fe6472b579ac9b1c715dce8995f08deb034238e"
+  }
+ }
+}

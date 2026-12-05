@@ -99,6 +99,17 @@ export function apiBase() {
 
 export type BackendOptions = {maxBytes?: number; timeoutMs?: number; headers?: Record<string, string>};
 
+/**
+ * The visitor's IP for the API: it calls come from this server, so without it every visitor has the
+ * server's address (rate limits, the account's country and city). nginx sets X-Real-IP from the
+ * connection, replacing anything the client sent; the API honours X-Forwarded-For only from its
+ * TRUSTED_PROXIES.
+ */
+export function visitorHeaders(request: Request): Record<string, string> {
+  const ip = request.headers.get('x-real-ip')?.trim();
+  return ip && /^[0-9a-f.:]{2,45}$/i.test(ip) ? {'X-Forwarded-For': ip} : {};
+}
+
 /** P7.12: one multipart upload (a Speaking answer's recording and its fields), built by the BFF from checked parts only. */
 export async function backendForm(path: string, form: FormData, token: string, options: BackendOptions = {}) {
   const base = apiBase();

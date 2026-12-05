@@ -4,7 +4,7 @@ import {identitySchema} from '../../../../lib/api/schemas';
 import {requestKeyPattern, resolve, sessionPaths} from '../../../../server/bff-routes';
 import {trustedRequestOrigin} from '../../../../server/request-origin';
 import {landingExamFor} from '../../../../lib/hosts';
-import {backend, backendForm, BackendError, cookieName} from '../../../../server/upstream';
+import {backend, backendForm, BackendError, cookieName, visitorHeaders} from '../../../../server/upstream';
 
 /*
  * Browser → BFF → MultiAdmin `api/exam/*`. The session token stays in an httpOnly cookie of this host;
@@ -105,7 +105,7 @@ async function handle(req: NextRequest, {params}: {params: Promise<{path: string
       out.append(name, value);
     }
     try {
-      const output = route.output(await backendForm(route.upstream, out, token, {maxBytes: route.maxBytes, timeoutMs: route.timeoutMs}));
+      const output = route.output(await backendForm(route.upstream, out, token, {maxBytes: route.maxBytes, timeoutMs: route.timeoutMs, headers: visitorHeaders(req)}));
       return reply(output.data, output.status);
     } catch (error) {
       const status = error instanceof BackendError ? error.status : 502;
@@ -133,7 +133,7 @@ async function handle(req: NextRequest, {params}: {params: Promise<{path: string
     const result = await backend(route.upstream, req.method, data, route.authenticated ? token : undefined, {
       maxBytes: route.maxBytes,
       timeoutMs: route.timeoutMs,
-      headers: route.requestKey && key ? {'Idempotency-Key': key} : undefined,
+      headers: {...visitorHeaders(req), ...(route.requestKey && key ? {'Idempotency-Key': key} : {})},
     });
     if (sessionPaths.has(path)) {
       const session = z.object({

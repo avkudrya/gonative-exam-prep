@@ -83,10 +83,12 @@ test('BFF: allowlist, CSRF, session cookie, error projection, no essay or token 
   state.failure = null;
 
   // Confirmations return only the fixed status.
-  r = await send('auth/register', 'POST', {email: 'learner@example.test', password: 'long-enough-1', password_confirmation: 'long-enough-1', locale: 'ru'});
+  r = await send('auth/register', 'POST', {email: 'learner@example.test', password: 'long-enough-1', password_confirmation: 'long-enough-1', locale: 'ru'}, {'X-Real-IP': '88.0.0.5'});
   assert.equal(r.status, 202);
   assert.deepEqual(await r.json(), {status: 'verification_required'});
   assert.deepEqual(api.calls.at(-1).body, {email: 'learner@example.test', password: 'long-enough-1', locale: 'ru'});
+  // The visitor IP that nginx sets reaches the API (country and city of the account, per-visitor limits).
+  assert.equal(api.calls.at(-1).headers['x-forwarded-for'], '88.0.0.5');
 
   // Sign-in: token only in an httpOnly host cookie, never in the body.
   r = await send('auth/login', 'POST', {email: 'learner@example.test', password: 'correct-password'});

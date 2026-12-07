@@ -1,0 +1,1241 @@
+{
+    "form": {
+        "first": []
+    },
+    "part": {
+        "audio": {
+            "file": "audio/l12-p4.mp3",
+            "bytes": 5198732,
+            "sha256": "116cc7a971d7c1bed4af88b1e8755808c84f8a2c186b013a7072ca5e28163699",
+            "voices": {
+                "lecturer": {
+                    "voice": "w9rPM8AIZle60Nbpw7nl",
+                    "provider": "elevenlabs"
+                },
+                "narrator": {
+                    "voice": "UEKYgullGqaF0keqT8Bu",
+                    "provider": "elevenlabs"
+                }
+            },
+            "segments": [
+                {
+                    "kind": "narrator",
+                    "text": "Part 4. You will hear a lecturer in photographic conservation discussing how an archive dealt with a leak that damaged its photograph collection. First, you have some time to look at questions 31 to 35.",
+                    "endMs": 14360,
+                    "startMs": 0
+                },
+                {
+                    "kind": "pause",
+                    "endMs": 44360,
+                    "purpose": "read",
+                    "startMs": 14360,
+                    "questions": [
+                        31,
+                        35
+                    ]
+                },
+                {
+                    "kind": "turn",
+                    "turn": 0,
+                    "endMs": 65520,
+                    "startMs": 44360
+                },
+                {
+                    "kind": "turn",
+                    "turn": 1,
+                    "endMs": 82040,
+                    "startMs": 65520
+                },
+                {
+                    "kind": "turn",
+                    "turn": 2,
+                    "endMs": 102560,
+                    "startMs": 82040
+                },
+                {
+                    "kind": "turn",
+                    "turn": 3,
+                    "endMs": 123720,
+                    "startMs": 102560
+                },
+                {
+                    "kind": "turn",
+                    "turn": 4,
+                    "endMs": 147120,
+                    "startMs": 123720
+                },
+                {
+                    "kind": "turn",
+                    "turn": 5,
+                    "endMs": 161720,
+                    "startMs": 147120
+                },
+                {
+                    "kind": "turn",
+                    "turn": 6,
+                    "endMs": 182800,
+                    "startMs": 161720
+                },
+                {
+                    "kind": "turn",
+                    "turn": 7,
+                    "endMs": 200280,
+                    "startMs": 182800
+                },
+                {
+                    "kind": "turn",
+                    "turn": 8,
+                    "endMs": 212720,
+                    "startMs": 200280
+                },
+                {
+                    "kind": "narrator",
+                    "text": "Now look at questions 36 to 40.",
+                    "endMs": 216120,
+                    "startMs": 212720
+                },
+                {
+                    "kind": "pause",
+                    "endMs": 246120,
+                    "purpose": "read",
+                    "startMs": 216120,
+                    "questions": [
+                        36,
+                        40
+                    ]
+                },
+                {
+                    "kind": "turn",
+                    "turn": 9,
+                    "endMs": 263440,
+                    "startMs": 246120
+                },
+                {
+                    "kind": "turn",
+                    "turn": 10,
+                    "endMs": 288440,
+                    "startMs": 263440
+                },
+                {
+                    "kind": "turn",
+                    "turn": 11,
+                    "endMs": 309600,
+                    "startMs": 288440
+                },
+                {
+                    "kind": "turn",
+                    "turn": 12,
+                    "endMs": 331640,
+                    "startMs": 309600
+                },
+                {
+                    "kind": "turn",
+                    "turn": 13,
+                    "endMs": 357120,
+                    "startMs": 331640
+                },
+                {
+                    "kind": "turn",
+                    "turn": 14,
+                    "endMs": 380600,
+                    "startMs": 357120
+                },
+                {
+                    "kind": "turn",
+                    "turn": 15,
+                    "endMs": 397340,
+                    "startMs": 380600
+                },
+                {
+                    "kind": "narrator",
+                    "text": "That is the end of Part 4. You now have thirty seconds to check your answers.",
+                    "endMs": 403140,
+                    "startMs": 397340
+                },
+                {
+                    "kind": "pause",
+                    "endMs": 433140,
+                    "purpose": "check",
+                    "startMs": 403140
+                }
+            ],
+            "durationMs": 433140
+        },
+        "title": "Prioritising water-damaged photographs",
+        "turns": [
+            {
+                "text": "Good morning, everyone. Today I want to look at a case study from a regional archive in Toowoomba, where a burst pipe in the roof soaked part of the photograph store over a long weekend. Nobody discovered it until the Tuesday. So the question for the staff was simple, really: with limited people and limited time, what do you save first?",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "To answer that, you need to understand that a photograph isn't one material. It's a set of layers, and each layer reacts to water in its own way. Let's start with the most common type, the gelatine print, which covers most black-and-white photos from the twentieth century.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Now, students often expect the image to simply wash off. It doesn't, at least not straight away. Instead, the gelatine absorbs water and swells, and within about an hour the surface goes sticky. So if two prints are touching, they bond together, and separating them later can pull the image away.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Older albumen prints, from the eighteen-hundreds, behave differently. They were made with egg white on very thin paper. People tend to assume that thin paper will tear when it's wet, and of course it can, but the bigger problem comes as it dries. The print will curl, sometimes into a tight tube, and the image layer cracks.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Then there are tintypes, which were popular for portraits in the colonial period. Despite the name, there's no tin in them at all. The base is a thin sheet of iron, and the varnish on top is rarely perfect, so the real danger is rust, which creeps under the image from the edges. Glass plate negatives, by contrast, are fairly tolerant of water, as long as nobody drops them.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Modern material isn't safer, I'm afraid. Inkjet prints from the last twenty years or so are actually the most vulnerable of all. Many of the inks dissolve in water, so they can run within minutes, long before anyone notices a leak.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Film negatives on acetate are a slower problem. Acetate already breaks down on its own over decades, and moisture speeds that up. The tell-tale sign is the smell. Some staff in Toowoomba described it as pickles, which is close enough, but what you're actually detecting is vinegar, because the film is releasing acid.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "And finally, across every type, there's mould. A lot of guides say you have about a week before it appears. That might be true in a cool climate, but this was Queensland in February, warm and humid, and the staff found mould starting on some prints after just three days.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Right. So that's why the materials matter. Now let's look at the order the archive's trained staff worked in once they were allowed back into the building, because the order is really the key to the whole thing.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "The first step had nothing to do with photographs. Water and electricity don't mix. The building manager wanted to let staff straight in, but the archive's policy is clear: no one enters until an electrician has checked the room and signed it off. That took most of Tuesday morning.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Next comes documentation, and this is where people are tempted to rush. Before a single box was moved, staff photographed each shelf exactly as it was found. They did consider photographing every individual item, but with thousands of objects that would've taken days. Shelf-level photos show where the water came in and which boxes sat underneath it, and that matters later for the insurance claim.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Then each box was opened and assessed. In the past, conservators wrote a free description of the damage, which was slow and very hard to compare. These days they use a standard checklist, ticking off things like stuck prints, curling or that vinegar smell. That way, two people assessing the same box reach the same result.",
+                "speaker": "lecturer"
+            },
+            {
+                "say": "Now, wet material can't all be treated at once. The rule they followed was forty-eight hours: anything that couldn't be air-dried within that time was frozen. Freezing doesn't fix anything, but it stops mould and buys you time. The local council lent them space in a commercial freezer, which would otherwise have cost around six thousand dollars a month.",
+                "text": "Now, wet material can't all be treated at once. The rule they followed was forty-eight hours: anything that couldn't be air-dried within that time was frozen. Freezing doesn't fix anything, but it stops mould and buys you time. The local council lent them space in a commercial freezer, which would otherwise have cost around $6,000 a month.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Then comes the actual prioritising. Each item gets a score combining two things: how vulnerable the material is, which is where the first half of this lecture comes in, and its significance, meaning how important it is to the collection and the community. You'll notice I haven't mentioned money. Market value is deliberately left out, because a cheap family snapshot might be the only image of a local event.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "And that brings me to the limits of the process. Significance can only be judged if you know what an item is, and about a third of this collection had never been catalogued. You might expect unknown items to go to the bottom of the pile. But the archive's rule is the opposite: anything without a record is automatically rated high, simply because staff can't rule out that it's important.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "That does mean the high-priority list gets very long, and some fairly ordinary material gets treated ahead of things that matter more. It's an imperfect system, and the staff would be the first to admit it. Next week, we'll look at how frozen prints are thawed and dried.",
+                "speaker": "lecturer"
+            }
+        ],
+        "groups": [
+            {
+                "type": "note_completion",
+                "limit": {
+                    "words": 1,
+                    "number": false
+                },
+                "title": "How photographic materials react to water",
+                "questions": [
+                    {
+                        "answer": [
+                            "sticky"
+                        ],
+                        "prompt": "Gelatine prints: after about an hour the surface turns ______, so touching prints may bond together",
+                        "numbers": [
+                            31
+                        ],
+                        "evidence": "within about an hour the surface goes sticky",
+                        "explanation": {
+                            "en": "The lecturer says the gelatine swells and the surface goes sticky within about an hour. Many students expect the image to wash off, but she says this does not happen straight away.",
+                            "ru": "Лектор объясняет, что желатин набухает и примерно через час поверхность становится липкой. Многие студенты ожидают, что изображение смоется, но, по её словам, сразу этого не происходит.",
+                            "uk": "Лекторка пояснює, що желатин набухає і приблизно за годину поверхня стає липкою. Багато студентів очікують, що зображення змиється, але, за її словами, одразу цього не відбувається."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "curl"
+                        ],
+                        "prompt": "Albumen prints: the thin paper is likely to ______ as it dries",
+                        "numbers": [
+                            32
+                        ],
+                        "evidence": "The print will curl, sometimes into a tight tube",
+                        "explanation": {
+                            "en": "She admits the thin paper can tear when wet, but says the bigger problem comes during drying, when the print curls.",
+                            "ru": "Она признаёт, что тонкая бумага может порваться, когда намокнет, но говорит, что проблема посерьёзнее возникает при сушке: снимок скручивается.",
+                            "uk": "Вона визнає, що тонкий папір може порватися, коли намокне, але каже, що серйозніша проблема виникає під час сушіння: знімок скручується."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "rust"
+                        ],
+                        "prompt": "Tintypes: the biggest threat is ______, which starts at the edges of the plate",
+                        "numbers": [
+                            33
+                        ],
+                        "evidence": "so the real danger is rust, which creeps under the image from the edges",
+                        "explanation": {
+                            "en": "Tintypes have an iron base, so rust is the real danger. Despite the name, they contain no tin.",
+                            "ru": "У ферротипов («tintypes») железная основа, поэтому настоящая опасность для них — ржавчина. Несмотря на название, олова («tin») в них нет.",
+                            "uk": "Феротипи («tintypes») мають залізну основу, тому справжня небезпека для них — іржа. Попри назву, олова («tin») в них немає."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "run"
+                        ],
+                        "prompt": "Inkjet prints: the most vulnerable type; the inks dissolve in water and can ______ within minutes",
+                        "numbers": [
+                            34
+                        ],
+                        "evidence": "so they can run within minutes",
+                        "explanation": {
+                            "en": "The lecturer says many inkjet inks dissolve in water, so they can run within minutes, before anyone notices a leak. The word that goes with 'within minutes' is 'run'.",
+                            "ru": "Лектор говорит, что многие чернила для струйной печати растворяются в воде, поэтому могут потечь за считаные минуты, ещё до того, как кто-то заметит протечку. К словам «within minutes» относится слово «run».",
+                            "uk": "Лекторка каже, що багато чорнил для струменевого друку розчиняються у воді, тому можуть потекти за лічені хвилини, ще до того, як хтось помітить протікання. До слів «within minutes» належить слово «run»."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "vinegar"
+                        ],
+                        "prompt": "Acetate negatives: a smell of ______ shows the film is breaking down",
+                        "numbers": [
+                            35
+                        ],
+                        "evidence": "what you're actually detecting is vinegar",
+                        "explanation": {
+                            "en": "Some staff said the smell was like pickles, but the lecturer says the smell is really vinegar, caused by acid from the film.",
+                            "ru": "Некоторые сотрудники говорили, что запах напоминает соленья («pickles»), но лектор объясняет, что на самом деле это запах уксуса («vinegar»), который появляется из-за кислоты, выделяемой плёнкой.",
+                            "uk": "Деякі працівники казали, що запах нагадує соління («pickles»), але лекторка пояснює, що насправді це запах оцту («vinegar»), який з'являється через кислоту, що виділяється з плівки."
+                        }
+                    }
+                ],
+                "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer."
+            },
+            {
+                "type": "flow_chart_completion",
+                "limit": {
+                    "words": 1,
+                    "number": false
+                },
+                "title": "Responding to the leak: order of work",
+                "questions": [
+                    {
+                        "answer": [
+                            "electrician"
+                        ],
+                        "prompt": "Staff wait until an ______ confirms the room is safe to enter",
+                        "numbers": [
+                            36
+                        ],
+                        "evidence": "no one enters until an electrician has checked the room and signed it off",
+                        "explanation": {
+                            "en": "The building manager wanted to let staff in at once, but the policy says an electrician must check the room first.",
+                            "ru": "Управляющий зданием хотел сразу впустить сотрудников, но по правилам сначала помещение должен проверить электрик.",
+                            "uk": "Керівник будівлі хотів одразу впустити працівників, але за правилами спершу приміщення має перевірити електрик."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "shelf"
+                        ],
+                        "prompt": "Each ______ is photographed in its original state before anything is moved",
+                        "numbers": [
+                            37
+                        ],
+                        "evidence": "staff photographed each shelf exactly as it was found",
+                        "explanation": {
+                            "en": "Staff photographed whole shelves. They thought about photographing each individual item, but it would have taken days.",
+                            "ru": "Сотрудники фотографировали стеллажи целиком. Они думали снимать каждый предмет по отдельности, но на это ушло бы несколько дней.",
+                            "uk": "Працівники фотографували стелажі повністю. Вони думали знімати кожен предмет окремо, але на це пішло б кілька днів."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "checklist"
+                        ],
+                        "prompt": "The damage in every box is recorded on a ______ so results can be compared",
+                        "numbers": [
+                            38
+                        ],
+                        "evidence": "These days they use a standard checklist",
+                        "explanation": {
+                            "en": "In the past conservators wrote free descriptions, but now they use a standard checklist so different people get the same result.",
+                            "ru": "Раньше реставраторы составляли описания в свободной форме, а теперь пользуются стандартным контрольным списком, чтобы у разных людей получался одинаковый результат.",
+                            "uk": "Раніше реставратори складали описи в довільній формі, а тепер користуються стандартним контрольним списком, щоб у різних людей виходив однаковий результат."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "frozen"
+                        ],
+                        "prompt": "Wet items that cannot be air-dried within 48 hours are ______",
+                        "numbers": [
+                            39
+                        ],
+                        "evidence": "anything that couldn't be air-dried within that time was frozen",
+                        "explanation": {
+                            "en": "Items that could not be air-dried within forty-eight hours were frozen to stop mould and gain time.",
+                            "ru": "Предметы, которые не удавалось высушить на воздухе за сорок восемь часов, замораживали, чтобы остановить развитие плесени и выиграть время.",
+                            "uk": "Предмети, які не вдавалося висушити на повітрі за сорок вісім годин, заморожували, щоб зупинити розвиток цвілі й виграти час."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "significance"
+                        ],
+                        "prompt": "Each item's priority score combines vulnerability and ______",
+                        "numbers": [
+                            40
+                        ],
+                        "evidence": "and its significance, meaning how important it is to the collection and the community",
+                        "explanation": {
+                            "en": "The score combines how vulnerable the material is with its significance. Money and market value are deliberately left out.",
+                            "ru": "Оценка складывается из того, насколько уязвим материал, и из его значимости. Деньги и рыночную стоимость намеренно не берут в расчёт.",
+                            "uk": "Оцінка поєднує те, наскільки вразливий матеріал, і його значущість. Гроші та ринкову вартість навмисно не враховують."
+                        }
+                    }
+                ],
+                "instruction": "Complete the flow chart below. Write ONE WORD ONLY for each answer."
+            }
+        ],
+        "context": "You will hear a lecturer in photographic conservation discussing how an archive dealt with a leak that damaged its photograph collection.",
+        "speakers": [
+            {
+                "id": "lecturer",
+                "name": "Jacqui Elsworth",
+                "role": "lecturer in photographic conservation",
+                "accent": "australian",
+                "gender": "female"
+            }
+        ]
+    },
+    "plan": "l12|p4",
+    "calls": [
+        {
+            "step": "generate",
+            "model": "claude-opus-5-5",
+            "reused": false,
+            "costUsd": 0.21262,
+            "provider": "anthropic",
+            "outputTokens": 9502
+        },
+        {
+            "step": "solve.a",
+            "model": "claude-sonnet-5-5",
+            "reused": false,
+            "costUsd": 0.0118,
+            "provider": "anthropic",
+            "outputTokens": 500
+        },
+        {
+            "step": "solve.b",
+            "model": "gpt-5.4-2026-03-05",
+            "reused": false,
+            "costUsd": 0.013375,
+            "provider": "openai",
+            "outputTokens": 542
+        },
+        {
+            "step": "revise",
+            "model": "claude-opus-5-5",
+            "reused": false,
+            "costUsd": 0.028472,
+            "provider": "anthropic",
+            "outputTokens": 642
+        },
+        {
+            "step": "resolve.a",
+            "model": "claude-sonnet-5-5",
+            "reused": false,
+            "costUsd": 0.006182,
+            "provider": "anthropic",
+            "outputTokens": 63
+        },
+        {
+            "step": "resolve.b",
+            "model": "gpt-5.4-2026-03-05",
+            "reused": false,
+            "costUsd": 0.00588,
+            "provider": "openai",
+            "outputTokens": 107
+        },
+        {
+            "step": "control",
+            "model": "grok-4.7",
+            "reused": false,
+            "costUsd": 0.01227,
+            "provider": "xai",
+            "outputTokens": 915
+        },
+        {
+            "step": "translate",
+            "model": "claude-opus-5-5",
+            "reused": false,
+            "costUsd": 0.060852,
+            "provider": "anthropic",
+            "outputTokens": 2813
+        }
+    ],
+    "draft": {
+        "map": {
+            "cols": 0,
+            "rows": 0,
+            "paths": [],
+            "title": "",
+            "features": [],
+            "entrances": []
+        },
+        "title": "Prioritising water-damaged photographs",
+        "turns": [
+            {
+                "text": "Good morning, everyone. Today I want to look at a case study from a regional archive in Toowoomba, where a burst pipe in the roof soaked part of the photograph store over a long weekend. Nobody discovered it until the Tuesday. So the question for the staff was simple, really: with limited people and limited time, what do you save first?",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "To answer that, you need to understand that a photograph isn't one material. It's a set of layers, and each layer reacts to water in its own way. Let's start with the most common type, the gelatine print, which covers most black-and-white photos from the twentieth century.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Now, students often expect the image to simply wash off. It doesn't, at least not straight away. Instead, the gelatine absorbs water and swells, and within about an hour the surface goes sticky. So if two prints are touching, they bond together, and separating them later can pull the image away.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Older albumen prints, from the eighteen-hundreds, behave differently. They were made with egg white on very thin paper. People tend to assume that thin paper will tear when it's wet, and of course it can, but the bigger problem comes as it dries. The print will curl, sometimes into a tight tube, and the image layer cracks.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Then there are tintypes, which were popular for portraits in the colonial period. Despite the name, there's no tin in them at all. The base is a thin sheet of iron, and the varnish on top is rarely perfect, so the real danger is rust, which creeps under the image from the edges. Glass plate negatives, by contrast, are fairly tolerant of water, as long as nobody drops them.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Modern material isn't safer, I'm afraid. Inkjet prints from the last twenty years or so are actually the most vulnerable of all. Many of the inks dissolve in water, so they can run within minutes, long before anyone notices a leak.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Film negatives on acetate are a slower problem. Acetate already breaks down on its own over decades, and moisture speeds that up. The tell-tale sign is the smell. Some staff in Toowoomba described it as pickles, which is close enough, but what you're actually detecting is vinegar, because the film is releasing acid.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "And finally, across every type, there's mould. A lot of guides say you have about a week before it appears. That might be true in a cool climate, but this was Queensland in February, warm and humid, and the staff found mould starting on some prints after just three days.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Right. So that's why the materials matter. Now let's look at the order the archive's trained staff worked in once they were allowed back into the building, because the order is really the key to the whole thing.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "The first step had nothing to do with photographs. Water and electricity don't mix. The building manager wanted to let staff straight in, but the archive's policy is clear: no one enters until an electrician has checked the room and signed it off. That took most of Tuesday morning.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Next comes documentation, and this is where people are tempted to rush. Before a single box was moved, staff photographed each shelf exactly as it was found. They did consider photographing every individual item, but with thousands of objects that would've taken days. Shelf-level photos show where the water came in and which boxes sat underneath it, and that matters later for the insurance claim.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Then each box was opened and assessed. In the past, conservators wrote a free description of the damage, which was slow and very hard to compare. These days they use a standard checklist, ticking off things like stuck prints, curling or that vinegar smell. That way, two people assessing the same box reach the same result.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Now, wet material can't all be treated at once. The rule they followed was forty-eight hours: anything that couldn't be air-dried within that time was frozen. Freezing doesn't fix anything, but it stops mould and buys you time. The local council lent them space in a commercial freezer, which would otherwise have cost around $6,000 a month.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Then comes the actual prioritising. Each item gets a score combining two things: how vulnerable the material is, which is where the first half of this lecture comes in, and its significance, meaning how important it is to the collection and the community. You'll notice I haven't mentioned money. Market value is deliberately left out, because a cheap family snapshot might be the only image of a local event.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "And that brings me to the limits of the process. Significance can only be judged if you know what an item is, and about a third of this collection had never been catalogued. You might expect unknown items to go to the bottom of the pile. But the archive's rule is the opposite: anything without a record is automatically rated high, simply because staff can't rule out that it's important.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "That does mean the high-priority list gets very long, and some fairly ordinary material gets treated ahead of things that matter more. It's an imperfect system, and the staff would be the first to admit it. Next week, we'll look at how frozen prints are thawed and dried.",
+                "speaker": "lecturer"
+            }
+        ],
+        "blocks": [
+            {
+                "type": "note_completion",
+                "reuse": false,
+                "title": "How photographic materials react to water",
+                "options": [],
+                "questions": [
+                    {
+                        "answer": [
+                            "sticky"
+                        ],
+                        "prompt": "Gelatine prints: after about an hour the surface turns ______, so touching prints may bond together",
+                        "options": [],
+                        "evidence": "within about an hour the surface goes sticky",
+                        "explanation": "The lecturer says the gelatine swells and the surface goes sticky within about an hour. Many students expect the image to wash off, but she says this does not happen straight away."
+                    },
+                    {
+                        "answer": [
+                            "curl"
+                        ],
+                        "prompt": "Albumen prints: the thin paper is likely to ______ as it dries",
+                        "options": [],
+                        "evidence": "The print will curl, sometimes into a tight tube",
+                        "explanation": "She admits the thin paper can tear when wet, but says the bigger problem comes during drying, when the print curls."
+                    },
+                    {
+                        "answer": [
+                            "rust"
+                        ],
+                        "prompt": "Tintypes: the biggest threat is ______, which starts at the edges of the plate",
+                        "options": [],
+                        "evidence": "so the real danger is rust, which creeps under the image from the edges",
+                        "explanation": "Tintypes have an iron base, so rust is the real danger. Despite the name, they contain no tin."
+                    },
+                    {
+                        "answer": [
+                            "run"
+                        ],
+                        "prompt": "Inkjet prints: the most vulnerable type, because the ink can ______ almost immediately",
+                        "options": [],
+                        "evidence": "so they can run within minutes",
+                        "explanation": "Many inkjet inks dissolve in water, so they can run within minutes, before anyone notices the leak."
+                    },
+                    {
+                        "answer": [
+                            "vinegar"
+                        ],
+                        "prompt": "Acetate negatives: a smell of ______ shows the film is breaking down",
+                        "options": [],
+                        "evidence": "what you're actually detecting is vinegar",
+                        "explanation": "Some staff said the smell was like pickles, but the lecturer says the smell is really vinegar, caused by acid from the film."
+                    },
+                    {
+                        "answer": [
+                            "three",
+                            "3"
+                        ],
+                        "prompt": "Mould: in the humid conditions, it appeared after only ______ days",
+                        "options": [],
+                        "evidence": "the staff found mould starting on some prints after just three days",
+                        "explanation": "Guides often say you have about a week, but in warm, humid Queensland the mould began after just three days."
+                    }
+                ],
+                "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer."
+            },
+            {
+                "type": "flow_chart_completion",
+                "reuse": false,
+                "title": "Responding to the leak: order of work",
+                "options": [],
+                "questions": [
+                    {
+                        "answer": [
+                            "electrician"
+                        ],
+                        "prompt": "Staff wait until an ______ confirms the room is safe to enter",
+                        "options": [],
+                        "evidence": "no one enters until an electrician has checked the room and signed it off",
+                        "explanation": "The building manager wanted to let staff in at once, but the policy says an electrician must check the room first."
+                    },
+                    {
+                        "answer": [
+                            "shelf"
+                        ],
+                        "prompt": "Each ______ is photographed in its original state before anything is moved",
+                        "options": [],
+                        "evidence": "staff photographed each shelf exactly as it was found",
+                        "explanation": "Staff photographed whole shelves. They thought about photographing each individual item, but it would have taken days."
+                    },
+                    {
+                        "answer": [
+                            "checklist"
+                        ],
+                        "prompt": "The damage in every box is recorded on a ______ so results can be compared",
+                        "options": [],
+                        "evidence": "These days they use a standard checklist",
+                        "explanation": "In the past conservators wrote free descriptions, but now they use a standard checklist so different people get the same result."
+                    },
+                    {
+                        "answer": [
+                            "frozen"
+                        ],
+                        "prompt": "Wet items that cannot be air-dried within 48 hours are ______",
+                        "options": [],
+                        "evidence": "anything that couldn't be air-dried within that time was frozen",
+                        "explanation": "Items that could not be air-dried within forty-eight hours were frozen to stop mould and gain time."
+                    },
+                    {
+                        "answer": [
+                            "significance"
+                        ],
+                        "prompt": "Each item's priority score combines vulnerability and ______",
+                        "options": [],
+                        "evidence": "and its significance, meaning how important it is to the collection and the community",
+                        "explanation": "The score combines how vulnerable the material is with its significance. Money and market value are deliberately left out."
+                    },
+                    {
+                        "answer": [
+                            "high"
+                        ],
+                        "prompt": "Items with no catalogue record automatically receive a ______ rating",
+                        "options": [],
+                        "evidence": "anything without a record is automatically rated high",
+                        "explanation": "You might expect unknown items to be at the bottom of the list, but the rule is the opposite: they are rated high because they might be important."
+                    }
+                ],
+                "instruction": "Complete the flow chart below. Write ONE WORD ONLY for each answer."
+            }
+        ],
+        "context": "You will hear a lecturer in photographic conservation discussing how an archive dealt with a leak that damaged its photograph collection.",
+        "speakers": [
+            {
+                "id": "lecturer",
+                "name": "Jacqui Elsworth"
+            }
+        ]
+    },
+    "solve": {
+        "a": {
+            "b1q1": {
+                "marks": [
+                    true
+                ],
+                "quote": "within about an hour the surface goes sticky",
+                "answer": [
+                    "sticky"
+                ],
+                "correct": true
+            },
+            "b1q2": {
+                "marks": [
+                    true
+                ],
+                "quote": "The print will curl, sometimes into a tight tube, and the image layer cracks.",
+                "answer": [
+                    "curl"
+                ],
+                "correct": true
+            },
+            "b1q3": {
+                "marks": [
+                    true
+                ],
+                "quote": "the real danger is rust, which creeps under the image from the edges",
+                "answer": [
+                    "rust"
+                ],
+                "correct": true
+            },
+            "b1q4": {
+                "marks": [
+                    false
+                ],
+                "quote": "Many of the inks dissolve in water, so they can run within minutes",
+                "answer": [
+                    "dissolve"
+                ],
+                "correct": false
+            },
+            "b1q5": {
+                "marks": [
+                    true
+                ],
+                "quote": "what you're actually detecting is vinegar, because the film is releasing acid",
+                "answer": [
+                    "vinegar"
+                ],
+                "correct": true
+            },
+            "b1q6": {
+                "marks": [
+                    true
+                ],
+                "quote": "the staff found mould starting on some prints after just three days",
+                "answer": [
+                    "three"
+                ],
+                "correct": true
+            },
+            "b2q1": {
+                "marks": [
+                    true
+                ],
+                "quote": "no one enters until an electrician has checked the room and signed it off",
+                "answer": [
+                    "electrician"
+                ],
+                "correct": true
+            },
+            "b2q2": {
+                "marks": [
+                    true
+                ],
+                "quote": "staff photographed each shelf exactly as it was found",
+                "answer": [
+                    "shelf"
+                ],
+                "correct": true
+            },
+            "b2q3": {
+                "marks": [
+                    true
+                ],
+                "quote": "These days they use a standard checklist, ticking off things like stuck prints",
+                "answer": [
+                    "checklist"
+                ],
+                "correct": true
+            },
+            "b2q4": {
+                "marks": [
+                    true
+                ],
+                "quote": "anything that couldn't be air-dried within that time was frozen",
+                "answer": [
+                    "frozen"
+                ],
+                "correct": true
+            },
+            "b2q5": {
+                "marks": [
+                    true
+                ],
+                "quote": "how vulnerable the material is... and its significance",
+                "answer": [
+                    "significance"
+                ],
+                "correct": true
+            },
+            "b2q6": {
+                "marks": [
+                    true
+                ],
+                "quote": "anything without a record is automatically rated high",
+                "answer": [
+                    "high"
+                ],
+                "correct": true
+            }
+        },
+        "b": {
+            "b1q1": {
+                "marks": [
+                    true
+                ],
+                "quote": "within about an hour the surface goes sticky",
+                "answer": [
+                    "sticky"
+                ],
+                "correct": true
+            },
+            "b1q2": {
+                "marks": [
+                    true
+                ],
+                "quote": "The print will curl, sometimes into a tight tube",
+                "answer": [
+                    "curl"
+                ],
+                "correct": true
+            },
+            "b1q3": {
+                "marks": [
+                    true
+                ],
+                "quote": "the real danger is rust, which creeps under the image from the edges",
+                "answer": [
+                    "rust"
+                ],
+                "correct": true
+            },
+            "b1q4": {
+                "marks": [
+                    true
+                ],
+                "quote": "Many of the inks dissolve in water, so they can run within minutes",
+                "answer": [
+                    "run"
+                ],
+                "correct": true
+            },
+            "b1q5": {
+                "marks": [
+                    true
+                ],
+                "quote": "what you're actually detecting is vinegar, because the film is releasing acid",
+                "answer": [
+                    "vinegar"
+                ],
+                "correct": true
+            },
+            "b1q6": {
+                "marks": [
+                    true
+                ],
+                "quote": "the staff found mould starting on some prints after just three days",
+                "answer": [
+                    "three"
+                ],
+                "correct": true
+            },
+            "b2q1": {
+                "marks": [
+                    true
+                ],
+                "quote": "no one enters until an electrician has checked the room and signed it off",
+                "answer": [
+                    "electrician"
+                ],
+                "correct": true
+            },
+            "b2q2": {
+                "marks": [
+                    true
+                ],
+                "quote": "staff photographed each shelf exactly as it was found",
+                "answer": [
+                    "shelf"
+                ],
+                "correct": true
+            },
+            "b2q3": {
+                "marks": [
+                    true
+                ],
+                "quote": "These days they use a standard checklist",
+                "answer": [
+                    "checklist"
+                ],
+                "correct": true
+            },
+            "b2q4": {
+                "marks": [
+                    true
+                ],
+                "quote": "anything that couldn't be air-dried within that time was frozen",
+                "answer": [
+                    "frozen"
+                ],
+                "correct": true
+            },
+            "b2q5": {
+                "marks": [
+                    true
+                ],
+                "quote": "Each item gets a score combining two things: how vulnerable the material is ... and its significance",
+                "answer": [
+                    "significance"
+                ],
+                "correct": true
+            },
+            "b2q6": {
+                "marks": [
+                    true
+                ],
+                "quote": "anything without a record is automatically rated high",
+                "answer": [
+                    "high"
+                ],
+                "correct": true
+            }
+        },
+        "disputed": [
+            "b1q4"
+        ]
+    },
+    "revise": {
+        "b1q4": {
+            "action": "rewrite",
+            "before": {
+                "answer": [
+                    "run"
+                ],
+                "prompt": "Inkjet prints: the most vulnerable type, because the ink can ______ almost immediately",
+                "options": [],
+                "evidence": "so they can run within minutes",
+                "explanation": "Many inkjet inks dissolve in water, so they can run within minutes, before anyone notices the leak."
+            },
+            "reason": "The original gap could take either 'dissolve' or 'run', since both describe what the ink does in water. Naming dissolving in the prompt and tying the gap to 'within minutes' leaves only 'run'."
+        }
+    },
+    "status": "succeeded",
+    "control": {
+        "b1q1": {
+            "marks": [
+                true
+            ],
+            "quote": "within about an hour the surface goes sticky",
+            "answer": [
+                "sticky"
+            ],
+            "correct": true
+        },
+        "b1q2": {
+            "marks": [
+                true
+            ],
+            "quote": "The print will curl, sometimes into a tight tube",
+            "answer": [
+                "curl"
+            ],
+            "correct": true
+        },
+        "b1q3": {
+            "marks": [
+                true
+            ],
+            "quote": "the real danger is rust, which creeps under the image from the edges",
+            "answer": [
+                "rust"
+            ],
+            "correct": true
+        },
+        "b1q4": {
+            "marks": [
+                true
+            ],
+            "quote": "they can run within minutes, long before anyone notices a leak",
+            "answer": [
+                "run"
+            ],
+            "correct": true
+        },
+        "b1q5": {
+            "marks": [
+                true
+            ],
+            "quote": "what you're actually detecting is vinegar, because the film is releasing acid",
+            "answer": [
+                "vinegar"
+            ],
+            "correct": true
+        },
+        "b2q1": {
+            "marks": [
+                true
+            ],
+            "quote": "no one enters until an electrician has checked the room and signed it off",
+            "answer": [
+                "electrician"
+            ],
+            "correct": true
+        },
+        "b2q2": {
+            "marks": [
+                true
+            ],
+            "quote": "staff photographed each shelf exactly as it was found",
+            "answer": [
+                "shelf"
+            ],
+            "correct": true
+        },
+        "b2q3": {
+            "marks": [
+                true
+            ],
+            "quote": "These days they use a standard checklist, ticking off things like stuck prints",
+            "answer": [
+                "checklist"
+            ],
+            "correct": true
+        },
+        "b2q4": {
+            "marks": [
+                true
+            ],
+            "quote": "anything that couldn't be air-dried within that time was frozen",
+            "answer": [
+                "frozen"
+            ],
+            "correct": true
+        },
+        "b2q5": {
+            "marks": [
+                true
+            ],
+            "quote": "how vulnerable the material is, which is where the first half of this lecture comes in, and its significance",
+            "answer": [
+                "significance"
+            ],
+            "correct": true
+        }
+    },
+    "metrics": {
+        "control": {
+            "marks": 10,
+            "correct": 10
+        },
+        "discarded": 0,
+        "generated": 12,
+        "agreedFirst": 11,
+        "discardRate": 0,
+        "agreedRevised": 1,
+        "disputedFirst": 1
+    },
+    "resolve": {
+        "a": {
+            "b1q4": {
+                "marks": [
+                    true
+                ],
+                "quote": "Many of the inks dissolve in water, so they can run within minutes, long before anyone notices a leak.",
+                "answer": [
+                    "run"
+                ],
+                "correct": true
+            }
+        },
+        "b": {
+            "b1q4": {
+                "marks": [
+                    true
+                ],
+                "quote": "Many of the inks dissolve in water, so they can run within minutes, long before anyone notices a leak.",
+                "answer": [
+                    "run"
+                ],
+                "correct": true
+            }
+        }
+    },
+    "audioLog": {
+        "turns": [
+            {
+                "ms": 20880,
+                "wer": 0,
+                "heard": "Good morning, everyone. Today I want to look at a case study from a regional archive in Toowoomba where a burst pipe in the roof soaked part of the photograph store over a long weekend. Nobody discovered it until the Tuesday. So the question for the staff was simple, really: with limited people and limited time, what do you save first?"
+            },
+            {
+                "ms": 16240,
+                "wer": 0.02,
+                "heard": "To answer that, you need to understand that a photograph isn't one material. It's a set of layers, and each layer reacts to water in its own way. Let's start with the most common type, the gelatin print, which covers most black-and-white photos from the 20th century."
+            },
+            {
+                "ms": 20240,
+                "wer": 0.02,
+                "heard": "Now, students often expect the image to simply wash off. It doesn't, at least not straight away. Instead, the gelatin absorbs water and swells, and within about an hour the surface goes sticky. So if two prints are touching, they bond together, and separating them later can pull the image away."
+            },
+            {
+                "ms": 20880,
+                "wer": 0.034,
+                "heard": "Older albumen prints, from the 1800s, behave differently. They were made with egg white on very thin paper. People tend to assume that thin paper will tear when it's wet, and of course it can, but the bigger problem comes as it dries. The print will curl, sometimes into a tight tube, and the image layer cracks."
+            },
+            {
+                "ms": 23120,
+                "wer": 0,
+                "heard": "Then there are tintypes, which were popular for portraits in the colonial period. Despite the name, there's no tin in them at all; the base is a thin sheet of iron, and the varnish on top is rarely perfect, so the real danger is rust, which creeps under the image from the edges. Glass plate negatives, by contrast, are fairly tolerant of water, as long as nobody drops them."
+            },
+            {
+                "ms": 14320,
+                "wer": 0,
+                "heard": "Modern material isn't safer, I'm afraid. Inkjet prints from the last twenty years or so are actually the most vulnerable of all. Many of the inks dissolve in water, so they can run within minutes, long before anyone notices a leak."
+            },
+            {
+                "ms": 20800,
+                "wer": 0.037,
+                "heard": "Film negatives on acetate are a slower problem. Acetate already breaks down on its own over decades, and moisture speeds that up. The telltale sign is the smell. Some staff in Toowoomba described it as pickles, which is close enough, but what you’re actually detecting is vinegar, because the film is releasing acid."
+            },
+            {
+                "ms": 17200,
+                "wer": 0,
+                "heard": "And finally, across every type, there's mould. A lot of guides say you have about a week before it appears. That might be true in a cool climate, but this was Queensland in February: warm and humid, and the staff found mould starting on some prints after just three days."
+            },
+            {
+                "ms": 12160,
+                "wer": 0,
+                "heard": "Right, so that's why the materials matter. Now let's look at the order the archive's trained staff worked in once they were allowed back into the building, because the order is really the key to the whole thing."
+            },
+            {
+                "ms": 17040,
+                "wer": 0,
+                "heard": "The first step had nothing to do with photographs. Water and electricity don't mix. The building manager wanted to let staff straight in, but the archive's policy is clear: no one enters until an electrician has checked the room and signed it off. That took most of Tuesday morning."
+            },
+            {
+                "ms": 24720,
+                "wer": 0.061,
+                "heard": "Next comes documentation, and this is where people attempted to rush. Before a single box was moved, staff photographed each shelf exactly as it was found. They did consider photographing every individual item, but with thousands of objects, that would have taken days. Shelf-level photos show where the water came in and which boxes sat underneath it, and that matters later for the insurance claim."
+            },
+            {
+                "ms": 20880,
+                "wer": 0,
+                "heard": "Then each box was opened and assessed. In the past, conservators wrote a free description of the damage, which was slow and very hard to compare. These days they use a standard checklist, ticking off things like stuck prints, curling or that vinegar smell. That way, two people assessing the same box reach the same result."
+            },
+            {
+                "ms": 21760,
+                "wer": 0,
+                "heard": "Now, wet material can't all be treated at once. The rule they followed was 48 hours. Anything that couldn't be air-dried within that time was frozen. Freezing doesn't fix anything, but it stops mould and buys you time. The local council lent them space in a commercial freezer, which would otherwise have cost around $6,000 a month."
+            },
+            {
+                "ms": 25200,
+                "wer": 0.014,
+                "heard": "Then comes the actual prioritizing. Each item gets a score combining two things: how vulnerable the material is (which is where the first half of this lecture comes in) and its significance, meaning how important it is to the collection and the community. You'll notice I haven't mentioned money. Market value is deliberately left out, because a cheap family snapshot might be the only image of a local event."
+            },
+            {
+                "ms": 23200,
+                "wer": 0,
+                "heard": "And that brings me to the limits of the process. Significance can only be judged if you know what an item is, and about a third of this collection had never been catalogued. You might expect unknown items to go to the bottom of the pile, but the archives rule is the opposite: anything without a record is automatically rated high, simply because staff can't rule out that it's important."
+            },
+            {
+                "ms": 16320,
+                "wer": 0,
+                "heard": "That does mean the high-priority list gets very long, and some fairly ordinary material gets treated ahead of things that matter more. It's an imperfect system, and the staff would be the first to admit it. Next week, we'll look at how frozen prints are thawed and dried."
+            }
+        ],
+        "padded": [],
+        "flagged": [],
+        "retried": [],
+        "loudness": {
+            "lufs": -16,
+            "truePeakDb": -1.2
+        },
+        "dictation": [],
+        "recording": [],
+        "firstCheck": []
+    },
+    "selection": {
+        "kept": [
+            "b1q1",
+            "b1q2",
+            "b1q3",
+            "b1q4",
+            "b1q5",
+            "b2q1",
+            "b2q2",
+            "b2q3",
+            "b2q4",
+            "b2q5"
+        ],
+        "short": [],
+        "agreed": {
+            "b1q1": "first",
+            "b1q2": "first",
+            "b1q3": "first",
+            "b1q4": "revised",
+            "b1q5": "first",
+            "b1q6": "first",
+            "b2q1": "first",
+            "b2q2": "first",
+            "b2q3": "first",
+            "b2q4": "first",
+            "b2q5": "first",
+            "b2q6": "first"
+        },
+        "dropped": []
+    },
+    "questionIds": {
+        "31": "b1q1",
+        "32": "b1q2",
+        "33": "b1q3",
+        "34": "b1q4",
+        "35": "b1q5",
+        "36": "b2q1",
+        "37": "b2q2",
+        "38": "b2q3",
+        "39": "b2q4",
+        "40": "b2q5"
+    },
+    "translation": {
+        "missing": []
+    }
+}

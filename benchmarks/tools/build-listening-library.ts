@@ -42,6 +42,9 @@ const VERSIONS: Version[] = [
   {version: 'v4', run: 'benchmarks/runs/exam-listening-set-1', soundCheckRun: 'benchmarks/runs/exam-listening-revoice-1',
     note: 'Eight new tests (P7.11), written with the Part 1 spelling rule and voiced with the voices of v3: ElevenLabs for British, Australian and New Zealand English and the narrator, xAI for American English.',
     tests: ['l3', 'l4', 'l5', 'l6', 'l7', 'l8', 'l9', 'l10'].map(key => ({key, status: 'published' as Status}))},
+  {version: 'v5', run: 'benchmarks/runs/exam-listening-set-2', soundCheckRun: 'benchmarks/runs/exam-listening-revoice-1',
+    note: 'Two new tests (P7.11 round D) covering short answers, maps and flow charts, with the same voices and sound check as v4.',
+    tests: [{key: 'l11', status: 'published'}, {key: 'l12', status: 'published'}]},
 ];
 
 type Audio = {file: string; sha256: string; bytes: number; durationMs: number};

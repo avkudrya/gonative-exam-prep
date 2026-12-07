@@ -1,0 +1,467 @@
+{
+  "id": "exam-listening-set-2",
+  "about": "Round D l12 Part 1 only: editorial follow-up after the two rejected drafts. Keep the same topic, voices and question types. Use simple one-word answers and exact evidence for every candidate.",
+  "budgetUsd": 20,
+  "prompts": "ls-3",
+  "routes": {
+    "exam.listening.generate": [
+      {
+        "provider": "anthropic",
+        "model": "claude-opus-5-5",
+        "reasoning_effort": "high",
+        "max_output_tokens": 32000,
+        "timeout": 900
+      }
+    ],
+    "exam.listening.solve_a": [
+      {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "reasoning_effort": "medium",
+        "max_output_tokens": 12000,
+        "timeout": 600
+      }
+    ],
+    "exam.listening.solve_b": [
+      {
+        "provider": "openai",
+        "model": "gpt-5.4",
+        "reasoning_effort": "medium",
+        "max_output_tokens": 12000,
+        "timeout": 600
+      }
+    ],
+    "exam.listening.control": [
+      {
+        "provider": "xai",
+        "model": "grok-4.7",
+        "temperature": 0,
+        "max_output_tokens": 8000,
+        "timeout": 600
+      }
+    ]
+  },
+  "narrator": {
+    "provider": "elevenlabs",
+    "voice": "UEKYgullGqaF0keqT8Bu"
+  },
+  "avoidNames": [
+    "Alison Pritchard",
+    "Andrew Kerrigan",
+    "Aroha Tremain",
+    "Ben Hemara",
+    "Brett Kinsella",
+    "Brian Lundgren",
+    "Brianna Castillo",
+    "Bronwyn Cassidy",
+    "Callum Ashby",
+    "Carolyn Mercer",
+    "Chloe Maddigan",
+    "Claire Hollis",
+    "Craig Dunstan",
+    "Dana Whitmore",
+    "Donna Ferreira",
+    "Dougal Fraser",
+    "Dr Annabel Rutherford",
+    "Dr Russell Ambrose",
+    "Edward Lockwood",
+    "Erin Castellano",
+    "Fiona Kellaway",
+    "Graham Pennington",
+    "Grant Hollingsworth",
+    "Greg Navarro",
+    "Hamish Calloway",
+    "Harriet Bramley",
+    "Helen Ashworth",
+    "Holly Tamatea",
+    "Imogen Fairclough",
+    "Jacinta Rowley",
+    "Jenna Morales",
+    "Joanne Pickering",
+    "Jordan Whitfield",
+    "Josh Templeton",
+    "Kevin Sorensen",
+    "Kirsten Hayward",
+    "Kylie Brannigan",
+    "Lachlan Petrie",
+    "Lauren Whitaker",
+    "Leanne Thorburn",
+    "Liam Brennan",
+    "Marcus Delgado",
+    "Maree Ormsby",
+    "Martin Brereton",
+    "Megan Holroyd",
+    "Mitchell Tran",
+    "Nathan Kowalski",
+    "Neil Thackray",
+    "Ngaire Fletcher",
+    "Owen Ratcliffe",
+    "Paula Kessler",
+    "Peter Rawlinson",
+    "Rachel Lindqvist",
+    "Ray Donnelly",
+    "Rebecca Sutherland",
+    "Ruth Calder",
+    "Sam Whitcombe",
+    "Shannon Doyle",
+    "Simon Prescott",
+    "Stuart Gillespie",
+    "Tom Hargreaves",
+    "Tyler Brandt"
+  ],
+  "tests": [
+    {
+      "id": "l11",
+      "parts": [
+        {
+          "topic": "A visitor asks a volunteer about bringing a broken lamp to a community repair café",
+          "angle": "An in-person conversation at a community hall. The registration details come first, followed by practical questions about what to bring, what volunteers can do and how collection works. A technician handles any repair.",
+          "words": {
+            "min": 550,
+            "max": 800
+          },
+          "speakers": [
+            {
+              "id": "volunteer",
+              "role": "repair café reception volunteer",
+              "gender": "female",
+              "accent": "british",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "FF59babHL8N8gfTgtBMT"
+              }
+            },
+            {
+              "id": "visitor",
+              "role": "a resident bringing in a lamp",
+              "gender": "male",
+              "accent": "british",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "HF0hjxElqeS2vwmlzj6g"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "form_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": true,
+                "phrase": "ONE WORD AND/OR A NUMBER"
+              }
+            },
+            {
+              "type": "short_answer",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": true,
+                "phrase": "ONE WORD AND/OR A NUMBER"
+              }
+            }
+          ]
+        },
+        {
+          "topic": "A coordinator explains the layout of a weekend book fair to new volunteers",
+          "angle": "A floor plan of an events hall with routes from the main entrance to different stalls and services, followed by shift and queue arrangements. Use a US setting.",
+          "words": {
+            "min": 600,
+            "max": 850
+          },
+          "speakers": [
+            {
+              "id": "coordinator",
+              "role": "volunteer coordinator at a book fair",
+              "gender": "female",
+              "accent": "north_american",
+              "voice": {
+                "provider": "xai",
+                "voice": "ara"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "map_labelling",
+              "count": 5,
+              "spare": 1
+            },
+            {
+              "type": "multiple_choice",
+              "count": 5,
+              "spare": 1
+            }
+          ]
+        },
+        {
+          "topic": "Two architecture students plan an assignment about daylight in classrooms",
+          "angle": "The order of taking comparable light readings in empty classrooms, followed by decisions about how to present the findings and account for weather.",
+          "words": {
+            "min": 650,
+            "max": 900
+          },
+          "speakers": [
+            {
+              "id": "student_a",
+              "role": "architecture student planning the readings",
+              "gender": "male",
+              "accent": "australian",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "WLKp2jV6nrS8aMkPPDRO"
+              }
+            },
+            {
+              "id": "student_b",
+              "role": "architecture student preparing the report",
+              "gender": "female",
+              "accent": "australian",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "w9rPM8AIZle60Nbpw7nl"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "flow_chart_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            },
+            {
+              "type": "multiple_choice",
+              "count": 5,
+              "spare": 1
+            }
+          ]
+        },
+        {
+          "topic": "A perception lecture explores why the Moon can appear larger near the horizon",
+          "angle": "What changes in apparent size, two proposed explanations and how observations and simple comparisons put those explanations to the test. Present the causes as debated.",
+          "words": {
+            "min": 700,
+            "max": 950
+          },
+          "speakers": [
+            {
+              "id": "lecturer",
+              "role": "university lecturer in visual perception",
+              "gender": "male",
+              "accent": "new_zealand",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "1HGaTm3UFxAyxae5H0GU"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "note_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            },
+            {
+              "type": "sentence_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 2,
+                "number": false,
+                "phrase": "NO MORE THAN TWO WORDS"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "parts": [
+        {
+          "topic": "A resident visits an animal shelter to arrange a short-term foster placement for a cat",
+          "angle": "The coordinator collects availability and household details for the form, then answers questions about equipment, contact arrangements and returns. Avoid medical or veterinary advice. Across both blocks and their spare questions, ask for ordinary details rather than any personal name, street name, day, month, organisation, address, or telephone number. Lexical keys and any accepted alternatives must be single lowercase common nouns without articles, adjectives, or hyphens. In the form only, a small quantity may be used if the key is digits only and the quantity is quoted accurately in evidence. The short answers should all use common nouns. Make each answer occur in the quoted evidence, and keep a clear gap between successive answers.",
+          "words": {
+            "min": 550,
+            "max": 800
+          },
+          "speakers": [
+            {
+              "id": "coordinator",
+              "role": "animal shelter foster coordinator",
+              "gender": "female",
+              "accent": "new_zealand",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "7ceZgj78jCCeAW93ItNk"
+              }
+            },
+            {
+              "id": "resident",
+              "role": "a resident applying to foster a cat",
+              "gender": "male",
+              "accent": "new_zealand",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "1HGaTm3UFxAyxae5H0GU"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "form_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": true,
+                "phrase": "ONE WORD AND/OR A NUMBER"
+              }
+            },
+            {
+              "type": "short_answer",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": true,
+                "phrase": "ONE WORD AND/OR A NUMBER"
+              }
+            }
+          ]
+        },
+        {
+          "topic": "A manager shows new traders around a covered neighbourhood produce market",
+          "angle": "A stallholder induction. The speaker describes the market layout from the delivery entrance, then explains which arrangements apply to different stallholders and services.",
+          "words": {
+            "min": 600,
+            "max": 850
+          },
+          "speakers": [
+            {
+              "id": "manager",
+              "role": "manager of the indoor market",
+              "gender": "male",
+              "accent": "british",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "HF0hjxElqeS2vwmlzj6g"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "map_labelling",
+              "count": 5,
+              "spare": 1
+            },
+            {
+              "type": "matching_features",
+              "count": 5,
+              "spare": 1,
+              "reuse": false
+            }
+          ]
+        },
+        {
+          "topic": "Two journalism students plan a project comparing printed and mobile public notices",
+          "angle": "A dialogue about selecting comparable notices, avoiding a biased sample, which version has which strengths, and what they will show in their presentation.",
+          "words": {
+            "min": 650,
+            "max": 900
+          },
+          "speakers": [
+            {
+              "id": "student_a",
+              "role": "journalism student collecting printed notices",
+              "gender": "female",
+              "accent": "north_american",
+              "voice": {
+                "provider": "xai",
+                "voice": "ara"
+              }
+            },
+            {
+              "id": "student_b",
+              "role": "journalism student reviewing mobile notices",
+              "gender": "male",
+              "accent": "north_american",
+              "voice": {
+                "provider": "xai",
+                "voice": "sal"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "multiple_choice",
+              "count": 5,
+              "spare": 1
+            },
+            {
+              "type": "matching_features",
+              "count": 5,
+              "spare": 1,
+              "reuse": false
+            }
+          ]
+        },
+        {
+          "topic": "An archive studies how to prioritise historic photographs after a building leak",
+          "angle": "A conservation lecture. Explain why photographic materials react differently to moisture, then the order in which trained staff document the collection and assign conservation priorities. Focus on the archive process and its limits.",
+          "words": {
+            "min": 700,
+            "max": 950
+          },
+          "speakers": [
+            {
+              "id": "lecturer",
+              "role": "lecturer in photographic conservation",
+              "gender": "female",
+              "accent": "australian",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "w9rPM8AIZle60Nbpw7nl"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "note_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            },
+            {
+              "type": "flow_chart_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

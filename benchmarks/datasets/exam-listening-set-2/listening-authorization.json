@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-07",
+  "owner": "«подтверждаю» in response to the $20 cap for both Listening tests and the protocol in P7.11 §8",
+  "manifest_sha256": "79703031f17a6fc30753d411606a605866ba705997d32537cc71383f66420a5b",
+  "round_limit_usd": "20.00",
+  "initial_units": {
+    "l11|p1": "6.02086",
+    "l11|p2": "6.15077",
+    "l11|p3": "6.28464",
+    "l11|p4": "6.41587",
+    "l12|p1": "6.02108",
+    "l12|p2": "6.15066",
+    "l12|p3": "6.28453",
+    "l12|p4": "6.41587"
+  },
+  "budget": "Each part is a separate run. The runner reduces the reservation to the round balance and admits the next paid step only within that reservation. ElevenLabs overage remains disabled.",
+  "top_up": {
+    "unit": "l11|p2",
+    "manifest_sha256": "4f7bd078418d22995f86cecf7763788e0894c8350349569bb2fc4db0704fb65f",
+    "owner": "2026-12-07: «Да, один добор карты», then «Да, оба добора» within the existing $20 round cap",
+    "reservation_usd": "6.16",
+    "first_attempt_usd": "0.564760",
+    "reason": "The first draft had an overlong correct option; the form repair removed the answer spacing in the map block. The pipeline rejected the part before voicing.",
+    "budget": "The same round cap applies. The new input adds explicit spacing and option-length constraints to the same part plan."
+  },
+  "second_top_up": {
+    "unit": "l12|p1",
+    "manifest_sha256": "8b7e57620ffe789424ba6814328190ad13e67e89b41c1e60777ac5c56242099d",
+    "owner": "2026-12-07: «Да, оба добора» within the existing $20 round cap",
+    "reservation_usd": "6.03",
+    "first_attempt_usd": "0.350544",
+    "reason": "A phone number exceeded the word limit. The repair replaced it with a two-word key, which was also rejected before voicing.",
+    "budget": "The same round cap applies. The new input asks for genuinely single-word short answers."
+  },
+  "final_top_up": {
+    "unit": "l12|p1",
+    "manifest_sha256": "59a985d459f587a6df03d5a251d849a2c499634fb99a65de115a819f7f7112c6",
+    "owner": "2026-12-07: «Да, финальный добор» and «Да, добор и правки» within the existing $20 round cap",
+    "previous_top_up_usd": "0.239952",
+    "reservation_usd": "6.03",
+    "reason": "The first top-up gave a surname without exact evidence, then capitalised a number in the repair. Use ordinary lowercase nouns and digit-only quantities instead."
+  },
+  "editorial_checks": {
+    "edits_sha256": "815089d520042eabacf52c2fa18565c76fa262da4070176d9bfd439e0da589d8",
+    "owner": "2026-12-07: «Да, добор и правки» after automatic review requested specific approval. Reserve up to $1.55 for both edits within the existing $20 round cap.",
+    "within_round_usd": {
+      "l11|p2": "1.25",
+      "l12|p4": "0.30"
+    },
+    "scope": "Recheck and voice two edited sentences. Existing generation, repairs and unchanged clips are reused, and both answers and question numbering are preserved. The round cap was approved with editorial checks and fixes."
+  }
+}

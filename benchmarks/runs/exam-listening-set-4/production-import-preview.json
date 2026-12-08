@@ -1,0 +1,214 @@
+{
+    "date": "2026-12-08",
+    "observed_active_release": "821d9adc1d1f122e846f166a16b9f88336022c14",
+    "prepared_release": "c9c2170c66217d0d56ba39ded9438566d841354e",
+    "branch": "exam-listening-v7-20261208",
+    "basis": "Read-only production catalog snapshot, pinned library files, and verified S3 keys and sizes. Repeat the native preview after deploying.",
+    "expected": {
+        "insert_tests": 8,
+        "insert_parts": 32,
+        "existing_tests": 14,
+        "published_before": 10,
+        "published_after": 18
+    },
+    "tests": [
+        {
+            "version": "v1",
+            "test": "l1",
+            "status": "retired",
+            "parts": 4,
+            "questions": 40,
+            "action": "unchanged",
+            "content_sha256": "0c2f97af94e79aceac120db884f956e377bcc3b5327d05e0fd3b3916b2e9923c"
+        },
+        {
+            "version": "v1",
+            "test": "l2",
+            "status": "retired",
+            "parts": 4,
+            "questions": 40,
+            "action": "unchanged",
+            "content_sha256": "aa824bc079197317b3f2ce69a6878dd30683bfcc673bb117daa8282c4d79fb06"
+        },
+        {
+            "version": "v2",
+            "test": "l1",
+            "status": "retired",
+            "parts": 4,
+            "questions": 40,
+            "action": "unchanged",
+            "content_sha256": "dc35e41eca1f97a8e93fda64ee5150bbb887546cd7d1ac08016d1fa33b3c04c2"
+        },
+        {
+            "version": "v2",
+            "test": "l2",
+            "status": "retired",
+            "parts": 4,
+            "questions": 40,
+            "action": "unchanged",
+            "content_sha256": "dc25bda30a7baaf759d52c58669b5db7f6ca590ab95f4a661e58b2d9511bda65"
+        },
+        {
+            "version": "v3",
+            "test": "l1",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "unchanged",
+            "content_sha256": "9ee76c1ace8f9ec0e7b69deb0bf09ed80be5262b0e2f9fff0e418cc4d81e35c2"
+        },
+        {
+            "version": "v3",
+            "test": "l2",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "unchanged",
+            "content_sha256": "26f4b8017620179df76d60602550601f5ce8e976cd29d92a52076f50b688d714"
+        },
+        {
+            "version": "v4",
+            "test": "l3",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "unchanged",
+            "content_sha256": "236d1ac9f6d2cd7b0a838ec23529ba570870c54daa2e61c5fc174187063da6f1"
+        },
+        {
+            "version": "v4",
+            "test": "l4",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "unchanged",
+            "content_sha256": "d360bcdc4050afce48a0e5c8e0d71c948c2568a19916902067acce717728e8ca"
+        },
+        {
+            "version": "v4",
+            "test": "l5",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "unchanged",
+            "content_sha256": "b91a5c953483139083db60bf0e7e17422fca2782725225049f1ce8babf664749"
+        },
+        {
+            "version": "v4",
+            "test": "l6",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "unchanged",
+            "content_sha256": "6df6c2787d6bcfe8f7bb4835af326fb7d05bb474ae4b07ffc5fb5e1923f2fef3"
+        },
+        {
+            "version": "v4",
+            "test": "l7",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "unchanged",
+            "content_sha256": "e17cf9cacecaee98c05d69773cdd56fa7a2eaf15c644711db07a4577d139c94b"
+        },
+        {
+            "version": "v4",
+            "test": "l8",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "unchanged",
+            "content_sha256": "b14e8436998846ce8a86b5f2fb6b375e2190effe32f1e7554e2d0f31fee2c45c"
+        },
+        {
+            "version": "v4",
+            "test": "l9",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "unchanged",
+            "content_sha256": "9a63dd043452f6e393bcc882e2a193a7bf1ddbde53c1d7231c3b365ea9217a27"
+        },
+        {
+            "version": "v4",
+            "test": "l10",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "unchanged",
+            "content_sha256": "343937e52e2f610c11b74fe8437e5ad1a6ca475f0d5f0776f88c7b0e0099ecf2"
+        },
+        {
+            "version": "v5",
+            "test": "l11",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "insert",
+            "content_sha256": "b1c874ac8631ff1f052b5069d67e201f215dd2f49d41fa8de22855660b10e106"
+        },
+        {
+            "version": "v5",
+            "test": "l12",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "insert",
+            "content_sha256": "d8108f9feb8fd4ed905487c12f4d9bd4ddba97ee264322bf42a3e05809b7d63b"
+        },
+        {
+            "version": "v6",
+            "test": "l13",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "insert",
+            "content_sha256": "74c08b75e00ebadffdc319cb9b03f4ffb8c5a409074efd5b9a9c6b579186b71f"
+        },
+        {
+            "version": "v6",
+            "test": "l14",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "insert",
+            "content_sha256": "de73da34d60acc3eb6742cc8db9aba76cd65be2b7a7263767faac3ac7b71e3e7"
+        },
+        {
+            "version": "v6",
+            "test": "l15",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "insert",
+            "content_sha256": "bbe9c17aa251451805fa35c3b8b92c450920bbf42b76439c681e0e6fe4a8c717"
+        },
+        {
+            "version": "v6",
+            "test": "l16",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "insert",
+            "content_sha256": "4e32af814495e56813afed4e3cdb9f3df91fbc74d41fe031108ced81216a0ec4"
+        },
+        {
+            "version": "v7",
+            "test": "l17",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "insert",
+            "content_sha256": "4d93207265f965a5bdd71749263aa537556d4b30a94735dc8fddd0846166b355"
+        },
+        {
+            "version": "v7",
+            "test": "l18",
+            "status": "published",
+            "parts": 4,
+            "questions": 40,
+            "action": "insert",
+            "content_sha256": "d95e1b9dfc7fe12b80fae9d6ccc2a887e2eabe31fbbf9804baccb084284c07dc"
+        }
+    ]
+}

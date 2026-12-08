@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-08",
+  "owner": "«подтверждаю» in response to the $18 limit for both Listening tests and the protocol in P7.11 §10",
+  "manifest_sha256": "88641bf21f1f3f219f58b94ff464fd2cafe9149c076589b38d2e0a92d3b41b38",
+  "round_limit_usd": "18.00",
+  "first_test": "l17",
+  "second_test": "l18",
+  "starting_elevenlabs_credits": 14015,
+  "budget": "Each part is a separate run. The runner reduces the reservation to the round balance and admits the next paid step only within that reservation. Check the actual ElevenLabs balance after l17. Leave ElevenLabs overage disabled.",
+  "recovery": "Up to two separately frozen top-ups per rejected part with a specific change to the input, plus up to two targeted editorial revoices per test, within the same round limit. Preserve confirmed responses and do not send identical paid requests again.",
+  "l17_initial_spent_usd": 3.338214,
+  "l18_credit_gate": {
+    "l17_total_spent_usd": 5.579606,
+    "l17_elevenlabs_credits_used": 5857,
+    "remaining_elevenlabs_credits": 8158,
+    "estimated_elevenlabs_credits": 6500,
+    "overage_enabled": false
+  },
+  "actual": {
+    "l17_spent_usd": 5.579606,
+    "l18_spent_usd": 4.317604,
+    "round_spent_usd": 9.897210,
+    "elevenlabs_credits_used": 11788,
+    "remaining_elevenlabs_credits": 2227
+  },
+  "recovery_manifests": [
+    {
+      "part": "l17|p3",
+      "file": "top-up-l17-p3.json",
+      "sha256": "623edec8d46e64611de1ef91bf32273411b1a1cd237061333d8fcebed45ab77b",
+      "reserve_usd": 6.09,
+      "change": "Enforce single-word flow-chart keys and comparable multiple-choice options after a two-word variant and option-length clues caused rejection before speech."
+    },
+    {
+      "part": "l17|p4",
+      "file": "top-up-l17-p4.json",
+      "sha256": "3496ec04c3590c99a0a637e61673368c21e710bfdb8dc85a6ac2e79a6f5157e6",
+      "reserve_usd": 6.18,
+      "change": "Separate adjacent answer evidence by at least 35 spoken words after the last two answers fell below the 15-word check and were rejected before speech."
+    }
+  ],
+  "editorial_edits": [
+    {
+      "part": "l17|p2",
+      "file": "edits-l17-p2.json",
+      "sha256": "562743a54d3120e71aa064e09fe768dd08cb9c8ffc7da606a70db0b03d3fb911",
+      "reserve_usd": 0.30,
+      "change": "Make the under-sixteen age in question 20 explicit. Keep the existing audio."
+    },
+    {
+      "part": "l17|p3",
+      "file": "edits-l17-p2-p3.json",
+      "sha256": "c416f491b090e201f3ad0ac6625f8c933fedfa80fa77bb80201d1dd8523e0890",
+      "reserve_usd": 0.60,
+      "change": "Replace the contracted phrase in turn 11 with the uncontracted answer whistle, which the transcription check did not match. Keep the key and all other original lines."
+    },
+    {
+      "part": "l17|p4",
+      "file": "edits-l17.json",
+      "sha256": "d90362f1bce51a0b8b229b77da578796b434b5ac1a71132b0bba73117c135a2d",
+      "reserve_usd": 1.45,
+      "change": "Limit general claims about how often loans change meaning, why borrowing happens, and when broadening occurs to possible mechanisms or the lecture's fictional examples. Revoice the five affected xAI lecture turns and recheck the edited questions."
+    },
+    {
+      "parts": ["l18|p1", "l18|p3", "l18|p4"],
+      "file": "edits.json",
+      "sha256": "9ff95759de16f5c8e1a1b9e3f0c5a4150aacc344f630000a3320a912299da319",
+      "reserve_usd": 1.45,
+      "change": "Revoice the answer morning as a complete word in Part 1. In Part 3, clarify light measurement and visual adaptation and revoice a colloquial turn rejected by transcription. For Part 4, limit question 31 to Europe as in the original speech. Reuse its audio."
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "id": "exam-listening-set-4",
+  "about": "Two original IELTS-style Listening tests for Academic and General Training, l17 and l18. Run l17 first, check the actual ElevenLabs balance, then l18. Each test includes a short-answer block, a map and a flow chart.",
+  "budgetUsd": 18,
+  "prompts": "ls-3",
+  "routes": {
+    "exam.listening.generate": [
+      {
+        "provider": "anthropic",
+        "model": "claude-opus-5-5",
+        "reasoning_effort": "high",
+        "max_output_tokens": 32000,
+        "timeout": 900
+      }
+    ],
+    "exam.listening.solve_a": [
+      {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "reasoning_effort": "medium",
+        "max_output_tokens": 12000,
+        "timeout": 600
+      }
+    ],
+    "exam.listening.solve_b": [
+      {
+        "provider": "openai",
+        "model": "gpt-5.4",
+        "reasoning_effort": "medium",
+        "max_output_tokens": 12000,
+        "timeout": 600
+      }
+    ],
+    "exam.listening.control": [
+      {
+        "provider": "xai",
+        "model": "grok-4.7",
+        "temperature": 0,
+        "max_output_tokens": 8000,
+        "timeout": 600
+      }
+    ]
+  },
+  "narrator": {
+    "provider": "elevenlabs",
+    "voice": "UEKYgullGqaF0keqT8Bu"
+  },
+  "avoidNames": [
+    "Alastair Whitby",
+    "Alison Pritchard",
+    "Andrew Kerrigan",
+    "Aroha Tremain",
+    "Ben Hemara",
+    "Brett Kinsella",
+    "Brian Lundgren",
+    "Brianna Castillo",
+    "Bronwyn Cassidy",
+    "Callum Ashby",
+    "Carolyn Mercer",
+    "Chloe Maddigan",
+    "Claire Hollis",
+    "Corinne Halvorsen",
+    "Craig Dunstan",
+    "Curtis Abernathy",
+    "Dana Whitmore",
+    "Daniel Whitlock",
+    "Darren Mackie",
+    "Declan Moffitt",
+    "Derek Huang",
+    "Donna Ferreira",
+    "Dougal Fraser",
+    "Dr Annabel Rutherford",
+    "Dr Russell Ambrose",
+    "Duncan Arrowsmith",
+    "Edward Lockwood",
+    "Erin Castellano",
+    "Evan Dubois",
+    "Fiona Kellaway",
+    "Gareth Penhale",
+    "Georgia Lindsay",
+    "Graham Pennington",
+    "Grant Hollingsworth",
+    "Greg Navarro",
+    "Hamish Calloway",
+    "Hana Ropata",
+    "Harriet Bramley",
+    "Helen Ashworth",
+    "Holly Tamatea",
+    "Hugh Tanner",
+    "Imogen Fairclough",
+    "Isla Brookes",
+    "Jacinta Rowley",
+    "Jacqui Elsworth",
+    "Jared Matheson",
+    "Jeff Kaminski",
+    "Jenna Morales",
+    "Joanne Pickering",
+    "Jodie Pearce",
+    "Jordan Whitfield",
+    "Josh Templeton",
+    "Kaitlyn Ostrowski",
+    "Kathryn Molloy",
+    "Kevin Sorensen",
+    "Kiri Wallace",
+    "Kirsten Hayward",
+    "Kylie Brannigan",
+    "Lachlan Petrie",
+    "Lauren Whitaker",
+    "Leah Paratene",
+    "Leanne Thorburn",
+    "Liam Brennan",
+    "Marcus Delgado",
+    "Maree Ormsby",
+    "Margaret Ellison",
+    "Martin Brereton",
+    "Megan Holroyd",
+    "Mere Hawkins",
+    "Merryn Doherty",
+    "Mitchell Tran",
+    "Monica Gallagher",
+    "Nathan Kowalski",
+    "Neil Thackray",
+    "Ngaire Fletcher",
+    "Nora Bergstrom",
+    "Oliver Ashdown",
+    "Owen Ratcliffe",
+    "Paula Kessler",
+    "Peter Rawlinson",
+    "Philip Stanton",
+    "Rachel Lindqvist",
+    "Ray Donnelly",
+    "Rebecca Sutherland",
+    "Rhys Tolhurst",
+    "Riley Fenwick",
+    "Rory Pendleton",
+    "Ruth Calder",
+    "Sam Whitcombe",
+    "Shannon Doyle",
+    "Simon Prescott",
+    "Sofia Reyes",
+    "Stuart Gillespie",
+    "Sue Pemberton",
+    "Tessa Varley",
+    "Toby Gilchrist",
+    "Tom Hargreaves",
+    "Tyler Brandt"
+  ],
+  "tests": [
+    {
+      "id": "l17",
+      "parts": [
+        {
+          "topic": "A resident arranges a furniture donation with a local reuse charity",
+          "angle": "The first block fills out a collection enquiry. The second covers preparing the item, collection arrangements and where confirmation will be sent. Use ordinary details in questions. Keys and accepted variants must be single lowercase common nouns, without articles, qualifiers, names, street names, addresses, telephone numbers, or hyphens. The form may ask for a single quantity and use a digit-only key if that exact spoken quantity is in the evidence. Each short answer must be a bare common noun. Include the exact answer within a contiguous quote. Apply these rules to the spare candidates as well.",
+          "words": {
+            "min": 570,
+            "max": 730
+          },
+          "speakers": [
+            {
+              "id": "coordinator",
+              "role": "reuse charity collection coordinator",
+              "gender": "female",
+              "accent": "british",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "FF59babHL8N8gfTgtBMT"
+              }
+            },
+            {
+              "id": "resident",
+              "role": "a resident donating a piece of furniture",
+              "gender": "male",
+              "accent": "british",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "HF0hjxElqeS2vwmlzj6g"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "form_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": true,
+                "phrase": "ONE WORD AND/OR A NUMBER"
+              }
+            },
+            {
+              "type": "short_answer",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            }
+          ]
+        },
+        {
+          "topic": "An instructor shows beginners around the entrance level of an indoor ice rink",
+          "angle": "A floor plan of the building around the rink, including places to collect hired equipment and leave bags. After the route the instructor explains arrangements for different visitors. Establish one starting entrance and the initial facing direction. State compass directions when a listener changes direction. Use left and right only when the direction of travel is explicit and consistent with the map. Give each location answer in a separate turn and leave at least 30 spoken words between successive answers. Use those words for practical remarks that belong in the talk. Keep options comparable in length and detail, including spare questions.",
+          "words": {
+            "min": 640,
+            "max": 780
+          },
+          "speakers": [
+            {
+              "id": "instructor",
+              "role": "instructor welcoming a beginner skating group",
+              "gender": "female",
+              "accent": "australian",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "w9rPM8AIZle60Nbpw7nl"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "map_labelling",
+              "count": 5,
+              "spare": 1
+            },
+            {
+              "type": "matching_features",
+              "count": 5,
+              "spare": 1,
+              "reuse": false
+            }
+          ]
+        },
+        {
+          "topic": "Two sports science students plan a class study of how beginners remember a group warm-up",
+          "angle": "Focus on the sequence for briefing volunteers, showing the routine, collecting recall and comparing results. Use the routine as context and cover how the students avoid different instructions for different groups. Build the flow chart around briefing, demonstration, rehearsal, recording and comparison. For all six candidates in the flow chart, including the spare, use a single lowercase common noun with no spaces or hyphens, and quote it verbatim in a contiguous part of the dialogue. Use examples such as timer, cards, order, notes, sheet or scores only if actually spoken; avoid checklist or check list and any spelling variants. Check every accepted variant against ONE WORD ONLY. In the multiple-choice block write all options with a parallel grammatical structure and a comparable number of words, including the spare. The correct option should not be longer than the distractors.",
+          "words": {
+            "min": 670,
+            "max": 820
+          },
+          "speakers": [
+            {
+              "id": "student_a",
+              "role": "student organising the class study",
+              "gender": "female",
+              "accent": "new_zealand",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "7ceZgj78jCCeAW93ItNk"
+              }
+            },
+            {
+              "id": "student_b",
+              "role": "student recording the volunteers’ recall",
+              "gender": "male",
+              "accent": "new_zealand",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "1HGaTm3UFxAyxae5H0GU"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "flow_chart_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            },
+            {
+              "type": "multiple_choice",
+              "count": 5,
+              "spare": 1
+            }
+          ]
+        },
+        {
+          "topic": "A linguistics lecturer explains why borrowed words can change meaning",
+          "angle": "Discuss how a word can narrow or broaden its meaning in another language, and how context helps a reader detect the change. Use illustrative or clearly fictional examples instead of uncertain claims about the history of real words. Present any classroom trial or measurement as an illustration. Avoid attributing outcomes to named research or claiming a universal result.",
+          "words": {
+            "min": 740,
+            "max": 860
+          },
+          "speakers": [
+            {
+              "id": "lecturer",
+              "role": "linguistics lecturer",
+              "gender": "male",
+              "accent": "north_american",
+              "voice": {
+                "provider": "xai",
+                "voice": "sal"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "note_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            },
+            {
+              "type": "sentence_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 2,
+                "number": false,
+                "phrase": "NO MORE THAN TWO WORDS"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l18",
+      "parts": [
+        {
+          "topic": "A resident registers to bring items to a weekend clothes exchange",
+          "angle": "A call for registration details, followed by practical questions about labels, preparation and drop-off. Keep the two blocks distinct. Use everyday answers that are clearly audible. Use ordinary details in questions. Keys and accepted variants must be single lowercase common nouns, without articles, qualifiers, names, street names, addresses, telephone numbers, or hyphens. The form may ask for a single quantity and use a digit-only key if that exact spoken quantity is in the evidence. Each short answer must be a bare common noun. Include the exact answer within a contiguous quote. Apply these rules to the spare candidates as well.",
+          "words": {
+            "min": 570,
+            "max": 730
+          },
+          "speakers": [
+            {
+              "id": "organiser",
+              "role": "clothes exchange booking coordinator",
+              "gender": "male",
+              "accent": "australian",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "WLKp2jV6nrS8aMkPPDRO"
+              }
+            },
+            {
+              "id": "resident",
+              "role": "a resident bringing clothes to the exchange",
+              "gender": "female",
+              "accent": "australian",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "w9rPM8AIZle60Nbpw7nl"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "form_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": true,
+                "phrase": "ONE WORD AND/OR A NUMBER"
+              }
+            },
+            {
+              "type": "short_answer",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            }
+          ]
+        },
+        {
+          "topic": "A volunteer explains the layout of a community radio station on its open day",
+          "angle": "A single-floor plan with a live studio, editing and recording areas and a visitor entrance. After the route, explain timings and what visitors can try. Establish one starting entrance and the initial facing direction. State compass directions when a listener changes direction. Use left and right only when the direction of travel is explicit and consistent with the map. Give each location answer in a separate turn and leave at least 30 spoken words between successive answers. Use those words for practical remarks that belong in the talk. Keep options comparable in length and detail, including spare questions.",
+          "words": {
+            "min": 640,
+            "max": 780
+          },
+          "speakers": [
+            {
+              "id": "guide",
+              "role": "community radio station volunteer",
+              "gender": "male",
+              "accent": "new_zealand",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "1HGaTm3UFxAyxae5H0GU"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "map_labelling",
+              "count": 5,
+              "spare": 1
+            },
+            {
+              "type": "multiple_choice",
+              "count": 5,
+              "spare": 1
+            }
+          ]
+        },
+        {
+          "topic": "Two theatre students plan a practical comparison of costume colours under different stage lights",
+          "angle": "Compare a small set of lighting conditions in a class exercise. Focus on the variables they need to control, how the volunteers will describe colours and how the students will present the results.",
+          "words": {
+            "min": 670,
+            "max": 820
+          },
+          "speakers": [
+            {
+              "id": "student_a",
+              "role": "theatre design student preparing the costumes",
+              "gender": "female",
+              "accent": "north_american",
+              "voice": {
+                "provider": "xai",
+                "voice": "ara"
+              }
+            },
+            {
+              "id": "student_b",
+              "role": "theatre design student setting up the lights",
+              "gender": "male",
+              "accent": "north_american",
+              "voice": {
+                "provider": "xai",
+                "voice": "sal"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "multiple_choice",
+              "count": 5,
+              "spare": 1
+            },
+            {
+              "type": "matching_features",
+              "count": 5,
+              "spare": 1,
+              "reuse": false
+            }
+          ]
+        },
+        {
+          "topic": "A history lecturer explains how watermarks can help identify paper in an old collection",
+          "angle": "Describe visible traces of traditional papermaking and the sequence for observing, recording and comparing a watermark. Distinguish evidence about the paper from a document’s author or exact date. Use non-invasive observation in the example. Present any classroom trial or measurement as an illustration. Avoid attributing outcomes to named research or claiming a universal result.",
+          "words": {
+            "min": 740,
+            "max": 860
+          },
+          "speakers": [
+            {
+              "id": "lecturer",
+              "role": "lecturer in the history of books",
+              "gender": "female",
+              "accent": "british",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "FF59babHL8N8gfTgtBMT"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "note_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            },
+            {
+              "type": "flow_chart_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

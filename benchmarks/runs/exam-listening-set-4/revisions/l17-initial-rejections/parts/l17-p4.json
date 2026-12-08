@@ -1,0 +1,30 @@
+{
+    "form": {
+        "first": [
+            "group 2 (sentence_completion), question 40: fewer than 15 words after the previous answer"
+        ],
+        "afterRepair": [
+            "group 2 (sentence_completion), question 40: fewer than 15 words after the previous answer"
+        ]
+    },
+    "plan": "l17|p4",
+    "calls": [
+        {
+            "step": "generate",
+            "model": "claude-opus-5-5",
+            "reused": false,
+            "costUsd": 0.236068,
+            "provider": "anthropic",
+            "outputTokens": 10590
+        },
+        {
+            "step": "repair",
+            "model": "claude-opus-5-5",
+            "reused": false,
+            "costUsd": 0.127552,
+            "provider": "anthropic",
+            "outputTokens": 4369
+        }
+    ],
+    "status": "failed_form"
+}

@@ -48,6 +48,9 @@ const VERSIONS: Version[] = [
   {version: 'v6', run: 'benchmarks/runs/exam-listening-set-3', soundCheckRun: 'benchmarks/runs/exam-listening-revoice-1',
     note: 'Four new tests (P7.11 round E), each with short answers, a map and a flow chart. Reuses the published sound check.',
     tests: ['l13', 'l14', 'l15', 'l16'].map(key => ({key, status: 'published' as Status}))},
+  {version: 'v7', run: 'benchmarks/runs/exam-listening-set-4', soundCheckRun: 'benchmarks/runs/exam-listening-revoice-1',
+    note: 'Two new tests (P7.11 round F), each with short answers, a map and a flow chart. Reuses the published sound check.',
+    tests: [{key: 'l17', status: 'published'}, {key: 'l18', status: 'published'}]},
 ];
 
 type Audio = {file: string; sha256: string; bytes: number; durationMs: number};

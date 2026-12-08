@@ -1,0 +1,31 @@
+{
+    "form": {
+        "first": [
+            "block 2 (multiple_choice), question 4: the correct option is much longer than the wrong ones; make the options alike in length",
+            "the correct option is the longest in 4 of 6 multiple-choice questions (block 2 (multiple_choice), question 3; block 2 (multiple_choice), question 4; block 2 (multiple_choice), question 5; block 2 (multiple_choice), question 6); make the options alike in length so that length gives no hint"
+        ],
+        "afterRepair": [
+            "group 1 (flow_chart_completion), question 25: \"check list\" is over the word limit"
+        ]
+    },
+    "plan": "l17|p3",
+    "calls": [
+        {
+            "step": "generate",
+            "model": "claude-opus-5-5",
+            "reused": false,
+            "costUsd": 0.256548,
+            "provider": "anthropic",
+            "outputTokens": 11603
+        },
+        {
+            "step": "repair",
+            "model": "claude-opus-5-5",
+            "reused": false,
+            "costUsd": 0.137312,
+            "provider": "anthropic",
+            "outputTokens": 4618
+        }
+    ],
+    "status": "failed_form"
+}

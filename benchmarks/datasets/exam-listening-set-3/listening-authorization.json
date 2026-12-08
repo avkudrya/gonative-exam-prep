@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-07",
+  "owner": "«запускай плиз» directly after the request to confirm the $30 limit for this new 2+2 round",
+  "manifest_sha256": "d4a8d4905b847142ff0b2c50f1048fae6220030a461b25ef0be232596e5ec0eb",
+  "round_limit_usd": "30.00",
+  "first_pair": [
+    "l13",
+    "l14"
+  ],
+  "second_pair": [
+    "l15",
+    "l16"
+  ],
+  "budget": "Each part is a separate run. The runner reduces the reservation to the round balance and admits the next paid step only within that reservation. Check the actual ElevenLabs balance after the first pair before releasing the second. ElevenLabs overage remains disabled.",
+  "recovery": "Up to two separately frozen top-ups per rejected part with a specific change to the input, plus up to two targeted editorial revoices per test, within the same round limit. Preserve confirmed responses and do not send identical paid requests again.",
+  "first_pair_edit": {
+    "unit": "l14|p2",
+    "edits_sha256": "211e4f4c3990488986fb376afad586da298c95c1bd40e2b5b74e3def6afd6f3b",
+    "reservation_usd": "0.45",
+    "scope": "Extend one existing turn to give more than five seconds between answers. Reuse unchanged generation, translations and audio. No new questions or changes to the keys."
+  },
+  "first_pair_receipt": {
+    "spent_usd": "8.321728",
+    "elevenlabs_start_credits": 38979,
+    "elevenlabs_remaining_credits": 26484,
+    "keys_confirmed": 80,
+    "second_pair": "Proceed within the existing cap. Both pairs have the same planned maximum amount of dialogue for the six parts with ElevenLabs main voices."
+  },
+  "second_pair_edits": {
+    "units": [
+      "l15|p1",
+      "l15|p4"
+    ],
+    "edits_sha256": "0c2ecd2cbc59bc316d01af8fb7e4a1dacb58101dbe9a552acfddb00304ec5054",
+    "reservation_usd": "1.50",
+    "scope": "Add a spoken accepted variant in l15 Part 1 without altering any audio or solver input. Clarify one optics sentence, the corresponding prompt, evidence and explanation in l15 Part 4. Reuse unchanged generation and clips."
+  }
+}

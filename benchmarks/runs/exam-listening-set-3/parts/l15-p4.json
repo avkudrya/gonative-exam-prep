@@ -1,0 +1,1224 @@
+{
+    "form": {
+        "first": []
+    },
+    "part": {
+        "audio": {
+            "file": "audio/l15-p4.mp3",
+            "bytes": 4468652,
+            "sha256": "4b279487ce1c3f5dae064a17ee1171d0ac0c24c9c6c1fc782973f287db2d09d9",
+            "voices": {
+                "lecturer": {
+                    "voice": "ara",
+                    "provider": "xai"
+                },
+                "narrator": {
+                    "voice": "UEKYgullGqaF0keqT8Bu",
+                    "provider": "elevenlabs"
+                }
+            },
+            "segments": [
+                {
+                    "kind": "narrator",
+                    "text": "Part 4. You will hear part of a materials science lecture about the reflective markers used on roads at night. First, you have some time to look at questions 31 to 35.",
+                    "endMs": 12680,
+                    "startMs": 0
+                },
+                {
+                    "kind": "pause",
+                    "endMs": 42680,
+                    "purpose": "read",
+                    "startMs": 12680,
+                    "questions": [
+                        31,
+                        35
+                    ]
+                },
+                {
+                    "kind": "turn",
+                    "turn": 0,
+                    "endMs": 61219,
+                    "startMs": 42680
+                },
+                {
+                    "kind": "turn",
+                    "turn": 1,
+                    "endMs": 76258,
+                    "startMs": 61219
+                },
+                {
+                    "kind": "turn",
+                    "turn": 2,
+                    "endMs": 90958,
+                    "startMs": 76258
+                },
+                {
+                    "kind": "turn",
+                    "turn": 3,
+                    "endMs": 105997,
+                    "startMs": 90958
+                },
+                {
+                    "kind": "turn",
+                    "turn": 4,
+                    "endMs": 129030,
+                    "startMs": 105997
+                },
+                {
+                    "kind": "turn",
+                    "turn": 5,
+                    "endMs": 146629,
+                    "startMs": 129030
+                },
+                {
+                    "kind": "turn",
+                    "turn": 6,
+                    "endMs": 166135,
+                    "startMs": 146629
+                },
+                {
+                    "kind": "turn",
+                    "turn": 7,
+                    "endMs": 180521,
+                    "startMs": 166135
+                },
+                {
+                    "kind": "turn",
+                    "turn": 8,
+                    "endMs": 195560,
+                    "startMs": 180521
+                },
+                {
+                    "kind": "turn",
+                    "turn": 9,
+                    "endMs": 211227,
+                    "startMs": 195560
+                },
+                {
+                    "kind": "narrator",
+                    "text": "Now look at questions 36 to 40.",
+                    "endMs": 214627,
+                    "startMs": 211227
+                },
+                {
+                    "kind": "pause",
+                    "endMs": 244627,
+                    "purpose": "read",
+                    "startMs": 214627,
+                    "questions": [
+                        36,
+                        40
+                    ]
+                },
+                {
+                    "kind": "turn",
+                    "turn": 10,
+                    "endMs": 259666,
+                    "startMs": 244627
+                },
+                {
+                    "kind": "turn",
+                    "turn": 11,
+                    "endMs": 272772,
+                    "startMs": 259666
+                },
+                {
+                    "kind": "turn",
+                    "turn": 12,
+                    "endMs": 285565,
+                    "startMs": 272772
+                },
+                {
+                    "kind": "turn",
+                    "turn": 13,
+                    "endMs": 300264,
+                    "startMs": 285565
+                },
+                {
+                    "kind": "turn",
+                    "turn": 14,
+                    "endMs": 314650,
+                    "startMs": 300264
+                },
+                {
+                    "kind": "turn",
+                    "turn": 15,
+                    "endMs": 331910,
+                    "startMs": 314650
+                },
+                {
+                    "kind": "turn",
+                    "turn": 16,
+                    "endMs": 336509,
+                    "startMs": 331910
+                },
+                {
+                    "kind": "narrator",
+                    "text": "That is the end of Part 4. You now have thirty seconds to check your answers.",
+                    "endMs": 342309,
+                    "startMs": 336509
+                },
+                {
+                    "kind": "pause",
+                    "endMs": 372309,
+                    "purpose": "check",
+                    "startMs": 342309
+                }
+            ],
+            "durationMs": 372309
+        },
+        "title": "How road markers return light",
+        "turns": [
+            {
+                "text": "Good morning, everyone. I'm Dr. Corinne Halvorsen, and today we're looking at something you've all seen but probably never thought about: the reflective markers on our roads. Specifically, how do they manage to send light back toward the driver whose headlights are shining on them? That property has a name. It's called retroreflection.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Let's start with the basic problem. Ordinary surfaces reflect light in one of two ways. A rough surface, like dry asphalt, scatters light in all directions, so only a tiny fraction of it ever comes back to you. A smooth surface does something quite different.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Now, you might picture a sheet of glass here, but a wet road at night really behaves like a mirror. The headlight beam hits it and bounces forward, away from the car. And that's exactly why wet roads look so dark and so hard to read when you're driving.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "So how do we turn the light around? The cheapest solution is in the paint itself. When road crews lay down a line, they drop tiny glass beads onto it while it's still wet. People often call them crystals, but they're really just little spheres of ordinary glass.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Each bead works like a small lens. Light enters the front, gets bent, hits the paint at the back, and is sent out again in roughly the direction it came from. But this depends on how deep the bead sits. If it sinks too far, say three-quarters of the way, it's basically buried, and if it sits too high, traffic knocks it out. The ideal is roughly half of each bead sitting in the paint, with the rest exposed.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Right. The second construction is the raised marker, that little plastic block glued to the center of the road. Inside, you won't find any beads at all. Instead, there are hundreds of tiny prisms, each shaped like the inside corner of a box. Light bounces off three faces in turn and comes straight back.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "This brings us to the angle at which the beam approaches the marking. For a flat painted line, headlights can be just one or two degrees above the roadway, and a lot of that light skims the surface. Raised markers can have sloped faces that meet the beam more directly. The face of our demonstration marker is tilted at about 30 degrees above the road surface.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "There's another angle to consider, too: the observation angle. A driver's eyes are higher than the headlights, so the returned light has to spread a little to reach them. In a big truck, that gap is larger, so the same markers can look dimmer from the cab.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Raised markers aren't perfect, though. Their weak point isn't really truck tires, as you might expect. In the northern states and in Canada, the real problem is snowplows, which scrape them right off. So many cold regions set the markers into shallow grooves cut in the road.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "OK, so let me describe a demonstration we ran in this class last semester. I want to be clear that it was just an illustration for teaching, not a proper experiment, so please don't treat what we saw as a finding. We simply compared a strip of beaded road paint with a single raised marker.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "My original plan was to use a laser pointer, but the beam was far too narrow to light both samples. So in the end we used an ordinary flashlight. One student held it, and another stood right beside her, roughly where a driver's eyes would be compared with the lamps.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "We first set everything up on a lab bench, but it was much too short to copy real distances. So we moved the samples to the end of a long corridor in the basement and switched off the lights. That gave us a good twenty meters to work with.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "When the flashlight was held at waist height, both samples were easy to see. But when the student lowered it almost to the floor, so the light skimmed across the surface, the painted strip faded away, while the raised marker stayed bright.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Then we tried to imitate a wet night. Someone suggested coating the samples with a thin layer of oil, but that would've ruined them, so we simply sprayed them with water. The beaded strip almost disappeared, because the water covered the beads and stopped them acting as lenses.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Right. This is a genuine issue for road engineers. Many people assume fog is the biggest challenge for road markings, but in fact it's rain that causes most trouble, so some manufacturers now use larger beads that stick up above a film of water.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "For your assignment, you'll repeat a version of this demonstration and estimate how much light comes back. You might think your phone camera would do the job, but it adjusts its exposure automatically, which hides the differences. So the department will lend each group a light meter. Please collect one from the lab office on Monday.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "OK, that's all on markers for now. Any questions before we move on?",
+                "speaker": "lecturer"
+            }
+        ],
+        "groups": [
+            {
+                "type": "note_completion",
+                "limit": {
+                    "words": 1,
+                    "number": false
+                },
+                "title": "Reflection from road markers",
+                "questions": [
+                    {
+                        "answer": [
+                            "mirror"
+                        ],
+                        "prompt": "A wet road reflects light like a ______, sending it away from the car",
+                        "numbers": [
+                            31
+                        ],
+                        "evidence": "a wet road at night really behaves like a mirror",
+                        "explanation": {
+                            "en": "The lecturer says you might think of a sheet of glass, but a wet road actually behaves like a mirror, so light bounces away from the car.",
+                            "ru": "Лектор говорит, что можно подумать о «a sheet of glass», но на самом деле мокрая дорога ведёт себя как «mirror», поэтому свет отражается в сторону от машины.",
+                            "uk": "Лекторка каже, що можна подумати про «a sheet of glass», але насправді мокра дорога поводиться як «mirror», тому світло відбивається в бік від машини."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "beads"
+                        ],
+                        "prompt": "Road crews add tiny glass ______ to paint before it dries",
+                        "numbers": [
+                            32
+                        ],
+                        "evidence": "they drop tiny glass beads onto it while it's still wet",
+                        "explanation": {
+                            "en": "Crews drop glass beads onto wet paint. She mentions that people call them crystals, but says they are really just small glass spheres.",
+                            "ru": "Дорожные бригады посыпают свежую краску «glass beads». Она упоминает, что их называют «crystals», но говорит, что на самом деле это просто маленькие «glass spheres».",
+                            "uk": "Дорожні бригади насипають «glass beads» на свіжу фарбу. Вона згадує, що їх називають «crystals», але каже, що насправді це лише маленькі «glass spheres»."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "half"
+                        ],
+                        "prompt": "Ideally, ______ of each bead is sunk into the paint",
+                        "numbers": [
+                            33
+                        ],
+                        "evidence": "The ideal is roughly half of each bead sitting in the paint",
+                        "explanation": {
+                            "en": "Three-quarters is given as an example of a bead sinking too far; the ideal is about half.",
+                            "ru": "«Three-quarters» приводится как пример того, что шарик погрузился слишком глубоко; идеально — примерно «half».",
+                            "uk": "«Three-quarters» наведено як приклад того, що кулька занурилася надто глибоко; ідеал — приблизно «half»."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "prisms"
+                        ],
+                        "prompt": "Raised markers contain many small ______ shaped like the corner of a box",
+                        "numbers": [
+                            34
+                        ],
+                        "evidence": "there are hundreds of tiny prisms, each shaped like the inside corner of a box",
+                        "explanation": {
+                            "en": "Raised markers do not contain beads; they contain tiny prisms shaped like the inside corner of a box.",
+                            "ru": "В «raised markers» нет шариков: в них крошечные «prisms» в форме внутреннего угла коробки.",
+                            "uk": "У «raised markers» немає кульок: у них крихітні «prisms», схожі за формою на внутрішній кут коробки."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "30",
+                            "thirty"
+                        ],
+                        "prompt": "The face of the demonstration marker is tilted at about ______ degrees",
+                        "numbers": [
+                            35
+                        ],
+                        "evidence": "The face of our demonstration marker is tilted at about 30 degrees above the road surface.",
+                        "explanation": {
+                            "en": "The lecturer says the marker in the demonstration has a face tilted about 30 degrees above the road surface.",
+                            "ru": "Лектор говорит, что у маркера в демонстрации грань наклонена примерно на «30 degrees» над поверхностью дороги.",
+                            "uk": "Лекторка каже, що в маркера на демонстрації грань нахилена приблизно на «30 degrees» над поверхнею дороги."
+                        }
+                    }
+                ],
+                "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer."
+            },
+            {
+                "type": "sentence_completion",
+                "limit": {
+                    "words": 2,
+                    "number": false
+                },
+                "questions": [
+                    {
+                        "answer": [
+                            "flashlight"
+                        ],
+                        "prompt": "The light source used in the classroom demonstration was a ______.",
+                        "numbers": [
+                            36
+                        ],
+                        "evidence": "So in the end we used an ordinary flashlight.",
+                        "explanation": {
+                            "en": "A laser pointer was the original plan, but its beam was too narrow, so they used a flashlight instead.",
+                            "ru": "Сначала планировали использовать «laser pointer», но его луч был слишком узким, поэтому вместо него взяли «flashlight».",
+                            "uk": "Спочатку планували використати «laser pointer», але його промінь був надто вузьким, тому замість нього взяли «flashlight»."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "long corridor",
+                            "corridor"
+                        ],
+                        "prompt": "The samples were finally placed at the end of a ______.",
+                        "numbers": [
+                            37
+                        ],
+                        "evidence": "we moved the samples to the end of a long corridor in the basement",
+                        "explanation": {
+                            "en": "A lab bench was tried first but was too short, so the samples were moved to a long corridor.",
+                            "ru": "Сначала попробовали «lab bench», но он оказался слишком коротким, поэтому образцы перенесли в длинный «corridor».",
+                            "uk": "Спочатку спробували «lab bench», але він виявився закоротким, тож зразки перенесли в довгий «corridor»."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "raised marker"
+                        ],
+                        "prompt": "With the flashlight held almost at floor level, the ______ remained bright.",
+                        "numbers": [
+                            38
+                        ],
+                        "evidence": "the painted strip faded away, while the raised marker stayed bright",
+                        "explanation": {
+                            "en": "When the light skimmed the surface, the painted strip faded, but the raised marker stayed bright.",
+                            "ru": "Когда свет скользил по поверхности, окрашенная полоса тускнела, а «raised marker» оставался ярким.",
+                            "uk": "Коли світло ковзало по поверхні, пофарбована смуга тьмяніла, а «raised marker» залишався яскравим."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "water"
+                        ],
+                        "prompt": "The beaded strip almost disappeared after the samples were sprayed with ______.",
+                        "numbers": [
+                            39
+                        ],
+                        "evidence": "so we simply sprayed them with water",
+                        "explanation": {
+                            "en": "Oil was suggested but rejected because it would ruin the samples; they used water to copy a wet night.",
+                            "ru": "Предлагали «oil», но отказались, потому что оно испортило бы образцы; чтобы воспроизвести мокрую ночь, использовали «water».",
+                            "uk": "Пропонували «oil», але відмовилися, бо вона зіпсувала б зразки; щоб відтворити вологу ніч, використали «water»."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "rain"
+                        ],
+                        "prompt": "Some manufacturers use larger beads because ______ creates the most difficulty for road markings.",
+                        "numbers": [
+                            40
+                        ],
+                        "evidence": "in fact it's rain that causes most trouble",
+                        "explanation": {
+                            "en": "Many people think fog is the biggest problem, but the lecturer says rain causes most trouble, so larger beads are used.",
+                            "ru": "Многие думают, что главная проблема — «fog», но лектор говорит, что больше всего трудностей создаёт «rain», поэтому используют более крупные шарики.",
+                            "uk": "Багато хто вважає, що найбільша проблема — «fog», але лекторка каже, що найбільше труднощів спричиняє «rain», тому використовують більші кульки."
+                        }
+                    }
+                ],
+                "instruction": "Complete the sentences below. Write NO MORE THAN TWO WORDS for each answer."
+            }
+        ],
+        "context": "You will hear part of a materials science lecture about the reflective markers used on roads at night.",
+        "speakers": [
+            {
+                "id": "lecturer",
+                "name": "Corinne Halvorsen",
+                "role": "materials science lecturer",
+                "accent": "north_american",
+                "gender": "female"
+            }
+        ]
+    },
+    "plan": "l15|p4",
+    "calls": [
+        {
+            "step": "generate",
+            "model": "claude-opus-5-5",
+            "reused": true,
+            "costUsd": 0.187144,
+            "provider": "anthropic",
+            "outputTokens": 8174
+        },
+        {
+            "step": "solve.a",
+            "model": "claude-sonnet-5-5",
+            "reused": true,
+            "costUsd": 0.011632,
+            "provider": "anthropic",
+            "outputTokens": 497
+        },
+        {
+            "step": "solve.b",
+            "model": "gpt-5.4-2026-03-05",
+            "reused": true,
+            "costUsd": 0.01803,
+            "provider": "openai",
+            "outputTokens": 859
+        },
+        {
+            "step": "control",
+            "model": "grok-4.7",
+            "reused": false,
+            "costUsd": 0.030848,
+            "provider": "xai",
+            "outputTokens": 4033
+        },
+        {
+            "step": "translate",
+            "model": "claude-opus-5-5",
+            "reused": false,
+            "costUsd": 0.058284,
+            "provider": "anthropic",
+            "outputTokens": 2691
+        }
+    ],
+    "draft": {
+        "map": {
+            "cols": 0,
+            "rows": 0,
+            "paths": [],
+            "title": "",
+            "features": [],
+            "entrances": []
+        },
+        "title": "How road markers return light",
+        "turns": [
+            {
+                "text": "Good morning, everyone. I'm Dr. Corinne Halvorsen, and today we're looking at something you've all seen but probably never thought about: the reflective markers on our roads. Specifically, how do they manage to send light back toward the driver whose headlights are shining on them? That property has a name. It's called retroreflection.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Let's start with the basic problem. Ordinary surfaces reflect light in one of two ways. A rough surface, like dry asphalt, scatters light in all directions, so only a tiny fraction of it ever comes back to you. A smooth surface does something quite different.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Now, you might picture a sheet of glass here, but a wet road at night really behaves like a mirror. The headlight beam hits it and bounces forward, away from the car. And that's exactly why wet roads look so dark and so hard to read when you're driving.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "So how do we turn the light around? The cheapest solution is in the paint itself. When road crews lay down a line, they drop tiny glass beads onto it while it's still wet. People often call them crystals, but they're really just little spheres of ordinary glass.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Each bead works like a small lens. Light enters the front, gets bent, hits the paint at the back, and is sent out again in roughly the direction it came from. But this depends on how deep the bead sits. If it sinks too far, say three-quarters of the way, it's basically buried, and if it sits too high, traffic knocks it out. The ideal is roughly half of each bead sitting in the paint, with the rest exposed.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Right. The second construction is the raised marker, that little plastic block glued to the center of the road. Inside, you won't find any beads at all. Instead, there are hundreds of tiny prisms, each shaped like the inside corner of a box. Light bounces off three faces in turn and comes straight back.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "This brings us to the angle of incidence, which is the angle at which the headlight beam strikes the surface. For a flat painted line, a driver's lights hit it at a very shallow angle, maybe one or two degrees, so a lot of the light just skims across. That's why raised markers have a sloped face. Some older designs were angled at 45 degrees, but most today are tilted at about 30 degrees, which faces the beam more directly without making the block too tall.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "There's another angle to consider, too: the observation angle. A driver's eyes are higher than the headlights, so the returned light has to spread a little to reach them. In a big truck, that gap is larger, so the same markers can look dimmer from the cab.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Raised markers aren't perfect, though. Their weak point isn't really truck tires, as you might expect. In the northern states and in Canada, the real problem is snowplows, which scrape them right off. So many cold regions set the markers into shallow grooves cut in the road.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "OK, so let me describe a demonstration we ran in this class last semester. I want to be clear that it was just an illustration for teaching, not a proper experiment, so please don't treat what we saw as a finding. We simply compared a strip of beaded road paint with a single raised marker.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "My original plan was to use a laser pointer, but the beam was far too narrow to light both samples. So in the end we used an ordinary flashlight. One student held it, and another stood right beside her, roughly where a driver's eyes would be compared with the lamps.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "We first set everything up on a lab bench, but it was much too short to copy real distances. So we moved the samples to the end of a long corridor in the basement and switched off the lights. That gave us a good twenty meters to work with.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "When the flashlight was held at waist height, both samples were easy to see. But when the student lowered it almost to the floor, so the light skimmed across the surface, the painted strip faded away, while the raised marker stayed bright.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Then we tried to imitate a wet night. Someone suggested coating the samples with a thin layer of oil, but that would've ruined them, so we simply sprayed them with water. The beaded strip almost disappeared, because the water covered the beads and stopped them acting as lenses.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Right. This is a genuine issue for road engineers. Many people assume fog is the biggest challenge for road markings, but in fact it's rain that causes most trouble, so some manufacturers now use larger beads that stick up above a film of water.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "For your assignment, you'll repeat a version of this demonstration and estimate how much light comes back. You might think your phone camera would do the job, but it adjusts its exposure automatically, which hides the differences. So the department will lend each group a light meter. Please collect one from the lab office on Monday.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "OK, that's all on markers for now. Any questions before we move on?",
+                "speaker": "lecturer"
+            }
+        ],
+        "blocks": [
+            {
+                "type": "note_completion",
+                "reuse": false,
+                "title": "Reflection from road markers",
+                "options": [],
+                "questions": [
+                    {
+                        "answer": [
+                            "mirror"
+                        ],
+                        "prompt": "A wet road reflects light like a ______, sending it away from the car",
+                        "options": [],
+                        "evidence": "a wet road at night really behaves like a mirror",
+                        "explanation": "The lecturer says you might think of a sheet of glass, but a wet road actually behaves like a mirror, so light bounces away from the car."
+                    },
+                    {
+                        "answer": [
+                            "beads"
+                        ],
+                        "prompt": "Road crews add tiny glass ______ to paint before it dries",
+                        "options": [],
+                        "evidence": "they drop tiny glass beads onto it while it's still wet",
+                        "explanation": "Crews drop glass beads onto wet paint. She mentions that people call them crystals, but says they are really just small glass spheres."
+                    },
+                    {
+                        "answer": [
+                            "half"
+                        ],
+                        "prompt": "Ideally, ______ of each bead is sunk into the paint",
+                        "options": [],
+                        "evidence": "The ideal is roughly half of each bead sitting in the paint",
+                        "explanation": "Three-quarters is given as an example of a bead sinking too far; the ideal is about half."
+                    },
+                    {
+                        "answer": [
+                            "prisms"
+                        ],
+                        "prompt": "Raised markers contain many small ______ shaped like the corner of a box",
+                        "options": [],
+                        "evidence": "there are hundreds of tiny prisms, each shaped like the inside corner of a box",
+                        "explanation": "Raised markers do not contain beads; they contain tiny prisms shaped like the inside corner of a box."
+                    },
+                    {
+                        "answer": [
+                            "30",
+                            "thirty"
+                        ],
+                        "prompt": "Most modern raised markers have a face tilted at about ______ degrees",
+                        "options": [],
+                        "evidence": "most today are tilted at about 30 degrees",
+                        "explanation": "Older designs used 45 degrees, but most modern markers are tilted at about 30 degrees."
+                    },
+                    {
+                        "answer": [
+                            "snowplows",
+                            "snowploughs"
+                        ],
+                        "prompt": "In cold regions, raised markers are often removed by ______",
+                        "options": [],
+                        "evidence": "the real problem is snowplows, which scrape them right off",
+                        "explanation": "She says the weak point is not truck tires, as people might expect, but snowplows that scrape the markers off."
+                    }
+                ],
+                "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer."
+            },
+            {
+                "type": "sentence_completion",
+                "reuse": false,
+                "title": "",
+                "options": [],
+                "questions": [
+                    {
+                        "answer": [
+                            "flashlight"
+                        ],
+                        "prompt": "The light source used in the classroom demonstration was a ______.",
+                        "options": [],
+                        "evidence": "So in the end we used an ordinary flashlight.",
+                        "explanation": "A laser pointer was the original plan, but its beam was too narrow, so they used a flashlight instead."
+                    },
+                    {
+                        "answer": [
+                            "long corridor",
+                            "corridor"
+                        ],
+                        "prompt": "The samples were finally placed at the end of a ______.",
+                        "options": [],
+                        "evidence": "we moved the samples to the end of a long corridor in the basement",
+                        "explanation": "A lab bench was tried first but was too short, so the samples were moved to a long corridor."
+                    },
+                    {
+                        "answer": [
+                            "raised marker"
+                        ],
+                        "prompt": "With the flashlight held almost at floor level, the ______ remained bright.",
+                        "options": [],
+                        "evidence": "the painted strip faded away, while the raised marker stayed bright",
+                        "explanation": "When the light skimmed the surface, the painted strip faded, but the raised marker stayed bright."
+                    },
+                    {
+                        "answer": [
+                            "water"
+                        ],
+                        "prompt": "The beaded strip almost disappeared after the samples were sprayed with ______.",
+                        "options": [],
+                        "evidence": "so we simply sprayed them with water",
+                        "explanation": "Oil was suggested but rejected because it would ruin the samples; they used water to copy a wet night."
+                    },
+                    {
+                        "answer": [
+                            "rain"
+                        ],
+                        "prompt": "Some manufacturers use larger beads because ______ creates the most difficulty for road markings.",
+                        "options": [],
+                        "evidence": "in fact it's rain that causes most trouble",
+                        "explanation": "Many people think fog is the biggest problem, but the lecturer says rain causes most trouble, so larger beads are used."
+                    },
+                    {
+                        "answer": [
+                            "light meter"
+                        ],
+                        "prompt": "For the assignment, each group will borrow a ______ from the department.",
+                        "options": [],
+                        "evidence": "So the department will lend each group a light meter.",
+                        "explanation": "A phone camera is not suitable because it changes exposure automatically, so the department lends each group a light meter."
+                    }
+                ],
+                "instruction": "Complete the sentences below. Write NO MORE THAN TWO WORDS for each answer."
+            }
+        ],
+        "context": "You will hear part of a materials science lecture about the reflective markers used on roads at night.",
+        "speakers": [
+            {
+                "id": "lecturer",
+                "name": "Corinne Halvorsen"
+            }
+        ]
+    },
+    "edits": [
+        {
+            "to": "This brings us to the angle at which the beam approaches the marking. For a flat painted line, headlights can be just one or two degrees above the roadway, and a lot of that light skims the surface. Raised markers can have sloped faces that meet the beam more directly. The face of our demonstration marker is tilted at about 30 degrees above the road surface.",
+            "why": "Measure the small approach angle from the roadway. Treat the 30-degree face as one documented design used in the classroom demonstration.",
+            "from": "This brings us to the angle of incidence, which is the angle at which the headlight beam strikes the surface. For a flat painted line, a driver's lights hit it at a very shallow angle, maybe one or two degrees, so a lot of the light just skims across. That's why raised markers have a sloped face. Some older designs were angled at 45 degrees, but most today are tilted at about 30 degrees, which faces the beam more directly without making the block too tall.",
+            "turn": 6
+        },
+        {
+            "to": "The face of the demonstration marker is tilted at about ______ degrees",
+            "why": "Ask about the marker in the lesson example.",
+            "from": "Most modern raised markers have a face tilted at about ______ degrees",
+            "field": "prompt",
+            "question": 35
+        },
+        {
+            "to": "The face of our demonstration marker is tilted at about 30 degrees above the road surface.",
+            "why": "Match the evidence to the edited recording.",
+            "from": "most today are tilted at about 30 degrees",
+            "field": "evidence",
+            "question": 35
+        },
+        {
+            "to": "The lecturer says the marker in the demonstration has a face tilted about 30 degrees above the road surface.",
+            "why": "Explain the example without generalising to other markers.",
+            "from": "Older designs used 45 degrees, but most modern markers are tilted at about 30 degrees.",
+            "field": "explanation",
+            "question": 35
+        }
+    ],
+    "solve": {
+        "a": {
+            "b1q1": {
+                "marks": [
+                    true
+                ],
+                "quote": "a wet road at night really behaves like a mirror",
+                "answer": [
+                    "mirror"
+                ],
+                "correct": true
+            },
+            "b1q2": {
+                "marks": [
+                    true
+                ],
+                "quote": "they drop tiny glass beads onto it while it's still wet",
+                "answer": [
+                    "beads"
+                ],
+                "correct": true
+            },
+            "b1q3": {
+                "marks": [
+                    true
+                ],
+                "quote": "The ideal is roughly half of each bead sitting in the paint",
+                "answer": [
+                    "half"
+                ],
+                "correct": true
+            },
+            "b1q4": {
+                "marks": [
+                    true
+                ],
+                "quote": "there are hundreds of tiny prisms, each shaped like the inside corner of a box",
+                "answer": [
+                    "prisms"
+                ],
+                "correct": true
+            },
+            "b1q5": {
+                "marks": [
+                    true
+                ],
+                "quote": "most today are tilted at about 30 degrees",
+                "answer": [
+                    "30"
+                ],
+                "correct": true
+            },
+            "b1q6": {
+                "marks": [
+                    true
+                ],
+                "quote": "the real problem is snowplows, which scrape them right off",
+                "answer": [
+                    "snowplows"
+                ],
+                "correct": true
+            },
+            "b2q1": {
+                "marks": [
+                    true
+                ],
+                "quote": "So in the end we used an ordinary flashlight.",
+                "answer": [
+                    "flashlight"
+                ],
+                "correct": true
+            },
+            "b2q2": {
+                "marks": [
+                    true
+                ],
+                "quote": "we moved the samples to the end of a long corridor in the basement",
+                "answer": [
+                    "long corridor"
+                ],
+                "correct": true
+            },
+            "b2q3": {
+                "marks": [
+                    true
+                ],
+                "quote": "the painted strip faded away, while the raised marker stayed bright",
+                "answer": [
+                    "raised marker"
+                ],
+                "correct": true
+            },
+            "b2q4": {
+                "marks": [
+                    true
+                ],
+                "quote": "we simply sprayed them with water",
+                "answer": [
+                    "water"
+                ],
+                "correct": true
+            },
+            "b2q5": {
+                "marks": [
+                    true
+                ],
+                "quote": "in fact it's rain that causes most trouble, so some manufacturers now use larger beads",
+                "answer": [
+                    "rain"
+                ],
+                "correct": true
+            },
+            "b2q6": {
+                "marks": [
+                    true
+                ],
+                "quote": "the department will lend each group a light meter",
+                "answer": [
+                    "light meter"
+                ],
+                "correct": true
+            }
+        },
+        "b": {
+            "b1q1": {
+                "marks": [
+                    true
+                ],
+                "quote": "a wet road at night really behaves like a mirror. The headlight beam hits it and bounces forward, away from the car",
+                "answer": [
+                    "mirror"
+                ],
+                "correct": true
+            },
+            "b1q2": {
+                "marks": [
+                    true
+                ],
+                "quote": "When road crews lay down a line, they drop tiny glass beads onto it while it's still wet",
+                "answer": [
+                    "beads"
+                ],
+                "correct": true
+            },
+            "b1q3": {
+                "marks": [
+                    true
+                ],
+                "quote": "The ideal is roughly half of each bead sitting in the paint, with the rest exposed",
+                "answer": [
+                    "half"
+                ],
+                "correct": true
+            },
+            "b1q4": {
+                "marks": [
+                    true
+                ],
+                "quote": "there are hundreds of tiny prisms, each shaped like the inside corner of a box",
+                "answer": [
+                    "prisms"
+                ],
+                "correct": true
+            },
+            "b1q5": {
+                "marks": [
+                    true
+                ],
+                "quote": "most today are tilted at about 30 degrees",
+                "answer": [
+                    "30"
+                ],
+                "correct": true
+            },
+            "b1q6": {
+                "marks": [
+                    true
+                ],
+                "quote": "the real problem is snowplows, which scrape them right off",
+                "answer": [
+                    "snowplows"
+                ],
+                "correct": true
+            },
+            "b2q1": {
+                "marks": [
+                    true
+                ],
+                "quote": "So in the end we used an ordinary flashlight",
+                "answer": [
+                    "flashlight"
+                ],
+                "correct": true
+            },
+            "b2q2": {
+                "marks": [
+                    true
+                ],
+                "quote": "So we moved the samples to the end of a long corridor in the basement",
+                "answer": [
+                    "long corridor"
+                ],
+                "correct": true
+            },
+            "b2q3": {
+                "marks": [
+                    true
+                ],
+                "quote": "the painted strip faded away, while the raised marker stayed bright",
+                "answer": [
+                    "raised marker"
+                ],
+                "correct": true
+            },
+            "b2q4": {
+                "marks": [
+                    true
+                ],
+                "quote": "we simply sprayed them with water. The beaded strip almost disappeared",
+                "answer": [
+                    "water"
+                ],
+                "correct": true
+            },
+            "b2q5": {
+                "marks": [
+                    true
+                ],
+                "quote": "in fact it's rain that causes most trouble, so some manufacturers now use larger beads",
+                "answer": [
+                    "rain"
+                ],
+                "correct": true
+            },
+            "b2q6": {
+                "marks": [
+                    true
+                ],
+                "quote": "the department will lend each group a light meter",
+                "answer": [
+                    "light meter"
+                ],
+                "correct": true
+            }
+        },
+        "disputed": []
+    },
+    "status": "succeeded",
+    "control": {
+        "b1q1": {
+            "marks": [
+                true
+            ],
+            "quote": "a wet road at night really behaves like a mirror",
+            "answer": [
+                "mirror"
+            ],
+            "correct": true
+        },
+        "b1q2": {
+            "marks": [
+                true
+            ],
+            "quote": "they drop tiny glass beads onto it while it's still wet",
+            "answer": [
+                "beads"
+            ],
+            "correct": true
+        },
+        "b1q3": {
+            "marks": [
+                true
+            ],
+            "quote": "The ideal is roughly half of each bead sitting in the paint",
+            "answer": [
+                "half"
+            ],
+            "correct": true
+        },
+        "b1q4": {
+            "marks": [
+                true
+            ],
+            "quote": "there are hundreds of tiny prisms, each shaped like the inside corner of a box",
+            "answer": [
+                "prisms"
+            ],
+            "correct": true
+        },
+        "b1q5": {
+            "marks": [
+                true
+            ],
+            "quote": "tilted at about 30 degrees above the road surface",
+            "answer": [
+                "30"
+            ],
+            "correct": true
+        },
+        "b2q1": {
+            "marks": [
+                true
+            ],
+            "quote": "in the end we used an ordinary flashlight",
+            "answer": [
+                "flashlight"
+            ],
+            "correct": true
+        },
+        "b2q2": {
+            "marks": [
+                true
+            ],
+            "quote": "moved the samples to the end of a long corridor",
+            "answer": [
+                "long corridor"
+            ],
+            "correct": true
+        },
+        "b2q3": {
+            "marks": [
+                true
+            ],
+            "quote": "the raised marker stayed bright",
+            "answer": [
+                "raised marker"
+            ],
+            "correct": true
+        },
+        "b2q4": {
+            "marks": [
+                true
+            ],
+            "quote": "we simply sprayed them with water",
+            "answer": [
+                "water"
+            ],
+            "correct": true
+        },
+        "b2q5": {
+            "marks": [
+                true
+            ],
+            "quote": "it's rain that causes most trouble",
+            "answer": [
+                "rain"
+            ],
+            "correct": true
+        }
+    },
+    "metrics": {
+        "control": {
+            "marks": 10,
+            "correct": 10
+        },
+        "discarded": 0,
+        "generated": 12,
+        "agreedFirst": 12,
+        "discardRate": 0,
+        "agreedRevised": 0,
+        "disputedFirst": 0
+    },
+    "audioLog": {
+        "turns": [
+            {
+                "ms": 18260,
+                "wer": 0.019,
+                "heard": "Good morning, everyone. I'm Dr. Corrine Halvorsen, and today we're looking at something you've all seen but probably never thought about: the reflective markers on our roads. Specifically, how do they manage to send light back toward the driver whose headlights are shining on them? That property has a name. It's called retroreflection."
+            },
+            {
+                "ms": 14759,
+                "wer": 0,
+                "heard": "Let's start with the basic problem. Ordinary surfaces reflect light in one of two ways. A rough surface, like dry asphalt, scatters light in all directions, so only a tiny fraction of it ever comes back to you. A smooth surface does something quite different."
+            },
+            {
+                "ms": 14420,
+                "wer": 0,
+                "heard": "Now, you might picture a sheet of glass here, but a wet road at night really behaves like a mirror. The headlight beam hits it and bounces forward, away from the car. And that's exactly why wet roads look so dark and so hard to read when you're driving."
+            },
+            {
+                "ms": 14759,
+                "wer": 0,
+                "heard": "So how do we turn the light around? The cheapest solution is in the paint itself. When road crews lay down a line, they drop tiny glass beads onto it while it's still wet. People often call them crystals, but they're really just little spheres of ordinary glass."
+            },
+            {
+                "ms": 22753,
+                "wer": 0,
+                "heard": "Each bead works like a small lens. Light enters the front, gets bent, hits the paint at the back, and is sent out again in roughly the direction it came from. But this depends on how deep the bead sits. If it sinks too far, say three-quarters of the way, it's basically buried, and if it sits too high, traffic knocks it out. The ideal is roughly half of each bead sitting in the paint, with the rest exposed."
+            },
+            {
+                "ms": 17319,
+                "wer": 0,
+                "heard": "Right. The second construction is the raised marker—that little plastic block glued to the center of the road. Inside, you won't find any beads at all. Instead, there are hundreds of tiny prisms, each shaped like the inside corner of a box. Light bounces off three faces in turn and comes straight back."
+            },
+            {
+                "ms": 19226,
+                "wer": 0,
+                "heard": "This brings us to the angle at which the beam approaches the marking. For a flat painted line, headlights can be just one or two degrees above the roadway, and a lot of that light skims the surface. Raised markers can have sloped faces that meet the beam more directly. The face of our demonstration marker is tilted at about 30 degrees above the road surface."
+            },
+            {
+                "ms": 14106,
+                "wer": 0,
+                "heard": "There's another angle to consider, too: the observation angle. A driver's eyes are higher than the headlights, so the returned light has to spread a little to reach them. In a big truck, that gap is larger, so the same markers can look dimmer from the cab."
+            },
+            {
+                "ms": 14759,
+                "wer": 0,
+                "heard": "Raised markers aren't perfect, though. Their weak point isn't really truck tires, as you might expect. In the northern states and in Canada, the real problem is snowplows, which scrape them right off. So many cold regions set the markers into shallow grooves cut in the road."
+            },
+            {
+                "ms": 15386,
+                "wer": 0.018,
+                "heard": "Okay, so let me describe a demonstration we ran in this class last semester. I want to be clear that it was just an illustration for teaching, not a proper experiment, so please don't treat what we saw as a finding. We simply compared a strip of beaded road paint with a single raised marker."
+            },
+            {
+                "ms": 14759,
+                "wer": 0,
+                "heard": "My original plan was to use a laser pointer, but the beam was far too narrow to light both samples, so in the end we used an ordinary flashlight. One student held it, and another stood right beside her, roughly where a driver's eyes would be compared with the lamps."
+            },
+            {
+                "ms": 12826,
+                "wer": 0,
+                "heard": "We first set everything up on a lab bench, but it was much too short to copy real distances, so we moved the samples to the end of a long corridor in the basement and switched off the lights. That gave us a good 20 meters to work with."
+            },
+            {
+                "ms": 12513,
+                "wer": 0,
+                "heard": "When the flashlight was held at waist height, both samples were easy to see, but when the student lowered it almost to the floor so the light skimmed across the surface, the painted strip faded away while the raised marker stayed bright."
+            },
+            {
+                "ms": 14420,
+                "wer": 0.042,
+                "heard": "Then we tried to imitate a wet night. Someone suggested coating the samples with a thin layer of oil, but that would have ruined them, so we simply sprayed them with water. The beaded strip almost disappeared, because the water covered the beads and stopped them acting as lenses."
+            },
+            {
+                "ms": 14106,
+                "wer": 0,
+                "heard": "Right. This is a genuine issue for road engineers. Many people assume fog is the biggest challenge for road markings, but in fact it's rain that causes most trouble, so some manufacturers now use larger beads that stick up above a film of water."
+            },
+            {
+                "ms": 16980,
+                "wer": 0,
+                "heard": "For your assignment, you'll repeat a version of this demonstration and estimate how much light comes back. You might think your phone camera would do the job, but it adjusts its exposure automatically, which hides the differences. So the department will lend each group a light meter. Please collect one from the lab office on Monday."
+            },
+            {
+                "ms": 4180,
+                "wer": 0.077,
+                "heard": "Okay, that's all on markers for now. Any questions before we move on?"
+            }
+        ],
+        "padded": [],
+        "flagged": [],
+        "retried": [],
+        "loudness": {
+            "lufs": -16,
+            "truePeakDb": -1
+        },
+        "dictation": [],
+        "recording": [],
+        "firstCheck": []
+    },
+    "selection": {
+        "kept": [
+            "b1q1",
+            "b1q2",
+            "b1q3",
+            "b1q4",
+            "b1q5",
+            "b2q1",
+            "b2q2",
+            "b2q3",
+            "b2q4",
+            "b2q5"
+        ],
+        "short": [],
+        "agreed": {
+            "b1q1": "first",
+            "b1q2": "first",
+            "b1q3": "first",
+            "b1q4": "first",
+            "b1q5": "first",
+            "b1q6": "first",
+            "b2q1": "first",
+            "b2q2": "first",
+            "b2q3": "first",
+            "b2q4": "first",
+            "b2q5": "first",
+            "b2q6": "first"
+        },
+        "dropped": []
+    },
+    "questionIds": {
+        "31": "b1q1",
+        "32": "b1q2",
+        "33": "b1q3",
+        "34": "b1q4",
+        "35": "b1q5",
+        "36": "b2q1",
+        "37": "b2q2",
+        "38": "b2q3",
+        "39": "b2q4",
+        "40": "b2q5"
+    },
+    "translation": {
+        "missing": []
+    }
+}

@@ -1,0 +1,1245 @@
+{
+    "form": {
+        "first": []
+    },
+    "part": {
+        "audio": {
+            "file": "audio/l13-p4.mp3",
+            "bytes": 4930892,
+            "sha256": "05e0a733c00b01e0617af43407519470f4d1b1422b4ff76ee2d6dd44a8bc385c",
+            "voices": {
+                "lecturer": {
+                    "voice": "1HGaTm3UFxAyxae5H0GU",
+                    "provider": "elevenlabs"
+                },
+                "narrator": {
+                    "voice": "UEKYgullGqaF0keqT8Bu",
+                    "provider": "elevenlabs"
+                }
+            },
+            "segments": [
+                {
+                    "kind": "narrator",
+                    "text": "Part 4. You will hear a lecturer in a sound-design course explaining why rooms with no furniture can seem especially loud. First, you have some time to look at questions 31 to 35.",
+                    "endMs": 13880,
+                    "startMs": 0
+                },
+                {
+                    "kind": "pause",
+                    "endMs": 43880,
+                    "purpose": "read",
+                    "startMs": 13880,
+                    "questions": [
+                        31,
+                        35
+                    ]
+                },
+                {
+                    "kind": "turn",
+                    "turn": 0,
+                    "endMs": 66000,
+                    "startMs": 43880
+                },
+                {
+                    "kind": "turn",
+                    "turn": 1,
+                    "endMs": 91400,
+                    "startMs": 66000
+                },
+                {
+                    "kind": "turn",
+                    "turn": 2,
+                    "endMs": 115680,
+                    "startMs": 91400
+                },
+                {
+                    "kind": "turn",
+                    "turn": 3,
+                    "endMs": 137400,
+                    "startMs": 115680
+                },
+                {
+                    "kind": "turn",
+                    "turn": 4,
+                    "endMs": 157680,
+                    "startMs": 137400
+                },
+                {
+                    "kind": "turn",
+                    "turn": 5,
+                    "endMs": 178840,
+                    "startMs": 157680
+                },
+                {
+                    "kind": "turn",
+                    "turn": 6,
+                    "endMs": 203760,
+                    "startMs": 178840
+                },
+                {
+                    "kind": "turn",
+                    "turn": 7,
+                    "endMs": 219880,
+                    "startMs": 203760
+                },
+                {
+                    "kind": "narrator",
+                    "text": "Now look at questions 36 to 40.",
+                    "endMs": 223280,
+                    "startMs": 219880
+                },
+                {
+                    "kind": "pause",
+                    "endMs": 253280,
+                    "purpose": "read",
+                    "startMs": 223280,
+                    "questions": [
+                        36,
+                        40
+                    ]
+                },
+                {
+                    "kind": "turn",
+                    "turn": 8,
+                    "endMs": 273560,
+                    "startMs": 253280
+                },
+                {
+                    "kind": "turn",
+                    "turn": 9,
+                    "endMs": 288080,
+                    "startMs": 273560
+                },
+                {
+                    "kind": "turn",
+                    "turn": 10,
+                    "endMs": 303640,
+                    "startMs": 288080
+                },
+                {
+                    "kind": "turn",
+                    "turn": 11,
+                    "endMs": 318720,
+                    "startMs": 303640
+                },
+                {
+                    "kind": "turn",
+                    "turn": 12,
+                    "endMs": 334360,
+                    "startMs": 318720
+                },
+                {
+                    "kind": "turn",
+                    "turn": 13,
+                    "endMs": 349680,
+                    "startMs": 334360
+                },
+                {
+                    "kind": "turn",
+                    "turn": 14,
+                    "endMs": 366280,
+                    "startMs": 349680
+                },
+                {
+                    "kind": "turn",
+                    "turn": 15,
+                    "endMs": 375020,
+                    "startMs": 366280
+                },
+                {
+                    "kind": "narrator",
+                    "text": "That is the end of Part 4. You now have thirty seconds to check your answers.",
+                    "endMs": 380820,
+                    "startMs": 375020
+                },
+                {
+                    "kind": "pause",
+                    "endMs": 410820,
+                    "purpose": "check",
+                    "startMs": 380820
+                }
+            ],
+            "durationMs": 410820
+        },
+        "title": "Why empty rooms sound loud",
+        "turns": [
+            {
+                "text": "Kia ora, everyone, and welcome back. I'm Duncan Arrowsmith, and today in Sound Design we're looking at a question I get asked every time someone moves house. Why does an empty room sound so loud? You carry the last box out of your flat in Wellington, you say something, and your voice seems to fill the whole place. So let's work out what's actually going on.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Start with reflection. When sound hits a surface, some of its energy is absorbed and the rest bounces back into the room. Hard, smooth surfaces send back nearly all of it. Most people assume the walls are the main culprit in an empty room, and they do matter. But in a typical house, the largest single reflector is usually the floor, especially once the carpet's been pulled up and you're left with bare boards.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Right. When two hard surfaces face each other, like two parallel walls, sound can bounce back and forth between them very quickly. You get a sort of rattling, buzzing repeat called a flutter echo. You don't need fancy equipment to find it, either. You could download a meter app, or whistle, I suppose, but the simplest test is just to clap once, sharply, in the middle of the room and listen.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Now, all those reflections together give us reverberation: the sound carrying on after the source has stopped. We describe it with reverberation time, which is how long it takes a sound to drop by 60 decibels. In practice, mind you, we often measure a drop of only 30 and double the figure, because most rooms aren't quiet enough to measure the full fall.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "So what reduces reverberation? Absorption. Soft, porous materials such as carpet, curtains and cushions let sound waves into tiny air spaces, where the movement of air against the fibres turns a little of the sound energy into heat. Not much heat, I should add. You won't warm your lounge by talking in it.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Furniture does something else as well. Take a full bookshelf. People tend to think of it like a curtain, soaking sound up, but it mostly does something different. All those uneven edges scatter sound in lots of directions, which we call diffusion. So bookshelves don't remove reflections so much as break them up, which makes a room sound smoother.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Which brings me to the loud part. If you put a meter in an empty room, the level of your voice doesn't actually go up by very much. What changes is that each sound hangs around longer and smears into the next one. And here's the twist. When speech gets harder to follow, people instinctively raise their voices. So the room really can get louder, but it's the people doing it, not the walls.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "So, we've got three different things. Level, which is how loud a sound is. Duration, which is how long it lasts. And clarity, which is how easily you can make out the words. They're related, but they're not the same. Let me show you why with an example.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Last semester, a group of my second-year students tried a small exercise here on campus. They chose two furnished rooms. The ceiling heights were quite different, but the rooms had roughly the same floor area, which made the comparison a bit fairer. The first was a seminar room with carpet, upholstered chairs and a couple of pinboards.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "For the second room, they'd hoped to use the library foyer, but it was booked out for exams. So they went with the staff kitchen instead, which has a tiled floor, metal cupboards and a big window. Lots of hard surfaces, in other words.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "One student read aloud in each room while the others listened from the back. Now, if she'd read a story, listeners could have guessed any missing words from the context. So instead, she read lists of unrelated words, and the listeners wrote down what they heard.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Right, the results. First, level. I'd have bet on a big difference, maybe five or six decibels. In fact, the sound meter showed the kitchen was only about 2 decibels louder than the seminar room. That's barely noticeable.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Clarity was a different story. In the kitchen, listeners got noticeably fewer words right. The vowels came through fine. What went missing were the consonants at the ends of words, the little t and k sounds, which got buried under the reverberation.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "And duration. Some students guessed the kitchen would ring for about twice as long. When they measured it, each sound took roughly three times as long to die away as in the seminar room. That longer tail is exactly what covered those final consonants.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Now, please don't treat this as a research finding. It was one class exercise, with one reader and a handful of listeners, so it's an illustration, not proof of anything general. But it does show why level, clarity and duration need to be measured separately.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "For next week, I'd like you to pick a room in your own flat, clap once in the middle, and jot down what you hear. We'll compare notes on Thursday.",
+                "speaker": "lecturer"
+            }
+        ],
+        "groups": [
+            {
+                "type": "note_completion",
+                "limit": {
+                    "words": 1,
+                    "number": false
+                },
+                "title": "Why empty rooms sound loud",
+                "questions": [
+                    {
+                        "answer": [
+                            "floor"
+                        ],
+                        "prompt": "Reflection: in a typical empty house, the biggest reflecting surface is often the ______",
+                        "numbers": [
+                            31
+                        ],
+                        "evidence": "the largest single reflector is usually the floor",
+                        "explanation": {
+                            "en": "The lecturer says people blame the walls, but the largest single reflector in a typical house is usually the floor.",
+                            "ru": "Лектор говорит, что люди винят \"walls\", но самая большая отражающая поверхность в обычном доме — это, как правило, \"floor\".",
+                            "uk": "Лектор каже, що люди звинувачують \"walls\", але найбільшою поверхнею, яка відбиває звук у звичайному будинку, зазвичай є \"floor\"."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "clap"
+                        ],
+                        "prompt": "Flutter echo: the easiest way to detect it is to ______ once in the centre of the room",
+                        "numbers": [
+                            32
+                        ],
+                        "evidence": "the simplest test is just to clap once",
+                        "explanation": {
+                            "en": "He mentions a meter app and whistling, but says the simplest test is to clap once in the middle of the room.",
+                            "ru": "Он упоминает приложение-шумомер (\"meter app\") и свист (\"whistling\"), но говорит, что самый простой способ проверки — один раз хлопнуть (\"clap\") в центре комнаты.",
+                            "uk": "Він згадує застосунок-шумомір (\"meter app\") і свист (\"whistling\"), але каже, що найпростіший спосіб перевірки — один раз плеснути в долоні (\"clap\") посеред кімнати."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "60",
+                            "sixty"
+                        ],
+                        "prompt": "Reverberation time: how long a sound takes to fall by ______ decibels",
+                        "numbers": [
+                            33
+                        ],
+                        "evidence": "how long it takes a sound to drop by 60 decibels",
+                        "explanation": {
+                            "en": "Reverberation time is defined by a drop of 60 decibels. A drop of 30 is only what is often measured in practice and then doubled.",
+                            "ru": "Время реверберации определяется по спаду уровня звука на \"60\" децибел. Спад на 30 децибел — это лишь то, что часто измеряют на практике, а потом удваивают.",
+                            "uk": "Час реверберації визначається за спадом рівня звуку на \"60\" децибел. Спад на 30 децибел — це лише те, що часто вимірюють на практиці, а потім подвоюють."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "heat"
+                        ],
+                        "prompt": "Absorption: soft, porous materials change some sound energy into ______",
+                        "numbers": [
+                            34
+                        ],
+                        "evidence": "turns a little of the sound energy into heat",
+                        "explanation": {
+                            "en": "Air moving against the fibres of soft materials turns a little sound energy into heat.",
+                            "ru": "Воздух, трущийся о волокна мягких материалов, превращает часть звуковой энергии в \"heat\".",
+                            "uk": "Повітря, що треться об волокна м'яких матеріалів, перетворює частину звукової енергії на \"heat\"."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "bookshelves",
+                            "bookshelf"
+                        ],
+                        "prompt": "Diffusion: uneven objects such as ______ scatter reflections in many directions",
+                        "numbers": [
+                            35
+                        ],
+                        "evidence": "So bookshelves don't remove reflections so much as break them up",
+                        "explanation": {
+                            "en": "Bookshelves scatter sound rather than absorb it. Curtains are mentioned only as the thing people wrongly compare them to.",
+                            "ru": "Книжные полки рассеивают звук (\"scatter\"), а не поглощают его. \"Curtains\" упоминаются лишь как то, с чем их ошибочно сравнивают.",
+                            "uk": "Книжкові полиці розсіюють звук (\"scatter\"), а не поглинають його. \"Curtains\" згадуються лише як те, з чим їх помилково порівнюють."
+                        }
+                    }
+                ],
+                "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer."
+            },
+            {
+                "type": "sentence_completion",
+                "limit": {
+                    "words": 2,
+                    "number": false
+                },
+                "questions": [
+                    {
+                        "answer": [
+                            "floor area"
+                        ],
+                        "prompt": "The two rooms in the students' exercise had a similar ______.",
+                        "numbers": [
+                            36
+                        ],
+                        "evidence": "the rooms had roughly the same floor area",
+                        "explanation": {
+                            "en": "The rooms had roughly the same floor area. Their ceiling heights were quite different, so that is wrong.",
+                            "ru": "У комнат была примерно одинаковая \"floor area\". А вот \"ceiling heights\" сильно различались, так что этот вариант неверен.",
+                            "uk": "Кімнати мали приблизно однакову \"floor area\". А от \"ceiling heights\" суттєво відрізнялися, тож цей варіант неправильний."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "staff kitchen"
+                        ],
+                        "prompt": "The room with mostly hard surfaces was the ______.",
+                        "numbers": [
+                            37
+                        ],
+                        "evidence": "So they went with the staff kitchen instead",
+                        "explanation": {
+                            "en": "The students wanted the library foyer, but it was booked, so they used the staff kitchen.",
+                            "ru": "Студенты хотели занять \"library foyer\", но оно было забронировано, поэтому они воспользовались \"staff kitchen\".",
+                            "uk": "Студенти хотіли використати \"library foyer\", але його було заброньовано, тому вони скористалися \"staff kitchen\"."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "unrelated words"
+                        ],
+                        "prompt": "To stop listeners guessing from context, the reader used lists of ______ rather than a story.",
+                        "numbers": [
+                            38
+                        ],
+                        "evidence": "she read lists of unrelated words",
+                        "explanation": {
+                            "en": "A story would let listeners guess missing words from the context. So the reader read lists of unrelated words, where no word helps you predict the next.",
+                            "ru": "Если читать рассказ (\"story\"), слушатели могли бы угадывать пропущенные слова по контексту. Поэтому чтец читал списки не связанных между собой слов (\"lists of unrelated words\"), где ни одно слово не помогает предсказать следующее.",
+                            "uk": "Якби читали оповідання (\"story\"), слухачі могли б здогадуватися про пропущені слова з контексту. Тому читець читав списки не пов'язаних між собою слів (\"lists of unrelated words\"), де жодне слово не допомагає передбачити наступне."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "2 decibels",
+                            "two decibels"
+                        ],
+                        "prompt": "The measured sound level in the hard room was only about ______ higher.",
+                        "numbers": [
+                            39
+                        ],
+                        "evidence": "the kitchen was only about 2 decibels louder",
+                        "explanation": {
+                            "en": "The lecturer expected five or six decibels, but the meter showed only about 2 decibels more.",
+                            "ru": "Лектор ожидал прироста в пять-шесть децибел, но прибор показал всего примерно на \"2\" децибела больше.",
+                            "uk": "Лектор очікував зростання на п'ять-шість децибел, але прилад показав лише приблизно на \"2\" децибели більше."
+                        }
+                    },
+                    {
+                        "answer": [
+                            "consonants"
+                        ],
+                        "prompt": "In the hard room, listeners most often failed to catch the ______ at the ends of words.",
+                        "numbers": [
+                            40
+                        ],
+                        "evidence": "What went missing were the consonants at the ends of words",
+                        "explanation": {
+                            "en": "The vowels were heard clearly. It was the consonants at the ends of words that were lost.",
+                            "ru": "Гласные (\"vowels\") были слышны отчётливо. Терялись именно согласные (\"consonants\") в конце слов.",
+                            "uk": "Голосні (\"vowels\") було чути чітко. Губилися саме приголосні (\"consonants\") у кінці слів."
+                        }
+                    }
+                ],
+                "instruction": "Complete the sentences below. Write NO MORE THAN TWO WORDS for each answer."
+            }
+        ],
+        "context": "You will hear a lecturer in a sound-design course explaining why rooms with no furniture can seem especially loud.",
+        "speakers": [
+            {
+                "id": "lecturer",
+                "name": "Duncan Arrowsmith",
+                "role": "sound-design lecturer",
+                "accent": "new_zealand",
+                "gender": "male"
+            }
+        ]
+    },
+    "plan": "l13|p4",
+    "calls": [
+        {
+            "step": "generate",
+            "model": "claude-opus-5-5",
+            "reused": false,
+            "costUsd": 0.251492,
+            "provider": "anthropic",
+            "outputTokens": 11418
+        },
+        {
+            "step": "solve.a",
+            "model": "claude-sonnet-5-5",
+            "reused": false,
+            "costUsd": 0.011896,
+            "provider": "anthropic",
+            "outputTokens": 517
+        },
+        {
+            "step": "solve.b",
+            "model": "gpt-5.4-2026-03-05",
+            "reused": false,
+            "costUsd": 0.01909,
+            "provider": "openai",
+            "outputTokens": 925
+        },
+        {
+            "step": "revise",
+            "model": "claude-opus-5-5",
+            "reused": false,
+            "costUsd": 0.024644,
+            "provider": "anthropic",
+            "outputTokens": 458
+        },
+        {
+            "step": "resolve.a",
+            "model": "claude-sonnet-5-5",
+            "reused": false,
+            "costUsd": 0.006098,
+            "provider": "anthropic",
+            "outputTokens": 63
+        },
+        {
+            "step": "resolve.b",
+            "model": "gpt-5.4-2026-03-05",
+            "reused": false,
+            "costUsd": 0.006643,
+            "provider": "openai",
+            "outputTokens": 161
+        },
+        {
+            "step": "control",
+            "model": "grok-4.7",
+            "reused": false,
+            "costUsd": 0.015634,
+            "provider": "xai",
+            "outputTokens": 1496
+        },
+        {
+            "step": "translate",
+            "model": "claude-opus-5-5",
+            "reused": false,
+            "costUsd": 0.053932,
+            "provider": "anthropic",
+            "outputTokens": 2474
+        }
+    ],
+    "draft": {
+        "map": {
+            "cols": 0,
+            "rows": 0,
+            "paths": [],
+            "title": "",
+            "features": [],
+            "entrances": []
+        },
+        "title": "Why empty rooms sound loud",
+        "turns": [
+            {
+                "text": "Kia ora, everyone, and welcome back. I'm Duncan Arrowsmith, and today in Sound Design we're looking at a question I get asked every time someone moves house. Why does an empty room sound so loud? You carry the last box out of your flat in Wellington, you say something, and your voice seems to fill the whole place. So let's work out what's actually going on.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Start with reflection. When sound hits a surface, some of its energy is absorbed and the rest bounces back into the room. Hard, smooth surfaces send back nearly all of it. Most people assume the walls are the main culprit in an empty room, and they do matter. But in a typical house, the largest single reflector is usually the floor, especially once the carpet's been pulled up and you're left with bare boards.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Right. When two hard surfaces face each other, like two parallel walls, sound can bounce back and forth between them very quickly. You get a sort of rattling, buzzing repeat called a flutter echo. You don't need fancy equipment to find it, either. You could download a meter app, or whistle, I suppose, but the simplest test is just to clap once, sharply, in the middle of the room and listen.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Now, all those reflections together give us reverberation: the sound carrying on after the source has stopped. We describe it with reverberation time, which is how long it takes a sound to drop by 60 decibels. In practice, mind you, we often measure a drop of only 30 and double the figure, because most rooms aren't quiet enough to measure the full fall.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "So what reduces reverberation? Absorption. Soft, porous materials such as carpet, curtains and cushions let sound waves into tiny air spaces, where the movement of air against the fibres turns a little of the sound energy into heat. Not much heat, I should add. You won't warm your lounge by talking in it.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Furniture does something else as well. Take a full bookshelf. People tend to think of it like a curtain, soaking sound up, but it mostly does something different. All those uneven edges scatter sound in lots of directions, which we call diffusion. So bookshelves don't remove reflections so much as break them up, which makes a room sound smoother.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Which brings me to the loud part. If you put a meter in an empty room, the level of your voice doesn't actually go up by very much. What changes is that each sound hangs around longer and smears into the next one. And here's the twist. When speech gets harder to follow, people instinctively raise their voices. So the room really can get louder, but it's the people doing it, not the walls.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "So, we've got three different things. Level, which is how loud a sound is. Duration, which is how long it lasts. And clarity, which is how easily you can make out the words. They're related, but they're not the same. Let me show you why with an example.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Last semester, a group of my second-year students tried a small exercise here on campus. They chose two furnished rooms. The ceiling heights were quite different, but the rooms had roughly the same floor area, which made the comparison a bit fairer. The first was a seminar room with carpet, upholstered chairs and a couple of pinboards.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "For the second room, they'd hoped to use the library foyer, but it was booked out for exams. So they went with the staff kitchen instead, which has a tiled floor, metal cupboards and a big window. Lots of hard surfaces, in other words.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "One student read aloud in each room while the others listened from the back. Now, if she'd read a story, listeners could have guessed any missing words from the context. So instead, she read lists of unrelated words, and the listeners wrote down what they heard.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Right, the results. First, level. I'd have bet on a big difference, maybe five or six decibels. In fact, the sound meter showed the kitchen was only about 2 decibels louder than the seminar room. That's barely noticeable.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Clarity was a different story. In the kitchen, listeners got noticeably fewer words right. The vowels came through fine. What went missing were the consonants at the ends of words, the little t and k sounds, which got buried under the reverberation.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "And duration. Some students guessed the kitchen would ring for about twice as long. When they measured it, each sound took roughly three times as long to die away as in the seminar room. That longer tail is exactly what covered those final consonants.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "Now, please don't treat this as a research finding. It was one class exercise, with one reader and a handful of listeners, so it's an illustration, not proof of anything general. But it does show why level, clarity and duration need to be measured separately.",
+                "speaker": "lecturer"
+            },
+            {
+                "text": "For next week, I'd like you to pick a room in your own flat, clap once in the middle, and jot down what you hear. We'll compare notes on Thursday.",
+                "speaker": "lecturer"
+            }
+        ],
+        "blocks": [
+            {
+                "type": "note_completion",
+                "reuse": false,
+                "title": "Why empty rooms sound loud",
+                "options": [],
+                "questions": [
+                    {
+                        "answer": [
+                            "floor"
+                        ],
+                        "prompt": "Reflection: in a typical empty house, the biggest reflecting surface is often the ______",
+                        "options": [],
+                        "evidence": "the largest single reflector is usually the floor",
+                        "explanation": "The lecturer says people blame the walls, but the largest single reflector in a typical house is usually the floor."
+                    },
+                    {
+                        "answer": [
+                            "clap"
+                        ],
+                        "prompt": "Flutter echo: the easiest way to detect it is to ______ once in the centre of the room",
+                        "options": [],
+                        "evidence": "the simplest test is just to clap once",
+                        "explanation": "He mentions a meter app and whistling, but says the simplest test is to clap once in the middle of the room."
+                    },
+                    {
+                        "answer": [
+                            "60",
+                            "sixty"
+                        ],
+                        "prompt": "Reverberation time: how long a sound takes to fall by ______ decibels",
+                        "options": [],
+                        "evidence": "how long it takes a sound to drop by 60 decibels",
+                        "explanation": "Reverberation time is defined by a drop of 60 decibels. A drop of 30 is only what is often measured in practice and then doubled."
+                    },
+                    {
+                        "answer": [
+                            "heat"
+                        ],
+                        "prompt": "Absorption: soft, porous materials change some sound energy into ______",
+                        "options": [],
+                        "evidence": "turns a little of the sound energy into heat",
+                        "explanation": "Air moving against the fibres of soft materials turns a little sound energy into heat."
+                    },
+                    {
+                        "answer": [
+                            "bookshelves",
+                            "bookshelf"
+                        ],
+                        "prompt": "Diffusion: uneven objects such as ______ scatter reflections in many directions",
+                        "options": [],
+                        "evidence": "So bookshelves don't remove reflections so much as break them up",
+                        "explanation": "Bookshelves scatter sound rather than absorb it. Curtains are mentioned only as the thing people wrongly compare them to."
+                    },
+                    {
+                        "answer": [
+                            "raise"
+                        ],
+                        "prompt": "Extra loudness: caused mainly by people who ______ their voices",
+                        "options": [],
+                        "evidence": "people instinctively raise their voices",
+                        "explanation": "The voice level itself rises very little. The room gets louder because people raise their voices when speech is hard to follow."
+                    }
+                ],
+                "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer."
+            },
+            {
+                "type": "sentence_completion",
+                "reuse": false,
+                "title": "",
+                "options": [],
+                "questions": [
+                    {
+                        "answer": [
+                            "floor area"
+                        ],
+                        "prompt": "The two rooms in the students' exercise had a similar ______.",
+                        "options": [],
+                        "evidence": "the rooms had roughly the same floor area",
+                        "explanation": "The rooms had roughly the same floor area. Their ceiling heights were quite different, so that is wrong."
+                    },
+                    {
+                        "answer": [
+                            "staff kitchen"
+                        ],
+                        "prompt": "The room with mostly hard surfaces was the ______.",
+                        "options": [],
+                        "evidence": "So they went with the staff kitchen instead",
+                        "explanation": "The students wanted the library foyer, but it was booked, so they used the staff kitchen."
+                    },
+                    {
+                        "answer": [
+                            "unrelated words"
+                        ],
+                        "prompt": "To stop listeners guessing from context, the reader used ______ rather than a story.",
+                        "options": [],
+                        "evidence": "she read lists of unrelated words",
+                        "explanation": "A story would let listeners guess missing words, so she read lists of unrelated words instead."
+                    },
+                    {
+                        "answer": [
+                            "2 decibels",
+                            "two decibels"
+                        ],
+                        "prompt": "The measured sound level in the hard room was only about ______ higher.",
+                        "options": [],
+                        "evidence": "the kitchen was only about 2 decibels louder",
+                        "explanation": "The lecturer expected five or six decibels, but the meter showed only about 2 decibels more."
+                    },
+                    {
+                        "answer": [
+                            "consonants"
+                        ],
+                        "prompt": "In the hard room, listeners most often failed to catch the ______ at the ends of words.",
+                        "options": [],
+                        "evidence": "What went missing were the consonants at the ends of words",
+                        "explanation": "The vowels were heard clearly. It was the consonants at the ends of words that were lost."
+                    },
+                    {
+                        "answer": [
+                            "three times",
+                            "3 times"
+                        ],
+                        "prompt": "In the hard room, each sound faded out over about ______ the time taken in the seminar room.",
+                        "options": [],
+                        "evidence": "each sound took roughly three times as long to die away",
+                        "explanation": "Some students guessed twice as long, but the measurement showed about three times as long."
+                    }
+                ],
+                "instruction": "Complete the sentences below. Write NO MORE THAN TWO WORDS for each answer."
+            }
+        ],
+        "context": "You will hear a lecturer in a sound-design course explaining why rooms with no furniture can seem especially loud.",
+        "speakers": [
+            {
+                "id": "lecturer",
+                "name": "Duncan Arrowsmith"
+            }
+        ]
+    },
+    "solve": {
+        "a": {
+            "b1q1": {
+                "marks": [
+                    true
+                ],
+                "quote": "the largest single reflector is usually the floor",
+                "answer": [
+                    "floor"
+                ],
+                "correct": true
+            },
+            "b1q2": {
+                "marks": [
+                    true
+                ],
+                "quote": "the simplest test is just to clap once, sharply, in the middle of the room and listen",
+                "answer": [
+                    "clap"
+                ],
+                "correct": true
+            },
+            "b1q3": {
+                "marks": [
+                    true
+                ],
+                "quote": "how long it takes a sound to drop by 60 decibels",
+                "answer": [
+                    "60"
+                ],
+                "correct": true
+            },
+            "b1q4": {
+                "marks": [
+                    true
+                ],
+                "quote": "turns a little of the sound energy into heat",
+                "answer": [
+                    "heat"
+                ],
+                "correct": true
+            },
+            "b1q5": {
+                "marks": [
+                    true
+                ],
+                "quote": "Take a full bookshelf... All those uneven edges scatter sound in lots of directions",
+                "answer": [
+                    "bookshelves"
+                ],
+                "correct": true
+            },
+            "b1q6": {
+                "marks": [
+                    true
+                ],
+                "quote": "people instinctively raise their voices",
+                "answer": [
+                    "raise"
+                ],
+                "correct": true
+            },
+            "b2q1": {
+                "marks": [
+                    true
+                ],
+                "quote": "the rooms had roughly the same floor area",
+                "answer": [
+                    "floor area"
+                ],
+                "correct": true
+            },
+            "b2q2": {
+                "marks": [
+                    true
+                ],
+                "quote": "they went with the staff kitchen instead, which has a tiled floor, metal cupboards and a big window. Lots of hard surfaces",
+                "answer": [
+                    "staff kitchen"
+                ],
+                "correct": true
+            },
+            "b2q3": {
+                "marks": [
+                    false
+                ],
+                "quote": "she read lists of unrelated words",
+                "answer": [
+                    "lists"
+                ],
+                "correct": false
+            },
+            "b2q4": {
+                "marks": [
+                    true
+                ],
+                "quote": "the kitchen was only about 2 decibels louder than the seminar room",
+                "answer": [
+                    "2 decibels"
+                ],
+                "correct": true
+            },
+            "b2q5": {
+                "marks": [
+                    true
+                ],
+                "quote": "What went missing were the consonants at the ends of words",
+                "answer": [
+                    "consonants"
+                ],
+                "correct": true
+            },
+            "b2q6": {
+                "marks": [
+                    true
+                ],
+                "quote": "each sound took roughly three times as long to die away as in the seminar room",
+                "answer": [
+                    "three times"
+                ],
+                "correct": true
+            }
+        },
+        "b": {
+            "b1q1": {
+                "marks": [
+                    true
+                ],
+                "quote": "in a typical house, the largest single reflector is usually the floor",
+                "answer": [
+                    "floor"
+                ],
+                "correct": true
+            },
+            "b1q2": {
+                "marks": [
+                    true
+                ],
+                "quote": "the simplest test is just to clap once, sharply, in the middle of the room",
+                "answer": [
+                    "clap"
+                ],
+                "correct": true
+            },
+            "b1q3": {
+                "marks": [
+                    true
+                ],
+                "quote": "how long it takes a sound to drop by 60 decibels",
+                "answer": [
+                    "60"
+                ],
+                "correct": true
+            },
+            "b1q4": {
+                "marks": [
+                    true
+                ],
+                "quote": "turns a little of the sound energy into heat",
+                "answer": [
+                    "heat"
+                ],
+                "correct": true
+            },
+            "b1q5": {
+                "marks": [
+                    true
+                ],
+                "quote": "All those uneven edges scatter sound in lots of directions... So bookshelves don't remove reflections so much as break them up",
+                "answer": [
+                    "bookshelves"
+                ],
+                "correct": true
+            },
+            "b1q6": {
+                "marks": [
+                    true
+                ],
+                "quote": "people instinctively raise their voices",
+                "answer": [
+                    "raise"
+                ],
+                "correct": true
+            },
+            "b2q1": {
+                "marks": [
+                    true
+                ],
+                "quote": "the rooms had roughly the same floor area",
+                "answer": [
+                    "floor area"
+                ],
+                "correct": true
+            },
+            "b2q2": {
+                "marks": [
+                    true
+                ],
+                "quote": "they went with the staff kitchen instead, which has a tiled floor, metal cupboards and a big window. Lots of hard surfaces",
+                "answer": [
+                    "staff kitchen"
+                ],
+                "correct": true
+            },
+            "b2q3": {
+                "marks": [
+                    true
+                ],
+                "quote": "she read lists of unrelated words",
+                "answer": [
+                    "unrelated words"
+                ],
+                "correct": true
+            },
+            "b2q4": {
+                "marks": [
+                    true
+                ],
+                "quote": "the sound meter showed the kitchen was only about 2 decibels louder than the seminar room",
+                "answer": [
+                    "2 decibels"
+                ],
+                "correct": true
+            },
+            "b2q5": {
+                "marks": [
+                    true
+                ],
+                "quote": "What went missing were the consonants at the ends of words",
+                "answer": [
+                    "consonants"
+                ],
+                "correct": true
+            },
+            "b2q6": {
+                "marks": [
+                    true
+                ],
+                "quote": "each sound took roughly three times as long to die away as in the seminar room",
+                "answer": [
+                    "three times"
+                ],
+                "correct": true
+            }
+        },
+        "disputed": [
+            "b2q3"
+        ]
+    },
+    "revise": {
+        "b2q3": {
+            "action": "rewrite",
+            "before": {
+                "answer": [
+                    "unrelated words"
+                ],
+                "prompt": "To stop listeners guessing from context, the reader used ______ rather than a story.",
+                "options": [],
+                "evidence": "she read lists of unrelated words",
+                "explanation": "A story would let listeners guess missing words, so she read lists of unrelated words instead."
+            },
+            "reason": "With the original gap, 'lists' alone also fits the sentence grammatically, and the full phrase 'lists of unrelated words' is over the two-word limit. Putting 'lists of' into the prompt leaves 'unrelated words' as the only answer that fits."
+        }
+    },
+    "status": "succeeded",
+    "control": {
+        "b1q1": {
+            "marks": [
+                true
+            ],
+            "quote": "the largest single reflector is usually the floor",
+            "answer": [
+                "floor"
+            ],
+            "correct": true
+        },
+        "b1q2": {
+            "marks": [
+                true
+            ],
+            "quote": "the simplest test is just to clap once, sharply, in the middle of the room",
+            "answer": [
+                "clap"
+            ],
+            "correct": true
+        },
+        "b1q3": {
+            "marks": [
+                true
+            ],
+            "quote": "how long it takes a sound to drop by 60 decibels",
+            "answer": [
+                "60"
+            ],
+            "correct": true
+        },
+        "b1q4": {
+            "marks": [
+                true
+            ],
+            "quote": "turns a little of the sound energy into heat",
+            "answer": [
+                "heat"
+            ],
+            "correct": true
+        },
+        "b1q5": {
+            "marks": [
+                true
+            ],
+            "quote": "So bookshelves don't remove reflections so much as break them up",
+            "answer": [
+                "bookshelves"
+            ],
+            "correct": true
+        },
+        "b2q1": {
+            "marks": [
+                true
+            ],
+            "quote": "the rooms had roughly the same floor area",
+            "answer": [
+                "floor area"
+            ],
+            "correct": true
+        },
+        "b2q2": {
+            "marks": [
+                true
+            ],
+            "quote": "they went with the staff kitchen instead, which has a tiled floor, metal cupboards and a big window. Lots of hard surfaces",
+            "answer": [
+                "staff kitchen"
+            ],
+            "correct": true
+        },
+        "b2q3": {
+            "marks": [
+                true
+            ],
+            "quote": "she read lists of unrelated words",
+            "answer": [
+                "unrelated words"
+            ],
+            "correct": true
+        },
+        "b2q4": {
+            "marks": [
+                true
+            ],
+            "quote": "the kitchen was only about 2 decibels louder",
+            "answer": [
+                "2 decibels"
+            ],
+            "correct": true
+        },
+        "b2q5": {
+            "marks": [
+                true
+            ],
+            "quote": "What went missing were the consonants at the ends of words",
+            "answer": [
+                "consonants"
+            ],
+            "correct": true
+        }
+    },
+    "metrics": {
+        "control": {
+            "marks": 10,
+            "correct": 10
+        },
+        "discarded": 0,
+        "generated": 12,
+        "agreedFirst": 11,
+        "discardRate": 0,
+        "agreedRevised": 1,
+        "disputedFirst": 1
+    },
+    "resolve": {
+        "a": {
+            "b2q3": {
+                "marks": [
+                    true
+                ],
+                "quote": "So instead, she read lists of unrelated words, and the listeners wrote down what they heard.",
+                "answer": [
+                    "unrelated words"
+                ],
+                "correct": true
+            }
+        },
+        "b": {
+            "b2q3": {
+                "marks": [
+                    true
+                ],
+                "quote": "So instead, she read lists of unrelated words, and the listeners wrote down what they heard.",
+                "answer": [
+                    "unrelated words"
+                ],
+                "correct": true
+            }
+        }
+    },
+    "audioLog": {
+        "turns": [
+            {
+                "ms": 21840,
+                "wer": 0.015,
+                "heard": "Kia ora everyone, and welcome back. I'm Duncan Aerosmith, and today in Sound Design, we're looking at a question I get asked every time someone moves house. Why does an empty room sound so loud? You carry the last box out of your flat in Wellington, you say something, and your voice seems to fill the whole place. So let's work out what's actually going on."
+            },
+            {
+                "ms": 25120,
+                "wer": 0,
+                "heard": "Start with reflection. When sound hits a surface, some of its energy is absorbed and the rest bounces back into the room. Hard, smooth surfaces send back nearly all of it. Most people assume the walls are the main culprit in an empty room, and they do matter. But in a typical house, the largest single reflector is usually the floor, especially once the carpet's been pulled up and you're left with bare boards."
+            },
+            {
+                "ms": 24000,
+                "wer": 0,
+                "heard": "Right. When two hard surfaces face each other, like two parallel walls, sound can bounce back and forth between them very quickly. You get a sort of rattling, buzzing repeat called a flutter echo. You don't need fancy equipment to find it, either. You could download a meter app, or whistle, I suppose, but the simplest test is just to clap once, sharply, in the middle of the room, and listen."
+            },
+            {
+                "ms": 21440,
+                "wer": 0,
+                "heard": "Now, all those reflections together give us reverberation, the sound carrying on after the source has stopped. We describe it with reverberation time, which is how long it takes a sound to drop by sixty decibels. In practice, mind you, we often measure a drop of only thirty and double the figure, because most rooms aren't quiet enough to measure the full fall."
+            },
+            {
+                "ms": 20000,
+                "wer": 0,
+                "heard": "So what reduces reverberation? Absorption. Soft, porous materials such as carpet, curtains and cushions let sound waves into tiny air spaces, where the movement of air against the fibres turns a little of the sound energy into heat. Not much heat, I should add. You won't warm your lounge by talking in it."
+            },
+            {
+                "ms": 20880,
+                "wer": 0,
+                "heard": "Furniture does something else as well. Take a full bookshelf. People tend to think of it like a curtain, soaking sound up, but it mostly does something different. All those uneven edges scatter sound in lots of directions, which we call diffusion. So bookshelves don't remove reflections so much as break them up, which makes a room sound smoother."
+            },
+            {
+                "ms": 24640,
+                "wer": 0,
+                "heard": "Which brings me to the loud part. If you put a meter in an empty room, the level of your voice doesn't actually go up by very much. What changes is that each sound hangs around longer and smears into the next one. And here's the twist: when speech gets harder to follow, people instinctively raise their voices. So the room really can get louder, but it's the people doing it, not the walls."
+            },
+            {
+                "ms": 15840,
+                "wer": 0,
+                "heard": "So, we've got three different things: level, which is how loud a sound is; duration, which is how long it lasts; and clarity, which is how easily you can make out the words. They're related, but they're not the same. Let me show you why with an example."
+            },
+            {
+                "ms": 20000,
+                "wer": 0,
+                "heard": "Last semester, a group of my second-year students tried a small exercise here on campus. They chose two furnished rooms. The ceiling heights were quite different, but the rooms had roughly the same floor area, which made the comparison a bit fairer. The first was a seminar room with carpet, upholstered chairs and a couple of pinboards."
+            },
+            {
+                "ms": 14240,
+                "wer": 0,
+                "heard": "For the second room, they'd hoped to use the library foyer, but it was booked out for exams, so they went with the staff kitchen instead, which has a tiled floor, metal cupboards and a big window - lots of hard surfaces, in other words."
+            },
+            {
+                "ms": 15280,
+                "wer": 0,
+                "heard": "One student read aloud in each room while the others listened from the back. Now, if she'd read a story, listeners could have guessed any missing words from the context. So instead, she read lists of unrelated words, and the listeners wrote down what they heard."
+            },
+            {
+                "ms": 14800,
+                "wer": 0,
+                "heard": "Right, the results. First, level. I'd have bet on a big difference, maybe five or six decibels. In fact, the sound meter showed the kitchen was only about two decibels louder than the seminar room. That's barely noticeable."
+            },
+            {
+                "ms": 15360,
+                "wer": 0,
+                "heard": "Clarity was a different story. In the kitchen, listeners got noticeably fewer words right. The vowels came through fine; what went missing were the consonants at the ends of words—the little \"t\" and \"k\" sounds, which got buried under the reverberation."
+            },
+            {
+                "ms": 15040,
+                "wer": 0,
+                "heard": "and duration. Some students guessed the kitchen would ring for about twice as long; when they measured it, each sound took roughly three times as long to die away as in the seminar room. That longer tail is exactly what covered those final consonants."
+            },
+            {
+                "ms": 16320,
+                "wer": 0,
+                "heard": "Now, please don't treat this as a research finding. It was one class exercise, with one reader and a handful of listeners. So, it's an illustration, not proof of anything general. But it does show why level, clarity, and duration need to be measured separately."
+            },
+            {
+                "ms": 8320,
+                "wer": 0,
+                "heard": "For next week, I'd like you to pick a room in your own flat, clap once in the middle and jot down what you hear. We'll compare notes on Thursday."
+            }
+        ],
+        "padded": [],
+        "flagged": [],
+        "retried": [],
+        "loudness": {
+            "lufs": -16,
+            "truePeakDb": -2.7
+        },
+        "dictation": [],
+        "recording": [],
+        "firstCheck": []
+    },
+    "selection": {
+        "kept": [
+            "b1q1",
+            "b1q2",
+            "b1q3",
+            "b1q4",
+            "b1q5",
+            "b2q1",
+            "b2q2",
+            "b2q3",
+            "b2q4",
+            "b2q5"
+        ],
+        "short": [],
+        "agreed": {
+            "b1q1": "first",
+            "b1q2": "first",
+            "b1q3": "first",
+            "b1q4": "first",
+            "b1q5": "first",
+            "b1q6": "first",
+            "b2q1": "first",
+            "b2q2": "first",
+            "b2q3": "revised",
+            "b2q4": "first",
+            "b2q5": "first",
+            "b2q6": "first"
+        },
+        "dropped": []
+    },
+    "questionIds": {
+        "31": "b1q1",
+        "32": "b1q2",
+        "33": "b1q3",
+        "34": "b1q4",
+        "35": "b1q5",
+        "36": "b2q1",
+        "37": "b2q2",
+        "38": "b2q3",
+        "39": "b2q4",
+        "40": "b2q5"
+    },
+    "translation": {
+        "missing": []
+    }
+}

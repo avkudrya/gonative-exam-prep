@@ -1,0 +1,570 @@
+{
+    "id": "exam-listening-set-3",
+    "routes": {
+        "exam.listening.generate": [
+            {
+                "provider": "anthropic",
+                "model": "claude-opus-5-5",
+                "reasoning_effort": "high",
+                "max_output_tokens": 32000,
+                "timeout": 900
+            }
+        ],
+        "exam.listening.solve_a": [
+            {
+                "provider": "anthropic",
+                "model": "claude-sonnet-5-5",
+                "reasoning_effort": "medium",
+                "max_output_tokens": 12000,
+                "timeout": 600
+            }
+        ],
+        "exam.listening.solve_b": [
+            {
+                "provider": "openai",
+                "model": "gpt-5.4",
+                "reasoning_effort": "medium",
+                "max_output_tokens": 12000,
+                "timeout": 600
+            }
+        ],
+        "exam.listening.control": [
+            {
+                "provider": "xai",
+                "model": "grok-4.7",
+                "temperature": 0,
+                "max_output_tokens": 8000,
+                "timeout": 600
+            }
+        ]
+    },
+    "narrator": {
+        "provider": "elevenlabs",
+        "voice": "UEKYgullGqaF0keqT8Bu"
+    },
+    "budgetUsd": 30,
+    "spentUsd": 17.237074,
+    "parts": [
+        {
+            "key": "l13|p1",
+            "status": "succeeded",
+            "costUsd": 1.084397,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 12,
+                "discardRate": 0,
+                "agreedRevised": 0,
+                "disputedFirst": 0
+            },
+            "file": "parts/l13-p1.json",
+            "audio": {
+                "file": "audio/l13-p1.mp3",
+                "durationMs": 365913,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16,
+                    "truePeakDb": -1.5
+                },
+                "flagged": [],
+                "recording": []
+            }
+        },
+        {
+            "key": "l13|p2",
+            "status": "succeeded",
+            "costUsd": 0.753628,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 12,
+                "discardRate": 0,
+                "agreedRevised": 0,
+                "disputedFirst": 0
+            },
+            "file": "parts/l13-p2.json",
+            "audio": {
+                "file": "audio/l13-p2.mp3",
+                "durationMs": 333985,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16.2,
+                    "truePeakDb": -1
+                },
+                "flagged": [],
+                "recording": []
+            }
+        },
+        {
+            "key": "l13|p3",
+            "status": "succeeded",
+            "costUsd": 1.214639,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 12,
+                "discardRate": 0,
+                "agreedRevised": 0,
+                "disputedFirst": 0
+            },
+            "file": "parts/l13-p3.json",
+            "audio": {
+                "file": "audio/l13-p3.mp3",
+                "durationMs": 405780,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16.1,
+                    "truePeakDb": -1.2
+                },
+                "flagged": [],
+                "recording": []
+            }
+        },
+        {
+            "key": "l13|p4",
+            "status": "succeeded",
+            "costUsd": 1.280309,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 11,
+                "discardRate": 0,
+                "agreedRevised": 1,
+                "disputedFirst": 1
+            },
+            "file": "parts/l13-p4.json",
+            "audio": {
+                "file": "audio/l13-p4.mp3",
+                "durationMs": 410820,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16,
+                    "truePeakDb": -2.7
+                },
+                "flagged": [],
+                "recording": []
+            }
+        },
+        {
+            "key": "l14|p1",
+            "status": "listen",
+            "costUsd": 0.98545,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 12,
+                "discardRate": 0,
+                "agreedRevised": 0,
+                "disputedFirst": 0
+            },
+            "file": "parts/l14-p1.json",
+            "audio": {
+                "file": "audio/l14-p1.mp3",
+                "durationMs": 335714,
+                "retried": [
+                    15
+                ],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16.7,
+                    "truePeakDb": -1.2
+                },
+                "flagged": [
+                    {
+                        "turn": 15,
+                        "problem": "word error rate 12 %"
+                    }
+                ],
+                "recording": []
+            }
+        },
+        {
+            "key": "l14|p2",
+            "status": "succeeded",
+            "costUsd": 1.296587,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 12,
+                "discardRate": 0,
+                "agreedRevised": 0,
+                "disputedFirst": 0
+            },
+            "file": "parts/l14-p2.json",
+            "audio": {
+                "file": "audio/l14-p2.mp3",
+                "durationMs": 353460,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16,
+                    "truePeakDb": -1.5
+                },
+                "flagged": [],
+                "recording": []
+            }
+        },
+        {
+            "key": "l14|p3",
+            "status": "succeeded",
+            "costUsd": 0.479259,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 12,
+                "discardRate": 0,
+                "agreedRevised": 0,
+                "disputedFirst": 0
+            },
+            "file": "parts/l14-p3.json",
+            "audio": {
+                "file": "audio/l14-p3.mp3",
+                "durationMs": 376037,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16.6,
+                    "truePeakDb": -1.1
+                },
+                "flagged": [],
+                "recording": []
+            }
+        },
+        {
+            "key": "l14|p4",
+            "status": "succeeded",
+            "costUsd": 1.227459,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 12,
+                "discardRate": 0,
+                "agreedRevised": 0,
+                "disputedFirst": 0
+            },
+            "file": "parts/l14-p4.json",
+            "audio": {
+                "file": "audio/l14-p4.mp3",
+                "durationMs": 392180,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16.3,
+                    "truePeakDb": -1
+                },
+                "flagged": [],
+                "recording": []
+            }
+        },
+        {
+            "key": "l15|p1",
+            "status": "succeeded",
+            "costUsd": 1.099982,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 12,
+                "discardRate": 0,
+                "agreedRevised": 0,
+                "disputedFirst": 0
+            },
+            "file": "parts/l15-p1.json",
+            "audio": {
+                "file": "audio/l15-p1.mp3",
+                "durationMs": 371225,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16,
+                    "truePeakDb": -1.2
+                },
+                "flagged": [],
+                "recording": []
+            }
+        },
+        {
+            "key": "l15|p2",
+            "status": "succeeded",
+            "costUsd": 1.25708,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 10,
+                "discardRate": 0,
+                "agreedRevised": 2,
+                "disputedFirst": 2
+            },
+            "file": "parts/l15-p2.json",
+            "audio": {
+                "file": "audio/l15-p2.mp3",
+                "durationMs": 361900,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16.7,
+                    "truePeakDb": -1.1
+                },
+                "flagged": [],
+                "recording": []
+            }
+        },
+        {
+            "key": "l15|p3",
+            "status": "succeeded",
+            "costUsd": 1.108718,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 12,
+                "discardRate": 0,
+                "agreedRevised": 0,
+                "disputedFirst": 0
+            },
+            "file": "parts/l15-p3.json",
+            "audio": {
+                "file": "audio/l15-p3.mp3",
+                "durationMs": 365580,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16,
+                    "truePeakDb": -1.5
+                },
+                "flagged": [],
+                "recording": []
+            }
+        },
+        {
+            "key": "l15|p4",
+            "status": "succeeded",
+            "costUsd": 0.550325,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 12,
+                "discardRate": 0,
+                "agreedRevised": 0,
+                "disputedFirst": 0
+            },
+            "file": "parts/l15-p4.json",
+            "audio": {
+                "file": "audio/l15-p4.mp3",
+                "durationMs": 372309,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16,
+                    "truePeakDb": -1
+                },
+                "flagged": [],
+                "recording": []
+            }
+        },
+        {
+            "key": "l16|p1",
+            "status": "succeeded",
+            "costUsd": 0.516297,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 12,
+                "discardRate": 0,
+                "agreedRevised": 0,
+                "disputedFirst": 0
+            },
+            "file": "parts/l16-p1.json",
+            "audio": {
+                "file": "audio/l16-p1.mp3",
+                "durationMs": 321836,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16.3,
+                    "truePeakDb": -1.1
+                },
+                "flagged": [],
+                "recording": []
+            }
+        },
+        {
+            "key": "l16|p2",
+            "status": "succeeded",
+            "costUsd": 1.554229,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 12,
+                "discardRate": 0,
+                "agreedRevised": 0,
+                "disputedFirst": 0
+            },
+            "file": "parts/l16-p2.json",
+            "audio": {
+                "file": "audio/l16-p2.mp3",
+                "durationMs": 368300,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16,
+                    "truePeakDb": -1.3
+                },
+                "flagged": [],
+                "recording": []
+            }
+        },
+        {
+            "key": "l16|p3",
+            "status": "succeeded",
+            "costUsd": 1.404013,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 12,
+                "discardRate": 0,
+                "agreedRevised": 0,
+                "disputedFirst": 0
+            },
+            "file": "parts/l16-p3.json",
+            "audio": {
+                "file": "audio/l16-p3.mp3",
+                "durationMs": 410320,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16,
+                    "truePeakDb": -2.1
+                },
+                "flagged": [],
+                "recording": []
+            }
+        },
+        {
+            "key": "l16|p4",
+            "status": "succeeded",
+            "costUsd": 1.424702,
+            "metrics": {
+                "control": {
+                    "marks": 10,
+                    "correct": 10
+                },
+                "discarded": 0,
+                "generated": 12,
+                "agreedFirst": 12,
+                "discardRate": 0,
+                "agreedRevised": 0,
+                "disputedFirst": 0
+            },
+            "file": "parts/l16-p4.json",
+            "audio": {
+                "file": "audio/l16-p4.mp3",
+                "durationMs": 404020,
+                "retried": [],
+                "padded": [],
+                "loudness": {
+                    "lufs": -16,
+                    "truePeakDb": -1.5
+                },
+                "flagged": [],
+                "recording": []
+            }
+        }
+    ],
+    "tests": [
+        {
+            "id": "l13",
+            "file": "tests/l13.json",
+            "problems": []
+        },
+        {
+            "id": "l14",
+            "file": "tests/l14.json",
+            "problems": []
+        },
+        {
+            "id": "l15",
+            "file": "tests/l15.json",
+            "problems": []
+        },
+        {
+            "id": "l16",
+            "file": "tests/l16.json",
+            "problems": []
+        }
+    ],
+    "totals": {
+        "generated": 192,
+        "disputedFirst": 3,
+        "discarded": 0,
+        "controlCorrect": 160,
+        "controlMarks": 160,
+        "turns": 397,
+        "turnsRetried": 1,
+        "turnsFlagged": 1,
+        "discardRate": 0,
+        "controlAgreement": 1
+    }
+}

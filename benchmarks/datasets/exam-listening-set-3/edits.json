@@ -1,0 +1,56 @@
+{
+  "about": "Editorial repairs following review of listening set 3.",
+  "parts": {
+    "l14|p2": [
+      {
+        "turn": 4,
+        "from": "You can leave your coats and bags there, and you'll each get a key from reception.",
+        "to": "You can leave your coats and bags there, and you'll each get a key from reception. The keys look quite similar, so take a moment to note your locker number before you put your things away.",
+        "why": "Leave additional listening time between the locker room and first aid room answers. The first audio left only 4786 ms."
+      }
+    ],
+    "l15|p4": [
+      {
+        "turn": 6,
+        "from": "This brings us to the angle of incidence, which is the angle at which the headlight beam strikes the surface. For a flat painted line, a driver's lights hit it at a very shallow angle, maybe one or two degrees, so a lot of the light just skims across. That's why raised markers have a sloped face. Some older designs were angled at 45 degrees, but most today are tilted at about 30 degrees, which faces the beam more directly without making the block too tall.",
+        "to": "This brings us to the angle at which the beam approaches the marking. For a flat painted line, headlights can be just one or two degrees above the roadway, and a lot of that light skims the surface. Raised markers can have sloped faces that meet the beam more directly. The face of our demonstration marker is tilted at about 30 degrees above the road surface.",
+        "why": "Measure the small approach angle from the roadway. Treat the 30-degree face as one documented design used in the classroom demonstration."
+      },
+      {
+        "question": 35,
+        "field": "prompt",
+        "from": "Most modern raised markers have a face tilted at about ______ degrees",
+        "to": "The face of the demonstration marker is tilted at about ______ degrees",
+        "why": "Ask about the marker in the lesson example."
+      },
+      {
+        "question": 35,
+        "field": "evidence",
+        "from": "most today are tilted at about 30 degrees",
+        "to": "The face of our demonstration marker is tilted at about 30 degrees above the road surface.",
+        "why": "Match the evidence to the edited recording."
+      },
+      {
+        "question": 35,
+        "field": "explanation",
+        "from": "Older designs used 45 degrees, but most modern markers are tilted at about 30 degrees.",
+        "to": "The lecturer says the marker in the demonstration has a face tilted about 30 degrees above the road surface.",
+        "why": "Explain the example without generalising to other markers."
+      }
+    ],
+    "l15|p1": [
+      {
+        "question": 1,
+        "field": "answer",
+        "from": [
+          "evening"
+        ],
+        "to": [
+          "evening",
+          "evenings"
+        ],
+        "why": "The recording gives the Wednesday group as both \"Wednesday evenings\" and \"the evening group\". Both fit the prompt and the one-word limit."
+      }
+    ]
+  }
+}

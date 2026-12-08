@@ -1,0 +1,833 @@
+{
+  "id": "exam-listening-set-3",
+  "about": "Four original IELTS-style Listening tests for Academic and General Training, l13-l16. Run l13-l14 first, check the actual ElevenLabs balance, then l15-l16. Each test includes a short-answer block, a map and a flow chart.",
+  "budgetUsd": 30,
+  "prompts": "ls-3",
+  "routes": {
+    "exam.listening.generate": [
+      {
+        "provider": "anthropic",
+        "model": "claude-opus-5-5",
+        "reasoning_effort": "high",
+        "max_output_tokens": 32000,
+        "timeout": 900
+      }
+    ],
+    "exam.listening.solve_a": [
+      {
+        "provider": "anthropic",
+        "model": "claude-sonnet-5-5",
+        "reasoning_effort": "medium",
+        "max_output_tokens": 12000,
+        "timeout": 600
+      }
+    ],
+    "exam.listening.solve_b": [
+      {
+        "provider": "openai",
+        "model": "gpt-5.4",
+        "reasoning_effort": "medium",
+        "max_output_tokens": 12000,
+        "timeout": 600
+      }
+    ],
+    "exam.listening.control": [
+      {
+        "provider": "xai",
+        "model": "grok-4.7",
+        "temperature": 0,
+        "max_output_tokens": 8000,
+        "timeout": 600
+      }
+    ]
+  },
+  "narrator": {
+    "provider": "elevenlabs",
+    "voice": "UEKYgullGqaF0keqT8Bu"
+  },
+  "avoidNames": [
+    "Alison Pritchard",
+    "Andrew Kerrigan",
+    "Aroha Tremain",
+    "Ben Hemara",
+    "Brett Kinsella",
+    "Brian Lundgren",
+    "Brianna Castillo",
+    "Bronwyn Cassidy",
+    "Callum Ashby",
+    "Carolyn Mercer",
+    "Chloe Maddigan",
+    "Claire Hollis",
+    "Craig Dunstan",
+    "Dana Whitmore",
+    "Daniel Whitlock",
+    "Declan Moffitt",
+    "Derek Huang",
+    "Donna Ferreira",
+    "Dougal Fraser",
+    "Dr Annabel Rutherford",
+    "Dr Russell Ambrose",
+    "Edward Lockwood",
+    "Erin Castellano",
+    "Fiona Kellaway",
+    "Gareth Penhale",
+    "Graham Pennington",
+    "Grant Hollingsworth",
+    "Greg Navarro",
+    "Hamish Calloway",
+    "Harriet Bramley",
+    "Helen Ashworth",
+    "Holly Tamatea",
+    "Hugh Tanner",
+    "Imogen Fairclough",
+    "Jacinta Rowley",
+    "Jacqui Elsworth",
+    "Jared Matheson",
+    "Jenna Morales",
+    "Joanne Pickering",
+    "Jordan Whitfield",
+    "Josh Templeton",
+    "Kaitlyn Ostrowski",
+    "Kevin Sorensen",
+    "Kirsten Hayward",
+    "Kylie Brannigan",
+    "Lachlan Petrie",
+    "Lauren Whitaker",
+    "Leanne Thorburn",
+    "Liam Brennan",
+    "Marcus Delgado",
+    "Maree Ormsby",
+    "Martin Brereton",
+    "Megan Holroyd",
+    "Mere Hawkins",
+    "Mitchell Tran",
+    "Monica Gallagher",
+    "Nathan Kowalski",
+    "Neil Thackray",
+    "Ngaire Fletcher",
+    "Owen Ratcliffe",
+    "Paula Kessler",
+    "Peter Rawlinson",
+    "Rachel Lindqvist",
+    "Ray Donnelly",
+    "Rebecca Sutherland",
+    "Ruth Calder",
+    "Sam Whitcombe",
+    "Shannon Doyle",
+    "Simon Prescott",
+    "Stuart Gillespie",
+    "Sue Pemberton",
+    "Tessa Varley",
+    "Tom Hargreaves",
+    "Tyler Brandt"
+  ],
+  "tests": [
+    {
+      "id": "l13",
+      "parts": [
+        {
+          "topic": "A resident signs up for a Saturday photography workshop at the community centre",
+          "angle": "The coordinator fills in details about the booking and suitable equipment, then answers one-word questions about what to bring, access arrangements, collecting materials and deposits. Use ordinary details in questions. Keys and accepted variants must be single lowercase common nouns, without articles, qualifiers, names, street names, addresses, telephone numbers, or hyphens. The form may ask for a single quantity and use a digit-only key if that exact spoken quantity is in the evidence. Each short answer must be a bare common noun. Include the exact answer within a contiguous quote. Apply these rules to the spare candidates as well.",
+          "words": {
+            "min": 550,
+            "max": 800
+          },
+          "speakers": [
+            {
+              "id": "coordinator",
+              "role": "community centre workshop coordinator",
+              "gender": "female",
+              "accent": "british",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "FF59babHL8N8gfTgtBMT"
+              }
+            },
+            {
+              "id": "resident",
+              "role": "a resident joining the beginner workshop",
+              "gender": "male",
+              "accent": "british",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "HF0hjxElqeS2vwmlzj6g"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "form_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": true,
+                "phrase": "ONE WORD AND/OR A NUMBER"
+              }
+            },
+            {
+              "type": "short_answer",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            }
+          ]
+        },
+        {
+          "topic": "A theatre guide describes the backstage route for a community open day",
+          "angle": "A small theatre floor plan that includes a wardrobe area, a rehearsal room and visitor facilities. After explaining the route, the guide explains times and rules for the open day. Establish one starting entrance and the initial facing direction. State compass directions when a listener changes direction. If using left or right, make sure it matches the immediately stated direction of travel. For every successive answer in both blocks, leave at least 22 spoken words from answer to answer. If there are multiple-choice options, keep the correct and incorrect options comparable in length and detail, including spare questions.",
+          "words": {
+            "min": 600,
+            "max": 850
+          },
+          "speakers": [
+            {
+              "id": "guide",
+              "role": "theatre open-day guide",
+              "gender": "male",
+              "accent": "north_american",
+              "voice": {
+                "provider": "xai",
+                "voice": "sal"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "map_labelling",
+              "count": 5,
+              "spare": 1
+            },
+            {
+              "type": "multiple_choice",
+              "count": 5,
+              "spare": 1
+            }
+          ]
+        },
+        {
+          "topic": "Two design students plan a small study of labels on a board-game exhibition",
+          "angle": "The order of preparing the labels and running a fair usability test, then choices about how to present the results.",
+          "words": {
+            "min": 650,
+            "max": 900
+          },
+          "speakers": [
+            {
+              "id": "student_a",
+              "role": "design student planning the trial",
+              "gender": "female",
+              "accent": "australian",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "w9rPM8AIZle60Nbpw7nl"
+              }
+            },
+            {
+              "id": "student_b",
+              "role": "design student reviewing the labels",
+              "gender": "male",
+              "accent": "australian",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "WLKp2jV6nrS8aMkPPDRO"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "flow_chart_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            },
+            {
+              "type": "multiple_choice",
+              "count": 5,
+              "spare": 1
+            }
+          ]
+        },
+        {
+          "topic": "A sound-design lecture introduces why empty rooms can sound unusually loud",
+          "angle": "Sound reflection, the way surfaces change reverberation, and a comparison of speech in two furnished rooms. Distinguish sound level from clarity and duration. Present any local experiment, pilot or case as an illustrative example, with no attributed or universal finding.",
+          "words": {
+            "min": 700,
+            "max": 950
+          },
+          "speakers": [
+            {
+              "id": "lecturer",
+              "role": "sound-design lecturer",
+              "gender": "male",
+              "accent": "new_zealand",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "1HGaTm3UFxAyxae5H0GU"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "note_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            },
+            {
+              "type": "sentence_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 2,
+                "number": false,
+                "phrase": "NO MORE THAN TWO WORDS"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "parts": [
+        {
+          "topic": "A library member asks a librarian about borrowing a sewing machine from a local lending scheme",
+          "angle": "The member and librarian fill out the equipment booking. Then they discuss collection, what comes in the case, returning it and how to ask for help. Use ordinary details in questions. Keys and accepted variants must be single lowercase common nouns, without articles, qualifiers, names, street names, addresses, telephone numbers, or hyphens. The form may ask for a single quantity and use a digit-only key if that exact spoken quantity is in the evidence. Each short answer must be a bare common noun. Include the exact answer within a contiguous quote. Apply these rules to the spare candidates as well.",
+          "words": {
+            "min": 550,
+            "max": 800
+          },
+          "speakers": [
+            {
+              "id": "librarian",
+              "role": "librarian responsible for equipment loans",
+              "gender": "female",
+              "accent": "new_zealand",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "7ceZgj78jCCeAW93ItNk"
+              }
+            },
+            {
+              "id": "member",
+              "role": "a member preparing for a sewing project",
+              "gender": "male",
+              "accent": "new_zealand",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "1HGaTm3UFxAyxae5H0GU"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "form_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": true,
+                "phrase": "ONE WORD AND/OR A NUMBER"
+              }
+            },
+            {
+              "type": "short_answer",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            }
+          ]
+        },
+        {
+          "topic": "An aquarium volunteer shows new helpers around the education centre",
+          "angle": "Use a floor plan of the visitor education building, with a briefing room, an exhibition area and service rooms. Later cover different volunteer responsibilities. Establish one starting entrance and the initial facing direction. State compass directions when a listener changes direction. If using left or right, make sure it matches the immediately stated direction of travel. For every successive answer in both blocks, leave at least 22 spoken words from answer to answer. If there are multiple-choice options, keep the correct and incorrect options comparable in length and detail, including spare questions.",
+          "words": {
+            "min": 600,
+            "max": 850
+          },
+          "speakers": [
+            {
+              "id": "volunteer",
+              "role": "aquarium education volunteer",
+              "gender": "male",
+              "accent": "british",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "HF0hjxElqeS2vwmlzj6g"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "map_labelling",
+              "count": 5,
+              "spare": 1
+            },
+            {
+              "type": "matching_features",
+              "count": 5,
+              "spare": 1,
+              "reuse": false
+            }
+          ]
+        },
+        {
+          "topic": "Two logistics trainees compare reusable packing materials at a courier depot",
+          "angle": "They discuss what counts as a fair comparison, how to label sample parcels, and what the supervisors and pickers noticed about each option.",
+          "words": {
+            "min": 650,
+            "max": 900
+          },
+          "speakers": [
+            {
+              "id": "trainee_a",
+              "role": "logistics trainee working on the parcel trial",
+              "gender": "female",
+              "accent": "north_american",
+              "voice": {
+                "provider": "xai",
+                "voice": "ara"
+              }
+            },
+            {
+              "id": "trainee_b",
+              "role": "logistics trainee comparing feedback",
+              "gender": "male",
+              "accent": "north_american",
+              "voice": {
+                "provider": "xai",
+                "voice": "sal"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "multiple_choice",
+              "count": 5,
+              "spare": 1
+            },
+            {
+              "type": "matching_features",
+              "count": 5,
+              "spare": 1,
+              "reuse": false
+            }
+          ]
+        },
+        {
+          "topic": "A geography lecturer explains how channels shift across a braided river",
+          "angle": "Describe the movement of gravel around the channels, then the order of assembling and observing a teaching model with a tray and water. Present any local experiment, pilot or case as an illustrative example, with no attributed or universal finding.",
+          "words": {
+            "min": 700,
+            "max": 950
+          },
+          "speakers": [
+            {
+              "id": "lecturer",
+              "role": "geography lecturer",
+              "gender": "female",
+              "accent": "australian",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "w9rPM8AIZle60Nbpw7nl"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "note_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            },
+            {
+              "type": "flow_chart_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "parts": [
+        {
+          "topic": "A local resident joins a shared pottery studio for a short beginners course",
+          "angle": "The studio manager fills in the booking details and asks about equipment. Afterwards the member asks about storage, clothing, using tools and picking up work. Use ordinary details in questions. Keys and accepted variants must be single lowercase common nouns, without articles, qualifiers, names, street names, addresses, telephone numbers, or hyphens. The form may ask for a single quantity and use a digit-only key if that exact spoken quantity is in the evidence. Each short answer must be a bare common noun. Include the exact answer within a contiguous quote. Apply these rules to the spare candidates as well.",
+          "words": {
+            "min": 550,
+            "max": 800
+          },
+          "speakers": [
+            {
+              "id": "manager",
+              "role": "shared pottery studio manager",
+              "gender": "male",
+              "accent": "australian",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "WLKp2jV6nrS8aMkPPDRO"
+              }
+            },
+            {
+              "id": "resident",
+              "role": "a resident starting to learn pottery",
+              "gender": "female",
+              "accent": "australian",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "w9rPM8AIZle60Nbpw7nl"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "form_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": true,
+                "phrase": "ONE WORD AND/OR A NUMBER"
+              }
+            },
+            {
+              "type": "short_answer",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            }
+          ]
+        },
+        {
+          "topic": "A guide explains the layout of an energy-saving demonstration house to a group of visitors",
+          "angle": "Use a walk-through floor plan with rooms or stations demonstrating practical building choices. After the route the speaker clarifies which demonstrations can be tried by visitors. Establish one starting entrance and the initial facing direction. State compass directions when a listener changes direction. If using left or right, make sure it matches the immediately stated direction of travel. For every successive answer in both blocks, leave at least 22 spoken words from answer to answer. If there are multiple-choice options, keep the correct and incorrect options comparable in length and detail, including spare questions.",
+          "words": {
+            "min": 600,
+            "max": 850
+          },
+          "speakers": [
+            {
+              "id": "guide",
+              "role": "demonstration house guide",
+              "gender": "female",
+              "accent": "new_zealand",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "7ceZgj78jCCeAW93ItNk"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "map_labelling",
+              "count": 5,
+              "spare": 1
+            },
+            {
+              "type": "multiple_choice",
+              "count": 5,
+              "spare": 1
+            }
+          ]
+        },
+        {
+          "topic": "Two students design a study on how easily people can read different train timetable layouts",
+          "angle": "A sequence for recruiting and briefing volunteers, assigning different layouts, timing a search, and collecting feedback. The second block asks about their design decisions.",
+          "words": {
+            "min": 650,
+            "max": 900
+          },
+          "speakers": [
+            {
+              "id": "student_a",
+              "role": "student preparing the timetable layouts",
+              "gender": "male",
+              "accent": "british",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "HF0hjxElqeS2vwmlzj6g"
+              }
+            },
+            {
+              "id": "student_b",
+              "role": "student organising the usability trial",
+              "gender": "female",
+              "accent": "british",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "FF59babHL8N8gfTgtBMT"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "flow_chart_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            },
+            {
+              "type": "matching_features",
+              "count": 5,
+              "spare": 1,
+              "reuse": false
+            }
+          ]
+        },
+        {
+          "topic": "A materials lecturer describes how reflective road markers return some light toward a driver",
+          "angle": "Cover how the angle of incidence and different marker constructions affect visibility, then compare two kinds of markers in an illustrative classroom demonstration. Present any local experiment, pilot or case as an illustrative example, with no attributed or universal finding.",
+          "words": {
+            "min": 700,
+            "max": 950
+          },
+          "speakers": [
+            {
+              "id": "lecturer",
+              "role": "materials science lecturer",
+              "gender": "female",
+              "accent": "north_american",
+              "voice": {
+                "provider": "xai",
+                "voice": "ara"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "note_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            },
+            {
+              "type": "sentence_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 2,
+                "number": false,
+                "phrase": "NO MORE THAN TWO WORDS"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "parts": [
+        {
+          "topic": "A cyclist arranges to have a bag carried between two inns along a cycle route",
+          "angle": "The service agent completes a delivery form with the customer and then answers questions about preparing a bag, collection arrangements, what can be carried and notifications. Use ordinary details in questions. Keys and accepted variants must be single lowercase common nouns, without articles, qualifiers, names, street names, addresses, telephone numbers, or hyphens. The form may ask for a single quantity and use a digit-only key if that exact spoken quantity is in the evidence. Each short answer must be a bare common noun. Include the exact answer within a contiguous quote. Apply these rules to the spare candidates as well.",
+          "words": {
+            "min": 550,
+            "max": 800
+          },
+          "speakers": [
+            {
+              "id": "agent",
+              "role": "luggage delivery booking agent",
+              "gender": "male",
+              "accent": "north_american",
+              "voice": {
+                "provider": "xai",
+                "voice": "sal"
+              }
+            },
+            {
+              "id": "cyclist",
+              "role": "a cyclist planning an overnight trip",
+              "gender": "female",
+              "accent": "north_american",
+              "voice": {
+                "provider": "xai",
+                "voice": "ara"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "form_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": true,
+                "phrase": "ONE WORD AND/OR A NUMBER"
+              }
+            },
+            {
+              "type": "short_answer",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            }
+          ]
+        },
+        {
+          "topic": "A guide shows the outdoor layout of a small observatory on a public open evening",
+          "angle": "Use a site plan with an entrance, viewing stations and services. Then explain which activities are suitable for different visitors and what to do if clouds arrive. Establish one starting entrance and the initial facing direction. State compass directions when a listener changes direction. If using left or right, make sure it matches the immediately stated direction of travel. For every successive answer in both blocks, leave at least 22 spoken words from answer to answer. If there are multiple-choice options, keep the correct and incorrect options comparable in length and detail, including spare questions.",
+          "words": {
+            "min": 600,
+            "max": 850
+          },
+          "speakers": [
+            {
+              "id": "guide",
+              "role": "observatory open-evening guide",
+              "gender": "female",
+              "accent": "australian",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "w9rPM8AIZle60Nbpw7nl"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "map_labelling",
+              "count": 5,
+              "spare": 1
+            },
+            {
+              "type": "matching_features",
+              "count": 5,
+              "spare": 1,
+              "reuse": false
+            }
+          ]
+        },
+        {
+          "topic": "Two museum interns discuss what makes an audio-guide introduction easy to follow",
+          "angle": "They compare how to introduce an object, the effect of different clip lengths and language, and how to use responses from a small visitor trial.",
+          "words": {
+            "min": 650,
+            "max": 900
+          },
+          "speakers": [
+            {
+              "id": "intern_a",
+              "role": "museum intern writing the guide",
+              "gender": "female",
+              "accent": "new_zealand",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "7ceZgj78jCCeAW93ItNk"
+              }
+            },
+            {
+              "id": "intern_b",
+              "role": "museum intern running the listening trial",
+              "gender": "male",
+              "accent": "new_zealand",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "1HGaTm3UFxAyxae5H0GU"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "multiple_choice",
+              "count": 5,
+              "spare": 1
+            },
+            {
+              "type": "matching_features",
+              "count": 5,
+              "spare": 1,
+              "reuse": false
+            }
+          ]
+        },
+        {
+          "topic": "An archaeology lecture explains how growth rings can help to date wood from an old ship",
+          "angle": "Cover what makes ring patterns comparable and the steps in preparing, recording and matching a sample. Distinguish the age of the sampled wood from the date when the ship was built. Present any local experiment, pilot or case as an illustrative example, with no attributed or universal finding.",
+          "words": {
+            "min": 700,
+            "max": 950
+          },
+          "speakers": [
+            {
+              "id": "lecturer",
+              "role": "archaeology lecturer",
+              "gender": "male",
+              "accent": "british",
+              "voice": {
+                "provider": "elevenlabs",
+                "voice": "HF0hjxElqeS2vwmlzj6g"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "type": "note_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            },
+            {
+              "type": "flow_chart_completion",
+              "count": 5,
+              "spare": 1,
+              "limit": {
+                "words": 1,
+                "number": false,
+                "phrase": "ONE WORD ONLY"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

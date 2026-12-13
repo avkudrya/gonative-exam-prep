@@ -1,0 +1,142 @@
+{
+    "php": "8.4.8",
+    "bundles": {
+        "xe12": "d7e3e2fbee33eea61223ade1551333be85743fa196923f3f87e6dedac67d4b72",
+        "xe12es": "06b4dfaaf22c4605e38f1ccfb19a2c02f2e462c63b3d1ce315ec0925d14f7603"
+    },
+    "scope": {
+        "items": 5,
+        "topics": 6,
+        "explanation_rows_before": 15,
+        "earlier_reviews": 15
+    },
+    "spanish_before_revision": "explanations_en_changed: 25337",
+    "xe12": {
+        "preview": {
+            "apply": false,
+            "bundle_sha256": "d7e3e2fbee33eea61223ade1551333be85743fa196923f3f87e6dedac67d4b72",
+            "state_token": "98b4fcbee9a5a4d9aa1781387f19f0bd9be16da06649b9732f05dfdc37cf4f2e",
+            "items": 5,
+            "ru_mode": {
+                "replace": 5
+            },
+            "rows": 15,
+            "rows_replaced": 15,
+            "rows_inserted": 0,
+            "reviews": 15,
+            "topics": 5,
+            "created": 0,
+            "existing": 0,
+            "seconds": 0
+        },
+        "stale_token": "explanations_preview_state_changed",
+        "writes_after_refusal": 0,
+        "apply": {
+            "apply": true,
+            "bundle_sha256": "d7e3e2fbee33eea61223ade1551333be85743fa196923f3f87e6dedac67d4b72",
+            "state_token": "98b4fcbee9a5a4d9aa1781387f19f0bd9be16da06649b9732f05dfdc37cf4f2e",
+            "items": 5,
+            "ru_mode": {
+                "replace": 5
+            },
+            "rows": 15,
+            "rows_replaced": 15,
+            "rows_inserted": 0,
+            "reviews": 15,
+            "topics": 5,
+            "created": 5,
+            "existing": 0,
+            "shown": 15
+        },
+        "preview_after": {
+            "created": 0,
+            "existing": 5,
+            "shown": 15
+        },
+        "replay": {
+            "created": 0,
+            "existing": 5
+        }
+    },
+    "xe12es": {
+        "preview": {
+            "apply": false,
+            "bundle_sha256": "06b4dfaaf22c4605e38f1ccfb19a2c02f2e462c63b3d1ce315ec0925d14f7603",
+            "state_token": "505441b8ca45d9f223bc365ea3cfa2c060d7aa57a5f93dfd32122d0e142ce1c5",
+            "items": 5,
+            "language": "es",
+            "rows_inserted": 5,
+            "reviews": 5,
+            "topics": 5,
+            "created": 0,
+            "existing": 0,
+            "seconds": 0
+        },
+        "stale_token": "explanations_preview_state_changed",
+        "writes_after_refusal": 0,
+        "apply": {
+            "apply": true,
+            "bundle_sha256": "06b4dfaaf22c4605e38f1ccfb19a2c02f2e462c63b3d1ce315ec0925d14f7603",
+            "state_token": "505441b8ca45d9f223bc365ea3cfa2c060d7aa57a5f93dfd32122d0e142ce1c5",
+            "items": 5,
+            "language": "es",
+            "rows_inserted": 5,
+            "reviews": 5,
+            "topics": 5,
+            "created": 5,
+            "existing": 0,
+            "shown": 5
+        },
+        "preview_after": {
+            "created": 0,
+            "existing": 5,
+            "shown": 5
+        },
+        "replay": {
+            "created": 0,
+            "existing": 5
+        }
+    },
+    "rows_after": [
+        {
+            "language": "en",
+            "provenance": "ai_generated",
+            "status": "ai_cross_reviewed",
+            "n": 5
+        },
+        {
+            "language": "es",
+            "provenance": "ai_generated",
+            "status": "ai_cross_reviewed",
+            "n": 5
+        },
+        {
+            "language": "ru",
+            "provenance": "ai_generated",
+            "status": "ai_cross_reviewed",
+            "n": 5
+        },
+        {
+            "language": "uk",
+            "provenance": "ai_generated",
+            "status": "ai_cross_reviewed",
+            "n": 5
+        }
+    ],
+    "reviews_after": [
+        {
+            "reason": "explanations_xe12",
+            "status": "ai_cross_reviewed",
+            "n": 15
+        },
+        {
+            "reason": "explanations_xe12_es",
+            "status": "ai_cross_reviewed",
+            "n": 5
+        }
+    ],
+    "unchanged": "items, topics and specifications unchanged",
+    "replaced_rows_keep_ids": "yes",
+    "earlier_reviews_untouched": "yes",
+    "gp_rule_serves": "20 of 20"
+}

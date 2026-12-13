@@ -19,7 +19,7 @@ import {readFileSync, writeFileSync} from 'node:fs';
 
 const MULTIADMIN_ENV = '/Users/avkudrya/Documents/Projects/My/MultiVerse/MultiAdmin/.env';
 const [mode, step] = process.argv.slice(2);
-const STEPS = ['es-haiku', 'es-opus-pilot', 'es-opus', 'es-opus-a', 'es-opus-b', 'es-opus-base'];
+const STEPS = ['es-haiku', 'es-opus-pilot', 'es-opus', 'es-opus-a', 'es-opus-b', 'es-opus-rerun', 'es-opus-base'];
 if (!['count', 'submit', 'poll', 'fetch'].includes(mode) || !STEPS.includes(step)) {
   throw new Error(`usage: run-batch.ts count|submit|poll|fetch ${STEPS.join('|')}`);
 }

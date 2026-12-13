@@ -1,0 +1,108 @@
+{
+    "php": "8.4.8",
+    "bundle_sha256": "476568601ca3fe8c16250d188db1ff0c1cb3ce531a5562b76032841378c567e1",
+    "export": "2026-12-13T19:15:05+00:00",
+    "scope": {
+        "items": 15432,
+        "topics": 82,
+        "rows_before": 46296
+    },
+    "preview": {
+        "apply": false,
+        "bundle_sha256": "476568601ca3fe8c16250d188db1ff0c1cb3ce531a5562b76032841378c567e1",
+        "state_token": "bd8d5ba538ef6ad463cd58257fbc2a2ec63d1d7475cf4bf4ee1fe187fcee85e8",
+        "items": 15432,
+        "language": "es",
+        "rows_inserted": 15432,
+        "reviews": 15432,
+        "topics": 82,
+        "created": 0,
+        "existing": 0,
+        "seconds": 0.3
+    },
+    "stale_token": "explanations_preview_state_changed",
+    "writes_after_refusal": 0,
+    "apply": {
+        "apply": true,
+        "bundle_sha256": "476568601ca3fe8c16250d188db1ff0c1cb3ce531a5562b76032841378c567e1",
+        "state_token": "bd8d5ba538ef6ad463cd58257fbc2a2ec63d1d7475cf4bf4ee1fe187fcee85e8",
+        "items": 15432,
+        "language": "es",
+        "rows_inserted": 15432,
+        "reviews": 15432,
+        "topics": 82,
+        "created": 15432,
+        "existing": 0,
+        "shown": 15432,
+        "seconds": 20.9
+    },
+    "preview_after": {
+        "created": 0,
+        "existing": 15432,
+        "shown": 15432,
+        "seconds": 10.7
+    },
+    "replay": {
+        "created": 0,
+        "existing": 15432
+    },
+    "rows_after": [
+        {
+            "language": "en",
+            "provenance": "ai_generated",
+            "status": "ai_cross_reviewed",
+            "n": 15425
+        },
+        {
+            "language": "en",
+            "provenance": "ai_generated",
+            "status": "ai_validated",
+            "n": 7
+        },
+        {
+            "language": "es",
+            "provenance": "ai_generated",
+            "status": "ai_cross_reviewed",
+            "n": 15432
+        },
+        {
+            "language": "ru",
+            "provenance": "ai_generated",
+            "status": "ai_cross_reviewed",
+            "n": 14912
+        },
+        {
+            "language": "ru",
+            "provenance": "ai_generated",
+            "status": "ai_validated",
+            "n": 7
+        },
+        {
+            "language": "ru",
+            "provenance": "imported:mnemonic",
+            "status": "ai_cross_reviewed",
+            "n": 513
+        },
+        {
+            "language": "uk",
+            "provenance": "ai_generated",
+            "status": "ai_cross_reviewed",
+            "n": 15425
+        },
+        {
+            "language": "uk",
+            "provenance": "ai_generated",
+            "status": "ai_validated",
+            "n": 7
+        }
+    ],
+    "reviews_after": [
+        {
+            "reason": "explanations_xe11_es",
+            "status": "ai_cross_reviewed",
+            "n": 15432
+        }
+    ],
+    "unchanged": "items, topics, specifications and en \/ ru \/ uk rows unchanged",
+    "gp_rule_es_approved": 15432
+}

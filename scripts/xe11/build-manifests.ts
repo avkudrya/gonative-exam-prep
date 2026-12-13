@@ -16,6 +16,7 @@
  * usage: node --import tsx scripts/xe11/build-manifests.ts                     (es-haiku + es-opus-base; refused once es-haiku was sent)
  *        node --import tsx scripts/xe11/build-manifests.ts opus-pilot
  *        node --import tsx scripts/xe11/build-manifests.ts opus-rest <per-item> [split]
+ *        node --import tsx scripts/xe11/build-manifests.ts opus-rerun     (the items Opus left out: merge-summary.json `unchecked`)
  * in:    tmp/xe11/items.json (export-es.php), scripts/xe11/prompts/*.md, tmp/xe11/es-haiku-results.jsonl (Opus steps)
  * out:   tmp/xe11/<step>-requests.jsonl (bank content, not in Git), docs/phase-4/xe11/<step>-manifest.json
  */
@@ -77,10 +78,12 @@ const SCHEMA = {
 type Req = {custom_id: string; topic: string; items: number[]; max_tokens: number; approx_input_tokens: number};
 function build(step: string, prefix: string, o: {model: string; effort: string; cap: (n: number) => number; prompt: string; schema: object;
   view: (i: Item) => object; expected: number; price: {input: number; output: number}; submit: boolean;
-  select?: (index: number) => boolean; extra?: Record<string, unknown>}) {
+  select?: (index: number) => boolean; only?: Set<number>; extra?: Record<string, unknown>}) {
   const prompt = readFileSync(o.prompt, 'utf8');
   const groups = new Map<string, Item[]>();
-  for (const i of [...items].sort((a, b) => a.id - b.id)) groups.set(i.topic, [...(groups.get(i.topic) ?? []), i]);
+  for (const i of [...items].sort((a, b) => a.id - b.id)) {
+    if (!o.only || o.only.has(i.id)) groups.set(i.topic, [...(groups.get(i.topic) ?? []), i]);
+  }
   const lines: string[] = [];
   const requests: Req[] = [];
   let index = -1;
@@ -149,11 +152,15 @@ if (mode === undefined) {
     view: i => ({...task(i), en: i.en.text}), expected: EXPECTED.haiku, price: PRICE.haiku, submit: true});
   build('es-opus-base', 'xe11o', {...opusOptions, cap: opusCap,
     view: i => ({...task(i), en: i.en.text, first: {en_ok: true, es: i.en.text, note: ''}}), submit: false});
-} else if (mode === 'opus-pilot' || mode === 'opus-rest') {
+} else if (mode === 'opus-pilot' || mode === 'opus-rest' || mode === 'opus-rerun') {
   const first = haikuResults();
   const view = (i: Item) => ({...task(i), en: i.en.text, first: first.get(i.id) ?? null});
   const extra = {haiku_results_sha256: sha(readFileSync('tmp/xe11/es-haiku-results.jsonl', 'utf8')), haiku_items_returned: first.size};
-  if (mode === 'opus-pilot') {
+  if (mode === 'opus-rerun') {
+    if (existsSync('docs/phase-4/xe11/es-opus-rerun-submission.json')) throw new Error('es-opus-rerun was sent: its request file is frozen');
+    const only = new Set<number>(read('docs/phase-4/xe11/merge-summary.json').unchecked);
+    build('es-opus-rerun', 'xe11r', {...opusOptions, cap: opusCap, view, submit: true, only, extra: {...extra, rerun_of: 'es-opus-pilot, es-opus: items not returned'}});
+  } else if (mode === 'opus-pilot') {
     if (existsSync('docs/phase-4/xe11/es-opus-pilot-submission.json')) throw new Error('es-opus-pilot was sent: its request file is frozen');
     build('es-opus-pilot', 'xe11p', {...opusOptions, cap: opusCap, view, submit: true, select: isPilot,
       extra: {...extra, pilot: `every ${PILOT_EVERY}th request (index % ${PILOT_EVERY} = 21)`}});

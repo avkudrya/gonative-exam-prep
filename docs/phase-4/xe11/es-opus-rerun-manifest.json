@@ -1,0 +1,102 @@
+{
+ "format": "xe11-manifest/1",
+ "step": "es-opus-rerun",
+ "model": "claude-opus-5-5",
+ "haiku_results_sha256": "3373f06e8c59ad30adba86a127cc2a69bc1d6445a36088fb525c1bde422960a4",
+ "haiku_items_returned": 15434,
+ "rerun_of": "es-opus-pilot, es-opus: items not returned",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "medium",
+ "chunk": 40,
+ "no_pilot": true,
+ "submit": "only under docs/phase-4/xe11/<step>-authorization.json",
+ "export": {
+  "source": "production",
+  "exported_at": "2026-12-13T18:47:07+00:00"
+ },
+ "prompt_file": "scripts/xe11/prompts/es-opus.md",
+ "prompt_sha256": "5a173b60466ab421646e71cfbd8f09bf218aeae9b57a57d541a80bdf0ec3eaae",
+ "requests_sha256": "846e06300b0a73682757c7e5df53dcaaea05f5633adfbb8e2a0afde1c738ab44",
+ "requests_file": "tmp/xe11/es-opus-rerun-requests.jsonl",
+ "scope": {
+  "items": 7,
+  "requests": 7,
+  "approx_input_tokens": 6753,
+  "worst_output_tokens": 10150
+ },
+ "price_usd_per_mtok": {
+  "input": 2,
+  "output": 10
+ },
+ "estimate": {
+  "note": "Output tokens per item are planning values; count_tokens gives the exact input.",
+  "expected_output_per_item": 160,
+  "expected_output_tokens": 1120
+ },
+ "requests": [
+  {
+   "custom_id": "xe11r-conditionals-second-001",
+   "topic": "conditionals-second",
+   "items": [
+    31485
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 976
+  },
+  {
+   "custom_id": "xe11r-countable-quantifiers-001",
+   "topic": "countable-quantifiers",
+   "items": [
+    23968
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 937
+  },
+  {
+   "custom_id": "xe11r-indefinite-pronouns-001",
+   "topic": "indefinite-pronouns",
+   "items": [
+    30831
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 974
+  },
+  {
+   "custom_id": "xe11r-indirect-questions-001",
+   "topic": "indirect-questions",
+   "items": [
+    30958
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 970
+  },
+  {
+   "custom_id": "xe11r-past-continuous-001",
+   "topic": "past-continuous",
+   "items": [
+    26416
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 943
+  },
+  {
+   "custom_id": "xe11r-present-continuous-001",
+   "topic": "present-continuous",
+   "items": [
+    6279
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 965
+  },
+  {
+   "custom_id": "xe11r-unreal-past-advanced-001",
+   "topic": "unreal-past-advanced",
+   "items": [
+    49759
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 988
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "format": "xe13-manifest/1",
+ "step": "es-opus-rerun",
+ "model": "claude-opus-5-5",
+ "haiku_results_sha256": "649ddabb42586f4e80ce2a2d304b6f9af44c972f04a412fa6d8c9ce60c30a629",
+ "haiku_items_returned": 4755,
+ "rerun_of": "es-opus-pilot, es-opus: items not returned",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "medium",
+ "chunk": 40,
+ "no_pilot": true,
+ "submit": "only under docs/phase-4/xe13/<step>-authorization.json",
+ "export": {
+  "source": "production",
+  "exported_at": "2026-12-14T20:59:31+00:00"
+ },
+ "prompt_file": "scripts/xe13/prompts/es-opus.md",
+ "prompt_sha256": "d4ae176199548e7cdb13f90ddb39c795fc90d8f22a21e4e8247b95ffcd832f15",
+ "requests_sha256": "9fb3f9e2b874ab63653f3a0ceda0c92eb416bf07e4b47181737c27073536ad4b",
+ "requests_file": "tmp/xe13/es-opus-rerun-requests.jsonl",
+ "scope": {
+  "items": 2,
+  "requests": 2,
+  "approx_input_tokens": 1966,
+  "worst_output_tokens": 2900
+ },
+ "price_usd_per_mtok": {
+  "input": 2,
+  "output": 10
+ },
+ "estimate": {
+  "note": "Output tokens per item are planning values; count_tokens gives the exact input.",
+  "expected_output_per_item": 60,
+  "expected_output_tokens": 120
+ },
+ "requests": [
+  {
+   "custom_id": "xe13r-linking-words-001",
+   "topic": "linking-words",
+   "items": [
+    27606
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1001
+  },
+  {
+   "custom_id": "xe13r-there-is-are-001",
+   "topic": "there-is-are",
+   "items": [
+    23197
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 965
+  }
+ ]
+}

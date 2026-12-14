@@ -1,0 +1,10 @@
+{
+ "step": "XE-13 es check pilot (Opus: 419 items, 13 requests, every 12th request); exact worst $1.3919",
+ "requests_sha256": "949db99b719d7d2ba89a1a0b218d7d721fcd1726700f23ab3993c85f1378b659",
+ "prompt_sha256": "d4ae176199548e7cdb13f90ddb39c795fc90d8f22a21e4e8247b95ffcd832f15",
+ "limit_usd": "1.40",
+ "round_limit_usd": "13.50",
+ "owner": "2026-12-14: owner «да, отправляй XE-13 с лимитом $13.50» (XE-13: Haiku on all 4755 items, then the Opus check on every item); one round yes (ADR-004)",
+ "round_steps": "spent before this step $0.231198 (es-haiku); es-opus-pilot $1.40; the rest of es-opus and es-opus-rerun get the rest of $13.50 after their exact counts",
+ "budget": "WG programme limit $300: $275.97614675 after XE-11 + $0.231198 es-haiku"
+}

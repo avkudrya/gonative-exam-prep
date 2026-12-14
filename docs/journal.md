@@ -1419,3 +1419,9 @@ lint и сборка проходят. Существующие приложен
     в ветке `exam-listening-v7-20261208`, поверх активного релиза, только с библиотеками v6 и v7.
     [Сверка импорта](benchmarks/runs/exam-listening-set-4/production-import-preview.json) ожидает 8 новых тестов `l11`–`l18`,
     32 части и 14 существующих строк тестов без изменений. Деплой и бэкап ожидаются от владельца по ADR-004.
+
+- **2026-12-14. Объяснения после bank revision rv8 WG (собрано, не записано).** Новая команда `exam:apply-explanations --bundle=rv8`
+  (`ApplyExplanationsRv8`, `ExplanationsBundleRv8`, SHA `68c243e6…`, MultiAdmin `7c11c192`, без миграции): en / ru / uk / es у 94 заданий
+  Grammar Practice, которые правит rv8, заменяются на месте, 376 ревью `explanations_rv8`. Тексты написаны в сессии WG и проверены
+  независимо ($0). Применяется только после `worksheets:apply-bank-revision --bundle=v8`: команда отказывает, пока у задания нет ревью
+  `bank_revision_v8`. Подробности и порядок записи — worksheet-generator `docs/phase-2/bank-revision-v8/README.md` §6, §8.

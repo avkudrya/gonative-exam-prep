@@ -14,6 +14,7 @@
     "signOut": "Sign out",
     "disclaimer": "Unofficial practice tool. IELTS is a registered trademark of its owners; this site is not affiliated with or endorsed by them. Score ranges are approximate, not official results.",
     "settings": "Settings",
+    "support": "My requests",
     "legalLinks": "Legal",
     "terms": "Terms of Use",
     "privacy": "Privacy Policy",
@@ -1613,5 +1614,46 @@
     "noOverall": "There is no overall band: Speaking has no band here, and the ranges are approximate, not official results.",
     "leave": "Leave the mock exam",
     "leaveConfirm": "Leave the mock exam? The part in progress is left too; finished parts stay."
+  },
+  "Support": {
+    "title": "My requests",
+    "lead": "Your questions to GoNative Exams support and our answers. We also send each answer to your account email.",
+    "newRequest": "New request",
+    "newTitle": "New request",
+    "newLead": "Tell us what happened or what you’d like to ask. We’ll answer here and by email.",
+    "back": "← My requests",
+    "subject": "Subject",
+    "message": "Message",
+    "messageLimit": "Up to {max, number} characters.",
+    "privacyNote": "Please don’t include passwords or payment card details.",
+    "send": "Send request",
+    "empty": "You haven’t contacted support yet.",
+    "emptyHint": "If something doesn’t work or you have a question, send a request. The answer will appear here and in your email.",
+    "ticketNumber": "#{id}",
+    "ticketTitle": "Request #{id}",
+    "opened": "Opened {date}",
+    "thread": "Messages",
+    "me": "You",
+    "support": "Support",
+    "states": {
+      "waiting": "Waiting for support",
+      "answered": "Support replied",
+      "closed": "Solved"
+    },
+    "attachments": "{count, plural, one {# attachment — open it in our email to you} other {# attachments — open them in our email to you}}",
+    "closedNote": "This request is solved. If you write again, it will reopen.",
+    "answeredNote": "Support has replied. If you still need help, write below.",
+    "reply": "Your reply",
+    "sendReply": "Send",
+    "replySent": "Message sent.",
+    "notFoundTitle": "Request not found",
+    "notFound": "This request doesn’t exist or belongs to another account.",
+    "errors": {
+      "rateLimited": "Too many messages. Please wait a few minutes and try again.",
+      "invalid": "Check what you entered and try again: a subject on one line and a message of at least 5 characters for a new request.",
+      "signedOut": "Your session has ended. Sign in again to continue.",
+      "notFound": "This request is no longer available.",
+      "failed": "The message could not be sent. Please try again."
+    }
   }
 }

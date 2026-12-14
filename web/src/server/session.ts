@@ -5,6 +5,7 @@ import {z} from 'zod';
 import {mockExamSchema, mockIndexSchema, progressOverviewSchema, speakingAttemptSchema, speakingIndexSchema, listeningAttemptSchema, listeningIndexSchema, readingAttemptSchema, readingIndexSchema, writingSessionSchema, writingSessionsSchema, assessmentSchema, attemptSchema, attemptSummarySchema, catalogSchema, entitlementsSchema, identitySchema, practiceSessionSchema, practiceSkillsSchema, practiceTaskSchema, profileSchema, planSchema, recommendationSchema, reportedResultSchema, skillsSchema} from '../lib/api/schemas';
 import {backend, BackendError, cookieName} from './upstream';
 import {writingTasks, type WritingTask} from '../lib/writing';
+import {supportConversationSchema, supportTicketListSchema} from '../lib/support';
 
 /** Server components read the session from the httpOnly cookie; `null` means "not signed in". */
 export async function sessionToken() {
@@ -236,6 +237,23 @@ export async function mockExam(uuid: string) {
   try {
     const result = await backend(`mock-exams/${uuid}`, 'GET', undefined, token ?? undefined, {maxBytes: 256 * 1024}) as {mock_exam: unknown};
     return mockExamSchema.parse(result.mock_exam);
+  } catch (error) {
+    if (error instanceof BackendError && error.status === 404) return null;
+    throw error;
+  }
+}
+
+/** "My requests": the learner's support tickets, newest activity first. */
+export async function supportTickets() {
+  const token = await sessionToken();
+  return supportTicketListSchema.parse(await backend('support/tickets', 'GET', undefined, token ?? undefined, {maxBytes: 512 * 1024})).tickets;
+}
+
+/** One support ticket with its messages, or `null` when it does not exist or belongs to another account. */
+export async function supportConversation(id: number) {
+  const token = await sessionToken();
+  try {
+    return supportConversationSchema.parse(await backend(`support/tickets/${id}`, 'GET', undefined, token ?? undefined, {maxBytes: 512 * 1024}));
   } catch (error) {
     if (error instanceof BackendError && error.status === 404) return null;
     throw error;

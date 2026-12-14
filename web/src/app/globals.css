@@ -705,3 +705,29 @@ th, td { border-bottom: 1px solid var(--line); padding: 6px 12px; text-align: le
 .quote-wrong { text-decoration: line-through; color: var(--danger); }
 .quote-right { color: var(--accent); font-weight: 600; }
 .speaking-stronger { font-style: italic; }
+
+/* My requests (support tickets) */
+.support { max-width: 760px; }
+.support-empty { max-width: none; }
+.support-form { max-width: 640px; }
+.support-form .field { max-width: none; }
+.support-form textarea { resize: vertical; min-height: 120px; }
+.support-count { text-align: right; font-variant-numeric: tabular-nums; }
+.support-note { margin-bottom: 14px; }
+.support-form .feedback { margin: 0 0 14px; }
+.badge.support-state[data-state="waiting"] { background: #fff4d6; color: #7a5a00; }
+.badge.support-state[data-state="answered"] { background: var(--accent-soft); color: var(--accent); }
+:root[data-theme="dark"] .badge.support-state[data-state="waiting"] { background: #3a3220; color: #f0d58a; }
+.support-ticket-heading h1 { overflow-wrap: anywhere; }
+.support-ticket-heading .attempt-meta { margin: 0 0 20px; }
+.support-thread { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 12px; }
+.support-message { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; min-width: 0; }
+.support-message[data-from="support"] { background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 25%, var(--line)); }
+.support-message-heading { display: flex; gap: 4px 12px; flex-wrap: wrap; align-items: baseline; margin: 0 0 6px; font-size: 14px; }
+.support-message-heading time { color: var(--muted); font-size: 13px; }
+.support-body { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
+.support-attachments { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+.support-state-note { max-width: 640px; }
+@media (max-width: 520px) {
+  .support-message { padding: 12px 14px; }
+}

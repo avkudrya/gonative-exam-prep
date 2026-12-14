@@ -51,6 +51,7 @@ export function AccountMenu({email}: {email: string}) {
     {open && <nav className="account-panel" aria-label={t('accountMenu')}>
       <p className="account-email">{email}</p>
       <Link className="menu-item" href="/settings" onClick={() => setOpen(false)}>{t('settings')}</Link>
+      <Link className="menu-item" href="/support" onClick={() => setOpen(false)}>{t('support')}</Link>
       <button type="button" className="menu-item" disabled={busy} onClick={() => void signOut()}>{t('signOut')}</button>
     </nav>}
   </div>;

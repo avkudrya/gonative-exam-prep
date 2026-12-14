@@ -133,7 +133,7 @@ async function handle(req: NextRequest, {params}: {params: Promise<{path: string
     const result = await backend(route.upstream, req.method, data, route.authenticated ? token : undefined, {
       maxBytes: route.maxBytes,
       timeoutMs: route.timeoutMs,
-      headers: {...visitorHeaders(req), ...(route.requestKey && key ? {'Idempotency-Key': key} : {})},
+      headers: {...visitorHeaders(req), ...route.headers, ...(route.requestKey && key ? {'Idempotency-Key': key} : {})},
     });
     if (sessionPaths.has(path)) {
       const session = z.object({

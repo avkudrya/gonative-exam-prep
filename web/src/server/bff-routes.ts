@@ -8,6 +8,7 @@ import {
   writingSessionSchema, writingSessionsSchema, readingAttemptSchema, readingIndexSchema, listeningAttemptSchema, listeningIndexSchema,
   speakingAttemptSchema, speakingIndexSchema, speakingSettingsSchema, mockExamSchema, mockIndexSchema,
 } from '../lib/api/schemas';
+import {supportConversationSchema, supportNewTicketInput, supportReplyInput, supportTicketIdPattern, supportTicketListSchema} from '../lib/support';
 
 /*
  * Exact allowlist of the BFF: every reachable upstream path, method, input, credential and output
@@ -29,6 +30,8 @@ export type Route = {
   timeoutMs?: number;
   /** P7.12: a multipart upload (a Speaking answer): its one file field and the plain fields, each checked before forwarding. */
   form?: {file: string; types: string[]; maxFileBytes: number; fields: Record<string, RegExp>};
+  /** Fixed extra headers for the backend (never taken from the browser). */
+  headers?: Record<string, string>;
   output: (result: unknown) => Output;
 };
 
@@ -357,6 +360,22 @@ export function resolve(path: string, method: string, search: URLSearchParams): 
     }
     const status = speaking[2] === 'abandon' ? 200 : 202;
     return route(`${root}/${speaking[2]}`, r => ({data: z.object({attempt: speakingAttemptSchema}).parse(r), status}), {input: empty, maxBytes: 2 * 1024 * 1024, timeoutMs: 20000});
+  }
+  // "My requests": the learner's own support tickets. Message texts are personal data: never logged.
+  // A new request or answer must not time out after the desk saved it: a retry would send it twice.
+  const support = /^support\/tickets(?:\/([^/]+)(\/messages)?)?$/.exec(path);
+  if (support && noQuery(search)) {
+    const conversation = parse(supportConversationSchema);
+    const write = {maxBody: 24 * 1024, maxBytes: 512 * 1024, timeoutMs: 30000, headers: {'X-Client-Platform': 'web'}};
+    if (!support[1]) {
+      if (method === 'GET') return route('support/tickets', parse(supportTicketListSchema), {maxBytes: 512 * 1024});
+      if (method === 'POST') return route('support/tickets', r => ({data: supportConversationSchema.parse(r), status: 201}), {input: supportNewTicketInput, ...write});
+      return null;
+    }
+    if (!supportTicketIdPattern.test(support[1])) return null;
+    const root = `support/tickets/${support[1]}`;
+    if (!support[2]) return method === 'GET' ? route(root, conversation, {maxBytes: 512 * 1024}) : null;
+    return method === 'POST' ? route(`${root}/messages`, conversation, {input: supportReplyInput, ...write}) : null;
   }
   // P4.5: the learner marks a next step done or hides it.
   const step = /^recommendations\/([^/]+)\/(done|dismiss)$/.exec(path);

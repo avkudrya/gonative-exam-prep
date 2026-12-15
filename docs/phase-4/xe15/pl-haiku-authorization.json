@@ -1,0 +1,10 @@
+{
+ "step": "XE-15 pl first pass (Haiku: 20192 shared grammar items, 547 requests); exact worst $4.5551",
+ "requests_sha256": "0de84a10b4c0d958ff229673ab08dc334bc9c0472c34ed6627400cf0c081cf26",
+ "prompt_sha256": "8609ebb50bcb7a0708f6855e0df3c3c682d8d51460e8e08c046ecf690944e207",
+ "limit_usd": "4.60",
+ "round_limit_usd": "55.00",
+ "owner": "2026-12-15: owner «отправляй раунд с лимитом 55» in reply to XE-15 (Haiku on all 20192 items, then the Opus check: pilot every 43rd request, the rest at 1200 + 150 per item, one rerun of unreturned items); one round yes (ADR-004)",
+ "round_steps": "pl-haiku $4.60; pl-opus-pilot, pl-opus and pl-opus-rerun get the rest of $55.00 after exact counts",
+ "budget": "WG programme limit $350: $289.93158755 recorded before XE-15; with this round at most $344.93158755"
+}

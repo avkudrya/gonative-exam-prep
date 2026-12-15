@@ -76,6 +76,7 @@ test('a learner sends a request, reads the answer and reopens the solved request
   const main = page.getByRole('main');
 
   await main.getByRole('heading', {level: 1, name: 'My requests'}).waitFor();
+  assert.equal(await main.getByText(/Your questions to GoNative Exams support/).count(), 0);
   await main.getByText('You haven’t contacted support yet.', {exact: true}).waitFor();
   assert.match(await page.title(), /^My requests/);
 
@@ -112,7 +113,7 @@ test('a learner sends a request, reads the answer and reopens the solved request
   await thread.getByRole('listitem').filter({hasText: 'You'}).getByText(PRIVATE, {exact: false}).waitFor();
   await main.locator('.support-ticket-heading').getByText('Waiting for support', {exact: true}).waitFor();
   await main.getByText('Opened 14 Dec 2026', {exact: false}).or(main.getByText('Opened Dec 14, 2026', {exact: false})).waitFor();
-  assert.match(await page.title(), /^Request #1/);
+  assert.match(await page.title(), /^EX-1/);
 
   // Support answers with two files and marks the request solved.
   state.answer(1, 'Thanks! Please update the browser.\nIt is fixed now.', {attachments: 2, close: true});
@@ -138,7 +139,7 @@ test('a learner sends a request, reads the answer and reopens the solved request
   await page.waitForURL(`${origin}/en/support`);
   const row = main.getByRole('link', {name: /Audio is silent/});
   await row.getByText('Waiting for support', {exact: true}).waitFor();
-  await row.getByText('#1', {exact: true}).waitFor();
+  await row.getByText('EX-1', {exact: true}).waitFor();
   assert.equal(await row.getAttribute('href'), '/en/support/1');
 
   // Russian plural forms, 320 px, dark: no horizontal scrolling.

@@ -20,7 +20,6 @@ export default async function NewSupportRequest({params}: {params: Promise<{loca
   return <section className="page support support-new">
     <Link className="back" href="/support">{t('back')}</Link>
     <h1>{t('newTitle')}</h1>
-    <p className="lead">{t('newLead')}</p>
     <SupportNewRequestForm/>
   </section>;
 }

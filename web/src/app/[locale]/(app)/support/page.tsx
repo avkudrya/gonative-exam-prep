@@ -26,7 +26,7 @@ export default async function SupportRequests({params}: {params: Promise<{locale
   const t = await getTranslations({locale, namespace: 'Support'});
   return <section className="page support">
     <div className="writing-hero">
-      <div><h1>{t('title')}</h1><p className="lead">{t('lead')}</p></div>
+      <h1>{t('title')}</h1>
       <Link className="button primary" href="/support/new">{t('newRequest')}</Link>
     </div>
     {tickets.length ? <ul className="attempts support-list">

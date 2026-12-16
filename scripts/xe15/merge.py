@@ -5,7 +5,7 @@ XE-13's merge (scripts/xe13/merge.py) for Polish and the XE-15 scope.
 - Opus `keep`: Haiku's text; `fix`: Opus's text; `en_wrong`: no Polish text (the English one goes back for repair, the item is not in the bundle).
 - An item Opus did not return (failed or cut-off request, item left out) is listed under `unchecked` for a rerun; it is not in the bundle.
 - Mechanical flags (never silent): empty or untrimmed text, over 300 characters, an English quote of `en` missing in `pl`, formal or plural
-  address (Pan/Pani/Państwo, wy forms), second-person past or conditional forms that show the learner's gender (-łeś/-łaś, -łbyś/-łabyś),
+  address (Pan/Pani/Państwo, wy forms; not 'was', which is mostly the English verb left unquoted), second-person past or conditional forms that show the learner's gender (-łeś/-łaś, -łbyś/-łabyś),
   Cyrillic letters. Flags are listed for reading; they do not change a text by themselves.
 
 usage: python3 -I scripts/xe15/merge.py
@@ -50,7 +50,7 @@ for step in ('pl-opus-pilot', 'pl-opus', 'pl-opus-a', 'pl-opus-b', 'pl-opus-reru
 QUOTE = re.compile(r"(?:^|(?<=[\s(\[/—–-]))'((?:[^']|'(?=[A-Za-z]))+?)'(?![A-Za-z])")
 QUOTED = re.compile(r"'[^']*'")
 FORMAL = re.compile(r'\b(Pan|Pani|Pana|Panu|Panem|Państwo|Państwa)\b')
-PLURAL_YOU = re.compile(r'\b(wy|was|wam|macie|jesteście|możecie|musicie|powinniście|wybierzcie|zwróćcie|pamiętajcie|użyjcie)\b', re.I)
+PLURAL_YOU = re.compile(r'\b(wy|wam|macie|jesteście|możecie|musicie|powinniście|wybierzcie|zwróćcie|pamiętajcie|użyjcie)\b', re.I)
 GENDERED = re.compile(r'\b\w+(łeś|łaś|łbyś|łabyś)\b', re.I)
 CYRILLIC = re.compile(r'[Ѐ-ӿ]')
 final, unchecked, en_wrong, flags = {}, [], [], collections.defaultdict(list)

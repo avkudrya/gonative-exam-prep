@@ -1,0 +1,257 @@
+{
+ "format": "xe15-manifest/1",
+ "step": "pl-opus-rerun",
+ "model": "claude-opus-5-5",
+ "haiku_results_sha256": "d4f8c9bca8922fccb3008898590e8313bf29df83a2a492b7d32ded27b03b9e2e",
+ "haiku_items_returned": 20189,
+ "rerun_of": "pl-opus-pilot, pl-opus: items not returned",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "medium",
+ "chunk": 40,
+ "no_pilot": true,
+ "submit": "only under docs/phase-4/xe15/<step>-authorization.json",
+ "export": {
+  "source": "production",
+  "exported_at": "2026-12-15T23:38:50+00:00",
+  "file_sha256": "b71e26ffc9f3973f8015df83328f69a09ac697679aca601eab82f4e1e380bf36"
+ },
+ "prompt_file": "scripts/xe15/prompts/pl-opus.md",
+ "prompt_sha256": "67887e002aeb6e462de205c0bf72d77680d9146bda9df82842bad1b9ea01196b",
+ "requests_sha256": "96e1e43a40b772ce4f4506788a0ca9d743df5fbcc6d3ecdb72b450273f65980d",
+ "requests_file": "tmp/xe15/pl-opus-rerun-requests.jsonl",
+ "scope": {
+  "items": 65,
+  "requests": 19,
+  "approx_input_tokens": 29715,
+  "worst_output_tokens": 39050
+ },
+ "price_usd_per_mtok": {
+  "input": 2,
+  "output": 10
+ },
+ "estimate": {
+  "note": "Output tokens per item are planning values; count_tokens gives the exact input.",
+  "expected_output_per_item": 70,
+  "expected_output_tokens": 4550
+ },
+ "requests": [
+  {
+   "custom_id": "xe15r-articles-001",
+   "topic": "articles",
+   "items": [
+    46670
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1163
+  },
+  {
+   "custom_id": "xe15r-comparatives-superlatives-001",
+   "topic": "comparatives-superlatives",
+   "items": [
+    7397,
+    27942
+   ],
+   "max_tokens": 1700,
+   "approx_input_tokens": 1384
+  },
+  {
+   "custom_id": "xe15r-concession-advanced-001",
+   "topic": "concession-advanced",
+   "items": [
+    49813
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1163
+  },
+  {
+   "custom_id": "xe15r-conditionals-001",
+   "topic": "conditionals",
+   "items": [
+    8404,
+    8409
+   ],
+   "max_tokens": 1700,
+   "approx_input_tokens": 1508
+  },
+  {
+   "custom_id": "xe15r-modal-deduction-001",
+   "topic": "modal-deduction",
+   "items": [
+    46767
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1198
+  },
+  {
+   "custom_id": "xe15r-participle-clauses-001",
+   "topic": "participle-clauses",
+   "items": [
+    48767,
+    49225
+   ],
+   "max_tokens": 1700,
+   "approx_input_tokens": 1489
+  },
+  {
+   "custom_id": "xe15r-passive-advanced-001",
+   "topic": "passive-advanced",
+   "items": [
+    29219,
+    30081
+   ],
+   "max_tokens": 1700,
+   "approx_input_tokens": 1298
+  },
+  {
+   "custom_id": "xe15r-past-perfect-001",
+   "topic": "past-perfect",
+   "items": [
+    25673
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1227
+  },
+  {
+   "custom_id": "xe15r-past-perfect-continuous-001",
+   "topic": "past-perfect-continuous",
+   "items": [
+    30334
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1226
+  },
+  {
+   "custom_id": "xe15r-present-perfect-001",
+   "topic": "present-perfect",
+   "items": [
+    29166,
+    29169
+   ],
+   "max_tokens": 1700,
+   "approx_input_tokens": 1356
+  },
+  {
+   "custom_id": "xe15r-present-simple-001",
+   "topic": "present-simple",
+   "items": [
+    43225
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1190
+  },
+  {
+   "custom_id": "xe15r-pronouns-possessives-001",
+   "topic": "pronouns-possessives",
+   "items": [
+    23335,
+    23452,
+    24091
+   ],
+   "max_tokens": 1950,
+   "approx_input_tokens": 1467
+  },
+  {
+   "custom_id": "xe15r-question-forms-001",
+   "topic": "question-forms",
+   "items": [
+    21963
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1194
+  },
+  {
+   "custom_id": "xe15r-question-tags-001",
+   "topic": "question-tags",
+   "items": [
+    28968,
+    28983,
+    28988,
+    28990,
+    28992,
+    29003,
+    29005,
+    29006,
+    29013,
+    29034,
+    29037,
+    29048,
+    29061,
+    29068,
+    29069,
+    29075,
+    29078,
+    29081,
+    29086,
+    29093,
+    29096,
+    29112,
+    29114,
+    29143,
+    29145,
+    29149,
+    29163,
+    29179,
+    29205,
+    29208,
+    29210,
+    29212,
+    29214,
+    29217,
+    29218,
+    29221,
+    29222,
+    29223,
+    29224,
+    29233
+   ],
+   "max_tokens": 11200,
+   "approx_input_tokens": 6753
+  },
+  {
+   "custom_id": "xe15r-reported-questions-001",
+   "topic": "reported-questions",
+   "items": [
+    38221
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1263
+  },
+  {
+   "custom_id": "xe15r-to-be-001",
+   "topic": "to-be",
+   "items": [
+    23364
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1207
+  },
+  {
+   "custom_id": "xe15r-unreal-past-advanced-001",
+   "topic": "unreal-past-advanced",
+   "items": [
+    49727
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1253
+  },
+  {
+   "custom_id": "xe15r-verb-patterns-001",
+   "topic": "verb-patterns",
+   "items": [
+    39979
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1192
+  },
+  {
+   "custom_id": "xe15r-wish-if-only-001",
+   "topic": "wish-if-only",
+   "items": [
+    26426
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1184
+  }
+ ]
+}

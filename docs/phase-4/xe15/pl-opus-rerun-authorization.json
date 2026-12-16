@@ -1,0 +1,11 @@
+{
+ "step": "XE-15 pl check rerun (Opus: the 65 items pl-opus-pilot and pl-opus did not return, 19 requests, max_tokens 1200 + 250 per item); exact worst $0.4685",
+ "requests_sha256": "96e1e43a40b772ce4f4506788a0ca9d743df5fbcc6d3ecdb72b450273f65980d",
+ "prompt_sha256": "67887e002aeb6e462de205c0bf72d77680d9146bda9df82842bad1b9ea01196b",
+ "limit_usd": "0.50",
+ "round_limit_usd": "55.00",
+ "pilot_checked": true,
+ "owner": "2026-12-15: owner «отправляй раунд с лимитом 55» (XE-15: Haiku on all 20192 items, then the Opus check on every item, one rerun of unreturned items); one round yes (ADR-004)",
+ "round_steps": "spent before this step $22.641635 (pl-haiku $1.144339 + pl-opus-pilot $0.478802 + pl-opus $21.018494); pl-opus-rerun $0.50; the round's last paid step",
+ "budget": "WG programme limit $350: $289.93158755 before XE-15 + $22.641635 spent in XE-15"
+}

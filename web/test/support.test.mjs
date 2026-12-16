@@ -7,20 +7,31 @@ import {chromium} from 'playwright';
 import {json, problem, profileFixture, startApp, startMock} from './harness.mjs';
 
 const TOKEN = '21|support-session-fixture';
+const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a5F8AAAAASUVORK5CYII=', 'base64');
 const PRIVATE = 'Private request text that must never reach the logs';
 const ru = JSON.parse(readFileSync(new URL('../messages/ru.json', import.meta.url), 'utf8'));
 
 function desk(t, {onboarded = true} = {}) {
-  const state = {tickets: new Map(), writes: [], nextTicket: 1, nextMessage: 1, clock: 0, limited: false};
+  const state = {tickets: new Map(), files: new Map(), writes: [], nextTicket: 1, nextMessage: 1, nextImage: 1, clock: 0, limited: false};
   const at = () => `2026-12-14T10:${String(state.clock++).padStart(2, '0')}:00+00:00`;
   const summary = ticket => ({id: ticket.id, subject: ticket.subject, state: ticket.state, created_at: ticket.created_at, last_message_at: ticket.messages.at(-1).created_at});
   const conversation = ticket => ({ticket: summary(ticket), messages: ticket.messages});
-  state.answer = (id, body, {attachments = 0, close = false} = {}) => {
+  function addImage(ticket, name, mime, bytes) {
+    const id = state.nextImage++;
+    state.files.set(id, {ticket, mime, bytes});
+    return {id, name};
+  }
+  state.answer = (id, body, {attachments = 0, close = false, file} = {}) => {
     const ticket = state.tickets.get(id);
-    ticket.messages.push({id: state.nextMessage++, from: 'support', body, attachments, created_at: at()});
+    const images = file ? [addImage(id, file, 'image/png', PNG)] : [];
+    ticket.messages.push({id: state.nextMessage++, from: 'support', body, attachments: attachments + images.length, images, created_at: at()});
     ticket.state = close ? 'closed' : 'answered';
   };
-  state.api = startMock(t, ({method, path, headers, body}) => {
+  async function learnerMessage(id, body, files) {
+    const images = await Promise.all(files.map(async file => addImage(id, file.name, file.type, Buffer.from(await file.arrayBuffer()))));
+    return {id: state.nextMessage++, from: 'me', body: body.message, attachments: images.length, images, created_at: at()};
+  }
+  state.api = startMock(t, async ({method, path, headers, body}) => {
     if (path === 'auth/login') {
       return json(200, {user: {email: 'learner@example.test', name: null, has_password: true}, account_state: 'active', session_token: TOKEN, expires_at: new Date(Date.now() + 3600e3).toISOString()});
     }
@@ -28,15 +39,31 @@ function desk(t, {onboarded = true} = {}) {
     if (path === 'auth/me') return json(200, {user: {email: 'learner@example.test', name: null, has_password: true}, account_state: 'active'});
     if (path === 'profile') return json(200, {profile: profileFixture(onboarded ? {} : {age_confirmed: false, terms_accepted: false, onboarding_complete: false})});
     if (!path.startsWith('support/')) return problem(404, 'not_found');
-    if (method === 'POST') state.writes.push({path, platform: headers['x-client-platform'], body});
+    const imagePath = /^support\/tickets\/(\d+)\/images\/(\d+)$/.exec(path);
+    if (method === 'GET' && imagePath) {
+      const file = state.files.get(Number(imagePath[2]));
+      if (file?.ticket !== Number(imagePath[1])) return problem(404, 'not_found');
+      return {headers: {'Content-Type': file.mime}, bytes: file.bytes};
+    }
+    let files = [];
+    if (method === 'POST') {
+      if (body?.bytes) {
+        const form = await new Response(body.bytes, {headers: {'Content-Type': headers['content-type']}}).formData();
+        files = form.getAll('files[]');
+        form.delete('files[]');
+        body = Object.fromEntries(form);
+      }
+      state.writes.push({path, platform: headers['x-client-platform'], body,
+        ...(files.length ? {files: files.map(file => ({name: file.name, type: file.type}))} : {})});
+    }
     if (path === 'support/tickets' && method === 'GET') {
       return json(200, {tickets: [...state.tickets.values()].map(summary).sort((a, b) => b.last_message_at.localeCompare(a.last_message_at))});
     }
     if (path === 'support/tickets' && method === 'POST') {
       if (state.limited) return problem(429, 'exams_rate_limited', {retry_after: 60});
       const created_at = at();
-      const ticket = {id: state.nextTicket++, subject: body.subject, state: 'waiting', created_at,
-        messages: [{id: state.nextMessage++, from: 'me', body: body.message, attachments: 0, created_at}]};
+      const id = state.nextTicket++;
+      const ticket = {id, subject: body.subject, state: 'waiting', created_at, messages: [await learnerMessage(id, body, files)]};
       state.tickets.set(ticket.id, ticket);
       return json(201, conversation(ticket));
     }
@@ -44,7 +71,7 @@ function desk(t, {onboarded = true} = {}) {
     const ticket = match && state.tickets.get(Number(match[1]));
     if (!ticket) return problem(404, 'not_found');
     if (match[2] && method === 'POST') {
-      ticket.messages.push({id: state.nextMessage++, from: 'me', body: body.message, attachments: 0, created_at: at()});
+      ticket.messages.push(await learnerMessage(ticket.id, body, files));
       ticket.state = 'waiting';
     }
     return json(200, conversation(ticket));
@@ -92,6 +119,7 @@ test('a learner sends a request, reads the answer and reopens the solved request
   await main.getByRole('heading', {level: 1, name: 'New request'}).waitFor();
   // No name, email or captcha: the session proves the account.
   assert.equal(await main.locator('input[type=email], input[name=name]').count(), 0);
+  await main.getByLabel('Topic', {exact: true}).selectOption('custom');
   await main.getByLabel('Subject').fill('  Audio is silent  ');
   const message = main.getByLabel('Message', {exact: true});
   await message.fill(`${PRIVATE}\non the Listening page.`);
@@ -201,5 +229,86 @@ test('the BFF checks support input, a foreign request is not found, setup is not
   await page.context().clearCookies();
   await page.goto(`${origin}/en/support/new`);
   await page.waitForURL(/\/en\/login\?next=%2Fsupport%2Fnew/);
+  assert.deepEqual(errors, []);
+});
+
+test('screenshots travel through the support forms and are served only for the authorized ticket', {timeout: 180000}, async t => {
+  const state = desk(t);
+  const api = await state.api;
+  const {origin} = await startApp(t, api.url);
+  const {page, errors} = await signedIn(t, origin, '/support/new');
+  const main = page.getByRole('main');
+  const uploader = main.getByLabel('Attach screenshots');
+  const screenshot = {name: 'from-iphone.png', mimeType: '', buffer: PNG};
+
+  await main.getByLabel('Topic', {exact: true}).selectOption('other');
+  const message = main.getByLabel('Message', {exact: true});
+  assert.equal(await message.getAttribute('placeholder'), 'Please don’t include passwords or payment card details.');
+  await message.fill('Here is a screenshot.');
+  await uploader.setInputFiles({name: 'fake.png', mimeType: 'image/png', buffer: Buffer.from('not an image')});
+  await main.getByRole('alert').filter({hasText: 'Couldn’t open this image.'}).waitFor();
+  await uploader.setInputFiles(screenshot);
+  await main.getByRole('button', {name: 'Remove from-iphone.png'}).waitFor();
+  await main.getByRole('button', {name: 'Remove from-iphone.png'}).click();
+  assert.equal(await main.getByText('from-iphone.png', {exact: true}).count(), 0);
+  await uploader.setInputFiles(screenshot);
+  await main.getByRole('button', {name: 'Remove from-iphone.png'}).waitFor();
+
+  await main.getByRole('button', {name: 'Send request'}).click();
+  await page.waitForURL(`${origin}/en/support/1`);
+  await main.getByRole('heading', {name: 'Other', level: 1}).waitFor();
+  assert.deepEqual(state.writes[0], {path: 'support/tickets', platform: 'web',
+    body: {subject: 'Other', message: 'Here is a screenshot.', locale: 'en'},
+    files: [{name: 'from-iphone.png', type: 'image/png'}]});
+
+  state.answer(1, 'Here is the screen you need.', {file: 'support.png'});
+  await page.reload();
+  const address = '/api/bff/support/tickets/1/images/2';
+  const thumbnail = main.getByRole('link', {name: 'support.png'});
+  assert.equal(await thumbnail.getAttribute('href'), address);
+  await page.waitForFunction(url => Array.from(document.images).some(image => image.getAttribute('src') === url && image.naturalWidth > 0), address);
+  const opened = await page.evaluate(async url => {
+    const response = await fetch(url);
+    return {status: response.status, type: response.headers.get('content-type'), cache: response.headers.get('cache-control'),
+      bytes: Array.from(new Uint8Array(await response.arrayBuffer()))};
+  }, address);
+  assert.equal(opened.status, 200);
+  assert.equal(opened.type, 'image/png');
+  assert.equal(opened.cache, 'private, no-store');
+  assert.deepEqual(Buffer.from(opened.bytes), PNG);
+  assert.equal(await page.evaluate(async () => (await fetch('/api/bff/support/tickets/2/images/2')).status), 404);
+
+  const largeImage = await page.evaluate(() => {
+    const canvas = document.createElement('canvas');
+    canvas.width = 3000;
+    canvas.height = 100;
+    canvas.getContext('2d').fillRect(0, 0, canvas.width, canvas.height);
+    return canvas.toDataURL('image/png').split(',')[1];
+  });
+  await main.getByLabel('Your reply').fill('One more example.');
+  await uploader.setInputFiles({name: 'wide.png', mimeType: 'image/png', buffer: Buffer.from(largeImage, 'base64')});
+  await main.getByRole('button', {name: 'Remove wide.png'}).waitFor();
+  await main.getByRole('button', {name: 'Send', exact: true}).click();
+  const replyImage = '/api/bff/support/tickets/1/images/3';
+  await page.waitForFunction(url => Array.from(document.images).some(image => image.getAttribute('src') === url && image.naturalWidth === 2400), replyImage);
+  assert.deepEqual(state.writes.at(-1), {path: 'support/tickets/1/messages', platform: 'web',
+    body: {message: 'One more example.'}, files: [{name: 'wide.png', type: 'image/png'}]});
+
+  const calls = api.calls.length;
+  const rejected = await page.evaluate(async () => {
+    const invalid = new FormData();
+    invalid.set('message', 'Invalid upload');
+    invalid.append('files[]', new File(['some data'], 'note.txt', {type: 'text/plain'}));
+    const oversized = new FormData();
+    oversized.set('message', 'Large upload');
+    oversized.append('files[]', new File([new Uint8Array(5 * 1024 * 1024 + 1)], 'wide.png', {type: 'image/png'}));
+    const url = '/api/bff/support/tickets/1/messages';
+    return [(await fetch(url, {method: 'POST', body: invalid})).status,
+      (await fetch(url, {method: 'POST', body: oversized})).status];
+  });
+  assert.deepEqual(rejected, [422, 422]);
+  assert.equal(api.calls.length, calls);
+  await page.context().clearCookies();
+  assert.equal(await page.evaluate(async url => (await fetch(url)).status, address), 401);
   assert.deepEqual(errors, []);
 });

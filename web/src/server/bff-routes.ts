@@ -28,6 +28,8 @@ export type Route = {
   /** Request body limit (bytes). */
   maxBody?: number;
   timeoutMs?: number;
+  /** Ticket writes also accept checked screenshot attachments in multipart requests. */
+  supportUpload?: boolean;
   /** P7.12: a multipart upload (a Speaking answer): its one file field and the plain fields, each checked before forwarding. */
   form?: {file: string; types: string[]; maxFileBytes: number; fields: Record<string, RegExp>};
   /** Fixed extra headers for the backend (never taken from the browser). */
@@ -366,7 +368,7 @@ export function resolve(path: string, method: string, search: URLSearchParams): 
   const support = /^support\/tickets(?:\/([^/]+)(\/messages)?)?$/.exec(path);
   if (support && noQuery(search)) {
     const conversation = parse(supportConversationSchema);
-    const write = {maxBody: 24 * 1024, maxBytes: 512 * 1024, timeoutMs: 30000, headers: {'X-Client-Platform': 'web'}};
+    const write = {supportUpload: true, maxBody: 24 * 1024, maxBytes: 512 * 1024, timeoutMs: 30000, headers: {'X-Client-Platform': 'web'}};
     if (!support[1]) {
       if (method === 'GET') return route('support/tickets', parse(supportTicketListSchema), {maxBytes: 512 * 1024});
       if (method === 'POST') return route('support/tickets', r => ({data: supportConversationSchema.parse(r), status: 201}), {input: supportNewTicketInput, ...write});

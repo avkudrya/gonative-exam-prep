@@ -3,6 +3,7 @@ import {z} from 'zod';
 import {identitySchema} from '../../../../lib/api/schemas';
 import {requestKeyPattern, resolve, sessionPaths} from '../../../../server/bff-routes';
 import {trustedRequestOrigin} from '../../../../server/request-origin';
+import {supportImage, supportImagePath, supportUpload, supportUploadMaxBody} from '../../../../server/support-media';
 import {landingExamFor} from '../../../../lib/hosts';
 import {backend, backendForm, BackendError, cookieName, visitorHeaders} from '../../../../server/upstream';
 
@@ -54,13 +55,24 @@ async function readBody(req: NextRequest, limit: number) {
       chunks.push(value);
     }
   }
-  return Buffer.concat(chunks).toString('utf8');
+  return new Uint8Array(Buffer.concat(chunks));
 }
 
 async function handle(req: NextRequest, {params}: {params: Promise<{path: string[]}>}) {
   // Landing hosts have no accounts: the BFF answers only on the application host.
   if (landingExamFor(req.headers.get('host'))) return reply({error: 'not_found'}, 404);
   const path = (await params).path.join('/');
+  const token = req.cookies.get(cookieName)?.value;
+  if (req.method === 'GET' && supportImagePath.test(path) && !req.nextUrl.search) {
+    if (!token) return reply({error: 'unauthenticated'}, 401);
+    try {
+      return await supportImage(req, path, token);
+    } catch (error) {
+      const status = error instanceof BackendError && [401, 403, 404, 429].includes(error.status) ? error.status : 502;
+      return reply({error: genericError(status)}, status);
+    }
+  }
+
   const route = resolve(path, req.method, req.nextUrl.searchParams);
   if (!route) return reply({error: 'not_found'}, 404);
 
@@ -73,7 +85,6 @@ async function handle(req: NextRequest, {params}: {params: Promise<{path: string
       return reply({error: 'forbidden'}, 403);
     }
   }
-  const token = req.cookies.get(cookieName)?.value;
   if (route.authenticated && !token) return reply({error: 'unauthenticated'}, 401);
   const key = req.headers.get('idempotency-key');
   if (route.requestKey && (!key || !requestKeyPattern.test(key))) return reply({error: 'invalid_input'}, 422);
@@ -119,22 +130,29 @@ async function handle(req: NextRequest, {params}: {params: Promise<{path: string
 
   let data: unknown;
   if (route.input) {
-    if (!req.headers.get('content-type')?.startsWith('application/json')) return reply({error: 'invalid_input'}, 415);
-    const body = await readBody(req, route.maxBody ?? 16384);
-    if (body === null) return reply({error: 'too_large'}, 413);
+    const contentType = req.headers.get('content-type') ?? '';
+    const multipart = route.supportUpload && contentType.startsWith('multipart/form-data;');
+    if (!multipart && !contentType.startsWith('application/json')) return reply({error: 'invalid_input'}, 415);
     try {
-      data = route.input.parse(JSON.parse(body || '{}'));
+      const body = await readBody(req, multipart ? supportUploadMaxBody : route.maxBody ?? 16384);
+      if (body === null) return reply({error: 'too_large'}, 413);
+      data = multipart
+        ? await supportUpload(route.input, body, contentType)
+        : route.input.parse(JSON.parse(new TextDecoder().decode(body) || '{}'));
     } catch {
       return reply({error: 'invalid_input'}, 422);
     }
   }
 
   try {
-    const result = await backend(route.upstream, req.method, data, route.authenticated ? token : undefined, {
+    const options = {
       maxBytes: route.maxBytes,
       timeoutMs: route.timeoutMs,
       headers: {...visitorHeaders(req), ...route.headers, ...(route.requestKey && key ? {'Idempotency-Key': key} : {})},
-    });
+    };
+    const result = data instanceof FormData && token
+      ? await backendForm(route.upstream, data, token, options)
+      : await backend(route.upstream, req.method, data, route.authenticated ? token : undefined, options);
     if (sessionPaths.has(path)) {
       const session = z.object({
         session_token: z.string().min(1).max(3000).regex(/^[\x21-\x7e]+$/),

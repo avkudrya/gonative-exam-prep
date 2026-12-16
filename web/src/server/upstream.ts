@@ -110,7 +110,7 @@ export function visitorHeaders(request: Request): Record<string, string> {
   return ip && /^[0-9a-f.:]{2,45}$/i.test(ip) ? {'X-Forwarded-For': ip} : {};
 }
 
-/** P7.12: one multipart upload (a Speaking answer's recording and its fields), built by the BFF from checked parts only. */
+/** Multipart uploads rebuilt by the BFF from checked fields and files. */
 export async function backendForm(path: string, form: FormData, token: string, options: BackendOptions = {}) {
   const base = apiBase();
   try {

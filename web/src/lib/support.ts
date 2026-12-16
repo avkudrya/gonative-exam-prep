@@ -24,8 +24,9 @@ export const supportMessageSchema = z.object({
   id: z.int().positive(),
   from: z.enum(['me', 'support']),
   body: z.string(),
-  /** Files on this message (sent by email); the site shows only their number. */
+  /** Total file count, including legacy attachments that cannot be shown inline. */
   attachments: z.int().nonnegative(),
+  images: z.array(z.object({id: z.int().min(1).max(9999999999), name: z.string().max(255)})).optional(),
   created_at: z.string().max(64),
 });
 

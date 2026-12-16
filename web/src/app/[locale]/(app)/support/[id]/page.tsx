@@ -1,4 +1,5 @@
 import type {Metadata} from 'next';
+import Image from 'next/image';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 import {SupportReply} from '../../../../../components/support';
@@ -15,7 +16,7 @@ export async function generateMetadata({params}: {params: Promise<{locale: strin
   return {title: supportTicketIdPattern.test(id) ? t('ticketTitle', {id}) : t('title')};
 }
 
-/** One support request: the conversation and an answer box. Attachments are only counted: they are in the email. */
+/** One support request: the conversation, private screenshots and an answer box. */
 export default async function SupportRequest({params}: {params: Promise<{locale: string; id: string}>}) {
   const {locale, id: raw} = await params;
   setRequestLocale(locale);
@@ -52,14 +53,30 @@ export default async function SupportRequest({params}: {params: Promise<{locale:
       </p>
     </header>
     <ol className="support-thread" aria-label={t('thread')}>
-      {messages.map(message => <li key={message.id} className="support-message" data-from={message.from}>
-        <p className="support-message-heading">
-          <strong>{message.from === 'me' ? t('me') : t('support')}</strong>
-          <SupportDate locale={locale} value={message.created_at} withTime/>
-        </p>
-        {message.body && <p className="support-body">{message.body}</p>}
-        {message.attachments > 0 && <p className="support-attachments">{t('attachments', {count: message.attachments})}</p>}
-      </li>)}
+      {messages.map(message => {
+        const images = message.images ?? [];
+        const otherAttachments = message.attachments - images.length;
+
+        return <li key={message.id} className="support-message" data-from={message.from}>
+          <p className="support-message-heading">
+            <strong>{message.from === 'me' ? t('me') : t('support')}</strong>
+            <SupportDate locale={locale} value={message.created_at} withTime/>
+          </p>
+          {message.body && <p className="support-body">{message.body}</p>}
+          {images.length > 0 && <ul className="support-images" aria-label={t('imagesLabel')}>
+            {images.map(image => {
+              const url = `/api/bff/support/tickets/${ticket.id}/images/${image.id}`;
+              return <li key={image.id}>
+                <a href={url} target="_blank" rel="noopener noreferrer">
+                  <Image unoptimized src={url} width={176} height={128} alt=""/>
+                  <span>{image.name}</span>
+                </a>
+              </li>;
+            })}
+          </ul>}
+          {otherAttachments > 0 && <p className="support-attachments">{t('attachments', {count: otherAttachments})}</p>}
+        </li>;
+      })}
     </ol>
     {ticket.state === 'closed' && <p className="feedback ok support-state-note">{t('closedNote')}</p>}
     {ticket.state === 'answered' && <p className="feedback ok support-state-note">{t('answeredNote')}</p>}

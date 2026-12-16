@@ -15,17 +15,18 @@ export async function freePort() {
 export async function startMock(t, handler) {
   const calls = [];
   const server = createServer(async (req, res) => {
-    let raw = '';
-    for await (const chunk of req) raw += chunk;
-    // A multipart upload (P7.12 Speaking answers) is kept as its size and type; everything else is JSON.
+    const chunks = [];
+    for await (const chunk of req) chunks.push(chunk);
+    const raw = Buffer.concat(chunks);
     const multipart = (req.headers['content-type'] ?? '').startsWith('multipart/form-data');
     const call = {method: req.method, path: req.url.replace(/^\/api\/exam\//, ''), headers: req.headers,
-      body: raw ? (multipart ? {multipart: raw} : JSON.parse(raw)) : undefined};
+      body: raw.length ? (multipart ? {multipart: raw.toString(), bytes: raw} : JSON.parse(raw)) : undefined};
     calls.push(call);
     const out = (await handler(call)) ?? {status: 404, body: {error: {code: 'not_found'}}};
     res.statusCode = out.status ?? 200;
     for (const [k, v] of Object.entries(out.headers ?? {})) res.setHeader(k, v);
     if (out.status === 204) return res.end();
+    if (out.bytes) return res.end(out.bytes);
     res.setHeader('Content-Type', 'application/json');
     res.end(JSON.stringify(out.body ?? {}));
   });

@@ -1,8 +1,8 @@
 import type {Metadata} from 'next';
-import Image from 'next/image';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 import {SupportReply} from '../../../../../components/support';
+import {SupportImagePreviews} from '../../../../../components/support-image-previews';
 import {SupportDate, SupportStateBadge} from '../../../../../components/support-view';
 import {Unavailable} from '../../../../../components/unavailable';
 import {Link} from '../../../../../i18n/navigation';
@@ -63,17 +63,7 @@ export default async function SupportRequest({params}: {params: Promise<{locale:
             <SupportDate locale={locale} value={message.created_at} withTime/>
           </p>
           {message.body && <p className="support-body">{message.body}</p>}
-          {images.length > 0 && <ul className="support-images" aria-label={t('imagesLabel')}>
-            {images.map(image => {
-              const url = `/api/bff/support/tickets/${ticket.id}/images/${image.id}`;
-              return <li key={image.id}>
-                <a href={url} target="_blank" rel="noopener noreferrer">
-                  <Image unoptimized src={url} width={176} height={128} alt=""/>
-                  <span>{image.name}</span>
-                </a>
-              </li>;
-            })}
-          </ul>}
+          {images.length > 0 && <SupportImagePreviews ticket={ticket.id} images={images}/>}
           {otherAttachments > 0 && <p className="support-attachments">{t('attachments', {count: otherAttachments})}</p>}
         </li>;
       })}

@@ -756,10 +756,40 @@ th, td { border-bottom: 1px solid var(--line); padding: 6px 12px; text-align: le
 .support-message-heading { display: flex; gap: 4px 12px; flex-wrap: wrap; align-items: baseline; margin: 0 0 6px; font-size: 14px; }
 .support-message-heading time { color: var(--muted); font-size: 13px; }
 .support-body { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
-.support-images { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 8px 0 0; padding: 0; }
-.support-images li { width: 176px; max-width: 100%; min-width: 0; }
-.support-images a { display: grid; gap: 4px; padding: 6px; border: 1px solid var(--line); border-radius: 10px; font-size: 13px; overflow-wrap: anywhere; }
-.support-images img { width: 100%; height: 128px; object-fit: contain; border-radius: 6px; background: var(--surface); }
+.support-image-previews {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.support-image-preview {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--muted);
+}
+
+.support-image-preview:hover { border-color: var(--accent); }
+.support-image-preview:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.support-image-preview img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.support-image-preview img[data-loaded="false"] { opacity: 0; }
 .support-attachments { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
 .support-state-note { max-width: 640px; }
 @media (max-width: 520px) {

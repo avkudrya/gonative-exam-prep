@@ -266,9 +266,12 @@ test('screenshots travel through the support forms and are served only for the a
   state.answer(1, 'Here is the screen you need.', {file: 'support.png'});
   await page.reload();
   const address = '/api/bff/support/tickets/1/images/2';
-  const thumbnail = main.getByRole('link', {name: 'support.png'});
+  const answer = main.locator('.support-message[data-from="support"]');
+  const thumbnail = answer.getByRole('link', {name: 'Screenshot 1', exact: true});
+  await thumbnail.locator('img[data-loaded="true"]').waitFor();
+  assert.equal(await answer.getByText('support.png', {exact: true}).count(), 0);
   assert.equal(await thumbnail.getAttribute('href'), address);
-  await page.waitForFunction(url => Array.from(document.images).some(image => image.getAttribute('src') === url && image.naturalWidth > 0), address);
+  assert.equal(await thumbnail.getAttribute('target'), '_blank');
   const opened = await page.evaluate(async url => {
     const response = await fetch(url);
     return {status: response.status, type: response.headers.get('content-type'), cache: response.headers.get('cache-control'),

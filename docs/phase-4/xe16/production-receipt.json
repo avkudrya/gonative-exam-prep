@@ -1,0 +1,17 @@
+{
+ "format": "xe16-production-receipt/1",
+ "date": "2026-12-16",
+ "release": "MultiAdmin with 497eab34 (bundle SHA-256 in every preview = the pins)",
+ "backup": {"file": "/home/gonativealex/deploy-backups/xe16-ordering.IwbF275J/multi-xe16-ordering.sql.gz", "bytes": 36482357,
+  "sha256": "0d1e3853578cab78db66225de7c8aa6bcdf1788afbcdda91c0f029d3f4063b30", "gzip_test": "passed (sha256sum ran after gzip -t in one && chain)",
+  "tables": ["edu_item_explanations", "edu_content_reviews"], "time": "10:02"},
+ "xe16": {"bundle_sha256": "e393e1aaaf989956790ee299856fc2c816e947b06e827cddc03e64a3f3704918",
+  "preview": {"items": 375, "ru_mode": {"new": 375}, "rows_inserted": 1125, "reviews": 1125, "topics": 30, "created": 0, "existing": 0,
+   "state_token": "48ca00bbab2b1354fa31e9519f682b3415734c84d2718f93bd88150db2ca5c93", "equals_rehearsal": true},
+  "preview_after": {"created": 0, "existing": 375, "shown": 1125, "state_token": "753984a43d30067aa3ef9e7c55efde6991e37b6477734554db77876f2eeea175"}},
+ "xe16es": {"bundle_sha256": "5a7c5eb75c53c06ba90f27700b81b9cac204cec60dd30c741d3a6d75bc37454f",
+  "preview_after": {"items": 375, "language": "es", "created": 0, "existing": 375, "shown": 375, "state_token": "fc48277dc44e74666cc59a49147d7f82f31e8da3c9b4951a2a4462b23e216cc1"}},
+ "xe16pl": {"bundle_sha256": "94d765842b6b2c6c63995ea7b76e9cdab805cf54363a924b3f7ed13d98af065c",
+  "preview_after": {"items": 375, "language": "pl", "created": 0, "existing": 375, "shown": 375, "state_token": "e9a795e5f3100a790b30f7d2113f4aacde2e80a638effb2012a2b6f97739d8d8"}},
+ "note": "The owner ran the three applies in order (xe16 → xe16es → xe16pl); the receipts are the previews after, which show every row written and served. Never repeat."
+}

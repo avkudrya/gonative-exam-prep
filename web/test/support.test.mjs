@@ -238,20 +238,22 @@ test('screenshots travel through the support forms and are served only for the a
   const {origin} = await startApp(t, api.url);
   const {page, errors} = await signedIn(t, origin, '/support/new');
   const main = page.getByRole('main');
-  const uploader = main.getByLabel('Attach screenshots');
+  const dropzone = main.locator('.support-screenshot-dropzone');
   const screenshot = {name: 'from-iphone.png', mimeType: '', buffer: PNG};
 
   await main.getByLabel('Topic', {exact: true}).selectOption('other');
   const message = main.getByLabel('Message', {exact: true});
   assert.equal(await message.getAttribute('placeholder'), 'Please don’t include passwords or payment card details.');
   await message.fill('Here is a screenshot.');
-  await uploader.setInputFiles({name: 'fake.png', mimeType: 'image/png', buffer: Buffer.from('not an image')});
+  await dropzone.getByText('or drop them here', {exact: true}).waitFor();
+  await dropzone.drop({files: {name: 'fake.png', mimeType: 'image/png', buffer: Buffer.from('not an image')}});
   await main.getByRole('alert').filter({hasText: 'Couldn’t open this image.'}).waitFor();
-  await uploader.setInputFiles(screenshot);
+  const [picker] = await Promise.all([page.waitForEvent('filechooser'), dropzone.click()]);
+  await picker.setFiles(screenshot);
   await main.getByRole('button', {name: 'Remove from-iphone.png'}).waitFor();
   await main.getByRole('button', {name: 'Remove from-iphone.png'}).click();
   assert.equal(await main.getByText('from-iphone.png', {exact: true}).count(), 0);
-  await uploader.setInputFiles(screenshot);
+  await dropzone.drop({files: screenshot});
   await main.getByRole('button', {name: 'Remove from-iphone.png'}).waitFor();
 
   await main.getByRole('button', {name: 'Send request'}).click();
@@ -286,7 +288,7 @@ test('screenshots travel through the support forms and are served only for the a
     return canvas.toDataURL('image/png').split(',')[1];
   });
   await main.getByLabel('Your reply').fill('One more example.');
-  await uploader.setInputFiles({name: 'wide.png', mimeType: 'image/png', buffer: Buffer.from(largeImage, 'base64')});
+  await dropzone.drop({files: {name: 'wide.png', mimeType: 'image/png', buffer: Buffer.from(largeImage, 'base64')}});
   await main.getByRole('button', {name: 'Remove wide.png'}).waitFor();
   await main.getByRole('button', {name: 'Send', exact: true}).click();
   const replyImage = '/api/bff/support/tickets/1/images/3';

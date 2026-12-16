@@ -1,7 +1,7 @@
 'use client';
 
 import {useTranslations} from 'next-intl';
-import {useId, useRef, useState, type ChangeEvent} from 'react';
+import {useId, useRef, useState} from 'react';
 import {supportImageBytes, supportImageCount} from '../lib/support-media';
 import {prepareSupportPhoto, supportPhotoAccept} from '../lib/support-photo';
 
@@ -16,11 +16,11 @@ export function SupportScreenshotField({files, onChange, busy, onPreparing}: {
   const [preparing, setPreparing] = useState(false);
   const [error, setError] = useState<'imageLimit' | 'imageError'>();
   const processing = useRef(false);
+  const [dragging, setDragging] = useState(false);
+  const disabled = busy || preparing || files.length >= supportImageCount;
 
-  async function choose(event: ChangeEvent<HTMLInputElement>) {
-    const incoming = Array.from(event.target.files ?? []);
-    event.target.value = '';
-    if (!incoming.length || processing.current) return;
+  async function addFiles(incoming: File[]) {
+    if (!incoming.length || busy || processing.current) return;
     if (files.length + incoming.length > supportImageCount) {
       setError('imageLimit');
       return;
@@ -49,14 +49,34 @@ export function SupportScreenshotField({files, onChange, busy, onPreparing}: {
   }
 
   return <div className="support-screenshot-field">
-    <label htmlFor={id}>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <path d="M8 13.5v-6a4 4 0 0 1 8 0v9a5.5 5.5 0 0 1-11 0v-9a7 7 0 0 1 14 0v9M11 13.5v3a1 1 0 0 0 2 0v-9"/>
-      </svg>
-      {t('attachImages')}
+    <label className="support-screenshot-dropzone" data-dragging={dragging && !disabled} data-disabled={disabled}
+      onDragOver={event => {
+        if (!event.dataTransfer.types.includes('Files')) return;
+        event.preventDefault();
+        event.dataTransfer.dropEffect = disabled ? 'none' : 'copy';
+        if (!disabled) setDragging(true);
+      }}
+      onDragLeave={() => setDragging(false)}
+      onDrop={event => {
+        const incoming = Array.from(event.dataTransfer.files);
+        if (incoming.length || event.dataTransfer.types.includes('Files')) event.preventDefault();
+        setDragging(false);
+        void addFiles(incoming);
+      }}>
+      <span className="support-screenshot-label">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M8 13.5v-6a4 4 0 0 1 8 0v9a5.5 5.5 0 0 1-11 0v-9a7 7 0 0 1 14 0v9M11 13.5v3a1 1 0 0 0 2 0v-9"/>
+        </svg>
+        {t('attachImages')}
+      </span>
+      <span className="support-screenshot-drop-hint">{t('dropImages')}</span>
+      <input type="file" aria-label={t('attachImages')} accept={supportPhotoAccept} multiple
+        aria-describedby={`${id}-limit`} disabled={disabled} onChange={event => {
+          const incoming = Array.from(event.currentTarget.files ?? []);
+          event.currentTarget.value = '';
+          void addFiles(incoming);
+        }}/>
     </label>
-    <input id={id} type="file" accept={supportPhotoAccept} multiple onChange={choose}
-      aria-describedby={`${id}-limit`} disabled={busy || preparing || files.length >= supportImageCount}/>
     {preparing && <p className="hint" role="status">{t('imagePreparing')}</p>}
     <p id={`${id}-limit`} className="hint">{t('imageLimit')}</p>
     {files.length > 0 && <ul aria-label={t('imagesLabel')}>

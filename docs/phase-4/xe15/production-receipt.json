@@ -1,0 +1,20 @@
+{
+ "format": "xe15-production-receipt/1",
+ "round": "XE-15 Polish explanations (docs/phase-4/P4.24-xe15-explanations-pl.md)",
+ "never_repeat": "applied; a repeated preview shows existing 20192 / created 0",
+ "backend": {"commit": "e39668b7 (contains 23e18669)", "release": "/var/www/goapi.mnemonicwords.app/releases/20261216003212",
+  "hashes_equal_repo": {"app/Services/Exam/Explanations/ApplyExplanationsEs.php": "b3248912d9b64226c94139f06d3551a93fef436aaeb2fb0d5fed793e90c4c81b",
+   "app/Services/Exam/Explanations/ExplanationsBundleXe11.php": "88234c6bfd887097df73e540ab6ab4513bd642f2ed8ce4dae9a216e3fabd0a51",
+   "app/Services/Exam/Explanations/ExplanationsBundleXe15.php": "6e63efc53af1d93765dce9dffa20ab63a215311d48322549324681f0e79c9d38",
+   "resources/data/edu/explanations-xe15.json": "ca136ee264b46e939a96508bfb1856bedec5418961f045a7acf1aa7278848ae6"}},
+ "backup": {"path": "/home/gonativealex/deploy-backups/xe15-pl.oN98VGaN/multi-xe15-pl.sql.gz", "bytes": 34554761,
+  "sha256": "8e8cffbbe770908f805e871f3be67be88545285b85873314dcdde084d4e28aa1", "gzip": "ok", "tables": ["edu_item_explanations", "edu_content_reviews"],
+  "footer": "-- Dump completed on 2026-12-16  0:35:07"},
+ "preview": {"state_token": "a7ed2f786e4994c106ddc8eec8cc681b634d7b1492291f488cd3336f53a18a27", "equals_rehearsal": true, "items": 20192, "language": "pl",
+  "rows_inserted": 20192, "reviews": 20192, "topics": 82, "created": 0, "existing": 0},
+ "apply": {"owner": "2026-12-16 «да» (apply output pasted)", "created": 20192, "existing": 0, "shown": 20192},
+ "preview_after": {"state_token": "b845da71ca0fe14fdea94b48acc4df3c0bf4116a54b384a272598adf4a14d58b", "created": 0, "existing": 20192, "shown": 20192},
+ "cost_usd": "22.811273",
+ "ledger": "WG programme $312.74286055 of $350",
+ "next": "pl in MultiAdmin config/grammar_practice.php explanation_locales and WG teacherTestExplanationLocales"
+}

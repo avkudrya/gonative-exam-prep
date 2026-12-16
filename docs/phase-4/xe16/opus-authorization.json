@@ -1,0 +1,10 @@
+{
+ "step": "XE-16 opus (Opus writes and checks en/ru/uk/es/pl explanations for 400 ordering items, 45 requests, max_tokens 1500 + 1000 per item); exact worst $5.2347",
+ "requests_sha256": "6b55dbe04b1ae37a23b81f1f8e02d04be9d19e3b13971b5cd5404c430591bca6",
+ "prompt_sha256": "0841f10feaf778993f512a7ba24f03e2b3ab24ae8a94fce8d7a77b4092e79905",
+ "limit_usd": "5.30",
+ "round_limit_usd": "6.00",
+ "owner": "2026-12-16: owner «да, отправляй» to «Отправить раунд XE-16 … с лимитом $6?»; one round yes (ADR-004)",
+ "round_steps": "opus $5.30; opus-rerun gets the rest of $6.00 after its exact count, if any item is left unchecked",
+ "budget": "WG programme limit $350: $312.74286055 before XE-16"
+}

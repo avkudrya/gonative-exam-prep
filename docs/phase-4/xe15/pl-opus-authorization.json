@@ -1,0 +1,12 @@
+{
+ "step": "XE-15 pl check, the rest after the pilot (Opus: 19722 items, 534 requests, max_tokens 1200 + 150 per item); exact worst $46.3832",
+ "requests_sha256": "b6935f45a38782547f62a8ddc6a49245ace7a8eae65ffdcfcaae7b9c9929dcce",
+ "prompt_sha256": "67887e002aeb6e462de205c0bf72d77680d9146bda9df82842bad1b9ea01196b",
+ "limit_usd": "46.40",
+ "round_limit_usd": "55.00",
+ "pilot_checked": true,
+ "pilot": "pl-opus-pilot read 2026-12-16: 470 items, keep 444, fix 25 (unnatural Polish such as 'to jest żałowane', meaning slips in participle clauses, one gendered form), 1 item left out (49225, goes to the rerun); at most 86 output tokens per item, so 150 per item holds",
+ "owner": "2026-12-15: owner «отправляй раунд с лимитом 55» (XE-15: Haiku on all 20192 items, then the Opus check on every item); one round yes (ADR-004)",
+ "round_steps": "spent before this step $1.623141 (pl-haiku $1.144339 + pl-opus-pilot $0.478802); pl-opus $46.40; pl-opus-rerun gets the rest of $55.00 after its exact count",
+ "budget": "WG programme limit $350: $289.93158755 before XE-15 + $1.623141 spent in XE-15"
+}

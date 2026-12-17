@@ -1,0 +1,12 @@
+{
+ "step": "XE-17 pt check, the rest after the pilot (Opus: 20157 items, 547 requests, max_tokens 1200 + 150 per item); exact worst $47.1342",
+ "requests_sha256": "e21c929bdde272a1fce9a05b50edc05181534ebaa14103eedc06563dfd580a3a",
+ "prompt_sha256": "606ae6826e234415d06e5db68b4c6b87c2e36b1d00167fa91a4317afdec59376",
+ "limit_usd": "47.20",
+ "round_limit_usd": "55.00",
+ "pilot_checked": true,
+ "pilot": "pt-opus-pilot read 2026-12-17: 425 items, keep 414, fix 11 (a lost sense of 'has lasted', 'feriado' for 'férias', English quotes changed ('Read', 'Mustnt', a dropped phrase), gendered 'sozinho'/'cansado', 'presente simples' for the Present Simple, a dropped 'questions'), 0 left out; at most 52 output tokens per item, so 150 per item holds",
+ "owner": "2026-12-17: owner «да, отправляй XE-17 с лимитом $55» (XE-17: Haiku on all 20582 items, then the Opus check on every item); one round yes (ADR-004)",
+ "round_steps": "spent before this step $1.445880 (pt-haiku $1.05229 + pt-opus-pilot $0.39359); pt-opus $47.20; pt-opus-rerun gets the rest of $55.00 after its exact count",
+ "budget": "WG programme limit $385: $325.36073990 before XE-17 + $1.445880 spent in XE-17"
+}

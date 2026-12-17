@@ -1,0 +1,105 @@
+{
+ "format": "xe17-manifest/1",
+ "step": "pt-opus-rerun",
+ "model": "claude-opus-5-5",
+ "haiku_results_sha256": "667f11b6784bf73d7dac1c38062c23a285b83b5f489cc24cf596f76a119e6a21",
+ "haiku_items_returned": 20582,
+ "rerun_of": "pt-opus-pilot, pt-opus: items not returned",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "medium",
+ "chunk": 40,
+ "no_pilot": true,
+ "submit": "only under docs/phase-4/xe17/<step>-authorization.json",
+ "export": {
+  "source": "production",
+  "exported_at": "2026-12-17T13:15:47+00:00",
+  "file_sha256": "6b044921333994d96be861d4fc8240087373d1d5a402370643c3d8e43d09bf3d"
+ },
+ "prompt_file": "scripts/xe17/prompts/pt-opus.md",
+ "prompt_sha256": "606ae6826e234415d06e5db68b4c6b87c2e36b1d00167fa91a4317afdec59376",
+ "requests_sha256": "5eaa6f142c981fe6647202e6edd08441889f6796aabfcf8409041df954d9c7f7",
+ "requests_file": "tmp/xe17/pt-opus-rerun-requests.jsonl",
+ "scope": {
+  "items": 9,
+  "requests": 7,
+  "approx_input_tokens": 9602,
+  "worst_output_tokens": 10650
+ },
+ "price_usd_per_mtok": {
+  "input": 2,
+  "output": 10
+ },
+ "estimate": {
+  "note": "Output tokens per item are planning values; count_tokens gives the exact input.",
+  "expected_output_per_item": 70,
+  "expected_output_tokens": 630
+ },
+ "requests": [
+  {
+   "custom_id": "xe17r-conditionals-advanced-001",
+   "topic": "conditionals-advanced",
+   "items": [
+    48837,
+    49077,
+    49079
+   ],
+   "max_tokens": 1950,
+   "approx_input_tokens": 1756
+  },
+  {
+   "custom_id": "xe17r-future-forms-001",
+   "topic": "future-forms",
+   "items": [
+    48382
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1294
+  },
+  {
+   "custom_id": "xe17r-indirect-questions-001",
+   "topic": "indirect-questions",
+   "items": [
+    29549
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1311
+  },
+  {
+   "custom_id": "xe17r-modal-deduction-001",
+   "topic": "modal-deduction",
+   "items": [
+    46310
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1303
+  },
+  {
+   "custom_id": "xe17r-passive-voice-001",
+   "topic": "passive-voice",
+   "items": [
+    8524
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1312
+  },
+  {
+   "custom_id": "xe17r-present-perfect-001",
+   "topic": "present-perfect",
+   "items": [
+    8498
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1273
+  },
+  {
+   "custom_id": "xe17r-unreal-past-advanced-001",
+   "topic": "unreal-past-advanced",
+   "items": [
+    49759
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1353
+  }
+ ]
+}

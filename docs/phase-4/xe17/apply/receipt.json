@@ -1,0 +1,45 @@
+{
+ "format": "xe17-receipt/1",
+ "step": "exam:apply-explanations --bundle=xe17 in production",
+ "status": "APPLIED — NEVER REPEAT",
+ "applied_at": "2026-12-17 ~14:08 UTC",
+ "release": "/var/www/goapi.mnemonicwords.app/releases/20261217135912",
+ "commit": "47c5330afc80bfc7e57db2775c4cee4d103b7774",
+ "bundle_sha256": "99d86858344ae672cb84eb5e545f4ed0f33af80f2b902edf877ec6740f2bea7d",
+ "backup": {
+  "path": "/home/gonativealex/deploy-backups/xe17-pt-before.dsOWLfGb/explanations-before.sql",
+  "bytes": 655250476,
+  "sha256": "2ab2a9666d8235d566871afe96b75e08fe683ac962275da06f0be3216a38ca70",
+  "dump_completed": "2026-12-17 14:03:07",
+  "tables": [
+   "edu_item_explanations",
+   "edu_content_reviews"
+  ],
+  "checked": "size, SHA-256 and Dump completed match the owner's message; both CREATE TABLE present"
+ },
+ "owner": "2026-12-17: «задеплоил … применяй если совпадет»",
+ "conditions": {
+  "code_equals_serving": "ApplyExplanationsEs, ExplanationsBundleXe11, ExplanationsBundleXe17, ApplyExplanationsCommand and the bundle on the server = repository",
+  "preview_token": "629d9f5a542ec89d640e032d4e77a7f90c6190b98aa2d657f09c5d5b62de4c7e",
+  "rehearsal_token": "629d9f5a542ec89d640e032d4e77a7f90c6190b98aa2d657f09c5d5b62de4c7e",
+  "identical": true
+ },
+ "apply": {
+  "created": 20576,
+  "existing": 0,
+  "shown": 20576
+ },
+ "replay_preview": {
+  "created": 0,
+  "existing": 20576,
+  "state_token": "716e14fced0b7cc233508608a5ca8205c0adfa1ab9d4a426066299d71cf3cff2"
+ },
+ "check_readonly": {
+  "pt_rows": 20576,
+  "pt_items_distinct": 20576,
+  "items_with_two_pt": 0,
+  "reviews_explanations_xe17_pt": 20576,
+  "pt_status": "ai_generated / ai_cross_reviewed"
+ },
+ "evidence": "/home/gonativealex/deploy-ops/goapi-xe17-pt-47c5330a.evidence/ (preview.txt, apply.txt, replay.txt, check-readonly.php, check-readonly.json)"
+}

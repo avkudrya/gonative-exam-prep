@@ -1,0 +1,88 @@
+{
+ "format": "xe18-receipt/1",
+ "step": "exam:apply-explanations --bundle=xe18, then --bundle=xe18pt, in production",
+ "status": "APPLIED — NEVER REPEAT",
+ "applied_at": "2026-12-17 ~16:40 UTC",
+ "release": "/var/www/goapi.mnemonicwords.app/releases/20261217161828",
+ "commit": "6474f0c59e4b44f4f7bae35c63d25c7c7a863abb",
+ "bundles": {
+  "xe18": "b33e4790cd8f98894181c85c7fed11e0041c9b6dbff5cb58c3cd349f76c483d5",
+  "xe18pt": "f88c8b10c3762b7461c187645711b0782a7413e9f82116049b3758636cf07884"
+ },
+ "backup": {
+  "path": "/home/gonativealex/deploy-backups/xe18-before.6MrnLBDi/explanations-before.sql",
+  "bytes": 672048955,
+  "sha256": "b037dd9665256ff8dfe74971d56c12fb2eb402dbac4ceeb610882ef68c8eb98f",
+  "dump_completed": "2026-12-17 16:32:41",
+  "tables": [
+   "edu_item_explanations",
+   "edu_content_reviews"
+  ],
+  "checked": "size and SHA-256 match the owner's message; Dump completed; both CREATE TABLE present"
+ },
+ "owner": "2026-12-17: «бекап готов, применяй если совпадёт»",
+ "conditions": {
+  "code_equals_serving": "ApplyExplanationsRevision, ApplyExplanationsEs, ExplanationsBundleXe3, Xe11, Xe18, Xe18Pt, ExplanationsLedger, ApplyExplanationsCommand, ItemExplanations and both bundles on the server = repository 6474f0c5",
+  "xe18": {
+   "preview_token": "1361e76fefb02984cd672c9f399d1451bdb9128bd771c4eeb37d60d2b670a56c",
+   "rehearsal_token": "1361e76fefb02984cd672c9f399d1451bdb9128bd771c4eeb37d60d2b670a56c",
+   "identical": true
+  },
+  "xe18pt": {
+   "preview_token": "218b289789dff545d045e96766c18aed37a8d1f8caf510dfa89064c73bb44d88",
+   "rehearsal_token": "218b289789dff545d045e96766c18aed37a8d1f8caf510dfa89064c73bb44d88",
+   "identical": true
+  },
+  "xe18pt_before_part1": "refused: explanations_en_changed: 22366"
+ },
+ "apply": {
+  "xe18": {
+   "rows_replaced": 30,
+   "reviews": 30,
+   "created": 6,
+   "shown": 30
+  },
+  "xe18pt": {
+   "rows_inserted": 6,
+   "reviews": 6,
+   "created": 6,
+   "shown": 6
+  }
+ },
+ "replay_preview": {
+  "xe18": {
+   "created": 0,
+   "existing": 6,
+   "shown": 30
+  },
+  "xe18pt": {
+   "created": 0,
+   "existing": 6,
+   "shown": 6
+  }
+ },
+ "check_readonly": {
+  "rows_of_the_six": 36,
+  "rows_by_language": {
+   "en": 6,
+   "es": 6,
+   "pl": 6,
+   "pt": 6,
+   "ru": 6,
+   "uk": 6
+  },
+  "texts_equal_bundles": "36 of 36",
+  "current_with_review": "36 of 36",
+  "provenance_status": {
+   "ai_generated/ai_cross_reviewed": 36
+  },
+  "reviews": {
+   "explanations_xe18": 30,
+   "explanations_xe18_pt": 6
+  },
+  "pt_rows_total": 20582,
+  "pt_items_distinct": 20582
+ },
+ "evidence": "/home/gonativealex/deploy-ops/goapi-xe18-6474f0c5.evidence/ (copies here)",
+ "also": "2026-12-17, owner «да, удаляй эти 16 дампов»: 16 deploy-backups folders of 2026-12-13..15 removed (es, rv8/rv9, bank repairs, pl rounds; each applied with a receipt); deploy-backups 9.6 GB → 3.3 GB"
+}

@@ -1,0 +1,12 @@
+{
+ "step": "XE-19 de check, the rest after the pilot, half B (Opus: 10000 items, 273 requests, alternate requests, max_tokens 1200 + 150 per item); exact worst $23.6523",
+ "requests_sha256": "0e8ac989116dcc44e2636de7fef95fb028e6749107eadd761127b6e3c2704bd7",
+ "prompt_sha256": "9e48e323b2606febdaf277def60d00b4ab60bdbb2d31ad34e2d25ccd042791fd",
+ "limit_usd": "23.70",
+ "round_limit_usd": "45.00",
+ "pilot_checked": true,
+ "pilot": "de-opus-pilot read 2026-12-22 (see de-opus-a-authorization.json); de-opus-a reconciled: 274/274 end_turn, $10.590688",
+ "owner": "2026-12-22: owner «ок, запускай платные пояснения» (XE-19, round limit $45 from worksheet-generator docs/plan/german-locale.md); one round yes (ADR-004)",
+ "round_steps": "spent before this step $12.244742 (de-haiku $1.222648 + de-opus-pilot $0.431406 + de-opus-a $10.590688); rest of the round $32.755258: de-opus-b $23.70; de-opus-rerun gets what is left",
+ "budget": "WG programme limit $425: $355.18993790 before XE-19 + $12.244742 spent in XE-19"
+}

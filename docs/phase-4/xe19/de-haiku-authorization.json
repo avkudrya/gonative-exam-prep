@@ -1,0 +1,10 @@
+{
+ "step": "XE-19 de first pass (Haiku: 20582 shared grammar items, 560 requests); exact worst $4.6708",
+ "requests_sha256": "81ccf5833fad451539046e570dfe204aa8cf037e8ed748b836702aa8dade3714",
+ "prompt_sha256": "6dd49260f0af8b462746fd9f2c1d845676cd13f8911a3828c1251831395b14d9",
+ "limit_usd": "4.70",
+ "round_limit_usd": "45.00",
+ "owner": "2026-12-22: owner «ок, запускай платные пояснения» in reply to «запускать ли платные пояснения 2c-1/2c-2 (около $45, нужен лимит)»; round limit $45 as fixed in worksheet-generator docs/plan/german-locale.md (Лимиты раундов: пояснения одним раундом $45); protocol XE-17 for de (Haiku on all 20582 items, Opus pilot every 43rd request, the rest at 1200 + 150 per item in halves if the worst case needs it, one rerun); one round yes (ADR-004)",
+ "round_steps": "de-haiku $4.70; de-opus-pilot, de-opus[-a|-b] and de-opus-rerun get the rest of $45.00 after exact counts",
+ "budget": "WG programme limit $425: $355.18993790 recorded before XE-19; with this round at most $400.18993790"
+}

@@ -1,0 +1,125 @@
+{
+ "format": "xe19-manifest/1",
+ "step": "de-opus-rerun",
+ "model": "claude-opus-5-5",
+ "haiku_results_sha256": "53c41056681882f8b8742a849dec023fc754a933246ec65e71df916b07e0cc80",
+ "haiku_items_returned": 20581,
+ "rerun_of": "de-opus-pilot, de-opus: items not returned",
+ "batches": true,
+ "thinking": "adaptive",
+ "effort": "medium",
+ "chunk": 40,
+ "no_pilot": true,
+ "submit": "only under docs/phase-4/xe19/<step>-authorization.json",
+ "export": {
+  "source": "production",
+  "exported_at": "2026-12-22T13:13:36+00:00",
+  "file_sha256": "13d7494e5947fd3e4bcd31544e177ec12c38576003e5fa31256b8acbfe2fe0d3"
+ },
+ "prompt_file": "scripts/xe19/prompts/de-opus.md",
+ "prompt_sha256": "9e48e323b2606febdaf277def60d00b4ab60bdbb2d31ad34e2d25ccd042791fd",
+ "requests_sha256": "63d37c3712789ff5c957f940ec710b5f682a3b8f0e451b53994e2257941bd46c",
+ "requests_file": "tmp/xe19/de-opus-rerun-requests.jsonl",
+ "scope": {
+  "items": 13,
+  "requests": 9,
+  "approx_input_tokens": 12893,
+  "worst_output_tokens": 14050
+ },
+ "price_usd_per_mtok": {
+  "input": 2,
+  "output": 10
+ },
+ "estimate": {
+  "note": "Output tokens per item are planning values; count_tokens gives the exact input.",
+  "expected_output_per_item": 70,
+  "expected_output_tokens": 910
+ },
+ "requests": [
+  {
+   "custom_id": "xe19r-formal-informal-register-001",
+   "topic": "formal-informal-register",
+   "items": [
+    45602
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1419
+  },
+  {
+   "custom_id": "xe19r-future-advanced-001",
+   "topic": "future-advanced",
+   "items": [
+    49803
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1337
+  },
+  {
+   "custom_id": "xe19r-future-continuous-perfect-001",
+   "topic": "future-continuous-perfect",
+   "items": [
+    48107
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1436
+  },
+  {
+   "custom_id": "xe19r-linking-words-001",
+   "topic": "linking-words",
+   "items": [
+    27001,
+    27005
+   ],
+   "max_tokens": 1700,
+   "approx_input_tokens": 1438
+  },
+  {
+   "custom_id": "xe19r-modal-obligation-advice-001",
+   "topic": "modal-obligation-advice",
+   "items": [
+    48399,
+    48408
+   ],
+   "max_tokens": 1700,
+   "approx_input_tokens": 1536
+  },
+  {
+   "custom_id": "xe19r-modal-verbs-001",
+   "topic": "modal-verbs",
+   "items": [
+    7545,
+    21939,
+    43594
+   ],
+   "max_tokens": 1950,
+   "approx_input_tokens": 1660
+  },
+  {
+   "custom_id": "xe19r-present-continuous-001",
+   "topic": "present-continuous",
+   "items": [
+    6964
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1383
+  },
+  {
+   "custom_id": "xe19r-question-tags-001",
+   "topic": "question-tags",
+   "items": [
+    28802
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1342
+  },
+  {
+   "custom_id": "xe19r-verb-patterns-001",
+   "topic": "verb-patterns",
+   "items": [
+    41010
+   ],
+   "max_tokens": 1450,
+   "approx_input_tokens": 1342
+  }
+ ]
+}

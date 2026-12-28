@@ -124,6 +124,8 @@
 
 ## Ближайшие шаги
 
+Локально обновлено название GoNative Teacher. При переключении Teacher сверить адреса SSO и задать `NEXT_PUBLIC_TEACHER_ORIGIN=https://teacher.gonative.world` перед сборкой.
+
 1. **Gate Фазы 3** ([P3-gate](docs/phase-3/P3-gate.md) §7).
    - Деплой сделан: сайт с uk `da358a6`; MultiAdmin в production (`6bff11c`) содержит `4512be5e` и `3a5bedd4`
      (uk, `exam-p1-6`).

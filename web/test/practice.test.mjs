@@ -200,7 +200,7 @@ test('Practice from the bank: start from next steps and feedback, one question a
   assert.equal(await linked.getByText('private').count(), 0);
   await page.goto(`${origin}/en/ielts/progress`);
   const handoffDestination = locale => {
-    const origin = 'https://grammar-practice.mnemonicwords.app';
+    const origin = 'https://grammar.gonative.world';
     const path = `/${locale}/self-practice/from-exams/${step.uuid}`;
     return process.env.NEXT_PUBLIC_PRODUCT_SSO_ENABLED === '1'
       ? `${origin}/api/product-sso/start?source=exams&to=${encodeURIComponent(path)}`

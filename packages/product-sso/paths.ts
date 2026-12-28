@@ -1,9 +1,10 @@
 /** Canonical hosts and continuation paths for the participating GoNative websites. */
 export const productOrigins = {
     gonative: 'https://gonativeweb.mnemonicwords.app',
-    grammar_practice: 'https://grammar-practice.mnemonicwords.app',
+    grammar_practice: 'https://grammar.gonative.world',
     exams: 'https://exams.mnemonicwords.app',
-    worksheets: 'https://worksheets.mnemonicwords.app',
+    worksheets: process.env.NEXT_PUBLIC_TEACHER_ORIGIN === 'https://teacher.gonative.world'
+        ? 'https://teacher.gonative.world' : 'https://worksheets.mnemonicwords.app',
 } as const;
 
 export type SsoProduct = keyof typeof productOrigins;
@@ -12,12 +13,13 @@ export function isSsoProduct(value: unknown): value is SsoProduct {
     return typeof value === 'string' && Object.hasOwn(productOrigins, value);
 }
 
-const locale = '/(?:en|ru|uk)';
+const locale = '/(?:en|ru|uk|es|pl|pt|de)';
+const examLocale = '/(?:en|ru|uk)';
 const uuid = '[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}';
 const destinations: Record<SsoProduct, RegExp> = {
     gonative: /^\/(?:dashboard|saved|courses(?:\/[1-9]\d*(?:\/[1-9]\d*)?)?)$/,
     grammar_practice: new RegExp(`^${locale}(?:/(?:grammar|account|self-practice(?:/from-exams/${uuid})?))?$`),
-    exams: new RegExp(`^${locale}/ielts/writing(?:/${uuid})?$`),
+    exams: new RegExp(`^${examLocale}/ielts/writing(?:/${uuid})?$`),
     worksheets: new RegExp(`^${locale}(?:/(?:library|account))?$`),
 };
 

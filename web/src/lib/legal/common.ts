@@ -1,4 +1,4 @@
-// Operator details are the same as for GoNative Worksheets (one operator for the GoNative products).
+// Operator details are the same as for GoNative Teacher (one operator for the GoNative products).
 export const OPERATOR = 'Oleksii Kudria';
 export const OPERATOR_ADDRESS = 'Pr. da Táta, 5, 2655-074 Carvoeira, Portugal';
 /** Support and privacy contact of Exams. TODO(owner): confirm the mailbox exists before P3.8. */

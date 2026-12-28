@@ -16,7 +16,7 @@ const en: LegalDocument = {
     {id: 'account', title: 'The service and your account', body: [
       `GoNative Exams is operated by ${OPERATOR}, an individual, at ${OPERATOR_ADDRESS}. These Terms are an agreement between you and the operator. Accepting them when you start, or using Exams, means you agree to them.`,
     ], items: [
-      'Exams uses your shared GoNative account: the same email and password as the GoNative app and Worksheets, or a supported sign-in provider. Exams has its own profile and sessions.',
+      'Exams uses your shared GoNative account: the same email and password as the GoNative app and GoNative Teacher, or a supported sign-in provider. Exams has its own profile and sessions.',
       'You must be 16 or older and legally able to accept these Terms.',
       'Keep your sign-in details safe and tell us if you suspect unauthorized access.',
     ]},
@@ -78,7 +78,7 @@ const ru: LegalDocument = {
     {id: 'account', title: 'Сервис и ваш аккаунт', body: [
       `GoNative Exams управляет физическое лицо ${OPERATOR}, адрес: ${OPERATOR_ADDRESS}. Эти условия — соглашение между вами и оператором. Принимая их при первом входе или пользуясь Exams, вы соглашаетесь с ними.`,
     ], items: [
-      'Exams работает с общим аккаунтом GoNative: тот же email и пароль, что в приложении GoNative и Worksheets, или поддерживаемый способ входа. У Exams свой профиль и свои сеансы.',
+      'Exams работает с общим аккаунтом GoNative: тот же email и пароль, что в приложении GoNative и GoNative Teacher, или поддерживаемый способ входа. У Exams свой профиль и свои сеансы.',
       'Вам должно быть не меньше 16 лет, и вы должны иметь право принять эти условия.',
       'Храните данные для входа в безопасности и сообщите нам, если подозреваете чужой доступ.',
     ]},
@@ -140,7 +140,7 @@ const uk: LegalDocument = {
     {id: 'account', title: 'Сервіс і ваш акаунт', body: [
       `GoNative Exams керує фізична особа ${OPERATOR}, адреса: ${OPERATOR_ADDRESS}. Ці умови — угода між вами й оператором. Приймаючи їх під час першого входу або користуючись Exams, ви погоджуєтеся з ними.`,
     ], items: [
-      'Exams працює зі спільним акаунтом GoNative: ті самі email і пароль, що в застосунку GoNative і Worksheets, або підтримуваний спосіб входу. У Exams свій профіль і свої сеанси.',
+      'Exams працює зі спільним акаунтом GoNative: ті самі email і пароль, що в застосунку GoNative і GoNative Teacher, або підтримуваний спосіб входу. У Exams свій профіль і свої сеанси.',
       'Вам має бути не менше 16 років, і ви повинні мати право прийняти ці умови.',
       'Зберігайте дані для входу в безпеці й повідомте нас, якщо підозрюєте чужий доступ.',
     ]},

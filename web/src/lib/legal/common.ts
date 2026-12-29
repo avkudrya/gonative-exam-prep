@@ -3,8 +3,8 @@ export const OPERATOR = 'Oleksii Kudria';
 export const OPERATOR_ADDRESS = 'Pr. da Táta, 5, 2655-074 Carvoeira, Portugal';
 /** Support and privacy contact of Exams. Both addresses deliver to the same physical mailbox. */
 export const SUPPORT_EMAIL = 'exams@gonative.world';
-export const GONATIVE_PRIVACY = 'https://gonativeweb.mnemonicwords.app/privacy';
-export const GONATIVE_TERMS = 'https://gonativeweb.mnemonicwords.app/terms';
+export const GONATIVE_PRIVACY = 'https://words.gonative.world/privacy';
+export const GONATIVE_TERMS = 'https://words.gonative.world/terms';
 export const GOOGLE_PRIVACY = 'https://policies.google.com/privacy';
 export const ANTHROPIC_PRIVACY = 'https://www.anthropic.com/legal/privacy';
 /** Anthropic API data retention, as read for C2 §4.1 (2026-11-23). */

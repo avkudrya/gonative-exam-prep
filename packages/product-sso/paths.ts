@@ -1,6 +1,6 @@
 /** Canonical hosts and continuation paths for the participating GoNative websites. */
 export const productOrigins = {
-    gonative: 'https://gonativeweb.mnemonicwords.app',
+    gonative: 'https://words.gonative.world',
     grammar_practice: 'https://grammar.gonative.world',
     exams: 'https://exams.gonative.world',
     worksheets: process.env.NEXT_PUBLIC_TEACHER_ORIGIN === 'https://teacher.gonative.world'

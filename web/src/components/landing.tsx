@@ -20,7 +20,7 @@ export async function landingMetadata(locale: string, host: string): Promise<Met
   };
 }
 
-/** The exam landing shown at /{locale} of its own host (ielts.mnemonicwords.app); links lead to the application host. */
+/** The exam landing shown at /{locale} of its own host (ielts.gonative.world); links lead to the application host. */
 export async function Landing({locale, exam, host}: {locale: string; exam: LandingExam; host: string}) {
   const t = await getTranslations({locale, namespace: 'Landing'});
   const app = appOrigin();

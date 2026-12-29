@@ -149,7 +149,7 @@ test('Welcome, settings, deletion and legal pages', {timeout: 180000}, async t =
   await page.goto(`${origin}/en/settings`);
   await page.getByText('You sign in with Google').waitFor();
   assert.equal(await page.getByRole('button', {name: 'Change password'}).count(), 0);
-  assert.equal(await page.getByText(/write to exams@mnemonicwords\.app/).count(), 2);
+  assert.equal(await page.getByText(/write to exams@gonative\.world/).count(), 2);
 
   // 320 px, dark: settings and the privacy policy fit the screen.
   const phone = await browser.newPage({viewport: {width: 320, height: 640}, colorScheme: 'dark'});

@@ -4,12 +4,12 @@ import {interfaceLocales} from '../i18n/locales';
 import {Link, usePathname} from '../i18n/navigation';
 import {beforeLocaleChange} from '../lib/auth-proof-memory';
 
-export function LanguageSwitch() {
+export function LanguageSwitch({available}: {available?: readonly string[]} = {}) {
   const locale = useLocale();
   const pathname = usePathname();
   const t = useTranslations('Shell');
   return <nav className="language-switch" aria-label={t('language')}>
-    {interfaceLocales.map(l => <Link
+    {interfaceLocales.filter(l => !available || available.includes(l.code)).map(l => <Link
       key={l.code}
       href={pathname}
       locale={l.code}

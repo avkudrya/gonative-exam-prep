@@ -20,6 +20,11 @@ ENV="$BASE/shared/.env.production.local"
 WS_ENV=/var/www/worksheets.mnemonicwords.app/shared/.env.production.local
 log() { echo "[exams-setup] $*"; }
 
+# Only for initial legacy provisioning. A migration must never bootstrap over a running service.
+if [[ -e "$BASE/current" || -L "$BASE/current" ]]; then
+  echo 'Existing release: use deployment/prepare-world.sh instead.' >&2
+  exit 1
+fi
 log 'layout'
 install -d -o "$OWNER" -g "$OWNER" -m 750 "$BASE/releases" "$BASE/shared" "$BASE/shared/logs"
 
@@ -45,7 +50,7 @@ if [[ ! -e "$CONF" ]]; then
   restorecon "$CONF" 2>/dev/null || true
   if ! nginx -t; then rm -f "$CONF"; echo 'nginx -t failed; the new config was removed' >&2; exit 1; fi
   systemctl reload nginx
-elif cmp -s "$CONF" "$SOURCE/nginx/exams-bootstrap.conf" || cmp -s "$CONF" "$SOURCE/nginx/exams-web.conf"; then
+elif cmp -s "$CONF" "$SOURCE/nginx/exams-bootstrap.conf"; then
   log "config already installed: $CONF"
 else
   echo "$CONF exists and is not ours; review it by hand" >&2; exit 1

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Operator-run Git deployment of the Exams web app (exams. and ielts.mnemonicwords.app).
+# Operator-run Git deployment of the Exams web app (Exams and IELTS on both domains).
 # Never as root. No database, backend or AI operation: MultiAdmin is deployed separately.
 #   bash deploy.sh <full commit>             later deployments
 #   bash deploy.sh <full commit> --activate  first deployment: also installs the nginx config
@@ -16,8 +16,8 @@ ACTIVATE=${2:-}
 [[ "$BASE" = /var/www/exams.mnemonicwords.app ]] || { echo 'Unexpected deploy base' >&2; exit 1; }
 [[ "$COMMIT" =~ ^[a-f0-9]{40}$ ]] || { echo 'Supply an exact full Git commit' >&2; exit 1; }
 [[ -z "$ACTIVATE" || "$ACTIVATE" = --activate ]] || exit 1
-[[ -d "$BASE/releases" && -f "$BASE/shared/.env.production.local" ]] || { echo 'Server layout/env missing: run deployment/setup-server.sh' >&2; exit 1; }
-[[ $(stat -c %a "$BASE/shared/.env.production.local") = 600 ]] || { echo 'Runtime env must be 0600' >&2; exit 1; }
+[[ -d "$BASE/releases" && -f "$BASE/shared/.env.world.production.local" ]] || { echo 'Server layout/env missing: see deployment/README.md (world env)' >&2; exit 1; }
+[[ $(stat -c %a "$BASE/shared/.env.world.production.local") = 600 ]] || { echo 'Runtime env must be 0600' >&2; exit 1; }
 systemctl cat "$SERVICE" >/dev/null || { echo 'Install the unit first: sudo bash deployment/install-web-service.sh' >&2; exit 1; }
 mkdir "$BASE/.deploy.lock" || { echo 'Another deployment is running; do not delete its lock' >&2; exit 1; }
 REL=""; CHECK_PID=""; SWITCHED=0; SUCCESS=0; PREVIOUS=""
@@ -57,17 +57,20 @@ echo "Building $COMMIT; log: $LOG"
 git clone --quiet --no-checkout "$REPO" "$REL" >>"$LOG" 2>&1
 git -C "$REL" checkout --quiet --detach "$COMMIT" >>"$LOG" 2>&1
 [[ $(git -C "$REL" rev-parse HEAD) = "$COMMIT" ]] || exit 1
-ln -s "$BASE/shared/.env.production.local" "$REL/web/.env.production.local"
+ln -s "$BASE/shared/.env.world.production.local" "$REL/web/.env.production.local"
 cd "$REL"
 . "$HOME/.nvm/nvm.sh" --no-use
 nvm use --silent "$(cat .nvmrc)"
 [[ $(node -p 'process.versions.node.split(".")[0]') = 24 ]] || exit 1
-node --env-file="$BASE/shared/.env.production.local" -e '
-  const e = process.env, origin = "https://exams.mnemonicwords.app";
+node --env-file="$BASE/shared/.env.world.production.local" -e '
+  const e = process.env, origin = "https://exams.gonative.world";
   const ok = e.SITE_ORIGIN === origin && e.EXAMS_WEB_ORIGIN === origin
     && e.EXAMS_API_URL === "https://goapi.mnemonicwords.app/api/exam"
     && /^[0-9a-z-]+\.apps\.googleusercontent\.com$/.test(e.EXAMS_GOOGLE_CLIENT_ID ?? "")
-    && e.EXAMS_LANDING_HOSTS === "ielts.mnemonicwords.app=ielts";
+    && e.EXAMS_LANDING_HOSTS === "ielts.gonative.world=ielts,ielts.mnemonicwords.app=ielts"
+    && e.EXAMS_LANDING_ORIGIN === "https://ielts.gonative.world"
+    && e.EXAMS_PUBLIC_INDEXING !== "open"
+    && e.NEXT_PUBLIC_PRODUCT_SSO_ENABLED === "1" && (e.PRODUCT_SSO_KEY ?? "").length >= 32;
   if (!ok) { console.error("Runtime env does not match production (deployment/README.md)"); process.exit(1); }
 '
 export NEXT_TELEMETRY_DISABLED=1
@@ -100,7 +103,7 @@ done
 if [[ "$ACTIVATE" = --activate ]]; then
   sudo bash "$REL/deployment/activate-web.sh" "$BUILD_ID"
 else
-  bash "$REL/deployment/wait-web.sh" https://exams.mnemonicwords.app "$BUILD_ID" >>"$LOG" 2>&1 || { echo 'Public check failed (the first deployment needs --activate)' >&2; exit 1; }
+  bash "$REL/deployment/wait-web.sh" https://exams.gonative.world "$BUILD_ID" >>"$LOG" 2>&1 || { echo 'Public check failed (the first deployment needs --activate)' >&2; exit 1; }
 fi
 SUCCESS=1
 printf 'Deployed %s to %s (build %s, previous: %s)\n' "$COMMIT" "$REL" "$BUILD_ID" "${PREVIOUS:-none}"

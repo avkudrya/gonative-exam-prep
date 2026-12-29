@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # Release check of the Exams web app. No backend, database or AI call: every probe is answered by Next itself.
 #   check-web.sh http://127.0.0.1:3301 <BUILD_ID>        a local process; hosts are sent as Host headers
-#   check-web.sh https://exams.mnemonicwords.app <BUILD_ID>  the public sites through nginx and TLS
+#   check-web.sh https://exams.gonative.world <BUILD_ID>  the public sites through nginx and TLS
 set -euo pipefail
 URL=${1:?URL required}; BUILD_ID=${2:?Build ID required}
 URL=${URL%/}
-APP_HOST=${EXAMS_APP_HOST:-exams.mnemonicwords.app}
-LANDING_HOST=${EXAMS_LANDING_HOST:-ielts.mnemonicwords.app}
+APP_HOST=${EXAMS_APP_HOST:-exams.gonative.world}
+LANDING_HOST=${EXAMS_LANDING_HOST:-ielts.gonative.world}
 APP_ORIGIN="https://$APP_HOST"
 CHECK_TMP=$(mktemp -d)
 trap 'rm -rf "$CHECK_TMP"' EXIT
@@ -38,9 +38,12 @@ if not isinstance(d, dict) or d.get('status') != 'ok' or d.get('buildId') != sys
 PY
 
 # 2. Application pages render without a session and stay closed to indexing.
-for route in /en/login /ru/login /en/register /ru/register /en/privacy /ru/terms; do
+for route in /{en,ru,uk}/{login,register,privacy,terms}; do
   [[ $(request "$APP_HOST" "$route") = 200 ]] || fail "Not 200: $route"
   noindex "$route"
+  case "$route" in
+    */privacy|*/terms) grep -qF 'mailto:exams@gonative.world' "$CHECK_TMP/b" || fail "Old support contact: $route" ;;
+  esac
 done
 # Member pages send a visitor without a session to sign in.
 status=$(request "$APP_HOST" /en/ielts/writing)
@@ -49,7 +52,7 @@ status=$(request "$APP_HOST" /en/ielts/writing)
 [[ $(request "$APP_HOST" /en/landing/ielts) = 404 ]] || fail 'Internal landing path is reachable on the application host'
 
 # 3. The landing host: its page at /{locale}, closed to indexing, sign-up on the application host.
-for locale in en ru; do
+for locale in en ru uk; do
   [[ $(request "$LANDING_HOST" "/$locale") = 200 ]] || fail "Landing not 200: /$locale"
   noindex "landing /$locale"
   python3 - "$CHECK_TMP/b" "https://$LANDING_HOST/$locale" "$APP_ORIGIN/$locale/register?" <<'PY'
@@ -75,9 +78,9 @@ status=$(request "$LANDING_HOST" '/en/login?next=%2Fielts%2Fwriting')
 [[ $(request "$LANDING_HOST" /api/bff/auth/me) = 404 ]] || fail 'BFF answers on the landing host'
 # The guide (P6.2): on the landing host, closed to indexing until the owner opens it (P6.7); the application host
 # sends it to the landing host.
-for route in /en/guide /en/guide/ielts-format; do
+for route in /en/guide /en/guide/ielts-format /{en,ru,uk}/{examples,ielts-writing-task-2-checker,ielts-academic-task-1-checker,ielts-general-training-letter-checker}; do
   [[ $(request "$LANDING_HOST" "$route") = 200 ]] || fail "Guide not 200: $route"
-  [[ "${EXAMS_PUBLIC_INDEXING:-}" = open ]] || noindex "guide $route"
+  noindex "public $route"
 done
 status=$(request "$APP_HOST" /en/guide/ielts-format)
 [[ "$status" = 308 ]] && grep -qiF "location: https://$LANDING_HOST/en/guide/ielts-format" "$CHECK_TMP/h" \
@@ -91,7 +94,9 @@ status=$(request "$APP_HOST" /en/guide/ielts-format)
   || fail "BFF does not accept its own origin $APP_ORIGIN (EXAMS_WEB_ORIGIN)"
 
 # 5. Crawling blocked on both hosts.
-for host in "$APP_HOST" "$LANDING_HOST"; do
+for host in "$APP_HOST" "$LANDING_HOST" exams.mnemonicwords.app ielts.mnemonicwords.app; do
+  [[ $(request "$host" /api/health) = 200 ]] && grep -qF "\"buildId\":\"$BUILD_ID\"" "$CHECK_TMP/b" || fail "Unexpected build: $host"
+  [[ $(request "$host" /sitemap.xml) = 200 ]] && ! grep -qi '<loc>' "$CHECK_TMP/b" || fail "Nonempty or missing sitemap: $host"
   [[ $(request "$host" /robots.txt) = 200 ]] || fail "robots.txt missing on $host"
   python3 - "$CHECK_TMP/b" "$host" <<'PY'
 import re, sys
@@ -99,4 +104,28 @@ body = open(sys.argv[1]).read()
 if not re.search(r'^Disallow:\s*/\s*$', body, re.M | re.I): sys.exit(f'robots.txt on {sys.argv[2]} must block all crawling before launch')
 if re.search(r'^Allow:\s*/\s*$', body, re.M | re.I): sys.exit(f'robots.txt on {sys.argv[2]} must not allow crawling before launch')
 PY
+done
+
+# 6. Compatibility is checked after authentication, through the same four virtual hosts.
+moved() {
+  local host=$1 path=$2 expected=$3
+  [[ $(request "$host" "$path") = 307 ]] && tr -d '\r' < "$CHECK_TMP/h" | grep -iqFx "location: $expected" \
+    || fail "Bad temporary redirect from $host"
+  noindex "$host"
+}
+moved exams.mnemonicwords.app '/uk/ielts/writing?utm_source=preview' "$APP_ORIGIN/uk/ielts/writing?utm_source=preview"
+moved ielts.mnemonicwords.app '/ru/examples?utm_source=preview' "https://$LANDING_HOST/ru/examples?utm_source=preview"
+moved ielts.mnemonicwords.app /en/login "$APP_ORIGIN/en/login"
+for route in /{en,ru,uk}/{activate,reset-password}; do
+  [[ $(request exams.mnemonicwords.app "$route") = 200 ]] || fail "Old account link lost: $route"
+done
+for host in "$LANDING_HOST" ielts.mnemonicwords.app; do
+  [[ $(request "$host" /api/bff/auth/me) = 404 ]] || fail "BFF on $host"
+  [[ $(request "$host" /api/product-sso/start) = 404 ]] || fail "SSO on $host"
+done
+for host in "$APP_HOST" exams.mnemonicwords.app; do
+  other=$APP_HOST
+  if [[ "$host" = "$APP_HOST" ]]; then other=exams.mnemonicwords.app; fi
+  [[ $(request "$host" /api/bff/auth/login -X POST -H "Origin: https://$other" -H 'Content-Type: text/plain' --data 'x') = 403 ]] || fail "Cross-host write accepted: $host"
+  [[ $(request "$host" /api/bff/auth/login -X POST -H "Origin: https://$host" -H 'Content-Type: text/plain' --data 'x') = 415 ]] || fail "Own origin rejected: $host"
 done

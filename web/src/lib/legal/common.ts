@@ -1,8 +1,8 @@
 // Operator details are the same as for GoNative Teacher (one operator for the GoNative products).
 export const OPERATOR = 'Oleksii Kudria';
 export const OPERATOR_ADDRESS = 'Pr. da Táta, 5, 2655-074 Carvoeira, Portugal';
-/** Support and privacy contact of Exams. TODO(owner): confirm the mailbox exists before P3.8. */
-export const SUPPORT_EMAIL = 'exams@mnemonicwords.app';
+/** Support and privacy contact of Exams. Both addresses deliver to the same physical mailbox. */
+export const SUPPORT_EMAIL = 'exams@gonative.world';
 export const GONATIVE_PRIVACY = 'https://gonativeweb.mnemonicwords.app/privacy';
 export const GONATIVE_TERMS = 'https://gonativeweb.mnemonicwords.app/terms';
 export const GOOGLE_PRIVACY = 'https://policies.google.com/privacy';

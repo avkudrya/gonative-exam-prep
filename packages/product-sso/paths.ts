@@ -2,7 +2,7 @@
 export const productOrigins = {
     gonative: 'https://gonativeweb.mnemonicwords.app',
     grammar_practice: 'https://grammar.gonative.world',
-    exams: 'https://exams.mnemonicwords.app',
+    exams: 'https://exams.gonative.world',
     worksheets: process.env.NEXT_PUBLIC_TEACHER_ORIGIN === 'https://teacher.gonative.world'
         ? 'https://teacher.gonative.world' : 'https://worksheets.mnemonicwords.app',
 } as const;

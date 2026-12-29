@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# First-deploy activation (deploy.sh --activate, as root): install nginx/exams-web.conf for both hosts in place of the
+# Domain activation (deploy.sh --activate, as root): install all four HTTPS hosts in place of the
 # bootstrap config, check the public sites, and restore the previous config if anything fails.
 set -euo pipefail
 umask 077
@@ -10,7 +10,7 @@ BUILD_ID=${1:?Expected build ID required}
 [[ "$BUILD_ID" =~ ^[A-Za-z0-9_-]+$ ]] || exit 1
 BASE=/var/www/exams.mnemonicwords.app
 TARGET=/etc/nginx/conf.d/exams.mnemonicwords.app.conf
-BACKUP="$BASE/shared/nginx-before.$BUILD_ID"
+BACKUP="/etc/nginx/exams-before.$BUILD_ID"
 if [[ "$MODE" = restore ]]; then
   if [[ -f "$BACKUP/site.conf" ]]; then
     cp -p "$BACKUP/site.conf" "$TARGET"; restorecon "$TARGET" 2>/dev/null || true; nginx -t; systemctl reload nginx
@@ -22,6 +22,17 @@ REL=$(readlink -f "$BASE/current")
 [[ -f "$TARGET" ]] || { echo "Run deployment/setup-server.sh first ($TARGET missing)" >&2; exit 1; }
 [[ -f /etc/letsencrypt/live/exams.mnemonicwords.app/fullchain.pem ]] || { echo 'Certificate missing; run setup-server.sh' >&2; exit 1; }
 [[ "$(cat "$REL/web/.next/BUILD_ID")" = "$BUILD_ID" ]] || exit 1
+if ! cmp -s "$TARGET" <(bash "$REL/deployment/render-nginx.sh" prepare) &&
+   ! cmp -s "$TARGET" <(bash "$REL/deployment/render-nginx.sh" live); then
+  echo 'Run prepare-world.sh or review nginx drift before activating' >&2
+  exit 1
+fi
+[[ -s /etc/nginx/gonative-preview.htpasswd && -s /etc/nginx/gonative-preview-auth.conf ]] || exit 1
+# Refuse to publish if the installed gate differs from the reviewed rules.
+cmp -s <(grep -v '^#' /etc/nginx/gonative-preview-auth.conf) <(grep -v '^#' "$REL/deployment/nginx/gonative-preview-auth.conf") || {
+  echo 'Unexpected preview access rules. Review Basic Auth before continuing.' >&2
+  exit 1
+}
 mkdir "$BACKUP"
 cp -p "$TARGET" "$BACKUP/site.conf"
 DONE=0
@@ -36,11 +47,12 @@ rollback() {
 }
 trap rollback EXIT
 trap 'exit 130' INT TERM
-install -o root -g root -m 644 "$REL/deployment/nginx/exams-web.conf" "$TARGET"
+bash "$REL/deployment/render-nginx.sh" live > "$BACKUP/new.conf"
+install -o root -g root -m 644 "$BACKUP/new.conf" "$TARGET"
 restorecon "$TARGET" 2>/dev/null || true
 nginx -t
 systemctl reload nginx
-# Public TLS on both hosts must serve exactly this build before activation counts.
-bash "$REL/deployment/wait-web.sh" https://exams.mnemonicwords.app "$BUILD_ID"
+# Public TLS on all four hosts must serve exactly this build before activation counts.
+bash "$REL/deployment/wait-web.sh" https://exams.gonative.world "$BUILD_ID"
 DONE=1
 printf 'Proxy active for exams. and ielts.; previous nginx config kept at %s\n' "$BACKUP/site.conf"

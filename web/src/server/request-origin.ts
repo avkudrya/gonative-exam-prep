@@ -1,3 +1,5 @@
+import {currentApp, previousApp} from '../lib/hosts';
+
 /**
  * CSRF check of BFF writes: the browser's Origin must be this site's origin (`EXAMS_WEB_ORIGIN`).
  * Outside production, without the variable, the request's own origin is trusted, and
@@ -6,7 +8,8 @@
 export function trustedRequestOrigin(origin: string | null | undefined, requestOrigin: string) {
   const configured = process.env.EXAMS_WEB_ORIGIN ?? (process.env.NODE_ENV === 'production' ? '' : requestOrigin);
   if (!origin || !configured) return false;
-  if (origin === configured) return true;
+  if (configured === currentApp && requestOrigin === previousApp) return origin === previousApp;
+  if (origin === configured && origin === requestOrigin) return true;
   try {
     const expected = new URL(configured);
     const request = new URL(requestOrigin);

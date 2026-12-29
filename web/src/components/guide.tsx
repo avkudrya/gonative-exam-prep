@@ -67,7 +67,7 @@ function registerUrl(locale: string, campaign: string) {
 export async function GuideHub({locale, host}: {locale: string; host: string}) {
   const t = await getTranslations({locale, namespace: 'Guide'});
   const chapters = guideChapters(locale);
-  return <PublicShell locale={locale} className="guide">
+  return <PublicShell locale={locale} className="guide" available={hubLocales()}>
     <StructuredData data={{'@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       {'@type': 'ListItem', position: 1, name: t('home'), item: publicUrl(host, `/${locale}`)},
       {'@type': 'ListItem', position: 2, name: t('title'), item: publicUrl(host, `/${locale}/guide`)},
@@ -97,7 +97,7 @@ export async function GuideChapter({locale, host, entry, chapter}: {locale: stri
     const found = guideChapter(slug, locale);
     return found ? [{slug, title: found.chapter.title}] : [];
   });
-  return <PublicShell locale={locale} className="guide">
+  return <PublicShell locale={locale} className="guide" available={chapterLocales(entry.slug)}>
     <StructuredData data={{'@context': 'https://schema.org', '@graph': [
       {'@type': 'Article', headline: chapter.title, description: chapter.description, inLanguage: locale, dateModified: chapter.checked,
         author: {'@type': 'Organization', name: 'GoNative Exams'}, publisher: {'@type': 'Organization', name: 'GoNative Exams'}, mainEntityOfPage: url},

@@ -3,7 +3,11 @@
  * `EXAMS_LANDING_HOSTS` maps a landing hostname to its exam: "ielts.mnemonicwords.app=ielts".
  * Landing hosts serve only their landing page; everything else goes to the application host.
  */
-const DEFAULT_LANDINGS = 'ielts.mnemonicwords.app=ielts';
+export const previousApp = 'https://exams.mnemonicwords.app';
+export const currentApp = 'https://exams.gonative.world';
+export const previousLanding = 'https://ielts.mnemonicwords.app';
+export const currentLanding = 'https://ielts.gonative.world';
+const DEFAULT_LANDINGS = 'ielts.gonative.world=ielts,ielts.mnemonicwords.app=ielts';
 export const landingExams = ['ielts'] as const;
 export type LandingExam = typeof landingExams[number];
 
@@ -25,7 +29,7 @@ export function landingExamFor(hostHeader: string | null | undefined): LandingEx
 
 /** Where sign-in and registration live (absolute, so links leave the landing host). */
 export function appOrigin() {
-  return (process.env.EXAMS_WEB_ORIGIN ?? 'https://exams.mnemonicwords.app').replace(/\/$/, '');
+  return (process.env.EXAMS_WEB_ORIGIN ?? currentApp).replace(/\/$/, '');
 }
 
 /**
@@ -36,6 +40,16 @@ const CHECKERS = 'ielts-writing-task-2-checker|ielts-academic-task-1-checker|iel
 const PUBLIC_PATH = new RegExp(`^/(?:[a-z]{2}(?:/(?:(?:guide|examples)(?:/[a-z0-9-]+)?|${CHECKERS}))?)?/?$`);
 export function isPublicPath(pathname: string) {
   return PUBLIC_PATH.test(pathname);
+}
+
+// Only these application origins may serve account requests during the cutover.
+export function applicationOrigin(host: string | null) {
+  if (!host) return null;
+  const primary = appOrigin();
+  if (primary === currentApp && host === new URL(previousApp).host) return previousApp;
+  if (host === new URL(primary).host) return primary;
+  if (process.env.NODE_ENV !== 'production' && !process.env.EXAMS_WEB_ORIGIN) return 'http://' + host;
+  return null;
 }
 
 /** A guide or example path (P6.4, P6.5), which lives only on the landing host. */
@@ -56,7 +70,7 @@ export function landingOrigin(exam: LandingExam = 'ielts') {
   const configured = process.env.EXAMS_LANDING_ORIGIN;
   if (configured) return configured.replace(/\/$/, '');
   for (const [host, hostExam] of landingMap()) if (hostExam === exam) return `https://${host}`;
-  return 'https://ielts.mnemonicwords.app';
+  return currentLanding;
 }
 
 /** The public URL of a path on a landing host (no port in production; *.localhost runs over plain HTTP in tests). */

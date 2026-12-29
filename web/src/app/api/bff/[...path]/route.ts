@@ -4,7 +4,7 @@ import {identitySchema} from '../../../../lib/api/schemas';
 import {requestKeyPattern, resolve, sessionPaths} from '../../../../server/bff-routes';
 import {trustedRequestOrigin} from '../../../../server/request-origin';
 import {supportImage, supportImagePath, supportUpload, supportUploadMaxBody} from '../../../../server/support-media';
-import {landingExamFor} from '../../../../lib/hosts';
+import {applicationOrigin, landingExamFor} from '../../../../lib/hosts';
 import {backend, backendForm, BackendError, cookieName, visitorHeaders} from '../../../../server/upstream';
 
 /*
@@ -60,7 +60,8 @@ async function readBody(req: NextRequest, limit: number) {
 
 async function handle(req: NextRequest, {params}: {params: Promise<{path: string[]}>}) {
   // Landing hosts have no accounts: the BFF answers only on the application host.
-  if (landingExamFor(req.headers.get('host'))) return reply({error: 'not_found'}, 404);
+  const host = req.headers.get('host');
+  if (landingExamFor(host) || !applicationOrigin(host)) return reply({error: 'not_found'}, 404);
   const path = (await params).path.join('/');
   const token = req.cookies.get(cookieName)?.value;
   if (req.method === 'GET' && supportImagePath.test(path) && !req.nextUrl.search) {
@@ -79,7 +80,6 @@ async function handle(req: NextRequest, {params}: {params: Promise<{path: string
   const writing = route.input !== undefined || req.method !== 'GET';
   if (writing) {
     // Next may normalize the dev URL to localhost even when the browser opened 127.0.0.1.
-    const host = req.headers.get('host');
     const requestOrigin = host ? `${req.nextUrl.protocol}//${host}` : req.nextUrl.origin;
     if (!trustedRequestOrigin(req.headers.get('origin'), requestOrigin) || req.headers.get('sec-fetch-site') === 'cross-site') {
       return reply({error: 'forbidden'}, 403);

@@ -53,11 +53,18 @@ test('Hosts: the IELTS landing on its own host, everything else on the applicati
   await page.getByRole('link', {name: 'RU'}).click();
   await page.waitForURL(`${landing}/ru`);
   await page.getByRole('heading', {level: 1, name: 'Практика IELTS Writing с разбором вашего собственного текста'}).waitFor();
+  assert.equal(await page.locator('header a[href="/en/guide"]').count(), 1);
+  assert.equal(await page.locator('a[href="/ru/guide"]').count(), 0);
   // Ukrainian landing (owner 2026-11-25), labelled UA in the switch.
   await page.getByRole('link', {name: 'UA'}).click();
   await page.waitForURL(`${landing}/uk`);
   await page.getByRole('heading', {level: 1, name: 'Практика IELTS Writing з розбором вашого власного тексту'}).waitFor();
   assert.equal(await page.locator('html').getAttribute('lang'), 'uk');
+
+  assert.equal(await page.locator('a[href="/uk/guide"]').count(), 0);
+  await page.locator('header a[href="/en/guide"]').click();
+  await page.waitForURL(landing + '/en/guide');
+  assert.equal(await page.locator('.language-switch a').count(), 1);
 
   // Any other path on the landing host goes to the application host; the BFF does not answer there.
   response = await page.goto(`${landing}/ru/login?next=%2Fielts%2Fwriting`);
